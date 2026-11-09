@@ -42,8 +42,11 @@ cd tools && python3 check_registry.py && python3 check_specs.py && for t in test
 `IDEM` (idempotence proof for every session that changes data; offline):
 
 ```
-cd tools && for i in 1 2; do python3 sync_catalog.py >/dev/null && python3 build_index.py >/dev/null || exit 1; done && test -z "$(git status --porcelain)"
+( cd tools && for i in 1 2; do python3 sync_catalog.py >/dev/null && python3 build_index.py >/dev/null || exit 1; done && test -z "$(git status --porcelain)" )
 ```
+
+`IDEM` runs in a subshell on purpose: the gate lines chain it as
+`<IDEM> && cd tools && ...`, which only works when it leaves the directory alone.
 
 UI suite: `cd tools/uitest && node run.js` takes about 4 minutes. Run it in
 every session that changes data or the UI, and write its check count **and skip
