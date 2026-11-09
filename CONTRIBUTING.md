@@ -74,7 +74,8 @@ In this order. A failure at one step stops the run.
    ```bash
    python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && \
    python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && \
-   python3 test_fetch_transcripts.py && python3 test_stem.py
+   python3 test_fetch_transcripts.py && python3 test_refresh_report.py && \
+   python3 test_stem.py
    ```
 
    CI runs these on every pull request, plus `ruff check`.

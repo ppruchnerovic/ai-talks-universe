@@ -249,7 +249,8 @@ together can ask either.
     ├── query.py                   ranked search from the terminal
     ├── excerpt.py                 the passages of a talk that answer a question
     ├── check_registry.py          conferences.json vs ai-conferences.md
-    ├── refresh_report.py          field coverage before vs after a refresh
+    ├── refresh_report.py          field coverage before vs after a refresh, 2026 gaps by conference
+    ├── test_refresh_report.py     offline checks for the coverage table
     ├── test_fetch_transcripts.py  offline checks for the quota bookkeeping
     ├── test_excerpt.py            offline checks for the excerpt budget
     ├── test_query.py              offline checks for the query parser and id resolution
@@ -848,6 +849,15 @@ A field may lose up to 2% of the corpus before that counts as a regression,
 which leaves room for the occasional video its uploader deleted. Past that the
 PR opens as a draft, titled so the failure is visible in the list.
 
+The same report ends with a second table that gates nothing: for each
+conference, how many of its 2026 talks have no speakers and no transcript, and
+why the transcript is missing. `miss` is a verdict recorded in
+`_misses.json` (no captions), `members-only` is a miss that says the video
+needs a channel membership and so cannot be fetched at all, and `pending` has
+not been tried yet. It is sorted by speaker gap and closes with a totals row.
+A gap never changes the exit code; the table is there so one is seen the day
+it opens.
+
 ## Testing
 
 ### The fetcher's bookkeeping
@@ -870,6 +880,7 @@ cd tools && python3 test_speakers.py              # ~0.1s, no corpus
 cd tools && python3 test_topics.py                # ~0.1s, no corpus
 cd tools && python3 test_stem.py                  # ~6s; reads the corpus, runs node if present
 cd tools && python3 test_semantic.py              # ~0.2s; skips its end-to-end block when the layer is absent
+cd tools && python3 test_refresh_report.py        # ~0.1s, no corpus
 ```
 
 `test_query.py` holds the OR chains the skill recommends, the ids that once

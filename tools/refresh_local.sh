@@ -44,7 +44,9 @@
 #   5. sync_catalog.py, build_index.py, refresh_docs.py (the counts in
 #      README.md, docs/GUIDE.md and docs/STATE.md)
 #   6. refresh_report.py — exit 2 (a field lost coverage, the throttled-
-#      enumeration signature) aborts the run and resets the tree
+#      enumeration signature) aborts the run and resets the tree. The same
+#      report ends with the per-conference coverage table for this year's
+#      talks (no speakers, no transcript and why); that part only informs
 #   7. the offline test suites
 #   8. commit to refresh-YYYY-MM-DD, push, open a pull request with the
 #      report as its body. Merging is the human gate; it triggers pages.yml.
@@ -204,6 +206,9 @@ if [ "$DRY" = 0 ] && [ -z "$(git status --porcelain)" ]; then
 fi
 
 # ---- 6. the coverage gate ---------------------------------------------------
+# One file, two tables: the field table decides rc, the per-conference gap
+# table below it (speakers, transcripts by reason) never does. $REPORT is the
+# pull request body in step 8, so both reach the reviewer.
 cd "$TOOLS"
 set +e
 run python3 refresh_report.py -o "$REPORT"; rc=$?
@@ -219,7 +224,7 @@ esac
 
 # ---- 7. tests ---------------------------------------------------------------
 for t in test_query test_excerpt test_infoq test_speakers test_topics \
-         test_semantic test_fetch_transcripts test_stem; do
+         test_semantic test_fetch_transcripts test_refresh_report test_stem; do
   run python3 "$t.py" >/dev/null || abort "$t.py"
 done
 echo "+ offline suites: all passed"

@@ -9,6 +9,9 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- A 2026 coverage table in the daily refresh report and pull request: per
+  conference, the talks without speakers and without a transcript, the
+  transcript gap split into `miss`, `members-only` and `pending`.
 - AI DevCon NYC 2026 (Tessl / AI Native Dev): its unlisted sessions playlist
   is now a registered source, so talks absent from the channel page are read.
 - Shared `ai-conference-talks` skill discovery for Codex and Gemini CLI,
