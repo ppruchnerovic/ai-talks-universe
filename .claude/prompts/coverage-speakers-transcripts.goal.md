@@ -20,8 +20,10 @@ Turn backstop: 60 per session, 40 per milestone.
   has one) only to break ties. Ambiguous or near-miss → unmatched report, never
   a seed entry.
 - **D4 Supadata spend:** no paid call before S7's price check. S7 may do at most
-  one 1-video smoke run if you approve it at the start. S8: 5-video pilot, then
-  batches up to 300 credits a day, each after you OK the cost.
+  one 1-video smoke run (pre-approved 2026-11-09). S8: 5-video pilot, then
+  batches up to 300 credits a day; the spend is pre-approved (2026-11-09) up to
+  that cap, so no session waits for an OK. The "Stop and ask" lines of S7 and
+  S8 still apply.
 - **D5 Coverage report:** extend `tools/refresh_report.py` (no new tool).
 - **D6 Restricted sites:** S2's research flags robots.txt or terms problems;
   stop and ask before fetching any flagged site.
@@ -298,8 +300,7 @@ Bullets:
 - Tests in `tools/test_fetch_transcripts.py`, HTTP mocked: unreachable from
   `auto`/`exact`; refuses without `--limit`; the ledger line; the labels; async
   polling; each failure class.
-- No paid call except at most one 1-video smoke run, only if you approve it at
-  the start (D4).
+- No paid call except at most one 1-video smoke run (pre-approved, D4).
 - Red first: a test-author subagent writes the tests from these bullets.
 - Write `.lh/S7.criteria.md`: the brief's step 3 route rules, the four failure
   classes, the never-under-auto rule, honest labels, the ledger.
@@ -323,9 +324,9 @@ contradict the brief (sync vs async, the same API key).
 
 Bullets:
 - Before spending: print the 2026 misses that qualify (not goto members-only)
-  and the expected cost, and wait for your OK (D4).
+  and the expected cost, then proceed: the spend is pre-approved (D4).
 - `--probe`, then a pilot with `--limit 5`; check the files' labels and the
-  ledger; then the rest in `--limit`-capped batches up to the approved daily cap.
+  ledger; then the rest in `--limit`-capped batches up to the 300-credit daily cap.
 - Every 2026 miss ends fetched or with a `detail` that is a fact about the video.
 - `IDEM`, `refresh_docs.py`; update the `docs/STATE.md` state table (speaker and
   transcript coverage, credits this month); add a dated write-up to
@@ -342,7 +343,7 @@ GATE --unit S8 --base <S7 done commit> \
 Red first: no. Review wave: milestone only.
 Stop and ask if: the spend would pass 300 credits in a day; more than 20% of
 generate calls fail.
-Manual QA after this session: approve the spend; check two `supa-gen`
+Manual QA after this session: check two `supa-gen`
 transcripts against their videos.
 
 ## Milestone M3: the whole plan   (est. 60k)

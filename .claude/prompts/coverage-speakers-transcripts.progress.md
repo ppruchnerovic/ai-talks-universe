@@ -18,6 +18,6 @@ Lessons (read at the start of every attempt; at most about 20; cleaned up at mil
 | S5 | code-with-claude, mlops-world-tmls, owasp-genai, ai-dev-deeplearning, pydata, rest | todo | 110k | | | | | | | | |
 | M2 | Milestone: S3-S5 (speaker phase) | todo | 60k | | | | | | | | |
 | S6 | Retry misses, official-site transcript routes | todo | 70k | | | | | | | | |
-| S7 | `--source supadata-generate` route | todo | 100k | | | | | | | approve 1-video smoke run (D4) | |
-| S8 | Paid run, STATE/HISTORY/TODO | todo | 80k | | | | | | | approve spend; check 2 transcripts | |
+| S7 | `--source supadata-generate` route | todo | 100k | | | | | | | | |
+| S8 | Paid run, STATE/HISTORY/TODO | todo | 80k | | | | | | | check 2 transcripts | |
 | M3 | Milestone: whole plan vs "Done when" | todo | 60k | | | | | | | | |
