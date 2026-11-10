@@ -498,5 +498,137 @@ with tempfile.TemporaryDirectory() as tmp:
         S.SEEDS = real_seeds
 check("the test restored sync_catalog.SEEDS", S.SEEDS == real_seeds, repr(S.SEEDS))
 
+# ── 14. a rerun never drops a talk the seed already holds ────────────────────
+# merge_source deletes every catalogue video of a seed that the seed no longer
+# lists, so an entry falling out of the seed on a rerun would delete the talk.
+P1 = {"video_id": VA, "title": "Jane Doe: Intro to Agents (YouTube)", "duration_s": 1801, "label": "X Conf Day 1",
+      "speakers": ["Jane Doe", "John Roe"], "session_title": "Intro to Agents"}
+P2 = {"video_id": VB, "title": "Evals | Panel (YouTube)", "duration_s": 2702, "label": "X Conf Day 2",
+      "speakers": ["John Roe", "Ann Poe"], "session_title": "Evals"}
+P3 = {"video_id": "zzzzzzzzzzz", "title": "Gone From The Corpus", "duration_s": 60, "label": "X Conf Day 2",
+      "speakers": ["Sam Low"], "session_title": "Gone From The Corpus"}
+PREV = {"conference": "x-conf", "channel": "X Conf", "label": "X Conf", "year": 2026, "source": "https://agenda.example/",
+        "generated_at": "2026-11-01T00:00:00+00:00", "count": 3, "videos": [P1, P2, P3]}
+carry = getattr(A, "carry_forward", None)
+check("agenda.py has carry_forward(videos, previous, result, catalog_videos)", callable(carry))
+if callable(carry):
+    # VA matches again but would lose John Roe; VB no longer matches; P3's talk has left the corpus.
+    m_less = {"talk": dict(talk(VA, "Jane Doe: Intro to Agents"), speakers=["Jane Doe", "John Roe"]),
+              "session": ses("Intro to Agents", ["Jane Doe"])}
+    res = {"matched": [m_less], "unmatched_sessions": [],
+           "unmatched_talks": [{"talk": talk(VB, "Evals | Panel"), "reason": "no-session"}]}
+    new = A.seed_videos(res["matched"], CATALOG)
+    check("the rerun's own matches no longer include the withheld talk", new == [], repr(new))
+    before_prev = copy.deepcopy(PREV)
+    out, kept = carry(new, PREV, res, CATALOG)
+    check("carry_forward keeps every previous entry missing from the new list, sorted by video_id",
+          [e.get("video_id") for e in out] == [VA, VB, "zzzzzzzzzzz"], repr(out))
+    check("a carried entry is the previous entry unchanged", out == [P1, P2, P3], repr(out))
+    check("carry_forward does not change the previous seed it was given", PREV == before_prev)
+    why = {k["entry"]["video_id"]: k["reason"] for k in kept}
+    check("a carried entry whose match is now withheld carries the withheld reason", why.get(VA) == "would-remove-speakers", repr(why))
+    check("a carried entry whose talk no longer matches carries the unmatched reason", why.get(VB) == "no-session", repr(why))
+    check("a carried entry whose talk is no longer among the year's talks is not-in-corpus",
+          why.get("zzzzzzzzzzz") == "not-in-corpus", repr(why))
+    check("kept is in video_id order and names each carried entry once",
+          [k["entry"]["video_id"] for k in kept] == [VA, VB, "zzzzzzzzzzz"], repr(kept))
+    # A previous entry that is seeded again is replaced by the new entry, never doubled.
+    m_more = {"talk": dict(talk(VA, "Jane Doe: Intro to Agents"), speakers=["Jane Doe", "John Roe"]),
+              "session": ses("Intro to Agents", ["Jane Doe", "John Roe", "Ann Poe"])}
+    res2 = {"matched": [m_more], "unmatched_sessions": [], "unmatched_talks": []}
+    new2 = A.seed_videos(res2["matched"], CATALOG)
+    out2, kept2 = carry(new2, {**PREV, "videos": [P1]}, res2, CATALOG)
+    check("a previous entry that is seeded again is replaced by the new one, not doubled",
+          [(e["video_id"], e["speakers"]) for e in out2] == [(VA, ["Jane Doe", "John Roe", "Ann Poe"])] and kept2 == [], repr(out2))
+    check("carry_forward without a previous seed returns the new list and nothing kept",
+          carry(new2, None, res2, CATALOG) == (new2, []), repr(carry(new2, None, res2, CATALOG)))
+    rep = A.kept_report(kept) if callable(getattr(A, "kept_report", None)) else ""
+    check("the kept report has the heading Kept from the previous seed, and each id with its reason",
+          "Kept from the previous seed (3)" in rep and all(f"`{r}`" in rep and f"`{v}`" in rep for v, r in why.items()), repr(rep))
+    check("the kept report of nothing is empty", callable(getattr(A, "kept_report", None)) and A.kept_report([]) == "")
+
+# The same through run() and the real enumerate_seed / merge_source: seed, fold, change the agenda, rerun, fold.
+V3 = "xconf2026v3"
+RSEED = {"type": "videos", "seed": "x-conf-2026.json", "url": "https://agenda.example/", "label": "X Conf", "year": 2026}
+RCONF = {"slug": "x-conf", "name": "X Conf", "sources": [CHAN, RSEED]}
+rvideos = {V1: enriched(V1, "Jane Doe: Intro to Agents"), V2: enriched(V2, "Bob Smith: Something Else"),
+           V3: enriched(V3, "Ann Poe: Evals")}
+
+
+def ctalk(vid, title, speakers=()):
+    return dict(talk(vid, title), conference="x-conf", speakers=list(speakers))
+
+
+AGENDA1 = [ses("Intro to Agents", ["Jane Doe", "John Roe"]), ses("Evals", ["Ann Poe"])]
+TALKS1 = [ctalk(V1, "Jane Doe: Intro to Agents"), ctalk(V2, "Bob Smith: Something Else"), ctalk(V3, "Ann Poe: Evals")]
+# The agenda drops John Roe, renames Evals, and gains the session of V2.
+AGENDA2 = [ses("Intro to Agents", ["Jane Doe"]), ses("Evaluations at Scale", ["Ann Poe"]), ses("Something Else", ["Bob Smith"])]
+TALKS2 = [ctalk(V1, "Jane Doe: Intro to Agents", ["Jane Doe", "John Roe"]), ctalk(V2, "Bob Smith: Something Else"),
+          ctalk(V3, "Ann Poe: Evals", ["Ann Poe"])]
+state = {}
+saved = (S.SEEDS, A.SEEDS, A.fetch, A.atu.load_registry, A.atu.load_talks, A.atu.load_catalog)
+with tempfile.TemporaryDirectory() as tmp:
+    S.SEEDS = A.SEEDS = pathlib.Path(tmp)
+    A.ADAPTERS["x-conf"] = {"year": 2026, "url": RSEED["url"], "cache": "x.json", "parse": json.loads, "variants": colon}
+    A.fetch = lambda slug, url, name, refresh=False: json.dumps(state["agenda"])
+    A.atu.load_registry = lambda: {"conferences": [RCONF]}
+    A.atu.load_talks = lambda: copy.deepcopy(state["talks"])
+    A.atu.load_catalog = lambda slug: {"slug": slug, "videos": copy.deepcopy(rvideos)}
+    seed_file = S.SEEDS / RSEED["seed"]
+    try:
+        state.update(agenda=AGENDA1, talks=TALKS1)
+        _, seed1, _ = A.run("x-conf")
+        check("run: the first run seeds the two matches", [v["video_id"] for v in seed1["videos"]] == [V1, V3], repr(seed1["videos"]))
+        S.merge_source(rvideos, RSEED, S.enumerate_seed(RSEED, RCONF))
+        folded = copy.deepcopy(rvideos)
+        check("run: the fold gives both seeded talks their speakers",
+              rvideos[V1].get("speakers") == ["Jane Doe", "John Roe"] and rvideos[V3].get("speakers") == ["Ann Poe"], repr(rvideos))
+
+        state.update(agenda=AGENDA2, talks=TALKS2)
+        first_bytes = seed_file.read_bytes()
+        _, dry, _ = A.run("x-conf", dry_run=True)
+        check("run: a dry run writes nothing", seed_file.read_bytes() == first_bytes)
+        _, seed2, report2 = A.run("x-conf")
+        by_id = {v["video_id"]: v for v in seed2["videos"]}
+        was = {v["video_id"]: v for v in seed1["videos"]}
+        check("run: a rerun keeps the entry whose match is now withheld (the agenda dropped one of its speakers)",
+              by_id.get(V1) == was[V1], repr(by_id.get(V1)))
+        check("run: a rerun keeps the entry whose talk no longer matches", by_id.get(V3) == was[V3], repr(by_id.get(V3)))
+        check("run: a rerun still adds a new match, and the seed stays sorted by video_id",
+              [v["video_id"] for v in seed2["videos"]] == [V1, V2, V3] and by_id.get(V2, {}).get("speakers") == ["Bob Smith"],
+              repr(seed2["videos"]))
+        check("run: count equals the number of entries, carried ones included", seed2.get("count") == len(seed2["videos"]) == 3,
+              repr(seed2.get("count")))
+        check("run: the dry run returned the same seed body as the real run",
+              {k: v for k, v in dry.items() if k != "generated_at"} == {k: v for k, v in seed2.items() if k != "generated_at"})
+        check("run: the written file is the returned seed", json.loads(seed_file.read_text(encoding="utf-8")) == seed2)
+        check("run: the report lists both under Kept from the previous seed, each with its reason",
+              "Kept from the previous seed (2)" in report2
+              and f"`would-remove-speakers` Jane Doe: Intro to Agents (`{V1}`)" in report2
+              and f"`no-session` Ann Poe: Evals (`{V3}`)" in report2, report2)
+        S.merge_source(rvideos, RSEED, S.enumerate_seed(RSEED, RCONF))
+        check("run: after the rerun and the fold, both kept talks are still in the catalogue", V1 in rvideos and V3 in rvideos,
+              repr(sorted(rvideos)))
+        check("run: after the rerun and the fold, the kept talks have the speakers and description they had",
+              all(rvideos.get(v, {}).get(k) == folded[v].get(k) for v in (V1, V3) for k in ("speakers", "description", "title")),
+              repr({v: rvideos.get(v) for v in (V1, V3)}))
+        check("run: after the rerun and the fold, the new match has its speakers", rvideos.get(V2, {}).get("speakers") == ["Bob Smith"],
+              repr(rvideos.get(V2)))
+        second_bytes = seed_file.read_bytes()
+        state.update(talks=[ctalk(V1, "Jane Doe: Intro to Agents", ["Jane Doe", "John Roe"]),
+                            ctalk(V2, "Bob Smith: Something Else", ["Bob Smith"]), ctalk(V3, "Ann Poe: Evals", ["Ann Poe"])])
+        A.run("x-conf")
+        check("run: a third run on the same agenda leaves the seed byte-identical", seed_file.read_bytes() == second_bytes)
+        # A talk that left the year's corpus altogether stays in the seed too.
+        state.update(talks=[t for t in state["talks"] if t["id"] != V3])
+        _, seed4, report4 = A.run("x-conf")
+        check("run: an entry whose talk left the corpus is kept and reported as not-in-corpus",
+              V3 in [v["video_id"] for v in seed4["videos"]] and f"`not-in-corpus` Ann Poe: Evals (`{V3}`)" in report4, report4)
+    finally:
+        S.SEEDS, A.SEEDS, A.fetch, A.atu.load_registry, A.atu.load_talks, A.atu.load_catalog = saved
+        A.ADAPTERS.pop("x-conf", None)
+check("the rerun test restored what it replaced",
+      (S.SEEDS, A.SEEDS, A.fetch, A.atu.load_registry, A.atu.load_talks, A.atu.load_catalog) == saved and "x-conf" not in A.ADAPTERS)
+
 print(f"\n{len(FAILS)} failed" if FAILS else "\nall agenda checks passed")
 sys.exit(1 if FAILS else 0)
