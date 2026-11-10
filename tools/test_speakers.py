@@ -70,6 +70,9 @@ got = S.speakers_from_title("Green AI: Making ML Sustainable • Charles Humble 
 check("a plain dotted title still yields its one name", got == ["Charles Humble"], repr(got))
 check("a conference's own words are blocked", S.speakers_from_title("Keynote — Devoxx Belgium", B) == [])
 check("a role is not a name", S.name_like("Chief Architect", B) is None and S.name_like("Assistant Professor", B) is None)
+check("a session format is not a name", S.name_like("Startup Showdown", B) is None, repr(S.name_like("Startup Showdown", B)))
+got = S.speakers_from_title("Startup Showdown | The AI Conference 2026", B)
+check("'Startup Showdown | <conference>' yields no speaker", got == [], repr(got))
 
 print()
 if FAILS:
