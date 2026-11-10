@@ -206,7 +206,7 @@ def colon(title):  # "Name: Title" -> the title, the name being a speaker claim
 r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])], [talk("vid00000060", "Jane Doe: Intro to Agents")], variants=colon)
 check("a variant whose prefix names the session's speaker matches", ids(r) == [("vid00000060", "Intro to Agents")], show(r))
 r = A.match_sessions([ses("Intro to Agents", ["Jane Doe", "John Roe"])], [talk("vid00000061", "Dr. Roe: Intro to Agents")], variants=colon)
-check("a prefix sharing one name word with one of the speakers is enough", ids(r) == [("vid00000061", "Intro to Agents")], show(r))
+check("a prefix that is an honorific and one speaker's surname is enough", ids(r) == [("vid00000061", "Intro to Agents")], show(r))
 r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])], [talk("vid00000062", "Bob Smith: Intro to Agents")], variants=colon)
 check("a variant whose prefix names somebody else does not match", r["matched"] == [], show(r))
 check("a prefix naming somebody else gives talk speaker-conflict and session no-talk",
@@ -219,6 +219,29 @@ check("with variants=None a decorated title is a plain near miss",
       why_s(r) == [("Intro to Agents", "no-talk")] and why_t(r) == [("vid00000064", "no-session")], show(r))
 r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])], [talk("vid00000065", "Intro to Agents")], variants=colon)
 check("the title itself is still a candidate when variants are given", ids(r) == [("vid00000065", "Intro to Agents")], show(r))
+# A prefix names people. Each of them has to be one of the session's speakers:
+# a shared first name is a different person, and so is a co-speaker or a
+# company the agenda does not list.
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])], [talk("vid00000066", "Jane Smith: Intro to Agents")], variants=colon)
+check("a prefix sharing only a first name with the speaker does not match", r["matched"] == [], show(r))
+check("a shared first name alone is a speaker-conflict",
+      why_t(r) == [("vid00000066", "speaker-conflict")] and why_s(r) == [("Intro to Agents", "no-talk")], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["John Roe"])], [talk("vid00000067", "John: Intro to Agents")], variants=colon)
+check("a prefix that is only the speaker's first name does not match", r["matched"] == [], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe", "John Roe"])],
+                     [talk("vid00000068", "Jane Doe & John Roe: Intro to Agents")], variants=colon)
+check("a prefix naming two of the session's speakers matches", ids(r) == [("vid00000068", "Intro to Agents")], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Dr. Jane Doe", "John Roe"])],
+                     [talk("vid00000069", "jane doe: Intro to Agents")], variants=colon)
+check("honorifics and case do not matter when comparing a prefix name", ids(r) == [("vid00000069", "Intro to Agents")], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])],
+                     [talk("vid00000070", "Jane Doe & Bob Smith: Intro to Agents")], variants=colon)
+check("a prefix naming the speaker and somebody the agenda does not list is a speaker-conflict",
+      r["matched"] == [] and why_t(r) == [("vid00000070", "speaker-conflict")], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])],
+                     [talk("vid00000071", "Jane Doe, Acme: Intro to Agents")], variants=colon)
+check("a prefix carrying a company the agenda does not name is a speaker-conflict",
+      r["matched"] == [] and why_t(r) == [("vid00000071", "speaker-conflict")], show(r))
 
 # ── 9. seed_videos ───────────────────────────────────────────────────────────
 VA, VB, VC, VD = "aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc", "ddddddddddd"
@@ -250,6 +273,34 @@ check("a seed entry records the agenda title as session_title", e_a.get("session
 check("a match whose video id is not in the catalog gets no entry", VD not in [e.get("video_id") for e in sv], repr(sv))
 check("a match whose catalog record has no details_at gets no entry", VC not in [e.get("video_id") for e in sv], repr(sv))
 check("seed_videos of no matches is an empty list", A.seed_videos([], CATALOG) == [], repr(A.seed_videos([], CATALOG)))
+
+# A seed replaces the talk's speakers. It may add names; it must never drop one
+# the talk already has, so such a match is withheld and reported instead.
+
+
+def having(m, speakers):
+    return {"talk": {**m["talk"], "speakers": list(speakers)}, "session": m["session"]}
+
+
+sv2 = A.seed_videos([having(m_b, ["John Roe", "Bob Smith"])], CATALOG)
+check("a match whose talk has a speaker the agenda does not name gets no seed entry", sv2 == [], repr(sv2))
+sv2 = A.seed_videos([having(m_b, ["John Roe"])], CATALOG)
+check("a talk whose speakers are a subset of the agenda's is seeded with the agenda's list",
+      [e.get("speakers") for e in sv2] == [["John Roe", "Ann Poe"]], repr(sv2))
+sv2 = A.seed_videos([having(m_b, ["john roe", "Ann  Poe"])], CATALOG)
+check("existing speakers are compared ignoring case and spacing", [e.get("video_id") for e in sv2] == [VB], repr(sv2))
+wh = A.withheld([m_d, m_c, having(m_b, ["Bob Smith"]), m_a], CATALOG)
+check("withheld lists every match that got no seed entry, with its reason, in input order",
+      [(w["talk"]["id"], w["reason"]) for w in wh]
+      == [(VD, "not-in-catalog"), (VC, "not-enriched"), (VB, "would-remove-speakers")], repr(wh))
+check("withheld carries the very talk and session of the match",
+      len(wh) == 3 and wh[1]["talk"] is m_c["talk"] and wh[1]["session"] is m_c["session"], repr(wh))
+check("a seeded match is not withheld", A.withheld([m_a], CATALOG) == [], repr(A.withheld([m_a], CATALOG)))
+rep_w = A.withheld_report(wh)
+check("the withheld report names each title, its reason, and both speaker lists where speakers would be removed",
+      all(x in rep_w for x in ("Not In The Catalog", "not-in-catalog", "Not Enriched Yet", "not-enriched",
+                               "Evals | Panel", "would-remove-speakers", "Bob Smith", "John Roe")), rep_w)
+check("the withheld report of nothing is empty", A.withheld_report([]) == "", repr(A.withheld_report([])))
 
 # ── 10. build_seed ───────────────────────────────────────────────────────────
 
@@ -390,6 +441,13 @@ check("end to end, the two no-speaker sessions are no-speakers",
       got_s.get("Day Zero Networking Mixer") == got_s.get("Closing Ice Cream Social powered by Dropbox") == "no-speakers", show(r))
 check("end to end, every session and every 2026 talk is accounted for exactly once",
       len(r["matched"]) + len(r["unmatched_sessions"]) == 14 and len(r["matched"]) + len(r["unmatched_talks"]) == 8, show(r))
+# A recording that says it is another edition's is not this edition's session.
+old = talk("vid00000199", "Startup Showdown | The AI Conference 2025", pub="2026-10-09T16:00:00Z")
+check("the edition suffix of another year is not stripped",
+      ("Startup Showdown", None) not in A.aiconference_variants(old["title"]), repr(A.aiconference_variants(old["title"])))
+r = A.match_sessions(A.parse_aiconference(FIXTURE.read_text(encoding="utf-8")), [old], variants=A.aiconference_variants)
+check("an upload titled for the 2025 edition does not take the 2026 session's speakers, whenever it was published",
+      r["matched"] == [] and why_t(r) == [("vid00000199", "no-session")], show(r))
 
 # ── 13. the seed override, through the real sync_catalog functions ───────────
 CHAN = {"type": "channel", "url": "https://www.youtube.com/@x/videos", "label": "X Conf", "first": 400}
