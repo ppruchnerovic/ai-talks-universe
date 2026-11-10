@@ -46,9 +46,10 @@ CACHE = pathlib.Path.home() / ".cache" / "ai-talks-universe"
 SEEDS = atu.DATA / "seeds"
 PACE = 1.0                       # seconds between two requests to an agenda host
 
-# Words a title's speaker prefix may share with a session's speaker without
-# that saying anything about who spoke.
-NOT_A_NAME_WORD = {"dr", "prof", "mr", "mrs", "ms", "and", "the"}
+# Written before a name, never part of it: "Dr. Jane Doe" is Jane Doe.
+HONORIFICS = {"dr", "prof", "mr", "mrs", "ms"}
+# What joins the people a title prefix names: "A & B", "A, B and C", "A + B".
+PEOPLE_SPLIT_RE = re.compile(r"\s*(?:&|,|\+|\band\b)\s*", re.I)
 
 
 # --- matching ----------------------------------------------------------------
@@ -64,14 +65,26 @@ def normalise_title(text: str | None) -> str:
     return " ".join(re.findall(r"[^\W_]+", t))
 
 
-def _name_words(text: str) -> set[str]:
-    return {w for w in normalise_title(text).split()
-            if len(w) >= 2 and w not in NOT_A_NAME_WORD}
+def _person(name: str) -> tuple[str, ...]:
+    return tuple(w for w in normalise_title(name).split() if w not in HONORIFICS)
 
 
 def _prefix_names(prefix: str, speakers: list[str]) -> bool:
-    words = _name_words(prefix)
-    return any(words & _name_words(s) for s in speakers)
+    """True when everybody the prefix names is one of the session's speakers.
+
+    A person is the same person when the whole name is equal, honorific aside,
+    or when the prefix gives a surname alone ("Dr. Roe" for John Roe). A shared
+    first name is somebody else, and so is a co-speaker or a company the agenda
+    does not list: "Jane Doe, Acme" is not vouched for by an agenda that says
+    "Jane Doe".
+    """
+    known = [k for k in (_person(s) for s in speakers) if k]
+    people = [p for p in (_person(x) for x in PEOPLE_SPLIT_RE.split(prefix)) if p]
+
+    def is_speaker(p: tuple[str, ...]) -> bool:
+        return any(p == k or (len(p) == 1 and len(k) > 1 and p[0] == k[-1]) for k in known)
+
+    return bool(people) and all(is_speaker(p) for p in people)
 
 
 def _names_speaker(talk: dict, session: dict) -> bool:
@@ -87,7 +100,7 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
     `variants(title)` lets an adapter undo the uploader's decoration: it
     returns `(candidate_title, prefix)` tuples, where `prefix` is the removed
     text when that text claims to name the speaker, else None. A candidate with
-    a prefix counts only if the prefix shares a name word with the session's
+    a prefix counts only if everybody the prefix names is one of the session's
     speakers, so stripping can reject a pair but never invent one.
     """
     s_reason: dict[int, str] = {}
@@ -156,19 +169,62 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
 
 # --- the seed ------------------------------------------------------------------
 
+def _why_withheld(m: dict, catalog_videos: dict) -> str | None:
+    rec = catalog_videos.get(m["talk"]["id"])
+    if not rec:
+        return "not-in-catalog"
+    if not rec.get("details_at"):
+        return "not-enriched"
+    stated = {_person(s) for s in m["session"].get("speakers") or []}
+    if not stated:
+        return "no-speakers"
+    if any(_person(s) not in stated for s in m["talk"].get("speakers") or [] if _person(s)):
+        return "would-remove-speakers"
+    return None
+
+
+def withheld(matched: list[dict], catalog_videos: dict) -> list[dict]:
+    """The matches seed_videos() leaves out, each with its reason, in input order.
+
+    `not-in-catalog`; `not-enriched` (the seed would stamp `details_at` and
+    enrich.py would then never fetch the description); `would-remove-speakers`
+    (the talk already has a speaker the agenda does not name, and a seed
+    replaces the list: a person decides that one, not this tool).
+    """
+    out = []
+    for m in matched:
+        reason = _why_withheld(m, catalog_videos)
+        if reason:
+            out.append({"talk": m["talk"], "session": m["session"], "reason": reason})
+    return out
+
+
+def withheld_report(items: list[dict]) -> str:
+    """Markdown for the matches that were found and deliberately not seeded."""
+    if not items:
+        return ""
+    lines = [f"**Matched but not seeded ({len(items)})**", ""]
+    for w in items:
+        line = f"- `{w['reason']}` {w['talk']['title']} (`{w['talk']['id']}`)"
+        if w["reason"] == "would-remove-speakers":
+            line += (f": has {', '.join(w['talk'].get('speakers') or [])}; "
+                     f"the agenda says {', '.join(w['session']['speakers'])}")
+        lines.append(line)
+    return "\n".join(lines) + "\n"
+
+
 def seed_videos(matched: list[dict], catalog_videos: dict) -> list[dict]:
     """Seed entries for the matches: the agenda's speakers and nothing else new.
 
     Title, duration and label are copied from the catalogue so that the fold in
-    sync_catalog.py changes one thing about the talk, its speakers. A video the
-    catalogue has not enriched yet is left out: the seed would stamp
-    `details_at` and enrich.py would then never fetch its description.
+    sync_catalog.py changes one thing about the talk, its speakers. It may add
+    names and never drops one: see withheld() for what is left out and why.
     """
     out = []
     for m in matched:
         vid = m["talk"]["id"]
         rec = catalog_videos.get(vid)
-        if not rec or not rec.get("details_at") or not m["session"].get("speakers"):
+        if _why_withheld(m, catalog_videos):
             continue
         out.append({
             "video_id": vid,
@@ -244,7 +300,10 @@ def parse_aiconference(page: str) -> list[dict]:
 
 
 AICONF_KEYNOTE_RE = re.compile(r"^(.+?)\s*\|\s*Keynote:\s*(.+)$")
-AICONF_SUFFIX_RE = re.compile(r"^(.+?)\s*\|\s*(?:Panel|The AI Conference \d{4})\s*$")
+AICONF_YEAR = 2026
+# Only this edition's own suffix is decoration. "… | The AI Conference 2025" is
+# the uploader saying the recording is another edition's, and stays as it is.
+AICONF_SUFFIX_RE = re.compile(rf"^(.+?)\s*\|\s*(?:Panel|The AI Conference {AICONF_YEAR})\s*$")
 AICONF_BYLINE_RE = re.compile(r"^([^:|]+?):\s+(.+)$")
 
 
@@ -273,7 +332,7 @@ def aiconference_variants(title: str) -> list[tuple[str, str | None]]:
 # sites on the same platform share them.
 ADAPTERS = {
     "the-ai-conference": {
-        "year": 2026,
+        "year": AICONF_YEAR,
         "url": "https://agenda.aiconference.com/?embedded=1",
         "cache": "agenda-app.html",
         "parse": parse_aiconference,
@@ -321,18 +380,10 @@ def run(slug: str, refresh: bool = False, dry_run: bool = False) -> tuple[dict, 
     if not dry_run:
         atu.write_json(path, seed)
 
-    seeded = {v["video_id"] for v in videos}
-    had = {t["id"]: t["speakers"] for t in talks}
     report = unmatched_report(slug, result)
-    held = [m["talk"] for m in result["matched"] if m["talk"]["id"] not in seeded]
+    held = withheld_report(withheld(result["matched"], catalog))
     if held:
-        report += f"\n**Matched but not seeded, not enriched yet ({len(held)})**\n\n"
-        report += "".join(f"- {t['title']} (`{t['id']}`)\n" for t in held)
-    changed = [v for v in videos if had.get(v["video_id"]) and had[v["video_id"]] != v["speakers"]]
-    if changed:
-        report += f"\n**Guessed speakers replaced by the agenda's ({len(changed)})**\n\n"
-        report += "".join(f"- {v['title']}: {', '.join(had[v['video_id']])} → "
-                          f"{', '.join(v['speakers'])}\n" for v in changed)
+        report += "\n" + held
     return result, seed, report
 
 

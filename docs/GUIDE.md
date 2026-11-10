@@ -632,7 +632,8 @@ punctuation aside), and writes the agenda's speakers into
 `data/seeds/<slug>-<year>.json`. It never guesses: a title the channel
 shortened, two uploads of one panel, or a recording published before the
 session took place all stay in the unmatched report it prints, which goes
-into the pull request. `--dry-run` shows the report without writing.
+into the pull request. A seed adds names and never removes one: a match that
+would replace a speaker the talk already has is reported and left alone. `--dry-run` shows the report without writing.
 
 ### Descriptions, dates and tags
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: ["Brady Forrest", "Emilio Andere", "Matan Bar-Efrat", "Maya Gosztyla", "Akshat Jagga", "Justin Poehnelt", "Anthony Scodary", "Sumanyu Sharma", "Zach DeWitt", "Max Abram", "Nick Giometti"]
+speakers: ["Startup Showdown"]
 channel: "The AI Conference™"
 duration_min: 58
 published_at: 2026-10-07T15:42:48Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Startup Showdown | The AI Conference 2026
 
-**Brady Forrest, Emilio Andere, Matan Bar-Efrat, Maya Gosztyla, Akshat Jagga, Justin Poehnelt, Anthony Scodary, Sumanyu Sharma, Zach DeWitt, Max Abram, Nick Giometti**
+**Startup Showdown**
 
 `The AI Conference` · `The AI Conference` · `2026` · `58 min`
 
