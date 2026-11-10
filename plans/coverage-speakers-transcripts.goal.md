@@ -1,11 +1,14 @@
 # Goal file: close the speaker and transcript gaps for 2026
 
-Plan: `.claude/prompts/coverage-speakers-transcripts.md` (the brief; read it
+Plan: `plans/coverage-speakers-transcripts.md` (the brief; read it
 first in every session, it carries the hard rules and the "Done when").
-Progress: `.claude/prompts/coverage-speakers-transcripts.progress.md`.
+Progress: `plans/coverage-speakers-transcripts.progress.md`.
 Method: tier 2, one `/goal` per session; continue with
-`/long-horizon next .claude/prompts/coverage-speakers-transcripts.goal.md`.
+`/long-horizon next plans/coverage-speakers-transcripts.goal.md`.
 Plan base: `791d0ed37` (main when the plan was written).
+The plan files lived in `.claude/prompts/` until after M1 and now live in
+`plans/`. Session scopes name `plans/**`; a milestone diffs from the plan base,
+so its scope names both `.claude/prompts/**` and `plans/**`.
 Milestones: after S2 (M1), after S5 (M2), after S8 (M3, the end of the plan).
 Turn backstop: 60 per session, 40 per milestone.
 
@@ -92,11 +95,11 @@ the skip counts.
 
 ## Session 1: coverage report   (est. 95k, branch `feat/coverage-report`)
 
-/goal Session 1 of .claude/prompts/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S1` line from the session's gate command run after that commit, row S1 of .claude/prompts/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+/goal Session 1 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S1` line from the session's gate command run after that commit, row S1 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets:
 - The branch `feat/coverage-report` exists and its first commit holds
-  `.claude/prompts/` (brief, goal file, progress file). Work on it.
+  the plan files (brief, goal file, progress file). Work on it.
 - Baseline: run `FULL` once on the untouched tree; write any failing lines to
   `.lh/baseline.txt` (expected: empty) and the per-suite counts to the S1 Notes.
 - Extend `tools/refresh_report.py` (D5): a per-conference table for
@@ -120,7 +123,7 @@ Proof commands: `cd tools && python3 refresh_report.py -o /tmp/r1.md && python3 
 Gate:
 ```
 GATE --unit S1 --base 791d0ed37 --red <red commit> \
-  --scope "tools/refresh_report.py tools/test_refresh_report.py tools/refresh_local.sh specs/** docs/** CHANGELOG.md CONTRIBUTING.md README.md .github/workflows/tests.yml .claude/prompts/**" \
+  --scope "tools/refresh_report.py tools/test_refresh_report.py tools/refresh_local.sh specs/** docs/** CHANGELOG.md CONTRIBUTING.md README.md .github/workflows/tests.yml plans/**" \
   --tests "tools/test_refresh_report.py" \
   --fast "cd tools && python3 test_refresh_report.py" --full "<FULL>" --baseline .lh/baseline.txt
 ```
@@ -132,7 +135,7 @@ Manual QA after this session: the next daily refresh PR body shows the table
 
 ## Session 2: matcher, site research, the-ai-conference   (est. 110k, may run long; branch `feat/agenda-matcher`)
 
-/goal Session 2 of .claude/prompts/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S2` line from the session's gate command run after that commit with `--review`, row S2 of .claude/prompts/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next /goal line (Milestone M1) from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+/goal Session 2 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S2` line from the session's gate command run after that commit with `--review`, row S2 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next /goal line (Milestone M1) from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets:
 - Specs: `data-model.md` (speakers, seeds), `catalog-sync.md` (sources, seeds,
@@ -171,7 +174,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → t
 Gate:
 ```
 GATE --unit S2 --base <S1 done commit> --red <red commit> \
-  --scope "tools/agenda.py tools/test_agenda.py tools/test_speakers.py tools/fixtures/** tools/sync_catalog.py tools/infoq.py tools/import_kb.py conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md README.md .github/workflows/tests.yml .claude/prompts/**" \
+  --scope "tools/agenda.py tools/test_agenda.py tools/test_speakers.py tools/fixtures/** tools/sync_catalog.py tools/infoq.py tools/import_kb.py conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md README.md .github/workflows/tests.yml plans/**" \
   --tests "tools/test_agenda.py tools/test_speakers.py tools/test_infoq.py" \
   --fast "<IDEM> && cd tools && python3 test_agenda.py" --full "<FULL>" --baseline .lh/baseline.txt \
   --review .lh/S2.criteria.md
@@ -185,7 +188,7 @@ against the site.
 
 ## Milestone M1: cumulative review of S1-S2   (est. 60k)
 
-/goal Milestone M1 of .claude/prompts/coverage-speakers-transcripts.goal.md is done: the transcript shows a `GATE PASS unit=M1` line from the milestone's gate line, or a `GATE FAIL` whose repair tasks are written as new rows in .claude/prompts/coverage-speakers-transcripts.progress.md and committed, and the final message summarises the verdict and prints the next /goal line. Or stop after 40 turns.
+/goal Milestone M1 of plans/coverage-speakers-transcripts.goal.md is done: the transcript shows a `GATE PASS unit=M1` line from the milestone's gate line, or a `GATE FAIL` whose repair tasks are written as new rows in plans/coverage-speakers-transcripts.progress.md and committed, and the final message summarises the verdict and prints the next /goal line. Or stop after 40 turns.
 
 Criteria: write `.lh/M1.criteria.md` from the brief's step 1 and step 2 rules,
 D1-D6, and the S1/S2 proof results in the progress file.
@@ -199,7 +202,7 @@ check that every `done` row's Gate tree equals `git rev-parse <commit>^{tree}`.
 
 ## Session 3: ai-devcon-tessl, ai-council, ray-summit   (est. 100k, branch `feat/agenda-tessl-council-ray`)
 
-/goal Session 3 of .claude/prompts/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S3` line from the session's gate command run after that commit, row S3 of .claude/prompts/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+/goal Session 3 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S3` line from the session's gate command run after that commit, row S3 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets:
 - Use the S2 research lines in `ai-conferences.md`; re-open a site only through
@@ -214,7 +217,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → b
 Gate:
 ```
 GATE --unit S3 --base <S2 done commit> \
-  --scope "tools/agenda.py tools/test_agenda.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md .claude/prompts/**" \
+  --scope "tools/agenda.py tools/test_agenda.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md .github/PULL_REQUEST_TEMPLATE.md plans/**" \
   --tests "tools/test_agenda.py" \
   --fast "<IDEM> && cd tools && python3 test_agenda.py" --full "<FULL>" --baseline .lh/baseline.txt
 ```
@@ -224,7 +227,7 @@ agenda sessions match (look for a title-format problem; the bar stays exact).
 
 ## Session 4: black-hat and the Sched adapter   (est. 100k, branch `feat/agenda-blackhat-sched`)
 
-/goal Session 4 of .claude/prompts/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S4` line from the session's gate command run after that commit, row S4 of .claude/prompts/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+/goal Session 4 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S4` line from the session's gate command run after that commit, row S4 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets: as Session 3, for black-hat and one shared Sched adapter used by
 kubecon, lf-ai-dev and mcp-dev-summit (2026 editions only; KubeCon has several
@@ -235,7 +238,7 @@ Stop and ask if: as Session 3.
 
 ## Session 5: code-with-claude, mlops-world-tmls, owasp-genai, ai-dev-deeplearning, pydata, then the rest   (est. 110k, branch `feat/agenda-remaining`)
 
-/goal Session 5 of .claude/prompts/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S5` line from the session's gate command run after that commit, row S5 of .claude/prompts/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next /goal line (Milestone M2) from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+/goal Session 5 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S5` line from the session's gate command run after that commit, row S5 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next /goal line (Milestone M2) from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets: as Session 3, for the five named conferences, then ai-engineer,
 wearedevelopers (already seeded through `import_kb.py`: find out why 52 still
@@ -249,18 +252,19 @@ Stop and ask if: as Session 3.
 
 ## Milestone M2: cumulative review of S3-S5 (speaker phase)   (est. 60k)
 
-/goal Milestone M2 of .claude/prompts/coverage-speakers-transcripts.goal.md is done: the transcript shows a `GATE PASS unit=M2` line from the milestone's gate line, or a `GATE FAIL` whose repair tasks are written as new rows in .claude/prompts/coverage-speakers-transcripts.progress.md and committed, and the final message summarises the verdict and prints the next /goal line. Or stop after 40 turns.
+/goal Milestone M2 of plans/coverage-speakers-transcripts.goal.md is done: the transcript shows a `GATE PASS unit=M2` line from the milestone's gate line, or a `GATE FAIL` whose repair tasks are written as new rows in plans/coverage-speakers-transcripts.progress.md and committed, and the final message summarises the verdict and prints the next /goal line. Or stop after 40 turns.
 
 Criteria: `.lh/M2.criteria.md` = the brief's step 2, the speaker part of "Done
 when" (every gap-list conference has an adapter or a written reason), D2, D3,
 and the S3-S5 proofs.
-Gate: as M1, with `--unit M2`, the union of the S1-S5 scopes, and
+Gate: as M1, with `--unit M2`, the union of the S1-S5 scopes plus
+`.claude/prompts/**`, and
 `--review .lh/M2.criteria.md`.
 Also: uitest skip count vs M1; clean up Lessons; check the Gate trees.
 
 ## Session 6: retry misses, official-site transcripts   (est. 70k, branch `feat/site-transcripts`)
 
-/goal Session 6 of .claude/prompts/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S6` line from the session's gate command run after that commit, row S6 of .claude/prompts/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+/goal Session 6 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S6` line from the session's gate command run after that commit, row S6 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets:
 - Spec: `transcripts.md` (route ladder, failure classes, quota).
@@ -279,7 +283,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → t
 Gate:
 ```
 GATE --unit S6 --base <S5 done commit> \
-  --scope "tools/*.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md .github/workflows/tests.yml .claude/prompts/**" \
+  --scope "tools/*.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md .github/workflows/tests.yml plans/**" \
   --tests "tools/test_*.py" \
   --fast "<IDEM> && cd tools && python3 test_fetch_transcripts.py" --full "<FULL>" --baseline .lh/baseline.txt
 ```
@@ -289,7 +293,7 @@ failure as a miss); a site forbids fetching (D6).
 
 ## Session 7: `--source supadata-generate` route   (est. 100k, branch `feat/supadata-generate`)
 
-/goal Session 7 of .claude/prompts/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S7` line from the session's gate command run after that commit with `--review`, row S7 of .claude/prompts/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+/goal Session 7 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S7` line from the session's gate command run after that commit with `--review`, row S7 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets:
 - A subagent reads Supadata's current docs for `mode=generate`: request shape,
@@ -321,7 +325,7 @@ Proof commands: `cd tools && python3 test_fetch_transcripts.py` → pass; `tools
 Gate:
 ```
 GATE --unit S7 --base <S6 done commit> --red <red commit> \
-  --scope "tools/fetch_transcripts.py tools/test_fetch_transcripts.py tools/atu.py tools/query.py tools/excerpt.py tools/build_index.py specs/** docs/** CHANGELOG.md .claude/prompts/**" \
+  --scope "tools/fetch_transcripts.py tools/test_fetch_transcripts.py tools/atu.py tools/query.py tools/excerpt.py tools/build_index.py specs/** docs/** CHANGELOG.md plans/**" \
   --tests "tools/test_fetch_transcripts.py" \
   --fast "cd tools && python3 test_fetch_transcripts.py" --full "<FULL>" --baseline .lh/baseline.txt \
   --review .lh/S7.criteria.md
@@ -332,7 +336,7 @@ contradict the brief (sync vs async, the same API key).
 
 ## Session 8: paid run, docs, write-up   (est. 80k, branch `chore/supadata-generate-run`)
 
-/goal Session 8 of .claude/prompts/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S8` line from the session's gate command run after that commit, row S8 of .claude/prompts/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next /goal line (Milestone M3) from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+/goal Session 8 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S8` line from the session's gate command run after that commit, row S8 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next /goal line (Milestone M3) from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets:
 - Before spending: print the 2026 misses that qualify (not goto members-only)
@@ -349,7 +353,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → t
 Gate:
 ```
 GATE --unit S8 --base <S7 done commit> \
-  --scope "data/** talks/** docs/** README.md CHANGELOG.md specs/** .claude/prompts/**" \
+  --scope "data/** talks/** docs/** README.md CHANGELOG.md specs/** plans/**" \
   --fast "<IDEM>" --full "<FULL>" --baseline .lh/baseline.txt
 ```
 Red first: no. Review wave: milestone only.
@@ -360,10 +364,11 @@ transcripts against their videos.
 
 ## Milestone M3: the whole plan   (est. 60k)
 
-/goal Milestone M3 of .claude/prompts/coverage-speakers-transcripts.goal.md is done: the transcript shows a `GATE PASS unit=M3` line from the milestone's gate line, or a `GATE FAIL` whose repair tasks are written as new rows in .claude/prompts/coverage-speakers-transcripts.progress.md and committed, and the final message checks the brief's "Done when" list item by item. Or stop after 40 turns.
+/goal Milestone M3 of plans/coverage-speakers-transcripts.goal.md is done: the transcript shows a `GATE PASS unit=M3` line from the milestone's gate line, or a `GATE FAIL` whose repair tasks are written as new rows in plans/coverage-speakers-transcripts.progress.md and committed, and the final message checks the brief's "Done when" list item by item. Or stop after 40 turns.
 
 Criteria: `.lh/M3.criteria.md` = the brief's "Done when", D1-D6, all unit proofs.
-Gate: as M1, with `--unit M3`, the union of the S1-S8 scopes, and
+Gate: as M1, with `--unit M3`, the union of the S1-S8 scopes plus
+`.claude/prompts/**`, and
 `--review .lh/M3.criteria.md`.
 Also: a final Lessons cleanup;
-`python3 ~/.claude/skills/long-horizon/scripts/calibrate.py --retro .claude/prompts/coverage-speakers-transcripts.progress.md`.
+`python3 ~/.claude/skills/long-horizon/scripts/calibrate.py --retro plans/coverage-speakers-transcripts.progress.md`.

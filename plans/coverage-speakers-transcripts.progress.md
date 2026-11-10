@@ -1,6 +1,6 @@
 # Progress: close the speaker and transcript gaps for 2026
 
-Goal file: `.claude/prompts/coverage-speakers-transcripts.goal.md`
+Goal file: `plans/coverage-speakers-transcripts.goal.md`
 Plan base: `791d0ed37`
 Branch policy: one branch and PR per session (D1). Branch from `main` if the
 previous PR is merged, else stack on the previous branch and open the PR
@@ -17,7 +17,7 @@ Lessons (read at the start of every attempt; at most about 20; cleaned up at mil
 - The review wave checks the adapter's `variants()` hardest: every stripped prefix or suffix must be unable to hand a talk somebody else's session (other person, other edition year).
 - A follow-up commit after a unit's gate leaves numbers behind: grep the specs and `docs/STATE.md` for every count it changed (seed entries, checks per suite) in the same commit. The milestone review reads the docs against the tree (M1 failed on three such lines).
 - Rerunning a tool that rewrites a registered seed is a delete path too, not only removing the file: whatever falls out of the seed leaves the catalogue (M1-R1).
-- `atu-bd-loop` accepts a unit only when the Status cell of its row is the one word `done`; anything more in the cell ("done (pass on ...)", "done. Follow-up ...") reads as not done and the unit is launched again. The story goes into Notes (M1 passed its gate and was run a third time for this).
+- `atu-bd-loop` accepts a unit only when the Status cell of its row is `done` or starts with `done` and a non-word character ("done (pass on ...)" passes; "doneish", or `done` in another cell, does not). Before the final message run `atu-bd-loop --check <unit>` (read-only: clean tree, gate record, review verdict, Status cell) and fix every FAIL it prints; otherwise the loop finds the gap only after the session ends and launches the unit again (M1 ran a third time for this).
 
 | # | Unit | Status | Est. | Peak | Rung | Commit | Gate | Proof result | Review | Manual QA open | Notes |
 |---|------|--------|------|------|------|--------|------|--------------|--------|----------------|-------|
