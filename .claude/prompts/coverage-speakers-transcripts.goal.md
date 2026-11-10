@@ -26,7 +26,16 @@ Turn backstop: 60 per session, 40 per milestone.
   S8 still apply.
 - **D5 Coverage report:** extend `tools/refresh_report.py` (no new tool).
 - **D6 Restricted sites:** S2's research flags robots.txt or terms problems;
-  stop and ask before fetching any flagged site.
+  stop and ask before fetching any flagged site. Answered by the maintainer on
+  2026-11-10 for the five sites S2 flagged, so no session stops for these:
+  - tessl.io: never fetch it again. Read ai-devcon-tessl's agenda from the
+    Sessionize API only; the two Sessionize URLs in `ai-conferences.md` stay.
+  - blackhat.com: skip. No adapter; write the reason in `ai-conferences.md`.
+  - claude.com/code-with-claude: skip, same.
+  - wearedevelopers.com: skip, same.
+  - MLOps World: never fetch the Whova embeds; use
+    torontomachinelearning.com/speakers/ only.
+  A site flagged later still means stop and ask.
 
 ## Shared definitions (every session uses these)
 
@@ -162,7 +171,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → t
 Gate:
 ```
 GATE --unit S2 --base <S1 done commit> --red <red commit> \
-  --scope "tools/agenda.py tools/test_agenda.py tools/fixtures/** tools/sync_catalog.py tools/infoq.py tools/import_kb.py conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md README.md .github/workflows/tests.yml .claude/prompts/**" \
+  --scope "tools/agenda.py tools/test_agenda.py tools/test_speakers.py tools/fixtures/** tools/sync_catalog.py tools/infoq.py tools/import_kb.py conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md README.md .github/workflows/tests.yml .claude/prompts/**" \
   --tests "tools/test_agenda.py tools/test_speakers.py tools/test_infoq.py" \
   --fast "<IDEM> && cd tools && python3 test_agenda.py" --full "<FULL>" --baseline .lh/baseline.txt \
   --review .lh/S2.criteria.md
@@ -205,7 +214,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → b
 Gate:
 ```
 GATE --unit S3 --base <S2 done commit> \
-  --scope "tools/agenda.py tools/test_agenda.py tools/fixtures/** conferences.json ai-conferences.md data/** specs/** docs/** CHANGELOG.md .claude/prompts/**" \
+  --scope "tools/agenda.py tools/test_agenda.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md .claude/prompts/**" \
   --tests "tools/test_agenda.py" \
   --fast "<IDEM> && cd tools && python3 test_agenda.py" --full "<FULL>" --baseline .lh/baseline.txt
 ```
@@ -270,7 +279,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → t
 Gate:
 ```
 GATE --unit S6 --base <S5 done commit> \
-  --scope "tools/*.py tools/fixtures/** conferences.json ai-conferences.md data/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md .github/workflows/tests.yml .claude/prompts/**" \
+  --scope "tools/*.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md .github/workflows/tests.yml .claude/prompts/**" \
   --tests "tools/test_*.py" \
   --fast "<IDEM> && cd tools && python3 test_fetch_transcripts.py" --full "<FULL>" --baseline .lh/baseline.txt
 ```
@@ -340,7 +349,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → t
 Gate:
 ```
 GATE --unit S8 --base <S7 done commit> \
-  --scope "data/** docs/** README.md CHANGELOG.md specs/** .claude/prompts/**" \
+  --scope "data/** talks/** docs/** README.md CHANGELOG.md specs/** .claude/prompts/**" \
   --fast "<IDEM>" --full "<FULL>" --baseline .lh/baseline.txt
 ```
 Red first: no. Review wave: milestone only.
