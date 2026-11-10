@@ -1,0 +1,444 @@
+#!/usr/bin/env python3
+"""Offline checks for agenda.py, the agenda-to-recording matcher — no network.
+
+A session's speakers go into a seed and from there into the field weighted 4×
+in both rankers, so a wrong match is the worst kind of silent. The rule under
+test is "never guess": exact normalised title, date and speaker only to break
+ties, a near miss or an ambiguous pair stays unmatched, 2026 talks only. The
+last section proves the seed override through the real sync_catalog functions.
+
+    cd tools && python3 test_agenda.py
+"""
+
+import copy
+import datetime
+import json
+import pathlib
+import sys
+import tempfile
+
+sys.path.insert(0, ".")
+import agenda as A
+import sync_catalog as S
+
+FAILS = []
+FIXTURE = pathlib.Path(__file__).parent / "fixtures" / "agenda" / "the-ai-conference-2026.html"
+
+
+def check(name, cond, extra=""):
+    print(("ok   " if cond else "FAIL ") + name + (f"  {extra}" if extra and not cond else ""))
+    if not cond:
+        FAILS.append(name)
+
+
+def ses(title, speakers=("Jane Doe",), date="2026-09-30"):
+    return {"title": title, "speakers": list(speakers), "date": date}
+
+
+def talk(vid, title, year=2026, pub="2026-10-07T12:00:00Z"):
+    return {"id": vid, "title": title, "year": year, "published_at": pub, "speakers": []}
+
+
+def ids(result):
+    return [(m["talk"]["id"], m["session"]["title"]) for m in result["matched"]]
+
+
+def why_s(result):
+    return [(u["session"]["title"], u["reason"]) for u in result["unmatched_sessions"]]
+
+
+def why_t(result):
+    return [(u["talk"]["id"], u["reason"]) for u in result["unmatched_talks"]]
+
+
+def show(result):
+    return f"matched={ids(result)} sessions={why_s(result)} talks={why_t(result)}"
+
+
+# ── 1. normalise_title ───────────────────────────────────────────────────────
+N = A.normalise_title
+check("normalise_title folds case and drops punctuation", N("Hello, World!") == "hello world", repr(N("Hello, World!")))
+check("normalise_title treats curly and straight apostrophes alike",
+      N("Your Agent’s Next Thousand Tools") == N("Your Agent's Next Thousand Tools"),
+      repr(N("Your Agent’s Next Thousand Tools")))
+check("normalise_title treats curly and straight double quotes alike",
+      N("The “Last Mile” of AI") == N('The "Last Mile" of AI') == "the last mile of ai", repr(N("The “Last Mile” of AI")))
+check("normalise_title treats hyphen, en dash and em dash as a word break",
+      N("Computer-Use — Agents – Now") == "computer use agents now", repr(N("Computer-Use — Agents – Now")))
+check("normalise_title turns & into the word and", N("Provide & Develop") == N("provide and develop") == "provide and develop",
+      repr(N("Provide & Develop")))
+check("normalise_title collapses and strips whitespace", N("  Building \t AI\n Agents  ") == "building ai agents",
+      repr(N("  Building \t AI\n Agents  ")))
+check("normalise_title applies NFKC before folding", N("ＡＩ Ａgents") == "ai agents", repr(N("ＡＩ Ａgents")))
+check("normalise_title keeps digits", N("GPT-4 in 2026") == "gpt 4 in 2026", repr(N("GPT-4 in 2026")))
+check("normalise_title gives an empty string for None", N(None) == "", repr(N(None)))
+check("normalise_title gives an empty string for an empty string", N("") == "", repr(N("")))
+check("normalise_title never drops a word, so a dropped word gives a different string",
+      N("Finding the world models") != N("Finding world models"), repr(N("Finding the world models")))
+
+# ── 2. exact match, shape, ordering, identity ────────────────────────────────
+s_a, s_b = ses("Building AI Agents: A Field Guide"), ses("Evals & Guardrails", ["John Roe"])
+t_b, t_a = talk("vid00000002", "evals and guardrails!"), talk("vid00000001", "Building AI Agents: A Field Guide")
+r = A.match_sessions([s_a, s_b], [t_b, t_a])
+check("match_sessions returns exactly the three documented keys",
+      isinstance(r, dict) and set(r) == {"matched", "unmatched_sessions", "unmatched_talks"}, repr(r))
+check("an identical title matches", ("vid00000001", s_a["title"]) in ids(r), show(r))
+check("a title differing only in case and punctuation matches", ("vid00000002", s_b["title"]) in ids(r), show(r))
+check("matched is sorted by talk id, not by input order", [i for i, _ in ids(r)] == ["vid00000001", "vid00000002"], show(r))
+check("a matched entry has exactly the keys talk and session", all(set(m) == {"talk", "session"} for m in r["matched"]),
+      repr(r["matched"]))
+check("matched carries the very talk and session objects passed in",
+      len(r["matched"]) == 2 and r["matched"][0]["talk"] is t_a and r["matched"][0]["session"] is s_a
+      and r["matched"][1]["talk"] is t_b and r["matched"][1]["session"] is s_b, show(r))
+check("a full match leaves nothing unmatched", r["unmatched_sessions"] == [] and r["unmatched_talks"] == [], show(r))
+s_x = dict(ses("Extra Keys Survive"), room="Hall B")
+r = A.match_sessions([s_x], [talk("vid00000003", "Extra Keys Survive")])
+check("extra session keys are carried through to the match",
+      len(r["matched"]) == 1 and r["matched"][0]["session"].get("room") == "Hall B", show(r))
+
+# ── 3. near misses stay unmatched ────────────────────────────────────────────
+NEAR = [
+    ("a dropped word", "Language Models, Inside Out: Finding the world models hidden in the weights",
+     "Language Models, Inside Out: Finding world models hidden in the weights"),
+    ("a shortened subtitle", "Beyond the Demo: Shipping Agents in Production and at Scale", "Beyond the Demo: Shipping Agents"),
+    ("a dropped trailing parenthetical", "Shipping Agents in Production (What Breaks, What Scales, and Why)",
+     "Shipping Agents in Production"),
+    ("a talk title that is only a prefix of the session title", "Agents at Scale", "Agents"),
+    ("a session title that is only a prefix of the talk title", "Agents", "Agents at Scale"),
+]
+for what, s_title, t_title in NEAR:
+    r = A.match_sessions([ses(s_title)], [talk("vid00000010", t_title)])
+    check(f"{what} is not a match", r["matched"] == [], show(r))
+    check(f"{what} leaves the session no-talk and the talk no-session",
+          why_s(r) == [(s_title, "no-talk")] and why_t(r) == [("vid00000010", "no-session")], show(r))
+s1, s2, s3 = ses("Zeta Session"), ses("Alpha Session"), ses("Mid Session")
+t1, t2 = talk("vid00000099", "Unrelated Upload One"), talk("vid00000011", "Unrelated Upload Two")
+r = A.match_sessions([s1, s2, s3], [t1, t2])
+check("unmatched sessions keep input order", [t for t, _ in why_s(r)] == ["Zeta Session", "Alpha Session", "Mid Session"], show(r))
+check("unmatched talks keep input order", [i for i, _ in why_t(r)] == ["vid00000099", "vid00000011"], show(r))
+check("unmatched entries carry the very objects passed in",
+      len(r["unmatched_sessions"]) == 3 and r["unmatched_sessions"][0]["session"] is s1
+      and len(r["unmatched_talks"]) == 2 and r["unmatched_talks"][0]["talk"] is t1, show(r))
+
+# ── 4. ambiguity and the allowed tie-breaks ──────────────────────────────────
+r = A.match_sessions([ses("State of AI Regulation")],
+                     [talk("vid00000020", "State of AI Regulation"), talk("vid00000021", "State of AI Regulation")])
+check("two uploads with the identical title for one session match nothing", r["matched"] == [], show(r))
+check("two uploads with the identical title are both ambiguous, and so is the session",
+      why_s(r) == [("State of AI Regulation", "ambiguous")]
+      and why_t(r) == [("vid00000020", "ambiguous"), ("vid00000021", "ambiguous")], show(r))
+r = A.match_sessions([ses("Opening Remarks", ["Jane Doe"], "2026-09-29"), ses("Opening Remarks", ["John Roe"], "2026-09-30")],
+                     [talk("vid00000022", "Opening Remarks")])
+check("two sessions with the same title and one talk match nothing", r["matched"] == [], show(r))
+check("two sessions with the same title and one talk are all ambiguous",
+      why_s(r) == [("Opening Remarks", "ambiguous")] * 2 and why_t(r) == [("vid00000022", "ambiguous")], show(r))
+r = A.match_sessions([ses("State of AI Regulation", date="2026-09-30")],
+                     [talk("vid00000023", "State of AI Regulation", pub="2026-02-11T09:00:00Z"),
+                      talk("vid00000024", "State of AI Regulation", pub="2026-10-05T09:00:00Z")])
+check("the date guard leaving exactly one candidate lets that one match",
+      ids(r) == [("vid00000024", "State of AI Regulation")] and r["unmatched_sessions"] == [], show(r))
+check("the upload the date guard rejected is not matched", "vid00000023" in [i for i, _ in why_t(r)], show(r))
+fs_jane, fs_john = ses("Fireside Chat with Jane Doe", ["Jane Doe"]), ses("Fireside Chat with Jane Doe", ["John Roe"])
+r = A.match_sessions([fs_john, fs_jane], [talk("vid00000025", "Fireside Chat with Jane Doe")])
+check("among tied sessions, the one whose speaker's full name is in the talk title wins",
+      len(r["matched"]) == 1 and r["matched"][0]["session"] is fs_jane and r["matched"][0]["talk"]["id"] == "vid00000025", show(r))
+check("the tied session whose speaker is not named stays unmatched",
+      len(r["unmatched_sessions"]) == 1 and r["unmatched_sessions"][0]["session"] is fs_john, show(r))
+
+
+def pipe(title):  # "Title | anything" -> the title, with no speaker claim
+    return [(title.split(" | ")[0], None)] if " | " in title else []
+
+
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])],
+                     [talk("vid00000026", "Intro to Agents | Panel"), talk("vid00000027", "Intro to Agents | Jane Doe")], variants=pipe)
+check("among tied talks, the one whose title carries the speaker's full name wins",
+      ids(r) == [("vid00000027", "Intro to Agents")] and r["unmatched_sessions"] == [], show(r))
+check("the tied talk that does not name the speaker stays unmatched", [i for i, _ in why_t(r)] == ["vid00000026"], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])],
+                     [talk("vid00000026", "Intro to Agents | Jane Doe Live"), talk("vid00000027", "Intro to Agents | Jane Doe")],
+                     variants=pipe)
+check("a tie the speaker name cannot break (both titles carry it) stays ambiguous on both sides",
+      r["matched"] == [] and why_s(r) == [("Intro to Agents", "ambiguous")]
+      and why_t(r) == [("vid00000026", "ambiguous"), ("vid00000027", "ambiguous")], show(r))
+
+# ── 5. year scope ────────────────────────────────────────────────────────────
+for y in (2025, None):
+    r = A.match_sessions([ses("Year Scoped Talk")], [talk("vid00000030", "Year Scoped Talk", year=y)])
+    check(f"a talk of year {y} with an equal title is not matched", r["matched"] == [], show(r))
+    check(f"a talk of year {y} appears nowhere in the result", r["unmatched_talks"] == [], show(r))
+    check(f"the session facing only a talk of year {y} is no-talk", why_s(r) == [("Year Scoped Talk", "no-talk")], show(r))
+r = A.match_sessions([ses("Last Year's Session", date="2025-09-30")], [talk("vid00000031", "Last Year's Session")])
+check("a session dated in another year is wrong-year", why_s(r) == [("Last Year's Session", "wrong-year")], show(r))
+check("a session dated in another year never matches, even with an identical title", r["matched"] == [], show(r))
+t25, t26 = talk("vid00000032", "Last Year's Session", year=2025), talk("vid00000033", "Last Year's Session", year=2026)
+r = A.match_sessions([ses("Last Year's Session", date="2025-09-30")], [t25, t26], year=2025)
+check("the year parameter selects the talks that take part", ids(r) == [("vid00000032", "Last Year's Session")], show(r))
+check("with year=2025 a 2026 talk appears nowhere", r["unmatched_talks"] == [] and r["unmatched_sessions"] == [], show(r))
+r = A.match_sessions([ses("This Year's Session", date="2026-09-30")], [talk("vid00000034", "This Year's Session", year=2025)], year=2025)
+check("with year=2025 a session dated 2026 is wrong-year",
+      r["matched"] == [] and why_s(r) == [("This Year's Session", "wrong-year")], show(r))
+
+# ── 6. date guard ────────────────────────────────────────────────────────────
+r = A.match_sessions([ses("Guarded Talk", date="2026-09-30")], [talk("vid00000040", "Guarded Talk", pub="2026-09-29T23:59:59Z")])
+check("a talk published before the session date is not matched, even with an identical title", r["matched"] == [], show(r))
+check("a talk published before the session date leaves the session no-talk and the talk no-session",
+      why_s(r) == [("Guarded Talk", "no-talk")] and why_t(r) == [("vid00000040", "no-session")], show(r))
+r = A.match_sessions([ses("Guarded Talk", date="2026-09-30")], [talk("vid00000041", "Guarded Talk", pub="2026-09-30T00:00:00Z")])
+check("a talk published on the session date is a candidate", ids(r) == [("vid00000041", "Guarded Talk")], show(r))
+r = A.match_sessions([ses("Guarded Talk", date="2026-09-30")], [talk("vid00000042", "Guarded Talk", pub=None)])
+check("a talk with published_at None stays a candidate", ids(r) == [("vid00000042", "Guarded Talk")], show(r))
+
+# ── 7. no speakers, no match ─────────────────────────────────────────────────
+r = A.match_sessions([ses("Networking Mixer", [])], [talk("vid00000050", "Networking Mixer")])
+check("a session without speakers never matches", r["matched"] == [], show(r))
+check("a session without speakers is no-speakers", why_s(r) == [("Networking Mixer", "no-speakers")], show(r))
+check("a talk whose title equals only a no-speaker session is no-session", why_t(r) == [("vid00000050", "no-session")], show(r))
+
+# ── 8. variants and the prefix guard ─────────────────────────────────────────
+
+
+def colon(title):  # "Name: Title" -> the title, the name being a speaker claim
+    head, sep, rest = title.partition(": ")
+    return [(rest, head)] if sep else []
+
+
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])], [talk("vid00000060", "Jane Doe: Intro to Agents")], variants=colon)
+check("a variant whose prefix names the session's speaker matches", ids(r) == [("vid00000060", "Intro to Agents")], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe", "John Roe"])], [talk("vid00000061", "Dr. Roe: Intro to Agents")], variants=colon)
+check("a prefix sharing one name word with one of the speakers is enough", ids(r) == [("vid00000061", "Intro to Agents")], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])], [talk("vid00000062", "Bob Smith: Intro to Agents")], variants=colon)
+check("a variant whose prefix names somebody else does not match", r["matched"] == [], show(r))
+check("a prefix naming somebody else gives talk speaker-conflict and session no-talk",
+      why_t(r) == [("vid00000062", "speaker-conflict")] and why_s(r) == [("Intro to Agents", "no-talk")], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])], [talk("vid00000063", "Intro to Agents | X Conf 2026")], variants=pipe)
+check("a variant with a None prefix needs no speaker corroboration", ids(r) == [("vid00000063", "Intro to Agents")], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])], [talk("vid00000064", "Jane Doe: Intro to Agents")], variants=None)
+check("with variants=None a decorated title does not match", r["matched"] == [], show(r))
+check("with variants=None a decorated title is a plain near miss",
+      why_s(r) == [("Intro to Agents", "no-talk")] and why_t(r) == [("vid00000064", "no-session")], show(r))
+r = A.match_sessions([ses("Intro to Agents", ["Jane Doe"])], [talk("vid00000065", "Intro to Agents")], variants=colon)
+check("the title itself is still a candidate when variants are given", ids(r) == [("vid00000065", "Intro to Agents")], show(r))
+
+# ── 9. seed_videos ───────────────────────────────────────────────────────────
+VA, VB, VC, VD = "aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc", "ddddddddddd"
+m_a = {"talk": talk(VA, "Jane Doe: Intro to Agents"), "session": ses("Intro to Agents", ["Jane Doe"])}
+m_b = {"talk": talk(VB, "Evals | Panel"), "session": ses("Evals", ["John Roe", "Ann Poe"])}
+m_c = {"talk": talk(VC, "Not Enriched Yet"), "session": ses("Not Enriched Yet")}
+m_d = {"talk": talk(VD, "Not In The Catalog"), "session": ses("Not In The Catalog")}
+CATALOG = {
+    VA: {"video_id": VA, "title": "Jane Doe: Intro to Agents (YouTube)", "duration_s": 1801, "label": "X Conf Day 1",
+         "description": "d", "tags": ["t"], "published_at": "2026-10-07T12:00:00Z", "details_at": "2026-10-08T00:00:00Z"},
+    VB: {"video_id": VB, "title": "Evals | Panel (YouTube)", "duration_s": 2702, "label": "X Conf Day 2",
+         "description": "d", "tags": ["t"], "published_at": "2026-10-07T12:00:00Z", "details_at": "2026-10-08T00:00:00Z"},
+    VC: {"video_id": VC, "title": "Not Enriched Yet", "duration_s": 600, "label": "X Conf Day 2"},
+}
+sv = A.seed_videos([m_d, m_c, m_b, m_a], CATALOG)
+KEYS = {"video_id", "title", "duration_s", "label", "speakers", "session_title"}
+check("seed_videos gives one entry per usable match, sorted by video_id", [e.get("video_id") for e in sv] == [VA, VB], repr(sv))
+check("a seed entry has exactly the six documented keys", bool(sv) and all(set(e) == KEYS for e in sv), repr(sv))
+check("a seed entry has no description, tags or published_at key",
+      bool(sv) and not any({"description", "tags", "published_at"} & set(e) for e in sv), repr(sv))
+e_a = sv[0] if sv else {}
+check("a seed entry keeps the catalog record's title, not the agenda title",
+      e_a.get("title") == "Jane Doe: Intro to Agents (YouTube)", repr(e_a))
+check("a seed entry takes duration_s from the catalog record", e_a.get("duration_s") == 1801, repr(e_a))
+check("a seed entry takes label from the catalog record", e_a.get("label") == "X Conf Day 1", repr(e_a))
+check("a seed entry takes speakers from the session",
+      e_a.get("speakers") == ["Jane Doe"] and len(sv) == 2 and sv[1].get("speakers") == ["John Roe", "Ann Poe"], repr(sv))
+check("a seed entry records the agenda title as session_title", e_a.get("session_title") == "Intro to Agents", repr(e_a))
+check("a match whose video id is not in the catalog gets no entry", VD not in [e.get("video_id") for e in sv], repr(sv))
+check("a match whose catalog record has no details_at gets no entry", VC not in [e.get("video_id") for e in sv], repr(sv))
+check("seed_videos of no matches is an empty list", A.seed_videos([], CATALOG) == [], repr(A.seed_videos([], CATALOG)))
+
+# ── 10. build_seed ───────────────────────────────────────────────────────────
+
+
+def fresh_utc(stamp, since):
+    try:
+        d = datetime.datetime.fromisoformat(stamp)
+    except (TypeError, ValueError):
+        return False
+    return d.utcoffset() == datetime.timedelta(0) and since - datetime.timedelta(seconds=2) <= d
+
+
+ARGS = ("x-conf", "X Conf 2026", 2026, "https://agenda.example/", "X Conf Channel")
+OLD = "2026-01-02T03:04:05+00:00"
+start = datetime.datetime.now(datetime.timezone.utc)
+seed = A.build_seed(*ARGS, sv)
+check("build_seed has the keys of the seed format, in order",
+      list(seed) == ["conference", "channel", "label", "year", "source", "generated_at", "count", "videos"], repr(list(seed)))
+check("build_seed puts each argument under its own key",
+      (seed.get("conference"), seed.get("label"), seed.get("year"), seed.get("source"), seed.get("channel")) == ARGS
+      and seed.get("videos") == sv, repr({k: v for k, v in seed.items() if k != "videos"}))
+check("build_seed count equals the number of videos", seed.get("count") == len(sv) == 2, repr(seed.get("count")))
+check("build_seed without previous stamps a fresh ISO-8601 UTC generated_at", fresh_utc(seed.get("generated_at"), start),
+      repr(seed.get("generated_at")))
+check("build_seed output is JSON-serialisable and round-trips", json.loads(json.dumps(seed, ensure_ascii=False)) == seed, repr(seed))
+previous = dict(seed, generated_at=OLD)
+again = A.build_seed(*ARGS, sv, previous=previous)
+check("build_seed keeps previous generated_at when everything else is equal", again.get("generated_at") == OLD,
+      repr(again.get("generated_at")))
+check("a re-run against an equal previous seed is byte-identical",
+      json.dumps(again, ensure_ascii=False, indent=1) == json.dumps(previous, ensure_ascii=False, indent=1), repr(again))
+changed = A.build_seed(*ARGS, sv[:1], previous=previous)
+check("build_seed does not keep previous generated_at when the videos differ",
+      changed.get("generated_at") != OLD and fresh_utc(changed.get("generated_at"), start), repr(changed.get("generated_at")))
+check("build_seed count follows the new videos when they differ", changed.get("count") == 1, repr(changed.get("count")))
+
+# ── 11. unmatched_report ─────────────────────────────────────────────────────
+ABC = "abcdefghijklmnopqrstuvwxyz"
+S_WHY, T_WHY = ("wrong-year", "no-speakers", "no-talk", "ambiguous"), ("no-session", "ambiguous", "speaker-conflict")
+RESULT = {
+    "matched": [{"talk": talk(ABC[i] * 11, f"Matched upload {ABC[i] * 3}"), "session": ses(f"Matched session {ABC[i] * 3}")}
+                for i in range(23)],
+    "unmatched_sessions": [{"session": ses(f"Lonely session {ABC[i] * 4}"), "reason": S_WHY[i % 4]} for i in range(17)],
+    "unmatched_talks": [{"talk": talk(ABC[i] * 10 + "Z", f"Lonely upload {ABC[i] * 5}"), "reason": T_WHY[i % 3]} for i in range(19)],
+}
+rep = A.unmatched_report("the-ai-conference", RESULT)
+check("unmatched_report returns a string naming the conference slug", isinstance(rep, str) and "the-ai-conference" in rep, repr(rep)[:300])
+check("unmatched_report states the three counts", all(n in rep for n in ("23", "17", "19")), repr(rep)[:300])
+missing = [u["session"]["title"] for u in RESULT["unmatched_sessions"] if u["session"]["title"] not in rep]
+check("unmatched_report lists every unmatched session title", not missing, f"missing: {missing}")
+missing = [u["talk"]["title"] for u in RESULT["unmatched_talks"] if u["talk"]["title"] not in rep]
+check("unmatched_report lists every unmatched talk title", not missing, f"missing: {missing}")
+missing = [w for w in S_WHY + T_WHY if w not in rep]
+check("unmatched_report names every reason that occurs", not missing, f"missing: {missing}")
+check("unmatched_report is deterministic", A.unmatched_report("the-ai-conference", copy.deepcopy(RESULT)) == rep)
+
+# ── 12. the first adapter: The AI Conference ─────────────────────────────────
+sessions = A.parse_aiconference(FIXTURE.read_text(encoding="utf-8"))
+by = {s["title"]: s for s in sessions}
+titles = list(by)
+check("the fixture parses to 14 sessions", len(sessions) == 14, f"{len(sessions)}: {titles}")
+check("every parsed session has a title, a speakers list and a date",
+      all(isinstance(s.get("title"), str) and isinstance(s.get("speakers"), list) and isinstance(s.get("date"), str) for s in sessions),
+      repr(sessions)[:300])
+first = sessions[0] if sessions else {}
+check("the first session is Lisa Shen's Cloud Run talk on 2026-09-29",
+      (first.get("title"), first.get("speakers"), first.get("date"))
+      == ("Building Production-Ready AI Agents on Google Cloud Run", ["Lisa Shen"], "2026-09-29"), repr(first))
+check("sessions stay in page order, so dates never go backwards",
+      [s["date"] for s in sessions] == sorted(s["date"] for s in sessions), repr([s["date"] for s in sessions]))
+check("the three days hold 3, 6 and 5 sessions",
+      [[s["date"] for s in sessions].count(d) for d in ("2026-09-29", "2026-09-30", "2026-10-01")] == [3, 6, 5],
+      repr([s["date"] for s in sessions]))
+companies = by.get("Building AI Companies That Matter", {})
+check("speakers are split on the middle dot and keep the curly apostrophe",
+      companies.get("speakers") == ["Eric Ries", "Tim O’Reilly"] and companies.get("date") == "2026-09-30", repr(companies))
+check("Startup Showdown has 11 speakers", len(by.get("Startup Showdown", {}).get("speakers", [])) == 11, repr(by.get("Startup Showdown")))
+for placeholder in ("Day Zero Networking Mixer", "Closing Ice Cream Social powered by Dropbox"):
+    check(f"the placeholder speaker line means no speakers for {placeholder}",
+          placeholder in by and by[placeholder]["speakers"] == [], repr(by.get(placeholder)))
+check("no session lists the placeholder Conference session as a speaker",
+      not any("Conference session" in s["speakers"] for s in sessions))
+check("an escaped ampersand is unescaped to a real &",
+      any(t.endswith("to provide & develop their products/services") for t in titles) and not any("&amp;" in t for t in titles), repr(titles))
+check("an escaped apostrophe is unescaped to a straight one",
+      by.get("Your Agent's Next Thousand Tools", {}).get("speakers") == ["Mike Chambers"] and not any("&#" in t for t in titles), repr(titles))
+check("the last day is 2026-10-01", by.get("Your Agent's Next Thousand Tools", {}).get("date") == "2026-10-01",
+      repr(by.get("Your Agent's Next Thousand Tools")))
+
+V = A.aiconference_variants
+SHAPES = [
+    ("Name: Title", "Lisa Shen: Building X", ("Building X", "Lisa Shen")),
+    ("Name | Keynote: Title", "Mike Chambers | Keynote: Your Agent's Next Thousand Tools",
+     ("Your Agent's Next Thousand Tools", "Mike Chambers")),
+    ("Title | Panel", "The State of AI Regulation: Policy, Law, and Industry | Panel",
+     ("The State of AI Regulation: Policy, Law, and Industry", None)),
+    ("Title | The AI Conference 2026", "Startup Showdown | The AI Conference 2026", ("Startup Showdown", None)),
+]
+for shape, title, want in SHAPES:
+    got = [tuple(v) for v in V(title)]
+    check(f"aiconference_variants handles the shape {shape}", want in got, f"{title!r} -> {got}")
+check("aiconference_variants splits at the first colon",
+      ("Beyond the Demo: Shipping Agents", "Abbas Raza") in [tuple(v) for v in V("Abbas Raza: Beyond the Demo: Shipping Agents")],
+      repr(V("Abbas Raza: Beyond the Demo: Shipping Agents")))
+check("aiconference_variants gives [] for a plain title", V("Startup Showdown") == [], repr(V("Startup Showdown")))
+
+PANEL = "The State of AI Regulation: Policy, Law, and Industry"
+ABBAS = "Beyond the Demo: Shipping Computer-Use Agents in Production (What Breaks, What Scales, and Why)"
+AMEISEN = "Language Models, Inside Out: Finding the world models hidden in the weights"
+NORVIG = "Beyond the Breakthrough: What Comes Next for AI"
+TALKS = [
+    talk("e2e0000lisa", "Lisa Shen: Building Production-Ready AI Agents on Google Cloud Run", pub="2026-10-07T16:00:00Z"),
+    talk("e2e0000mike", "Mike Chambers | Keynote: Your Agent's Next Thousand Tools", pub="2026-10-08T16:00:00Z"),
+    talk("e2e000abbas", "Abbas Raza: Beyond the Demo: Shipping Computer-Use Agents in Production", pub="2026-10-08T16:00:00Z"),
+    talk("e2e00ameisn", "Emmanuel Ameisen | Keynote: Language Models, Inside Out: Finding world models hidden in the weights",
+         pub="2026-10-08T16:00:00Z"),
+    talk("e2e00panel1", PANEL + " | Panel", pub="2026-10-09T16:00:00Z"),
+    talk("e2e00panel2", PANEL + " | Panel", pub="2026-10-12T16:00:00Z"),
+    talk("e2e00norvig", "Peter Norvig: " + NORVIG, pub="2026-02-14T16:00:00Z"),
+    talk("e2e00show26", "Startup Showdown | The AI Conference 2026", pub="2026-10-09T16:00:00Z"),
+    talk("e2e00lisa25", "Lisa Shen: Building Production-Ready AI Agents on Google Cloud Run", year=2025, pub="2025-10-07T16:00:00Z"),
+]
+r = A.match_sessions(sessions, TALKS, variants=A.aiconference_variants)
+got_s, got_t = dict(why_s(r)), dict(why_t(r))
+check("end to end, exactly the three unambiguous uploads match, sorted by id",
+      ids(r) == [("e2e0000lisa", "Building Production-Ready AI Agents on Google Cloud Run"),
+                 ("e2e0000mike", "Your Agent's Next Thousand Tools"), ("e2e00show26", "Startup Showdown")], show(r))
+check("end to end, the upload without the trailing parenthetical stays unmatched",
+      got_t.get("e2e000abbas") == "no-session" and got_s.get(ABBAS) == "no-talk", show(r))
+check("end to end, the upload with a word missing stays unmatched",
+      got_t.get("e2e00ameisn") == "no-session" and got_s.get(AMEISEN) == "no-talk", show(r))
+check("end to end, the two identical panel uploads and their session are ambiguous",
+      got_t.get("e2e00panel1") == got_t.get("e2e00panel2") == got_s.get(PANEL) == "ambiguous", show(r))
+check("end to end, the February upload from the previous edition is rejected by the date guard",
+      got_t.get("e2e00norvig") == "no-session" and got_s.get(NORVIG) == "no-talk", show(r))
+check("end to end, the 2025 upload appears nowhere", "e2e00lisa25" not in got_t and "e2e00lisa25" not in [i for i, _ in ids(r)], show(r))
+check("end to end, the two no-speaker sessions are no-speakers",
+      got_s.get("Day Zero Networking Mixer") == got_s.get("Closing Ice Cream Social powered by Dropbox") == "no-speakers", show(r))
+check("end to end, every session and every 2026 talk is accounted for exactly once",
+      len(r["matched"]) + len(r["unmatched_sessions"]) == 14 and len(r["matched"]) + len(r["unmatched_talks"]) == 8, show(r))
+
+# ── 13. the seed override, through the real sync_catalog functions ───────────
+CHAN = {"type": "channel", "url": "https://www.youtube.com/@x/videos", "label": "X Conf", "first": 400}
+SEED = {"type": "videos", "seed": "x-2026.json", "url": "https://agenda.example/", "label": "X Conf", "year": 2026}
+CONF = {"slug": "x-conf", "name": "X Conf", "sources": [CHAN, SEED]}
+V1, V2 = "xconf2026v1", "xconf2026v2"
+KEPT = ("title", "duration_s", "label", "description", "tags", "published_at")
+
+
+def flat(vid, title):
+    return {"video_id": vid, "title": title, "duration_s": 1800, "channel": "X Conf", "label": "X Conf", "year": 2026,
+            "source_url": CHAN["url"]}
+
+
+def enriched(vid, title):
+    return dict(flat(vid, title), description=f"What enrich.py collected for {title}", tags=["agents"],
+                published_at="2026-10-07T12:00:00Z", details_at="2026-10-08T00:00:00Z")
+
+
+videos = {V1: enriched(V1, "Jane Doe: Intro to Agents"), V2: enriched(V2, "Bob Smith: Something Else")}
+before = copy.deepcopy(videos)
+pair = {"talk": talk(V1, "Jane Doe: Intro to Agents"), "session": ses("Intro to Agents", ["Jane Doe", "John Roe"])}
+body = A.build_seed("x-conf", "X Conf", 2026, SEED["url"], "X Conf", A.seed_videos([pair], videos))
+real_seeds = S.SEEDS
+with tempfile.TemporaryDirectory() as tmp:
+    S.SEEDS = pathlib.Path(tmp)
+    try:
+        (S.SEEDS / SEED["seed"]).write_text(json.dumps(body, ensure_ascii=False, indent=1), encoding="utf-8")
+        found = S.enumerate_seed(SEED, CONF)
+        check("enumerate_seed reads the one entry of a seed built by agenda.py", [f.get("video_id") for f in found] == [V1], repr(found))
+        S.merge_source(videos, SEED, found)
+        rec = videos.get(V1, {})
+        check("(a) the seed fold sets the agenda's speakers on the enriched record", rec.get("speakers") == ["Jane Doe", "John Roe"], repr(rec))
+        diff = {k: (before[V1].get(k), rec.get(k)) for k in KEPT if rec.get(k) != before[V1].get(k)}
+        check("(a) the seed fold keeps title, duration_s, label, description, tags and published_at", not diff, f"changed: {diff}")
+        check("a video the seed does not name is untouched by the seed fold", videos.get(V2) == before[V2], repr(videos.get(V2)))
+        S.merge_source(videos, CHAN, [flat(V1, "Jane Doe: Intro to Agents"), flat(V2, "Bob Smith: Something Else")])
+        S.merge_source(videos, SEED, S.enumerate_seed(SEED, CONF))
+        rec = videos.get(V1, {})
+        check("(b) after a channel re-enumeration and the seed fold, the record still has the seed's speakers",
+              rec.get("speakers") == ["Jane Doe", "John Roe"], repr(rec))
+        check("(b) after a channel re-enumeration and the seed fold, the record still has its description",
+              rec.get("description") == before[V1]["description"], repr(rec))
+        check("(b) the video the seed does not name still has no speakers and keeps its description",
+              "speakers" not in videos.get(V2, {}) and videos.get(V2, {}).get("description") == before[V2]["description"],
+              repr(videos.get(V2)))
+    finally:
+        S.SEEDS = real_seeds
+check("the test restored sync_catalog.SEEDS", S.SEEDS == real_seeds, repr(S.SEEDS))
+
+print(f"\n{len(FAILS)} failed" if FAILS else "\nall agenda checks passed")
+sys.exit(1 if FAILS else 0)
