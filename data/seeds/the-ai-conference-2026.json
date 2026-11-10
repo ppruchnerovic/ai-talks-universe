@@ -1,0 +1,848 @@
+{
+  "conference": "the-ai-conference",
+  "channel": "The AI Conference™",
+  "label": "The AI Conference",
+  "year": 2026,
+  "source": "https://agenda.aiconference.com/?embedded=1",
+  "generated_at": "2026-11-10T00:08:31+00:00",
+  "count": 82,
+  "videos": [
+    {
+      "video_id": "-tRtSeQq1i4",
+      "title": "Brandon Waselnuk: Your agents lack context: Here’s how to fix “You’re absolutely right!”",
+      "duration_s": 1416,
+      "label": "The AI Conference",
+      "speakers": [
+        "Brandon Waselnuk"
+      ],
+      "session_title": "Your agents lack context: Here's how to fix \"You're absolutely right!\""
+    },
+    {
+      "video_id": "0-eNNTf-TrQ",
+      "title": "Jetashree Ravi: Stop Renting Intelligence: The Train-to-Deploy Loop for Specialized AI",
+      "duration_s": 1104,
+      "label": "The AI Conference",
+      "speakers": [
+        "Jetashree Ravi"
+      ],
+      "session_title": "Stop Renting Intelligence: The Train-to-Deploy Loop for Specialized AI"
+    },
+    {
+      "video_id": "0McYRNmVFFA",
+      "title": "Dave Sergeant: Why the AI You Love Can't Touch Your Data (Yet)",
+      "duration_s": 739,
+      "label": "The AI Conference",
+      "speakers": [
+        "Dave Sergeant"
+      ],
+      "session_title": "Why the AI You Love Can't Touch Your Data (Yet)"
+    },
+    {
+      "video_id": "0hpdbtS4VtA",
+      "title": "Hardik Nahata & Deepika Khera: Building Agentic AI at PayPal: Platform, Governance, and Agent Design",
+      "duration_s": 1502,
+      "label": "The AI Conference",
+      "speakers": [
+        "Hardik Nahata",
+        "Deepika Khera"
+      ],
+      "session_title": "Building Agentic AI at PayPal: Platform, Governance, and Agent Design"
+    },
+    {
+      "video_id": "0moBp3C4CuQ",
+      "title": "David Fraley: When AI Adoption Works—The Infrastructure and People Problems That Come Next",
+      "duration_s": 1810,
+      "label": "The AI Conference",
+      "speakers": [
+        "David Fraley"
+      ],
+      "session_title": "When AI Adoption Works: The Infrastructure and People Problems That Come Next"
+    },
+    {
+      "video_id": "5RuO46cWZek",
+      "title": "Hai Guan: Right Query, Wrong Answer: Why AI Analytics Is So Hard, and How to Fix It",
+      "duration_s": 1697,
+      "label": "The AI Conference",
+      "speakers": [
+        "Hai Guan"
+      ],
+      "session_title": "Right Query, Wrong Answer: Why AI Analytics Is So Hard, and How to Fix It"
+    },
+    {
+      "video_id": "5j93Ca03tBM",
+      "title": "Parth Sareen & Zain Hasan: Evaluating Open Models on Production Traffic",
+      "duration_s": 1576,
+      "label": "The AI Conference",
+      "speakers": [
+        "Parth Sareen",
+        "Zain Hasan"
+      ],
+      "session_title": "Evaluating Open Models on Production Traffic"
+    },
+    {
+      "video_id": "5rdK3sSbxXo",
+      "title": "Eric Ries & Tim O’Reilly | Keynote: Building AI Companies That Matter",
+      "duration_s": 1296,
+      "label": "The AI Conference",
+      "speakers": [
+        "Eric Ries",
+        "Tim O’Reilly"
+      ],
+      "session_title": "Building AI Companies That Matter"
+    },
+    {
+      "video_id": "6bSprQfLFUc",
+      "title": "Elliot Marx: Two Halves of Inference to Build, Eval & Run Agents",
+      "duration_s": 1247,
+      "label": "The AI Conference",
+      "speakers": [
+        "Elliot Marx"
+      ],
+      "session_title": "Two Halves of Inference to Build, Eval & Run Agents"
+    },
+    {
+      "video_id": "7ajiXYpnOLI",
+      "title": "Nandini V.: No Agentic Sovereignty, No Agentic Security",
+      "duration_s": 645,
+      "label": "The AI Conference",
+      "speakers": [
+        "Nandini V."
+      ],
+      "session_title": "No Agentic Sovereignty, No Agentic Security"
+    },
+    {
+      "video_id": "7wl_iDaDnBI",
+      "title": "Anya Tchernishov: From AI-Assisted to AI-Native in 12 Months",
+      "duration_s": 588,
+      "label": "The AI Conference",
+      "speakers": [
+        "Anya Tchernishov"
+      ],
+      "session_title": "From AI-Assisted to AI-Native in 12 Months"
+    },
+    {
+      "video_id": "8iLLknNfDjU",
+      "title": "Daksh Gupta: What We Learned by Analyzing 1M AI-Generated PRs",
+      "duration_s": 1181,
+      "label": "The AI Conference",
+      "speakers": [
+        "Daksh Gupta"
+      ],
+      "session_title": "What We Learned by Analyzing 1M AI-Generated PRs"
+    },
+    {
+      "video_id": "8mEKJAOtrSQ",
+      "title": "Gon Chun: Rethinking Inference for the Agent Era",
+      "duration_s": 1675,
+      "label": "The AI Conference",
+      "speakers": [
+        "Gon Chun"
+      ],
+      "session_title": "Rethinking Inference for the Agent Era"
+    },
+    {
+      "video_id": "AIH8AGJm_IY",
+      "title": "Zach Lloyd: Building a Self-Improving Software Factory",
+      "duration_s": 1560,
+      "label": "The AI Conference",
+      "speakers": [
+        "Zach Lloyd"
+      ],
+      "session_title": "Building a self-improving software factory"
+    },
+    {
+      "video_id": "AletJHzwTuY",
+      "title": "Ankit Sobti: The Agentic OS: a first-principles approach to building agents that get things done",
+      "duration_s": 1505,
+      "label": "The AI Conference",
+      "speakers": [
+        "Ankit Sobti"
+      ],
+      "session_title": "The Agentic OS: a first-principles approach to building agents that get things done"
+    },
+    {
+      "video_id": "Bw9ekivwLhU",
+      "title": "Vijay Rangarajan: What Trusting an Agent With 65,000 Files Taught Us",
+      "duration_s": 1549,
+      "label": "The AI Conference",
+      "speakers": [
+        "Vijay Rangarajan"
+      ],
+      "session_title": "What Trusting an Agent With 65,000 Files Taught Us"
+    },
+    {
+      "video_id": "CHwC-HMHqKI",
+      "title": "Philip Kiely | Keynote: Beyond the Frontier: The economics of the multi-model era",
+      "duration_s": 934,
+      "label": "The AI Conference",
+      "speakers": [
+        "Philip Kiely"
+      ],
+      "session_title": "Beyond the Frontier: The economics of the multi-model era"
+    },
+    {
+      "video_id": "CdumBT9Jd7A",
+      "title": "Chetan Conikee: Your agents' traces are your most valuable asset: reading the software factory floor",
+      "duration_s": 1703,
+      "label": "The AI Conference",
+      "speakers": [
+        "Chetan Conikee"
+      ],
+      "session_title": "Your agents' traces are your most valuable asset: reading the software factory floor"
+    },
+    {
+      "video_id": "CnhxZezhI0s",
+      "title": "Rotem Weiss: Rebuilding Search for the Agentic Web",
+      "duration_s": 1261,
+      "label": "The AI Conference",
+      "speakers": [
+        "Rotem Weiss"
+      ],
+      "session_title": "Rebuilding Search for the Agentic Web"
+    },
+    {
+      "video_id": "DQTBesVwmWs",
+      "title": "Vlad Luzin: Every Agent, Everywhere, All at Once",
+      "duration_s": 1490,
+      "label": "The AI Conference",
+      "speakers": [
+        "Vlad Luzin"
+      ],
+      "session_title": "Every Agent, Everywhere, All at Once"
+    },
+    {
+      "video_id": "ErZJ8qPpM68",
+      "title": "Michael Simpson: Why Child Safety Breaks Standard AI Safety—and How We Can Fix It",
+      "duration_s": 890,
+      "label": "The AI Conference",
+      "speakers": [
+        "Michael Simpson"
+      ],
+      "session_title": "Why Child Safety Breaks Standard AI Safety, and How We Can Fix it"
+    },
+    {
+      "video_id": "Fw1z_400R6c",
+      "title": "Charlie Guo: Harness Engineering: What Changes When Agents Write Most of the Code?",
+      "duration_s": 1542,
+      "label": "The AI Conference",
+      "speakers": [
+        "Charlie Guo"
+      ],
+      "session_title": "Harness Engineering: What Changes When Agents Write Most of the Code?"
+    },
+    {
+      "video_id": "G3Df5mMMi7Q",
+      "title": "Rochelle Mattern | Keynote: Shortlisting and Evaluating Open Models",
+      "duration_s": 792,
+      "label": "The AI Conference",
+      "speakers": [
+        "Rochelle Mattern"
+      ],
+      "session_title": "Shortlisting and Evaluating Open Models"
+    },
+    {
+      "video_id": "GU9msk_eH7w",
+      "title": "Peter Norvig | Keynote: Beyond the Breakthrough: What Comes Next for AI",
+      "duration_s": 1213,
+      "label": "The AI Conference",
+      "speakers": [
+        "Peter Norvig"
+      ],
+      "session_title": "Beyond the Breakthrough: What Comes Next for AI"
+    },
+    {
+      "video_id": "IIcbIYrBGLs",
+      "title": "Kevin Cochrane: Beyond Hyperscale: The New Era of Enterprise Infrastructure",
+      "duration_s": 1368,
+      "label": "The AI Conference",
+      "speakers": [
+        "Kevin Cochrane"
+      ],
+      "session_title": "Beyond Hyperscale: The New Era of Enterprise Infrastructure"
+    },
+    {
+      "video_id": "J-L2jFwNJcU",
+      "title": "Bhavin Parikh: Context Engineering for AI Agents: A Practical Architecture for Production Systems",
+      "duration_s": 1737,
+      "label": "The AI Conference",
+      "speakers": [
+        "Bhavin Parikh"
+      ],
+      "session_title": "Context Engineering for AI Agents: A Practical Architecture for Production Systems"
+    },
+    {
+      "video_id": "J04YZ7UnVeI",
+      "title": "Joshua Rubin: Observe, Enforce, and Govern: The Fiddler Control Plane and Centor Models",
+      "duration_s": 1595,
+      "label": "The AI Conference",
+      "speakers": [
+        "Joshua Rubin"
+      ],
+      "session_title": "Observe, Enforce, and Govern: The Fiddler Control Plane and Centor Models"
+    },
+    {
+      "video_id": "J6eJbzBUk9w",
+      "title": "Sergey Levine | Keynote: Robot Foundation Models",
+      "duration_s": 888,
+      "label": "The AI Conference",
+      "speakers": [
+        "Sergey Levine"
+      ],
+      "session_title": "Robot Foundation Models"
+    },
+    {
+      "video_id": "JTVTHrbcxWE",
+      "title": "Ankit Yadav: The Shared Layer above Your Coding Agents",
+      "duration_s": 572,
+      "label": "The AI Conference",
+      "speakers": [
+        "Ankit Yadav"
+      ],
+      "session_title": "The Shared Layer above Your Coding Agents"
+    },
+    {
+      "video_id": "KHliBy4CcnE",
+      "title": "Jonathan LaCour: Closing the Gap Between AI Ideas and Business Impact",
+      "duration_s": 1212,
+      "label": "The AI Conference",
+      "speakers": [
+        "Jonathan LaCour"
+      ],
+      "session_title": "Closing the Gap Between AI Ideas and Business Impact"
+    },
+    {
+      "video_id": "Ks5NQtgJ4kA",
+      "title": "Ari Morcos: Data Quality is The Compute Multiplier",
+      "duration_s": 1507,
+      "label": "The AI Conference",
+      "speakers": [
+        "Ari Morcos"
+      ],
+      "session_title": "Data Quality is The Compute Multiplier"
+    },
+    {
+      "video_id": "KtZtKqMttkE",
+      "title": "Salman Paracha: From Demo to Production: Agents That Hold Up",
+      "duration_s": 1258,
+      "label": "The AI Conference",
+      "speakers": [
+        "Salman Paracha"
+      ],
+      "session_title": "From Demo to Production: Agents That Hold Up"
+    },
+    {
+      "video_id": "LKfD599xtmo",
+      "title": "Rob Ferguson | Keynote: Specialized Intelligence with Open Models",
+      "duration_s": 607,
+      "label": "The AI Conference",
+      "speakers": [
+        "Rob Ferguson"
+      ],
+      "session_title": "Specialized Intelligence with Open Models"
+    },
+    {
+      "video_id": "LRINFJd6tgw",
+      "title": "Arif Poonawala: How to win the battle for the user in the agentic age",
+      "duration_s": 520,
+      "label": "The AI Conference",
+      "speakers": [
+        "Arif Poonawala"
+      ],
+      "session_title": "How to win the battle for the user in the agentic age"
+    },
+    {
+      "video_id": "M02dugLhqRg",
+      "title": "Chase Norton: The Rise of Open Models: Why Pay for Frontier?",
+      "duration_s": 763,
+      "label": "The AI Conference",
+      "speakers": [
+        "Chase Norton"
+      ],
+      "session_title": "The Rise of Open Models: Why Pay for Frontier?"
+    },
+    {
+      "video_id": "M0Ql4N0deEk",
+      "title": "Stephen Malito: One Deployment, Five Capabilities: Building a Production Voice Agent on Edge Compute",
+      "duration_s": 828,
+      "label": "The AI Conference",
+      "speakers": [
+        "Stephen Malito"
+      ],
+      "session_title": "One Deployment, Five Capabilities: Building a Production Voice Agent on Edge Compute"
+    },
+    {
+      "video_id": "M_8qg5OVE20",
+      "title": "Mitchell Alderson: The Last Agent Architecture",
+      "duration_s": 561,
+      "label": "The AI Conference",
+      "speakers": [
+        "Mitchell Alderson"
+      ],
+      "session_title": "The Last Agent Architecture"
+    },
+    {
+      "video_id": "NSlbfJ1P9Uw",
+      "title": "Sai Maddali: Behind the Endpoint: Running Production Inference at Scale",
+      "duration_s": 1505,
+      "label": "The AI Conference",
+      "speakers": [
+        "Sai Maddali"
+      ],
+      "session_title": "Behind the Endpoint: Running Production Inference at Scale"
+    },
+    {
+      "video_id": "NwtkubfDp5g",
+      "title": "Mike Chambers | Keynote: Your Agent's Next Thousand Tools",
+      "duration_s": 998,
+      "label": "The AI Conference",
+      "speakers": [
+        "Mike Chambers"
+      ],
+      "session_title": "Your Agent's Next Thousand Tools"
+    },
+    {
+      "video_id": "OQ2smrSugR0",
+      "title": "Brian Yang: Lessons from Building a $100M Product in Six Weeks at OpenAI",
+      "duration_s": 1983,
+      "label": "The AI Conference",
+      "speakers": [
+        "Brian Yang"
+      ],
+      "session_title": "Lessons from Building a $100M Product in Six Weeks at OpenAI"
+    },
+    {
+      "video_id": "Q_tu9TStU2U",
+      "title": "Anthony Annunziata: Sovereign AI at Frontier Scale",
+      "duration_s": 1505,
+      "label": "The AI Conference",
+      "speakers": [
+        "Anthony Annunziata"
+      ],
+      "session_title": "Sovereign AI at Frontier Scale"
+    },
+    {
+      "video_id": "QaqyOYhAwGs",
+      "title": "Yogiraj Awati: Deploying LLMs in Production to Enhance Grocery Shopping",
+      "duration_s": 1776,
+      "label": "The AI Conference",
+      "speakers": [
+        "Yogiraj Awati"
+      ],
+      "session_title": "Deploying LLMs in Production to enhance grocery shopping"
+    },
+    {
+      "video_id": "QvVXiJv39aY",
+      "title": "Piero Molino: Bobium Brawlers: Shipping the First Mobile Game with Fully On-Device Generative AI",
+      "duration_s": 1658,
+      "label": "The AI Conference",
+      "speakers": [
+        "Piero Molino"
+      ],
+      "session_title": "Bobium Brawlers: Shipping the First Mobile Game with Fully On-Device Generative AI"
+    },
+    {
+      "video_id": "Rd0HRvFVUgA",
+      "title": "Dr. Kanav Kahol: AI and Managed Services—Future Models of Symbiosis with AI",
+      "duration_s": 1180,
+      "label": "The AI Conference",
+      "speakers": [
+        "Dr. Kanav Kahol"
+      ],
+      "session_title": "AI and Managed Services: Future Models of Symbiosis with AI"
+    },
+    {
+      "video_id": "SWdcSCRYhds",
+      "title": "Brian Joe: Runtime is Where AI Lives",
+      "duration_s": 585,
+      "label": "The AI Conference",
+      "speakers": [
+        "Brian Joe"
+      ],
+      "session_title": "Runtime is Where AI Lives"
+    },
+    {
+      "video_id": "TL3mwYKLADk",
+      "title": "Janelle Milodragovich: Transform Twice or Get Left Behind",
+      "duration_s": 1497,
+      "label": "The AI Conference",
+      "speakers": [
+        "Janelle Milodragovich"
+      ],
+      "session_title": "Transform Twice or Get Left Behind"
+    },
+    {
+      "video_id": "UU4xG0voabI",
+      "title": "Roberto Milev: Our Agent Resolves Production Bugs in Minutes. Here’s What We Learned",
+      "duration_s": 1610,
+      "label": "The AI Conference",
+      "speakers": [
+        "Roberto Milev"
+      ],
+      "session_title": "Our Agent Resolves Production Bugs in Minutes. Here's What We Learned"
+    },
+    {
+      "video_id": "UtG-TfE-ass",
+      "title": "Raviv Levi: What Most AI Gateways and Goldfish Have in Common",
+      "duration_s": 1415,
+      "label": "The AI Conference",
+      "speakers": [
+        "Raviv Levi"
+      ],
+      "session_title": "What most AI gateways and goldfish have in common"
+    },
+    {
+      "video_id": "V8aUUy_Adus",
+      "title": "Anthony Stevens: Enterprise AI Engineering: From Modernization to Autonomous Software Delivery",
+      "duration_s": 1713,
+      "label": "The AI Conference",
+      "speakers": [
+        "Anthony Stevens"
+      ],
+      "session_title": "Enterprise AI Engineering: From Modernization to Autonomous Software Delivery"
+    },
+    {
+      "video_id": "Wh2nMuEb83o",
+      "title": "Chris Lattner | Keynote: Opening the AI Compute Stack with MAX and Mojo",
+      "duration_s": 924,
+      "label": "The AI Conference",
+      "speakers": [
+        "Chris Lattner"
+      ],
+      "session_title": "Opening the AI Compute Stack with MAX and Mojo"
+    },
+    {
+      "video_id": "WlEVlcEaBE8",
+      "title": "Kavya Sri Chennoju: How to Build a Multimodal AI System That Runs Entirely on Your Own Hardware",
+      "duration_s": 3035,
+      "label": "The AI Conference",
+      "speakers": [
+        "Kavya Sri Chennoju"
+      ],
+      "session_title": "How to Build a Multimodal AI System That Runs Entirely on Your Own Hardware"
+    },
+    {
+      "video_id": "XaaDOULNMaI",
+      "title": "Carlos Acevedo: True Zero Data Retention Is Structural, Not a Clause in a Contract",
+      "duration_s": 1521,
+      "label": "The AI Conference",
+      "speakers": [
+        "Carlos Acevedo"
+      ],
+      "session_title": "True Zero Data Retention Is Structural, Not a Clause in a Contract"
+    },
+    {
+      "video_id": "YApwddLn5Rk",
+      "title": "Shuen Mei: Act–Verify–Refine: The Future of Adaptive Investment Agents",
+      "duration_s": 1122,
+      "label": "The AI Conference",
+      "speakers": [
+        "Shuen Mei"
+      ],
+      "session_title": "Act–Verify–Refine: The Future of Adaptive Investment Agents"
+    },
+    {
+      "video_id": "_a5Lz0oYsHg",
+      "title": "João Moura & Lorenze Hay: Designing Reliable Agentic Systems that make it into Production",
+      "duration_s": 5506,
+      "label": "The AI Conference",
+      "speakers": [
+        "João Moura",
+        "Lorenze Hay"
+      ],
+      "session_title": "Designing Reliable Agentic Systems that make it into Production"
+    },
+    {
+      "video_id": "_yFHApABwtE",
+      "title": "Fireside Chat: Madge Miller, Neo4j & Jennifer Strong, SHIFT",
+      "duration_s": 895,
+      "label": "The AI Conference",
+      "speakers": [
+        "Madge Miller",
+        "Jennifer Strong"
+      ],
+      "session_title": "Fireside Chat: Madge Miller, Neo4j & Jennifer Strong, SHIFT"
+    },
+    {
+      "video_id": "aNkzzbEznZs",
+      "title": "Dhwani Trivedi: Architecting Voice AI for ROI",
+      "duration_s": 797,
+      "label": "The AI Conference",
+      "speakers": [
+        "Dhwani Trivedi"
+      ],
+      "session_title": "Architecting Voice AI for ROI"
+    },
+    {
+      "video_id": "bTnjn7l8bWM",
+      "title": "Zairah Mustahsan: Measuring What Matters: Statistical Rigor in AI Accuracy Evaluations",
+      "duration_s": 1807,
+      "label": "The AI Conference",
+      "speakers": [
+        "Zairah Mustahsan"
+      ],
+      "session_title": "Measuring What Matters: Statistical Rigor in AI Accuracy Evaluations"
+    },
+    {
+      "video_id": "bepYIlwatgk",
+      "title": "Richard Rizk: Secure Orchestration Layer for Agentic Enterprise",
+      "duration_s": 839,
+      "label": "The AI Conference",
+      "speakers": [
+        "Richard Rizk"
+      ],
+      "session_title": "Secure Orchestration Layer for Agentic Enterprise"
+    },
+    {
+      "video_id": "bwcDajorABo",
+      "title": "Startup Showdown | The AI Conference 2026",
+      "duration_s": 3509,
+      "label": "The AI Conference",
+      "speakers": [
+        "Brady Forrest",
+        "Emilio Andere",
+        "Matan Bar-Efrat",
+        "Maya Gosztyla",
+        "Akshat Jagga",
+        "Justin Poehnelt",
+        "Anthony Scodary",
+        "Sumanyu Sharma",
+        "Zach DeWitt",
+        "Max Abram",
+        "Nick Giometti"
+      ],
+      "session_title": "Startup Showdown"
+    },
+    {
+      "video_id": "c3vud46R0jQ",
+      "title": "Amit Lakhani & Roger Chen: When will biology have its ChatGPT moment?",
+      "duration_s": 1325,
+      "label": "The AI Conference",
+      "speakers": [
+        "Amit Lakhani",
+        "Roger Chen"
+      ],
+      "session_title": "When will biology have its ChatGPT moment?"
+    },
+    {
+      "video_id": "c7R5KmY532c",
+      "title": "Sijie Guo: Five lessons from building an open-source managed agents runtime",
+      "duration_s": 815,
+      "label": "The AI Conference",
+      "speakers": [
+        "Sijie Guo"
+      ],
+      "session_title": "Five lessons from building an open-source managed agents runtime"
+    },
+    {
+      "video_id": "cQCzlHnNZzQ",
+      "title": "Nick Smith: Fast Track to Production: The New Stack for Today's Founders",
+      "duration_s": 622,
+      "label": "The AI Conference",
+      "speakers": [
+        "Nick Smith"
+      ],
+      "session_title": "Fast Track to Production: The New Stack for Today's Founders"
+    },
+    {
+      "video_id": "dVPaE2VDZF4",
+      "title": "Amruta Moktali: Securing Enterprise and Sovereign AI at Runtime",
+      "duration_s": 1450,
+      "label": "The AI Conference",
+      "speakers": [
+        "Amruta Moktali"
+      ],
+      "session_title": "Securing Enterprise and Sovereign AI at Runtime"
+    },
+    {
+      "video_id": "dmNWS5ZJbzY",
+      "title": "Ryan Brooks: Your Evals Probably Aren’t Dev-Friendly",
+      "duration_s": 1265,
+      "label": "The AI Conference",
+      "speakers": [
+        "Ryan Brooks"
+      ],
+      "session_title": "Your Evals Probably Aren’t Dev-Friendly"
+    },
+    {
+      "video_id": "g1tDyIWQPJw",
+      "title": "Jeremy Adams: Experience Is Abundant. Knowledge Is Distilled.",
+      "duration_s": 1332,
+      "label": "The AI Conference",
+      "speakers": [
+        "Jeremy Adams"
+      ],
+      "session_title": "Experience Is Abundant. Knowledge Is Distilled."
+    },
+    {
+      "video_id": "gJjCcxp6oBM",
+      "title": "Rick Crane: Why Your AI Keeps Getting It Wrong: The Semantic Backbone Fix",
+      "duration_s": 1510,
+      "label": "The AI Conference",
+      "speakers": [
+        "Rick Crane"
+      ],
+      "session_title": "Why Your AI Keeps Getting It Wrong: The Semantic Backbone Fix"
+    },
+    {
+      "video_id": "jEQ-P-JhAJA",
+      "title": "Jon Pappas: Beyond the Benchmark: Building for the Complexity of Real Marketplaces",
+      "duration_s": 1374,
+      "label": "The AI Conference",
+      "speakers": [
+        "Jon Pappas"
+      ],
+      "session_title": "Beyond the Benchmark: Building for the Complexity of Real Marketplaces"
+    },
+    {
+      "video_id": "jGrK4MVN3fQ",
+      "title": "Lars Kamp: Monitoring in the Age of GenAI: Beyond Golden Signals",
+      "duration_s": 680,
+      "label": "The AI Conference",
+      "speakers": [
+        "Lars Kamp"
+      ],
+      "session_title": "Monitoring in the Age of GenAI: Beyond Golden Signals"
+    },
+    {
+      "video_id": "kCOkmtL7K5E",
+      "title": "Art Gilliland: Move Fast and Don’t Break Things: A New Model for AI Governance",
+      "duration_s": 666,
+      "label": "The AI Conference",
+      "speakers": [
+        "Art Gilliland"
+      ],
+      "session_title": "Move Fast and Don’t Break Things: A New Model for AI Governance"
+    },
+    {
+      "video_id": "kxAetk8gTyw",
+      "title": "Camila Maia: The Real Cost of Scaling AI: An Inference Playbook",
+      "duration_s": 732,
+      "label": "The AI Conference",
+      "speakers": [
+        "Camila Maia"
+      ],
+      "session_title": "The Real Cost of Scaling AI: An Inference Playbook"
+    },
+    {
+      "video_id": "lqozZHdOXj8",
+      "title": "Dan Balsam: Monitoring Frontier Models for Frontier Risks",
+      "duration_s": 1166,
+      "label": "The AI Conference",
+      "speakers": [
+        "Dan Balsam"
+      ],
+      "session_title": "Monitoring Frontier Models for Frontier Risks"
+    },
+    {
+      "video_id": "nsB4SJ73dlg",
+      "title": "Jaclyn Konzelmann: The Agentic Shift: How to Build Products When AI Can Actually Do Things",
+      "duration_s": 3160,
+      "label": "The AI Conference",
+      "speakers": [
+        "Jaclyn Konzelmann"
+      ],
+      "session_title": "The Agentic Shift: How to Build Products When AI Can Actually Do Things"
+    },
+    {
+      "video_id": "oauJjMGIqU8",
+      "title": "Sudeep Das: From Recommendations to Agents: Building Goal-Driven Consumer AI at DoorDash",
+      "duration_s": 1726,
+      "label": "The AI Conference",
+      "speakers": [
+        "Sudeep Das"
+      ],
+      "session_title": "From Recommendations to Agents: Building Goal-Driven Consumer AI at DoorDash"
+    },
+    {
+      "video_id": "puA1hh6yOII",
+      "title": "Lisa Shen: Building Production-Ready AI Agents on Google Cloud Run",
+      "duration_s": 1397,
+      "label": "The AI Conference",
+      "speakers": [
+        "Lisa Shen"
+      ],
+      "session_title": "Building Production-Ready AI Agents on Google Cloud Run"
+    },
+    {
+      "video_id": "q0XhyEqWQ_0",
+      "title": "Tim Tyler: Why Are We Still Governing AI Like Software?",
+      "duration_s": 1236,
+      "label": "The AI Conference",
+      "speakers": [
+        "Tim Tyler"
+      ],
+      "session_title": "Why Are We Still Governing AI Like Software?"
+    },
+    {
+      "video_id": "romJJGlLjHA",
+      "title": "Illia Polosukhin | Keynote: Why We Need User-Owned AI",
+      "duration_s": 927,
+      "label": "The AI Conference",
+      "speakers": [
+        "Illia Polosukhin"
+      ],
+      "session_title": "Why We Need User-Owned AI"
+    },
+    {
+      "video_id": "s-fD8xlq50c",
+      "title": "Vidya Srinivasan: Human Safety Was Hard Enough. Now We Have Agents.",
+      "duration_s": 1462,
+      "label": "The AI Conference",
+      "speakers": [
+        "Vidya Srinivasan"
+      ],
+      "session_title": "Human Safety Was Hard Enough. Now We Have Agents."
+    },
+    {
+      "video_id": "sc-11LipM-Q",
+      "title": "Nathan Wallace: Actions speak louder than prompts: governing what AI agents actually do",
+      "duration_s": 698,
+      "label": "The AI Conference",
+      "speakers": [
+        "Nathan Wallace"
+      ],
+      "session_title": "Actions speak louder than prompts: governing what AI agents actually do"
+    },
+    {
+      "video_id": "t3WnZSv3G7A",
+      "title": "Malika Aubakirova & Chris Clark: The New Economics of AI",
+      "duration_s": 1564,
+      "label": "The AI Conference",
+      "speakers": [
+        "Malika Aubakirova",
+        "Chris Clark"
+      ],
+      "session_title": "The New Economics of AI."
+    },
+    {
+      "video_id": "tLdhxj8yU-8",
+      "title": "Geoff Works: The Million-Dollar Pilot Trap: Why Most AI Agents Never Scale",
+      "duration_s": 1423,
+      "label": "The AI Conference",
+      "speakers": [
+        "Geoff Works"
+      ],
+      "session_title": "The Million-Dollar Pilot Trap: Why Most AI Agents Never Scale"
+    },
+    {
+      "video_id": "t_Si-i_LS5I",
+      "title": "Sandhya Subramani: Your Agent Needs a Steering Wheel",
+      "duration_s": 1659,
+      "label": "The AI Conference",
+      "speakers": [
+        "Sandhya Subramani"
+      ],
+      "session_title": "Your Agent Needs a Steering Wheel"
+    },
+    {
+      "video_id": "uKf0AR-aV6g",
+      "title": "Robert Chiniquy: Agentic Memory, Logic, and Authorization",
+      "duration_s": 1843,
+      "label": "The AI Conference",
+      "speakers": [
+        "Robert Chiniquy"
+      ],
+      "session_title": "Agentic Memory, Logic, and Authorization"
+    }
+  ]
+}

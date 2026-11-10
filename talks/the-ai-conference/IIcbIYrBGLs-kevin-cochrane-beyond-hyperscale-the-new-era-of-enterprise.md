@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Kevin Cochrane"]
 channel: "The AI Conference™"
 duration_min: 23
 published_at: 2026-10-13T18:34:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Kevin Cochrane: Beyond Hyperscale: The New Era of Enterprise Infrastructure
 
-**Speaker not identified**
+**Kevin Cochrane**
 
 `The AI Conference` · `The AI Conference` · `2026` · `23 min`
 

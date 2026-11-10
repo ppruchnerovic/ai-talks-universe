@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Chase Norton"]
 channel: "The AI Conference™"
 duration_min: 13
 published_at: 2026-10-07T23:09:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Chase Norton: The Rise of Open Models: Why Pay for Frontier?
 
-**Speaker not identified**
+**Chase Norton**
 
 `The AI Conference` · `The AI Conference` · `2026` · `13 min`
 

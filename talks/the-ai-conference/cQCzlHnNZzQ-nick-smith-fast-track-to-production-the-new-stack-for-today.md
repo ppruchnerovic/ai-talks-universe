@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Nick Smith"]
 channel: "The AI Conference™"
 duration_min: 10
 published_at: 2026-10-07T22:53:35Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Nick Smith: Fast Track to Production: The New Stack for Today's Founders
 
-**Speaker not identified**
+**Nick Smith**
 
 `The AI Conference` · `The AI Conference` · `2026` · `10 min`
 

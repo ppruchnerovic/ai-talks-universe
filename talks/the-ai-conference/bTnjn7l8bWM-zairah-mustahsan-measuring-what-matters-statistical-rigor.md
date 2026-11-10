@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Zairah Mustahsan"]
 channel: "The AI Conference™"
 duration_min: 30
 published_at: 2026-10-07T22:55:54Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Zairah Mustahsan: Measuring What Matters: Statistical Rigor in AI Accuracy Evaluations
 
-**Speaker not identified**
+**Zairah Mustahsan**
 
 `The AI Conference` · `The AI Conference` · `2026` · `30 min`
 

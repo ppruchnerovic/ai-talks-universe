@@ -162,7 +162,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → t
 Gate:
 ```
 GATE --unit S2 --base <S1 done commit> --red <red commit> \
-  --scope "tools/agenda.py tools/test_agenda.py tools/fixtures/** tools/sync_catalog.py tools/infoq.py tools/import_kb.py conferences.json ai-conferences.md data/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md README.md .github/workflows/tests.yml .claude/prompts/**" \
+  --scope "tools/agenda.py tools/test_agenda.py tools/fixtures/** tools/sync_catalog.py tools/infoq.py tools/import_kb.py conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md README.md .github/workflows/tests.yml .claude/prompts/**" \
   --tests "tools/test_agenda.py tools/test_speakers.py tools/test_infoq.py" \
   --fast "<IDEM> && cd tools && python3 test_agenda.py" --full "<FULL>" --baseline .lh/baseline.txt \
   --review .lh/S2.criteria.md

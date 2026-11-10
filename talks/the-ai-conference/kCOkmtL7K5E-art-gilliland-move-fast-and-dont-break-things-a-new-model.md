@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Art Gilliland"]
 channel: "The AI Conference™"
 duration_min: 11
 published_at: 2026-10-07T15:37:05Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Art Gilliland: Move Fast and Don’t Break Things: A New Model for AI Governance
 
-**Speaker not identified**
+**Art Gilliland**
 
 `The AI Conference` · `The AI Conference` · `2026` · `11 min`
 

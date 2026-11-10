@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Dan Balsam"]
 channel: "The AI Conference™"
 duration_min: 19
 published_at: 2026-10-07T15:36:19Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Dan Balsam: Monitoring Frontier Models for Frontier Risks
 
-**Speaker not identified**
+**Dan Balsam**
 
 `The AI Conference` · `The AI Conference` · `2026` · `19 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Robert Chiniquy"]
 channel: "The AI Conference™"
 duration_min: 31
 published_at: 2026-10-07T22:18:55Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Robert Chiniquy: Agentic Memory, Logic, and Authorization
 
-**Speaker not identified**
+**Robert Chiniquy**
 
 `The AI Conference` · `The AI Conference` · `2026` · `31 min`
 

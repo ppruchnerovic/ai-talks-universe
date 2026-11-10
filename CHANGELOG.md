@@ -9,6 +9,12 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- Speakers from a conference's own agenda: `tools/agenda.py` matches agenda
+  sessions to the corpus's talks by exact title and writes the stated speakers
+  into a seed, leaving anything ambiguous unmatched. First run: 73 more talks
+  of The AI Conference 2026 carry their speakers (82 sessions matched).
+- Where each conference with a speaker gap publishes its 2026 agenda, and
+  whether its robots.txt and terms allow reading it (`ai-conferences.md`).
 - A 2026 coverage table in the daily refresh report and pull request: per
   conference, the talks without speakers and without a transcript, the
   transcript gap split into `miss`, `members-only` and `pending`.

@@ -10,11 +10,13 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 - Site: https://www.ai.engineer/
 - YouTube: https://www.youtube.com/@aiDotEngineer/videos
 - The flagship practitioner conference for AI engineers (agents, LLM apps, MCP). ✅ free — full talks from all tracks.
+- Agenda (2026, checked 2026-11-10): `https://ai.engineer/{europe,worldsfair,code}/2026/sessions.json` — custom site, static JSON listed in `/llms.txt`, no JS (Miami, Singapore, Paris, NYC and Shanghai have HTML schedules only). robots.txt allows everything but `/speakers/search`; there is no terms page and `/data.md` invites automated use of the documented downloads. Fields: title, speakers, day/time, room, track; no video link. The YouTube titles append " — Speaker, Company", which must be stripped before an exact match.
 
 ### AI Dev (DeepLearning.AI)
 - Site: https://ai-dev.deeplearning.ai/
 - YouTube: https://www.youtube.com/@Deeplearningai/search?query=AI%20Dev%2026%20x
 - DeepLearning.AI's developer conference. ✅ free.
+- Agenda (2026, checked 2026-11-10): none for AI Dev 26 x SF, the edition the recordings come from — the site was rebuilt for AI Dev 26 x NYC (30 Nov–1 Dec 2026) and the SF schedule is neither live nor in the Wayback Machine. NYC: https://ai-dev.deeplearning.ai/agenda (Framer, custom; JSON through the `framer-search-index` meta tag, the HTML itself needs JS; robots.txt allows all, no scraping clause in the ticket terms; fields: title, speakers, day; no video link).
 
 ### QCon AI
 - Site: https://ai.qconferences.com/
@@ -25,6 +27,7 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 - **The year comes from the edition, not the publish date.** InfoQ drips a conference's recordings out for a year afterwards, so `datePublished` is when the video went up rather than when the talk was given — of ten presentations posted in 2026, nine were recorded at QCon San Francisco 2025, QCon London 2025 or QCon AI New York 2025. So enumeration walks `/<edition>/presentations/` (`qcon-london-2026`, `qcon-ai-boston-2026`, `infoq-live-june-2026` …) and each talk takes the year of the edition that listed it.
 - **A talk on both InfoQ and YouTube stays one talk.** `infoq.py` matches on title against the channel listing and, on a hit, writes the transcript and the better metadata — a real abstract, the speakers stated rather than guessed off the title, the edition — onto the record that is already there, keeping its YouTube id so the video stays watchable and its transcript stays upgradable to exact timings. Only a presentation YouTube never listed becomes a new record, under an `iq-` id whose link is its InfoQ page.
 - That source carries `"scope": "all"`: like the WeAreDevelopers seed, a curated conference programme is not a channel's uploads, and every page under it is a session someone put on a QCon or Dev Summit track. The channel listing above keeps its AI filter.
+- Speaker gap (checked 2026-11-10): the 126 talks of 2026 without speakers are not presentations that `infoq.py` failed to match, so there is nothing to fix in it. All 126 come from the InfoQ channel listing and have no InfoQ presentation page: 66 are podcast episodes (their descriptions say so), the rest are interviews, trend reports and retitled uploads ("… EXPOSED", "What 99% of Orgs Get WRONG"). None has an exact `title_key` match in any of the 15 cached editions (232 presentations), and each of the 25 presentations of the 2026 editions already carries its speakers. The names are in the descriptions as prose ("Shweta Vohra and Joseph Stein explore …"), which no heading rule reads, and there is no agenda to take them from.
 
 ### WeAreDevelopers
 - Site: https://www.wearedevelopers.com/en
@@ -32,11 +35,13 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 - Agenda: https://app.wearedevelopers.com/events/16 (World Congress 2026, seeded — see below)
 - Europe's largest developer congress (Berlin), heavy AI programming. ✅ free.
 - The World Congress recordings are on that channel but **not on its `/videos` tab**, so enumeration cannot reach them: exactly 1 of the 358 congress talks turned up in the 700 videos it lists. Their ids come from the congress agenda API instead, via a private corpus built from that API (`import_kb.py --kb`), and are registered as a `"videos"` source reading `data/seeds/wearedevelopers-wwc26.json`. `import_kb.py` writes that seed; nothing about it touches the network. That source carries `"scope": "all"`, so the whole congress programme is kept — the security, testing, reliability and platform sessions included — while the channel listing above stays filtered to AI talks.
+- Agenda (2026, checked 2026-11-10): **restricted, not fetched (ask first).** The Website Terms of Use (clause 6, https://www.wearedevelopers.com/legal/website-terms-of-use) forbid to "scrape, systematically download" any part of the site, although robots.txt allows all but `/admin` and `/auth` and the site offers `/events/<slug>/sessions.md?all=true` exports. Custom platform, JS need unknown, fields unverified. The 52 talks of 2026 without speakers are channel uploads from outside the World Congress (HR and talent events) with pages under `/videos/<id>-<slug>`.
 
 ### AI DevCon (Tessl)
 - Site: https://tessl.io/devcon/
 - YouTube: https://www.youtube.com/@tessl-ai — [AI DevCon NYC 2026 (unlisted playlist)](https://www.youtube.com/playlist?list=PLfmfepa7S6EM)
 - Tessl's conference on AI-native software development. ✅ free.
+- Agenda (2026, checked 2026-11-10): Sessionize JSON, `https://sessionize.com/api/v2/dcbso6w5/view/All` (NYC, 2–4 Nov 2026, 65 sessions) and `https://sessionize.com/api/v2/24edz0ti/view/All` (London, 1–2 Jun 2026, 51 sessions); no JS; Sessionize's robots.txt and terms allow it. Fields: title, speakers, start/end, room, a Vimeo `recordingUrl` (NYC only). **tessl.io itself is restricted (ask first):** its terms (https://tessl.io/policies/terms) forbid to "scrape, crawl, index, extract or collect via automated means", so only the Sessionize API may be read. Many YouTube titles are reworded; expect a low exact-match rate.
 
 ## Practitioner AI conferences (top picks)
 
@@ -44,11 +49,13 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 - Site: https://interrupt.langchain.com/
 - YouTube: https://www.youtube.com/@LangChain — [Interrupt 2026](https://www.youtube.com/playlist?list=PLfaIDFEXuae2uJrYpdMZz_HbFfCfYIlVR) · [Interrupt 2025](https://www.youtube.com/playlist?list=PLfaIDFEXuae3LIv3FbwVmqxw-s_WqP8iy)
 - LangChain's agent conference — production AI agents at Apple, Cisco, LinkedIn, Toyota. ✅ free (also at interrupt.langchain.com/recordings, no signup).
+- Agenda (2026, checked 2026-11-10): the live agenda is gone (`/event-agenda` returns 404, the site now advertises Interrupt 27). Speakers survive only in the Wayback copy `https://web.archive.org/web/20260415163845id_/https://interrupt.langchain.com/event-agenda` (Webflow, static HTML, no JSON endpoint, no JS; title, speakers, day, time; about 23 sessions with pre-event working titles that differ from the YouTube titles). The live `/recordings` page lists title, location, year and YouTube URL, without speakers. robots.txt has no Disallow line; the terms are attendance terms with no scraping clause.
 
 ### Anthropic — Code with Claude
 - Site: https://claude.com/code-with-claude
 - YouTube: https://www.youtube.com/@claude — [2026 SF](https://www.youtube.com/playlist?list=PLmWCw1CzcFim2obQ-w3ohbULOfwp5lApR) · [2026 London](https://www.youtube.com/playlist?list=PLmWCw1CzcFilPJdvw6scjHjbBripZWFps) · [2026 Japan](https://www.youtube.com/playlist?list=PLmWCw1CzcFinrtcyN6EMIp6KqrDj8sxD7) · [2025 (on @anthropic-ai)](https://www.youtube.com/playlist?list=PLf2m23nhTg1P5BsOHUOXyQz5RhfUSSVUi)
 - Anthropic's developer conference — Claude, Claude Code, MCP, agent building. ✅ free (workshops not published).
+- Agenda (2026, checked 2026-11-10): **restricted, not fetched (ask first).** Pages `https://claude.com/code-with-claude/{san-francisco,london,tokyo}[-extended]` and `/code-with-claude/session/<sf|ldn|tyo>-<slug>` (139 session URLs in `sitemap.xml`; custom site, no JSON endpoint confirmed, JS need unknown). robots.txt allows all, but the consumer terms linked from the footer (https://www.anthropic.com/legal/consumer-terms) forbid "to crawl, scrape, or otherwise harvest data" and access "through automated or non-human means" on the Services, which include the websites. Fields unverified (title through the slug only).
 
 ### OpenAI DevDay
 - Site: https://devday.openai.com/
@@ -59,16 +66,19 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 - Site: https://events.linuxfoundation.org/mcp-dev-summit-north-america/
 - YouTube: https://www.youtube.com/channel/UCgkApalw5crKXOtr_mqtPQg — [NA 2026](https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl) · [Europe 2025](https://www.youtube.com/playlist?list=PLjULwdJUtFdjEl2jZif3XgtTgvNDpJFlO) · [May 2025](https://www.youtube.com/playlist?list=PLjULwdJUtFdigAsQ_GMzcPyXaZOeLG04L)
 - The Model Context Protocol's own conference, now under the Linux Foundation's Agentic AI Foundation — servers, gateways, auth, tool design, agent interop. ✅ free — full sessions. Registered per edition rather than by channel: the same channel also carries "The Context" livestreams and shorts, which are a podcast, not a programme.
+- Agenda (2026, checked 2026-11-10): Sched, https://mcpdevsummitna26.sched.com/ (New York, 1–3 Apr 2026, 145 sessions; also `mcpmumbai26`, `mcpbengaluru26`, `mcpseoul2026`; Toronto and Nairobi use Sessionize on events.linuxfoundation.org). Bulk page `/list/descriptions/` (static HTML, no JS) or `/all.ics`; no public JSON. robots.txt allows both (it disallows `/api` and any query string); the Sched terms (https://sched.com/terms/) have no scraping clause. Fields: title with a " - Speakers, Company" suffix, speaker blocks (`.sched-person-session`), date; no video link. YouTube titles are truncated prefixes of the Sched title.
 
 ### MLOps World | GenAI Summit + Toronto Machine Learning Summit (TMLS)
 - Sites: https://mlopsworld.com/ · https://www.torontomachinelearning.com/
 - YouTube: https://www.youtube.com/@tmls-ai — [MLOps World 2025 sessions (66 videos)](https://www.youtube.com/playlist?list=PLlcxuf1qTrwDJjGqDG0XuCzCeTEaEZ-uo)
 - Practitioner events on production LLMs, RAG, agents, MLOps; one channel covers both. ✅ free — full sessions.
+- Agenda (2026, checked 2026-11-10): https://www.torontomachinelearning.com/speakers/ (TMLS 2026, 16–18 Jun, where the August 2026 uploads come from) — custom WordPress/Elementor static HTML, no JSON endpoint, no JS. robots.txt allows all; the terms have no scraping clause (no republishing). Fields: title, speakers with role and company, date/time, track, abstract; no video link; 89 speaker cards, 74 titles, and the sampled YouTube titles match exactly. **The Whova agenda embeds are restricted (do not fetch):** whova.com's robots.txt disallows `/embedded/*` and `/event/`, and its terms (§11.2) ban automated extraction of agendas.
 
 ### Ray Summit (Anyscale)
 - Site: https://www.anyscale.com/ray-summit/2026
 - YouTube: https://www.youtube.com/@anyscale — [Ray Summit 2025 keynotes](https://www.youtube.com/playlist?list=PLzTswPQNepXnD-PksryocyeOPdK6CyZw6)
 - Distributed AI infra, LLM serving, vLLM/Ray ecosystem. ✅ free.
+- Agenda (2026, checked 2026-11-10): no usable full agenda. The official catalogue (Cvent, `register.linuxfoundation.org/event/ray-summit-2026/session-catalogue`) is archived and empty, and its Wayback copy fails. Two partial sources remain, about 24 of 103 talks: https://vllm.ai/events/vllm-conference/2026 (static HTML, 14 vLLM-track sessions with title, speakers, time) and the `__NEXT_DATA__` speakers section of https://www.anyscale.com/ray-summit/2026 (10 title/speaker pairs). No JS; robots.txt allows both and the terms are silent on the websites. No video links; titles differ slightly from YouTube, which appends " | Company | Ray Summit 2026".
 
 ### PyTorch Conference
 - Site: https://events.linuxfoundation.org/pytorch-conference-north-america/
@@ -79,21 +89,25 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 - Site: https://pydata.org/
 - YouTube: https://www.youtube.com/@PyDataTV — [PyData Global 2025 (84 videos)](https://www.youtube.com/playlist?list=PLGVZCDnMOq0qmerwB1eITnr5AfYRGm0DF) + per-city playlists
 - NumFOCUS-run global series on practical Python ML/LLM tooling. ✅ free — one of the largest practical ML talk archives.
+- Agenda (2026, checked 2026-11-10): pretalx, one event each — `pretalx.pycon.am/pydata-pycon-2026` (Yerevan, 24–25 Jul; the speakerless uploads of August 2026 belong here), `pretalx.com/pydata-london-2026`, `pretalx.com/pyconde-pydata-2026`, `pretalx.com/pydata-global-2026` (December, not held yet); PyData Amsterdam 2026 has no schedule online. Endpoint `/<event>/schedule/export/schedule.json`, no JS. robots.txt allows the export and disallows `/api/` (the Yerevan host signals `ai-train=no`); the terms are PDFs that were not read, no scraping ban seen. Fields: title, speakers, date, room, track; no video link. Speakerless YouTube titles equal the agenda titles.
 
 ### The AI Conference
 - Site: https://aiconference.com/
 - YouTube: https://www.youtube.com/@aiconference
 - Annual SF builder conference with LLM, agentic AI, and infra tracks. ✅ free.
+- Agenda (2026, checked 2026-11-10): https://agenda.aiconference.com/?embedded=1 (the app iframed by https://aiconference.com/agenda/) — custom server-rendered HTML, no JSON endpoint, no JS. robots.txt allows all (`aiconference.com`; the agenda host has none) and the terms (https://aiconference.com/tos/) are silent on automated access. 134 sessions, 29 Sep–1 Oct 2026, with title, speakers, day, time and track; no video link. The channel titles its uploads "Speaker: Title", "Speaker | Keynote: Title" or "Title | Panel" and often shortens the title. Registered as a `"videos"` seed (`data/seeds/the-ai-conference-2026.json`, written by `tools/agenda.py`): 82 sessions matched a talk by exact title on 2026-11-10; the shortened titles and the 2025 edition's recordings, which the channel uploaded until September 2026, stay unmatched.
 
 ### Berkeley RDI — Agentic AI Summit
 - Site: https://rdi.berkeley.edu/events/agentic-ai-summit
 - YouTube: https://www.youtube.com/@BerkeleyRDI — [2026 talks](https://www.youtube.com/playlist?list=PLVQ6wYubSX6A) · [2025](https://www.youtube.com/playlist?list=PLS01nW3RtgorSROLaDrF1YR34f0A3CnJS)
 - UC Berkeley's summit where agent research meets production practice (Dawn Song's centre; the LLM Agents MOOC lineage). ✅ free. The per-talk playlist is registered, not the parallel [whole-day stage streams](https://www.youtube.com/playlist?list=PLVs8SZOx0kX8), which would enter the corpus as four-hour "talks"; the channel itself is not registered, since most of it is MOOC lectures and blockchain work.
+- Agenda (2026, checked 2026-11-10): https://rdi.berkeley.edu/events/agentic-ai-summit-2026 (the `/events/agentic-ai-summit` slug now redirects to 2027) — custom static HTML, no JSON endpoint, no JS; all seven track tabs are in the response. robots.txt is a 404 (no rules) and the site publishes no terms of use. Fields: title, speakers with affiliation and moderator, day/time, and an inline YouTube link per talk (160 of them), which is a better join key than the title: the agenda calls several sessions just "Fireside Chat".
 
 ### AI Council (formerly Data Council)
 - Site: https://www.aicouncil.com/
 - YouTube: https://www.youtube.com/c/DataCouncil/videos
 - Builder-first conference on the AI and data stack, renamed from Data Council for the 2026 edition; ten years of technical talks on one channel. ✅ free. Registered `scope: "ai"` with a recency cap — the older Data Council years are data engineering (Kafka, Airflow, warehouses), and only the AI half belongs here.
+- Agenda (2026, checked 2026-11-10): https://www.aicouncil.com/past-events/2026 — custom Next.js/Sanity site; no API (`/api/` is disallowed), the `talks` array is embedded in the `__next_f` payload of the page, no JS. robots.txt allows the page; the terms (https://www.aicouncil.com/terms) are silent on automated access. 86 talks of 12–14 May 2026 with title, speakers, track, type and the YouTube `videoId`, which is the reliable join key (YouTube appends " | Company" and shortens some titles; one title occurs twice). `/agenda` adds start times as JSON-LD.
 
 ### dotAI
 - Site: https://www.dotai.io/
@@ -126,6 +140,7 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 - Site: https://devoxx.com/ (flagship: https://devoxx.be/)
 - YouTube: https://www.youtube.com/@DevoxxForever/videos
 - Community-run dev conference family; Belgium publishes all ~200 talks during/right after conference week. ✅ free. (France/UK/Poland editions use separate channels.)
+- Agenda (2026, checked 2026-11-10): the Devoxx CFP platform, `https://<slug>.cfp.dev/api/public/talks` for `dvbe26`, `devoxxuk26`, `devoxxfr2026`, `dvgr26`, `dvma26`, `vdams26`, `vdz26`, `vdcern26`, `vdbuh2026` (dates only through `/api/public/schedules/<weekday>`); plain JSON, no JS. robots.txt on cfp.dev leaves `/api/public` open; no terms of use were found. Fields: title, `speakers[].fullName`, company; `afterVideoURL` exists but is null everywhere. YouTube decorates the titles ("… By Speaker", "[VDBUH2026] Speaker: Title"; the tag equals the cfp.dev slug).
 
 ### InfoQ Dev Summit / QCon
 - Sites: https://devsummit.infoq.com/ · https://qconferences.com/
@@ -136,11 +151,13 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 - Site: https://www.cncf.io/kubecon-cloudnativecon-events/
 - YouTube: https://www.youtube.com/@cncf — [KubeCon EU 2026 (411 videos)](https://www.youtube.com/playlist?list=PLj6h78yzYM2MXCOWSN9CqqID6OOvF7wxL) · [Cloud Native AI + Kubeflow Day 2026](https://www.youtube.com/playlist?list=PLj6h78yzYM2PnalRBhPCbxEm_rup1b3X0)
 - Production AI infra — GPU scheduling, inference, agentic workloads on Kubernetes. ✅ free — all keynotes + breakouts shortly after each event.
+- Agenda (2026, checked 2026-11-10): Sched, `https://{kccnceu2026,colocatedeventseu2026,kccncind2026}.sched.com/list/descriptions/` (static HTML, no JS; 606, 274 and 135 sessions; the co-located host carries Cloud Native AI + Kubeflow Day). robots.txt allows the page (it disallows `/api` and any query string) and the Sched terms have no scraping clause. Fields: title with a " - Speaker, Company" suffix, speaker links, date, track; no video link. North America 2026 is on Sessionize, `https://sessionize.com/api/v2/svi82w6c/view/All` (robots allow, terms not found); the Japan and China hosts were not found. YouTube titles are truncated prefixes of the Sched title.
 
 ### AI_dev / Open Source Summit (Linux Foundation)
 - Sites: https://events.linuxfoundation.org/ai-dev-europe/ · https://events.linuxfoundation.org/open-source-summit-north-america/
 - YouTube: https://www.youtube.com/channel/UCfX55Sx5hEFjoC3cNs6mCUQ — [AI_dev Europe 2025](https://www.youtube.com/playlist?list=PLbzoR-pLrL6oAsF17rJsdZ0NiKnb2-xD1) · [AI_dev Europe 2024](https://www.youtube.com/playlist?list=PLbzoR-pLrL6oII-dLqw9vpif0U_kTycj6) · [AI.dev 2023](https://www.youtube.com/playlist?list=PLbzoR-pLrL6qDStieLBJLajZMcQVgwlxA) · [OSS + ELC NA 2026](https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi) · [OSS EU 2025](https://www.youtube.com/playlist?list=PLbzoR-pLrL6qKwLt8A787ggMLHNivOHve)
 - Open-source GenAI and ML infrastructure — training, inference, model serving, governance. ✅ free. AI_dev ran standalone through 2025 and is folded into Open Source Summit from 2026, which is why one conference here carries both: the AI_dev playlists override to `scope: "all"` (the whole event is AI), while the Open Source Summit playlists keep the conference's `scope: "ai"` and contribute only their AI sessions.
+- Agenda (2026, checked 2026-11-10): Sched, https://osselcna2026.sched.com/ (Open Source Summit + ELC North America, 17–22 May 2026, 278 sessions); no AI_dev 2026 Sched exists. Bulk page `/list/descriptions/` (static HTML, no JS) or `/all.ics`; no public JSON. robots.txt allows both (it disallows `/api` and any query string) and the Sched terms have no scraping clause. Fields: title with a " - Speaker, Company" suffix, structured speakers (`.sched-person-session h2 a`), date/time; no video link. YouTube titles are the Sched title cut at about 100 characters.
 
 ### GitHub Universe
 - Site: https://githubuniverse.com/
@@ -173,16 +190,19 @@ also most of what these three have — 36 of DEF CON AI Village's 37 talks are
 - Site: https://genai.owasp.org/ (events: https://genai.owasp.org/events/)
 - YouTube: https://www.youtube.com/@GenAISecurityProject/videos
 - Ongoing community talks and summit recordings on LLM/agentic app security. ✅ free.
+- Agenda (2026, checked 2026-11-10): only one 2026 event publishes sessions with speakers, the RSAC summit of 25 Mar 2026: `https://genai.owasp.org/wp-json/wp/v2/event/52500` (WordPress tables in `content.rendered`, no JS, 16 sessions; title, free-text speakers, time; no video link). robots.txt allows it and the content is CC BY-SA 4.0. The other 2026 events have no agenda yet, and the "Agentic AI Security Summit, Europe" videos uploaded in January 2026 come from the December 2025 summit, whose pages list themes only — an exact-title adapter would add next to nothing here.
 
 ### SANS AI Cybersecurity Summit
 - Site: https://www.sans.org/cyber-security-summit/
 - YouTube (SANS Institute channel): [2025 playlist](https://www.youtube.com/playlist?list=PLtgaAEEmVe6Bscw43BFiPMw9G9TdTKq2F) · [2026 playlist](https://www.youtube.com/playlist?list=PLtgaAEEmVe6AWHpSUtDRQnNzJ_2tuv1Hh)
 - Annual summit on AI in cyber defense and securing AI systems. ✅ free — full talks.
+- Agenda (2026, checked 2026-11-10): no live page for the April 2026 edition (`/go/ai-cybersecurity-summit` now shows Fall 2026). Substitutes: the presentations archive https://www.sans.org/presentations?query=AI+Cybersecurity+Summit+2026 (custom Next.js; the hits are embedded in `__next_f` and come from a public Algolia index; 26 sessions with title, presenters, date) and the recap https://www.sans.org/blog/visual-summary-sans-ai-cybersecurity-summit-2026 (30 sessions including the fireside chats). No JS. robots.txt allows both but signals `ai-input=no, ai-train=no`; the terms have no scraping clause but ask for consent before storing SANS content — read that before building an adapter. No video links; titles carry prefixes ("Keynote | ", "SANS360 Lightning Talks | ") and differ from YouTube.
 
 ### Black Hat (AI Summit & AI briefings)
 - Site: https://www.blackhat.com/
 - YouTube: https://www.youtube.com/@BlackHatOfficialYT/videos
 - Flagship industry security conference; AI Summit since 2024 plus many AI/LLM briefings. ⚠️ partial — briefings hit YouTube free but with a ~6–12 month delay.
+- Agenda (2026, checked 2026-11-10): **restricted, not fetched (ask first).** robots.txt allows everything but `/errors/`, yet Cloudflare answers 403 to the repo's honest User-Agent on every content page, the terms page included, so the terms are unread and the briefings schedule (`https://blackhat.com/asia-26/briefings/schedule/`, URL guessed from earlier years) is unverified: platform, endpoint, JS need and fields unknown. No adapter without the publisher's permission or another source; the YouTube titles carry a "Black Hat Asia 2026 | " prefix.
 
 ### OWASP Global AppSec
 - Site: https://owasp.org/events/

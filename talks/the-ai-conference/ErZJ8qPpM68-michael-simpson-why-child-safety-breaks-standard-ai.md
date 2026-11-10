@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Michael Simpson"]
 channel: "The AI Conference™"
 duration_min: 15
 published_at: 2026-10-13T19:42:57Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Michael Simpson: Why Child Safety Breaks Standard AI Safety—and How We Can Fix It
 
-**Speaker not identified**
+**Michael Simpson**
 
 `The AI Conference` · `The AI Conference` · `2026` · `15 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Sai Maddali"]
 channel: "The AI Conference™"
 duration_min: 25
 published_at: 2026-10-07T23:07:46Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Sai Maddali: Behind the Endpoint: Running Production Inference at Scale
 
-**Speaker not identified**
+**Sai Maddali**
 
 `The AI Conference` · `The AI Conference` · `2026` · `25 min`
 

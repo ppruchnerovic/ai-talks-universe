@@ -251,6 +251,8 @@ together can ask either.
     ├── check_registry.py          conferences.json vs ai-conferences.md
     ├── refresh_report.py          field coverage before vs after a refresh, 2026 gaps by conference
     ├── test_refresh_report.py     offline checks for the coverage table
+    ├── agenda.py                  a conference agenda -> speakers in seeds/ (exact-title match)
+    ├── test_agenda.py             offline checks for the agenda matcher, on fixtures/agenda/
     ├── test_fetch_transcripts.py  offline checks for the quota bookkeeping
     ├── test_excerpt.py            offline checks for the excerpt budget
     ├── test_query.py              offline checks for the query parser and id resolution
@@ -623,6 +625,15 @@ harvested elsewhere. A source may also carry its own `scope`, `min_duration`,
 conference contributes its whole congress programme through a seed while its
 channel listing still contributes only the AI talks.
 
+A seed can also name videos a channel already lists, to add the one thing
+YouTube did not say: who spoke. `agenda.py <slug>` reads the conference's own
+agenda, matches each session to a talk of that year by exact title (case and
+punctuation aside), and writes the agenda's speakers into
+`data/seeds/<slug>-<year>.json`. It never guesses: a title the channel
+shortened, two uploads of one panel, or a recording published before the
+session took place all stay in the unmatched report it prints, which goes
+into the pull request. `--dry-run` shows the report without writing.
+
 ### Descriptions, dates and tags
 
 `enrich.py` prefers the YouTube Data API and falls back to yt-dlp:
@@ -881,6 +892,7 @@ cd tools && python3 test_topics.py                # ~0.1s, no corpus
 cd tools && python3 test_stem.py                  # ~6s; reads the corpus, runs node if present
 cd tools && python3 test_semantic.py              # ~0.2s; skips its end-to-end block when the layer is absent
 cd tools && python3 test_refresh_report.py        # ~0.1s, no corpus
+cd tools && python3 test_agenda.py                # ~0.1s, fixtures only, no network
 ```
 
 `test_query.py` holds the OR chains the skill recommends, the ids that once

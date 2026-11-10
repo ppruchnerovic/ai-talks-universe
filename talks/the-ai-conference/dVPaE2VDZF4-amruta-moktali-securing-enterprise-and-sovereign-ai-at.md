@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Amruta Moktali"]
 channel: "The AI Conference™"
 duration_min: 24
 published_at: 2026-10-13T19:44:09Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Amruta Moktali: Securing Enterprise and Sovereign AI at Runtime
 
-**Speaker not identified**
+**Amruta Moktali**
 
 `The AI Conference` · `The AI Conference` · `2026` · `24 min`
 

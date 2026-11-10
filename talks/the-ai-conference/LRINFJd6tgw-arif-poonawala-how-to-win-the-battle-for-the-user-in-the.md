@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Arif Poonawala"]
 channel: "The AI Conference™"
 duration_min: 9
 published_at: 2026-10-07T22:54:26Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Arif Poonawala: How to win the battle for the user in the agentic age
 
-**Speaker not identified**
+**Arif Poonawala**
 
 `The AI Conference` · `The AI Conference` · `2026` · `9 min`
 

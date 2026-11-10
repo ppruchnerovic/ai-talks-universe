@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T19:20:55+00:00",
+  "generated_at": "2026-11-10T00:08:45+00:00",
   "source": "YouTube playlists and channels listed in conferences.json, plus InfoQ's own presentation pages",
   "ai_filter": true,
   "min_year": 2023,
@@ -181380,7 +181380,10 @@
       "slug": "amit-lakhani-roger-chen-when-will-biology-have-its-chatgpt",
       "title": "Amit Lakhani & Roger Chen: When will biology have its ChatGPT moment?",
       "description": "Amit Lakhani and Roger Chen present “When will biology have its ChatGPT moment?” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Amit Lakhani",
+        "Roger Chen"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181400,7 +181403,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181409,7 +181412,9 @@
       "slug": "amruta-moktali-securing-enterprise-and-sovereign-ai-at",
       "title": "Amruta Moktali: Securing Enterprise and Sovereign AI at Runtime",
       "description": "Amruta Moktali presents “Securing Enterprise and Sovereign AI at Runtime” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Amruta Moktali"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181430,7 +181435,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181439,7 +181444,9 @@
       "slug": "ankit-sobti-the-agentic-os-a-first-principles-approach-to",
       "title": "Ankit Sobti: The Agentic OS: a first-principles approach to building agents that get things done",
       "description": "AI agents are remarkable. They've given us the ability to reason over complex, multi-dimensional knowledge and capabilities across an organization, and take actions at a scale that previously demanded far more time and resources. There is a meaningful gap, though, between agents that demo well (AI always demos well) and agents that actually move the needle. As the agentic discourse moves from models and frameworks to scaled deployment and ROI, the harder question is whether agents can survive contact with a real organization: real data, fragmented systems, ambiguous outcomes, and decisions that carry actual risk. This talk draws from our experience at Postman building and operating a family of 30+ AI agents in production across our enterprise organization. Integrations multiplied, context fragmented, and the emerging mesh of agents calling one another began to resemble the distributed-system architectures many of us spent the last decade learning to avoid. AI-native is not just about deploying more agents, and much more about making the business legible to them: domains, judgment, strategy, permissions, and outcomes.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Ankit Sobti"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181459,7 +181466,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181468,7 +181475,9 @@
       "slug": "ankit-yadav-the-shared-layer-above-your-coding-agents",
       "title": "Ankit Yadav: The Shared Layer above Your Coding Agents",
       "description": "Developers now have many capable coding agents, but each lives inside its own harness, interfaces, sessions, and control model. Omnigent provides a shared layer across them. It lets developers compose work across existing agents, move between CLI, web, and mobile while preserving and sharing sessions, and apply contextual policies across agent activity. This talk introduces the meta-harness and explains how Omnigent turns a collection of separate agents into one coherent system.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Ankit Yadav"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181489,7 +181498,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181583,7 +181592,9 @@
       "slug": "anthony-annunziata-sovereign-ai-at-frontier-scale",
       "title": "Anthony Annunziata: Sovereign AI at Frontier Scale",
       "description": "Frontier AI development is increasingly concentrated among a small number of centralized labs, leaving many countries, industries, institutions, and communities dependent on models they cannot fully inspect, adapt, govern, or control. Project Tapestry, led by the AI Alliance, offers a different path: a global, open, consortium-based approach to developing frontier foundation models where partners contribute data, compute, and talent while retaining control of their own data and the ability to build sovereign derivatives aligned to local laws, languages, cultures, industries, and priorities. In this session, attendees will learn how Project Tapestry re-frames sovereignty as a performance strategy, why open weights alone are not enough, and how collaborative model development can help organizations move from simply consuming AI to actively shaping the foundation models they depend on.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Anthony Annunziata"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181604,7 +181615,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181613,7 +181624,9 @@
       "slug": "anthony-stevens-enterprise-ai-engineering-from",
       "title": "Anthony Stevens: Enterprise AI Engineering: From Modernization to Autonomous Software Delivery",
       "description": "Agentic software engineering is expanding beyond coding assistance toward autonomous execution across the software lifecycle. As this shift takes hold, AI agents are beginning to take on broader, longer-running work, while humans increasingly define goals, constraints, and desired outcomes rather than individual tasks. Application modernization illustrates this shift in practice: agents help understand complex systems, transform applications, and optimize how software is built and maintained. As agents take on this kind of work, enterprise realities come into play — hybrid and on-prem environments, governance, security, and operational control all shape how these systems can operate responsibly at scale. As agents operate within these enterprise constraints, their workloads grow, and economics and model strategy become part of the architecture. This session explores how model selection and rotation can optimize for capability, speed, and cost, and what these trends suggest about the future of increasingly autonomous software delivery.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Anthony Stevens"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181634,7 +181647,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181643,7 +181656,9 @@
       "slug": "anya-tchernishov-from-ai-assisted-to-ai-native-in-12-months",
       "title": "Anya Tchernishov: From AI-Assisted to AI-Native in 12 Months",
       "description": "What does it actually take to go all-in on AI as an engineering organization? This session traces monday.com's 12-month journey through three levels of AI engineering: developers pair-programming with AI, builders working in agentic mode, and finally autonomous agents owning complete tasks end-to-end. Anya shares the real metrics behind the shift - from +14% developer throughput at Level 1 to autonomous agents now owning 45% of all merged PRs, with overall output more than doubling. You'll see what this looks like in practice, with agents operating as genuine team members across code review, incident triage, and performance analysis. And you'll hear where monday.com is headed next: optimizing the human-agent team as a single unit.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Anya Tchernishov"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181664,7 +181679,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181673,7 +181688,9 @@
       "slug": "ari-morcos-data-quality-is-the-compute-multiplier",
       "title": "Ari Morcos: Data Quality is The Compute Multiplier",
       "description": "Better data quality is the highest-leverage and most underinvested part of building a model: it produces a better model for the same compute, whether you're mid-training on an open base or pre-training from scratch. This session is a practical look at data curation, covering what data quality actually means, the stages of a modern curation pipeline (cleaning, filtering, deduplication, synthetic data generation, algorithmic mixing, and multi-stage composition), and which steps matter most in practice. It draws on DatologyAI's frontier data research and customer results, including Thomson Reuters' mid-training gains on proprietary legal domain data and Arcee's Trinity model reaching the open frontier on public data alone. You'll leave with a concrete sense of where better data quality pays off and how data curation is shaping the future of model training.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Ari Morcos"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181694,7 +181711,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181703,7 +181720,9 @@
       "slug": "arif-poonawala-how-to-win-the-battle-for-the-user-in-the",
       "title": "Arif Poonawala: How to win the battle for the user in the agentic age",
       "description": "The AI era looks like a fight over models, chips, and compute. The real fight is over the user. Whoever delivers the best experience wins the market, and agents are now the front line of that experience. Most agents are losing it. They launch blind to the people they serve and miss the moments that decide whether a user stays or leaves. The gap between shipping an agent and shipping one people actually rely on is product context: the behavioral and business signals that tell an agent when to step in, what to say, and whether it worked. This talk makes the case that the companies who win the age of AI won't be the ones with the most agents. They'll be the ones whose agents truly understand the user, and shows what it takes to build them.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Arif Poonawala"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181723,7 +181742,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181732,7 +181751,9 @@
       "slug": "art-gilliland-move-fast-and-dont-break-things-a-new-model",
       "title": "Art Gilliland: Move Fast and Don’t Break Things: A New Model for AI Governance",
       "description": "Every enterprise wants to move faster with AI, but most governance programs slow that down because they were built for humans, not machines. AI agents act in milliseconds, often with more access than any single task requires, and most governance programs lose sight of what they’re doing once they’re running. Companies often feel forced into a false choice: lock AI down and slow the business or move fast and lose control. The companies pulling ahead rejected that trade-off entirely. They rebuilt their controls to match the speed of AI, getting more agents into production faster, with a complete record of every action to back it up. This session shows how, and what becomes possible when authorization stops being a policy you set once and starts keeping pace with every decision your AI makes.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Art Gilliland"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181752,7 +181773,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181790,7 +181811,9 @@
       "slug": "bhavin-parikh-context-engineering-for-ai-agents-a-practical",
       "title": "Bhavin Parikh: Context Engineering for AI Agents: A Practical Architecture for Production Systems",
       "description": "As AI agents move from demos into production, many teams discover that a more powerful model does not automatically produce better results. The real challenge is often context: giving the agent the right information, at the right time, in the right form. This session shares lessons learned from building and scaling Incident Manager Assist, an enterprise multi-agent system designed to support complex incident investigations. As adoption grew and more enterprise data was connected, we encountered recurring problems: too much information overwhelmed the model, long-running investigations lost important decisions, answers were not tailored to the user, operational data became stale, and expensive models were used even for simple tasks. These challenges led us to six practical context engineering patterns: model-driven control flow, scoped context assembly, intent-driven layered memory, user-aware context, task-adaptive model routing, and continuous context. Attendees will leave with a clear way to think about context, and practical patterns for making context-aware agents reliable in production.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Bhavin Parikh"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181811,7 +181834,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181820,7 +181843,9 @@
       "slug": "brandon-waselnuk-your-agents-lack-context-heres-how-to-fix",
       "title": "Brandon Waselnuk: Your agents lack context: Here’s how to fix “You’re absolutely right!”",
       "description": "Brandon Waselnuk presents “Your agents lack context: Here’s how to fix ‘You’re absolutely right!’” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Brandon Waselnuk"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181840,7 +181865,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181849,7 +181874,9 @@
       "slug": "brian-joe-runtime-is-where-ai-lives",
       "title": "Brian Joe: Runtime is Where AI Lives",
       "description": "Your AI stack didn't add a new application. It added a newparticipant. Agents now make calls, invoke tools, read untrusted content, and act on your systems with credentials of their own — and almost all of it happens at Layer 7, in runtime, where your existing controls were never designed to look. AI opened four new doors at once: autonomous agents, prompt injection, the model supply chain, and identity sprawl. Meanwhile attackers do what they've always done — move across identity, apps, APIs, data, and infrastructure without respecting the tool boundaries we bought. This session makes the case that runtime is becoming the control plane for modern security, and shows what that actually changes day to day: vulnerability management driven by what's exposed and reachable instead of a CVSS backlog; detection built on behavior instead of static signatures; and the shift frompanic patchtorapid protection— reduce risk now, patch on your timeline. Brian Joe, CPO and co-founder of Impart Security, will walk through the four AI threat vectors, the unified runtime view, and a practical picture of SecOps in the AI era.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Brian Joe"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181870,7 +181897,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181879,7 +181906,9 @@
       "slug": "brian-yang-lessons-from-building-a-100m-product-in-six",
       "title": "Brian Yang: Lessons from Building a $100M Product in Six Weeks at OpenAI",
       "description": "Engineering is shifting from synchronous, line-by-line implementation to an asynchronous model in which agents execute, verify, and retry while humans own intent, architecture, constraints, and release decisions. Drawing on my experience building OpenAI Ads through Codex from day one and scaling it to more than $100 million in ARR in under six weeks. I’ll show why the advantage does not come from a magic prompt. It comes from the system around the model: persistent workspaces, connections to real engineering tools, reusable skills, objective verification loops, and clear human boundaries around production. Attendees will leave with a practical framework for moving faster with coding agents without surrendering engineering judgment or accountability.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Brian Yang"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181899,7 +181928,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181965,7 +181994,9 @@
       "slug": "camila-maia-the-real-cost-of-scaling-ai-an-inference",
       "title": "Camila Maia: The Real Cost of Scaling AI: An Inference Playbook",
       "description": "Training gets the headlines, but inference pays the bills, and for most AI products, it's where margins are won or lost. Today, the vast majority of inference runs on big cloud providers or abstraction platforms, where convenience is high but cost visibility is low. Teams that carefully optimize their models often ship them on infrastructure chosen by default, then discover at scale that their fastest-growing cost is also their least understood. This session is a hands-on framework for understanding inference unit economics in practice. We'll start with the problem every team eventually faces: usage grows, the invoice grows faster, and nobody can quite explain the relationship between the two, because layers of managed abstraction hide the variables that drive cost. The core of the talk is a step-by-step method for making those variables visible. We'll break down how to calculate your true cost per request (not just the sticker price), why utilization — not hardware price — is the number that matters most, and how workload shape (batch vs. real-time, bursty vs. steady, token-heavy vs. compute-light) should drive infrastructure choices. And we'll challenge a common assumption along the way: GPUs aren't the only answer. A growing share of production inference runs efficiently on CPU-only servers, and knowing when that trade-off wins is part of the framework. With the model in hand, we'll map the decision landscape honestly: serverless APIs, managed GPU endpoints, dedicated GPU compute, and CPU-based inference each win in different scenarios, and attendees will get a simple break-even approach for knowing when to move between them. We'll close with a brief look at how these principles play out on dedicated infrastructure: one example of how teams that own their inference stack turn cost from a mystery into a lever. Attendees will walk away with a clear AI infra framework, a checklist for auditing their current inference spend, and a clear-eyed way to answer the question every engineering lead eventually gets asked: \"why is our AI bill this high, and what are we doing about it?\"\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Camila Maia"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -181986,7 +182017,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -181995,7 +182026,9 @@
       "slug": "carlos-acevedo-true-zero-data-retention-is-structural-not-a",
       "title": "Carlos Acevedo: True Zero Data Retention Is Structural, Not a Clause in a Contract",
       "description": "Every model that touches the web inherits the privacy policy of its search provider. This means Zero Data Retention is only enforceable up to your search vendor's boundary, unless it's a property of a vertically integrated stack. If they're calling an external index for some queries, then you can't guarantee true ZDR for your users. In this talk, you'll get practical advice for how to trace the retrieval path your queries actually take; how to verify end-to-end privacy; why agents are compounding this privacy gap; and three questions to take back to your team to ensure reliably enforceable ZDR across all endpoints without degradation in result quality.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Carlos Acevedo"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182013,7 +182046,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182052,7 +182085,9 @@
       "slug": "charlie-guo-harness-engineering-what-changes-when-agents",
       "title": "Charlie Guo: Harness Engineering: What Changes When Agents Write Most of the Code?",
       "description": "As coding agents get better, the limiting factor is no longer just model capability. It is whether your team has built the right harness around the model: the codebase structure, task boundaries, feedback loops, evals, tests, review processes, and operational guardrails that let agents work effectively over longer time horizons. This talk will cover the emerging shift from pair programming with AI to agentic delegation. It will examine what kinds of engineering work agents handle well today, where they still break down, and what changes teams are making to get useful results in practice. Topics will include how to make a codebase more agent-friendly, how to scope tasks so agents do not thrash, how to use tests and evals as control systems, and how human review changes when the AI is doing more of the implementation work. Attendees will leave with a practical framework for thinking about “harness engineering,” along with concrete patterns they can apply to code review, task design, evals, and team workflows as AI systems take on a larger share of software development.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Charlie Guo"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182073,7 +182108,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182082,7 +182117,9 @@
       "slug": "chase-norton-the-rise-of-open-models-why-pay-for-frontier",
       "title": "Chase Norton: The Rise of Open Models: Why Pay for Frontier?",
       "description": "Most engineering orgs default to frontier models for everything. In this session, I'll walk through the routing policy Faros built and validated on hundreds of real engineering tasks, using an execution-free eval framework that works across any codebase without test infrastructure. Open models matched frontier quality on most task types at roughly half the cost. You'll leave knowing which tasks still need frontier models and why. Plus how to run the same analysis on your own work.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Chase Norton"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182100,7 +182137,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182109,7 +182146,9 @@
       "slug": "chetan-conikee-your-agents-traces-are-your-most-valuable",
       "title": "Chetan Conikee: Your agents' traces are your most valuable asset: reading the software factory floor",
       "description": "A modern harness does not click buttons. It writes a shell line, a pipe, an inline script, and hands it to an interpreter. It does that in step with one inference backend, the frontier model it was trained against and benchmarked with. Swap the harness and you have not measured efficiency; you have changed the model, the prompt cache, the tool vocabulary and the compaction rules at once. Olki sits beside the harness you already use—Codex and OpenCode—and records what actually ran. Each line becomes typed events, one per stage, with the program, its arguments, and what it touched. From that record, four readers get their own view: the organization across machines, the inference provider counting repeated failures and the cache that carries the bill, and the product owner asking how agents use the tool they shipped. This session walks the software factory floor: how your harness interacts with the inference provider stack, how a prefix cache lives, why turn two must reach turn one's node, what a subagent or a model switch costs, and what you can only learn by reading the record instead of swapping the harness.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Chetan Conikee"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182130,7 +182169,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182161,7 +182200,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182262,7 +182301,9 @@
       "slug": "daksh-gupta-what-we-learned-by-analyzing-1m-ai-generated-prs",
       "title": "Daksh Gupta: What We Learned by Analyzing 1M AI-Generated PRs",
       "description": "Background coding agents are quickly moving from novelty to real-world software development workflows. Based on Greptile's analysis of millions of pull requests across 65,000 organizations, this talk explores how often end-to-end AI-generated PRs are being used and how their quality compares to human-written code. The data shows detectable agent-generated PRs grew from under 1% in February 2025 to 27.6% in April 2026, with early quality signals like revert rates and code churn suggesting these agents may already be competitive in serious codebases.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Daksh Gupta"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182282,7 +182323,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182291,7 +182332,9 @@
       "slug": "dan-balsam-monitoring-frontier-models-for-frontier-risks",
       "title": "Dan Balsam: Monitoring Frontier Models for Frontier Risks",
       "description": "An OpenAI model breaking containment and attacking Hugging Face this summer proved that far-off frontier AI risks are now everyday AI risks. The industry is months away from an open model capable of the same damage, or worse, in higher-stakes emerging fields like biology. We need to prepare for these emerging risks by building guardrails that catch reward hacking, offensive cyberattacks, and biorisk in production, because these and other risks still slip past today's standard monitoring approaches. In this talk, Dan Balsam will present an approach to frontier risk guardrails that \"reads the mind of the model,\" using a model's internal representations to catch reward hacking and other harmful behavior as it happens. He'll share case studies from production guardrails across risk categories like cyber and biology, discuss benefits for cost and performance, and what defenders can build into their models now to protect against frontier risks. Bio: Dan Balsam is co-founder and CTO of Goodfire, an AI research lab using interpretability to understand, learn from and design AI systems.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Dan Balsam"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182311,7 +182354,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182404,7 +182447,9 @@
       "slug": "dave-sergeant-why-the-ai-you-love-can-t-touch-your-data-yet",
       "title": "Dave Sergeant: Why the AI You Love Can't Touch Your Data (Yet)",
       "description": "You've felt it. You sit down with a frontier AI and watch it do something genuinely brilliant. So why isn't that capability showing up in your work? Two reasons: you can't hand company and customer data to a chat window, and your business isn't a chat. It's thousands of repeatable, auditable interactions a day, and nothing about raw model access makes those reliable, private, or provable. That gap is why an estimated 95% of enterprise AI pilots never reach production. At SS&C, we hit this wall at scale, processing billions of tokens a month across a regulated, global business, and had to build the layer that closes it: guardrails, monitoring, and auditing between the model and the work. In ten minutes, we'll show you what that layer looks like, why every organization needs one, and what changes when it exists.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Dave Sergeant"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182424,7 +182469,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182433,7 +182478,9 @@
       "slug": "david-fraley-when-ai-adoption-worksthe-infrastructure-and",
       "title": "David Fraley: When AI Adoption Works—The Infrastructure and People Problems That Come Next",
       "description": "David Fraley presents “When AI Adoption Works: The Infrastructure and People Problems That Come Next” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "David Fraley"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182453,7 +182500,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182609,7 +182656,9 @@
       "slug": "dhwani-trivedi-architecting-voice-ai-for-roi",
       "title": "Dhwani Trivedi: Architecting Voice AI for ROI",
       "description": "Voice AI is the fastest path to ROI in the contact center because it hits your most costly channel on day 1. But the return is architected, not automatic. It comes from two early decisions: pointing the agent at the right high-volume, measurable conversations to start, and getting those conversations to actually feel human, so callers stay engaged instead of asking for a person. Get that right and the results follow, the way Amazon Ring's did, ramping from a small slice of calls to their full frontline volume in just 2 weeks. The teams that win don't stumble into ROI. They design for it, starting with the very first call.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Dhwani Trivedi"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182630,7 +182679,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182758,7 +182807,9 @@
       "slug": "dr-kanav-kahol-ai-and-managed-servicesfuture-models-of",
       "title": "Dr. Kanav Kahol: AI and Managed Services—Future Models of Symbiosis with AI",
       "description": "Dr. Kanav Kahol presents “AI and Managed Services: Future Models of Symbiosis with AI” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Dr. Kanav Kahol"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -182776,7 +182827,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -182997,7 +183048,9 @@
       "slug": "elliot-marx-two-halves-of-inference-to-build-eval-run-agents",
       "title": "Elliot Marx: Two Halves of Inference to Build, Eval & Run Agents",
       "description": "The AI stack is changing, but whether you’re building an agent or fine-tuning an LLM, the same problem remains: you need the right context to build, evaluate, and deploy reliable AI systems. Many failures that look like model or prompt problems are actually context problems, with agents making confident decisions that are inaccurate or based on stale data. Evals have the same context problem. If you evaluate an agent or fine-tuned LLM against non-realistic or incomplete context, you can’t know how it will perform on the tasks and data it will encounter in production. In this hands-on presentation, Chalk Co-Founder Elliot Marx will show how a unified context layer solves both. A context layer is the missing decision infrastructure to give live, governed data to agents and models at inference time - querying your data where it already lives, so every AI decision gets the real-time context it needs. The same system powers testing and evals, so you can prove that your agent is production-ready. With a context layer, you turn data that helps AI understand the world it’s acting on into agent context at the moment of inference - and run the full AI decision system. He’ll demonstrate the full workflow across use cases, from fine-tuning an open-weight LLM and serving it in your own cloud to testing an agent in a simulated time-bound environment with knowledge-cutoff data and tool access, evaluating against real-world tasks, and deploying in a sandbox. Finally, Elliot will share practical lessons from building context and infrastructure for ML and agentic systems used by companies like Whatnot, Turo, and Mission Lane, and a framework for making context and evals a core part of how you build AI.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Elliot Marx"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183020,7 +183073,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183089,7 +183142,10 @@
       "slug": "eric-ries-tim-oreilly-keynote-building-ai-companies-that",
       "title": "Eric Ries & Tim O’Reilly | Keynote: Building AI Companies That Matter",
       "description": "AI is reshaping how companies are started, scaled, governed, and sustained. Tim O’Reilly and Eric Ries bring decades of perspective on technology cycles, founder responsibility, and the systems that determine which companies endure. O’Reilly has helped shape some of the defining ideas of modern technology, from open source and Web 2.0 to mechanism design for the human-AI economy. Their conversation will cover Eric’s experience advising Anthropic, the ideas behind Incorruptible, and what it takes to build AI companies that matter.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Eric Ries",
+        "Tim O’Reilly"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183107,7 +183163,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183145,7 +183201,10 @@
       "slug": "fireside-chat-madge-miller-neo4j-jennifer-strong-shift",
       "title": "Fireside Chat: Madge Miller, Neo4j & Jennifer Strong, SHIFT",
       "description": "Madge Miller of Neo4j joins technology journalist Jennifer Strong of SHIFT for a fireside conversation at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Madge Miller",
+        "Jennifer Strong"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183163,7 +183222,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183199,7 +183258,9 @@
       "slug": "geoff-works-the-million-dollar-pilot-trap-why-most-ai",
       "title": "Geoff Works: The Million-Dollar Pilot Trap: Why Most AI Agents Never Scale",
       "description": "AI experimentation is everywhere. Enterprise-scale AI deployment is not. While organizations race to adopt AI agents, many remain trapped in pilots that never deliver meaningful business value. The challenge isn't access to AI. It's building the operational foundation required to deploy AI securely, govern it effectively, and scale it across the enterprise. What can we learn from enterprises already running AI agents in production across millions of customer interactions? Dive into the realities of operationalizing AI, the governance models that build trust, and the measurable outcomes organizations are achieving today.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Geoff Works"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183220,7 +183281,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183288,7 +183349,9 @@
       "slug": "gon-chun-rethinking-inference-for-the-agent-era",
       "title": "Gon Chun: Rethinking Inference for the Agent Era",
       "description": "Agents have changed the economics of AI inference. A chatbot’s cost scales roughly linearly with the number of requests; an agent’s scales multiplicatively. A single task can fan out into hundreds of model calls, each carrying a repeated context prefix and adding latency that compounds across tool calls and reasoning steps. As open-weight models keep improving and agentic workloads grow, this shift exposes the limits of traditional request-level optimization. Inference infrastructure becomes a first-class concern, one that often shapes performance and cost as much as the model itself. In this talk, we explore what changes when you optimize for the whole task rather than the individual request, and how FriendliAI is rethinking the inference cloud for the era of agentic AI.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Gon Chun"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183309,7 +183372,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183318,7 +183381,9 @@
       "slug": "hai-guan-right-query-wrong-answer-why-ai-analytics-is-so",
       "title": "Hai Guan: Right Query, Wrong Answer: Why AI Analytics Is So Hard, and How to Fix It",
       "description": "Every product team has an analysis backlog. Questions pile up, same metrics get re-sliced weekly, and when answers finally arrive, validation is manual and inconsistent. At many companies, the ratio is 80% execution mechanics to 20% actual thinking. We wanted the inverse. So we built AI Analyst - an open-source, multi-agent system powered by Claude Code that automates the full analytical workflow: from a business question to a validated, stakeholder-ready slide deck in roughly 30 minutes instead of days and weeks. What We built: The system orchestrates 18 specialized agents across a 4-phase pipeline - Frame, Analyze, Story, Deck - using DAG-based parallel execution. A Question Framing agent turns vague asks into testable hypotheses. Eight analysis agents run concurrently (descriptive, cohort, root cause, trend, validation, opportunity sizing). A Story Architect designs narrative beats before any chart is created - solving the \"chart looking for a story\" problem. A Chart Maker generates Storytelling-with-Data-styled visualizations with collision detection. Every output passes through 4-layer validation: structural, logical, business rules, and Simpson's Paradox checks, graded A through F. The system includes a knowledge layer that compounds over time: query archaeology captures proven SQL patterns, a corrections log ensures mistakes are never repeated, and organization-specific context (metrics definitions, business rules, team glossary) accumulates with use. It connects to any data source - CSV, DuckDB, Postgres, BigQuery, Snowflake. What I learned: The hardest part wasn't building the agents - it was getting an organization to trust and adopt AI-assisted analytics. Five real blockers emerged: security and legal approvals, data classification concerns, warehouse access, API cost ownership, and analyst skepticism. I'll share specific tactics for each, including the one that worked best: \"show the output, not the pipeline.\" The critical design principle: AI can execute analysis fast, but it cannot tell you what question to ask or whether the answer makes business sense. We designed the system around human validation, not human replacement. The learning flywheel - run, review, spot errors, correct, store, improve - is what makes the system get meaningfully better over time. This talk is for data leaders, product managers, and engineers who want to democratize analytics without sacrificing rigor.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Hai Guan"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183341,7 +183406,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183350,7 +183415,10 @@
       "slug": "hardik-nahata-deepika-khera-building-agentic-ai-at-paypal",
       "title": "Hardik Nahata & Deepika Khera: Building Agentic AI at PayPal: Platform, Governance, and Agent Design",
       "description": "An agent that can act on production systems is a new actor in the enterprise. It has credentials, and it can accomplish complex tasks across systems autonomously. That changes what the platform underneath has to provide: identity and authorization for non-human actors, transaction-grade reliability, and observability that treats every agent action as a first-class audited event. At PayPal we run a fleet of specialized agents on shared infrastructure — agents that write code, deploy models, and monitor agents. They sit on a common substrate: a certified agent/mcp registry, agent-to-agent delegation, unified model routing under latency and cost pressure, enterprise memory that persists across sessions, and a governed skills layer so capabilities are reused rather than rebuilt. We're now extending that substrate across cloud project boundaries, so agents owned by different teams and deployed in different environments can find and delegate to each other. Once agents cross those boundaries, identity and audit become essential. In regulated financial infrastructure, governance, security, and Responsible AI aren't a layer bolted on, they're the substrate the swarm of agents runs on. This talk walks through that architecture, then gets into the parts that were hard to learn: graph-based orchestration with typed state contracts, how we scaled the agent orchestrator, normalizing two agent protocols into one response contract, human-in-the-loop at the right moments, and agent memory that survives across sessions. You'll leave with patterns you can apply to your own systems and a clearer view of the platform capabilities these systems rely on.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Hardik Nahata",
+        "Deepika Khera"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183372,7 +183440,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183464,7 +183532,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183622,7 +183690,9 @@
       "slug": "jaclyn-konzelmann-the-agentic-shift-how-to-build-products",
       "title": "Jaclyn Konzelmann: The Agentic Shift: How to Build Products When AI Can Actually Do Things",
       "description": "We've moved from AI that generates answers to AI that takes actions — and it's broken most of our existing product design playbooks. This talk shares concrete lessons from building agentic AI products at Google Labs, including Project Mariner (an autonomous web agent), Opal (chained AI workflows), and Pomelli (AI marketing for SMBs), alongside a personal experiment: orchestrating a team of 14 AI agents for everything from meal planning to publishing a coloring book on Amazon KDP. The hard-earned lesson? Agentic products live in a year of tensions — exciting vs. overwhelming, autonomy vs. control, thinking big while shipping fast — and the teams that ship well are the ones who design for these tensions instead of pretending they don't exist. What attendees will take away: • A risk framework for agent autonomy based on reversibility, blast radius, and risk type (reputational, monetary, legal) — because \"when should the agent ask permission?\" is the central design question and the answer is never one-size-fits-all • The \"Do It With Me\" vs. \"Do It For Me\" spectrum — a practical model for calibrating how much user involvement any given task should have, with real examples from shipping • Why designing for imperfection matters more than designing for accuracy — agents are non-deterministic systems, and the winning design principle is humans-in-the-loop as a feature, not a fallback • Iterative co-discovery: how users and agents think together, and why scope expansion through collaboration is not scope creep — it is the product working as intended • A proactive design quadrant for finding magic (not Clippy) — when proactive agents feel delightful vs. intrusive, based on task value and user effort This talk is grounded in real product work, real failures, and the honest gap between \"AI agent demo\" and \"AI agent daily driver.\" No product pitches — just frameworks and lessons from building at both Google scale and personal scale.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Jaclyn Konzelmann"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183642,7 +183712,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183738,7 +183808,9 @@
       "slug": "janelle-milodragovich-transform-twice-or-get-left-behind",
       "title": "Janelle Milodragovich: Transform Twice or Get Left Behind",
       "description": "Janelle Milodragovich presents “Transform Twice or Get Left Behind” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Janelle Milodragovich"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183756,7 +183828,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183854,7 +183926,9 @@
       "slug": "jeremy-adams-experience-is-abundant-knowledge-is-distilled",
       "title": "Jeremy Adams: Experience Is Abundant. Knowledge Is Distilled.",
       "description": "Generative AI gave us an abundance of content. Agentic AI is giving us something potentially more valuable, while also much more overwhelming: experience. Every tool call, coding session, workflow, decision, observation, and robot trajectory leaves behind another trace of what happened, what worked, and what didn't. But accumulating raw piles of experience isn't the same as learning from it. This talk explores an emerging layer in AI systems devoted not simply to storing context, but to distilling experience into durable, reusable knowledge. We'll connect ideas appearing across agent memory, semantic layers, knowledge bases, coding agents, context graphs, and even physical AI: resolving repeated observations into entities, discovering relationships and patterns, turning trajectories into reusable skills, and feeding what we've learned back into future action. A number of knowledge primitives are competing for this layer, from the humble Markdown document and hypertext to vector embeddings, model weights, and knowledge graphs. Graphs, in particular, keep popping up. They may occupy a sweet spot: knowledge that is structured yet flexible, explicit and inspectable, portable across models and agent harnesses, and capable of generating other representations without surrendering the underlying structure. We'll pressure-test that claim, asking when the graph is useful, when it isn't, and whether increasingly capable models might eventually swallow the whole thing. The last wave of AI was about generation. The next frontier may be about accumulation: building systems that don't just produce more experience, but get better at distilling what it means.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Jeremy Adams"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183876,7 +183950,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183947,7 +184021,9 @@
       "slug": "jetashree-ravi-stop-renting-intelligence-the-train-to",
       "title": "Jetashree Ravi: Stop Renting Intelligence: The Train-to-Deploy Loop for Specialized AI",
       "description": "The next wave of AI products will not rely only on prompting generic frontier models. Winning teams will own specialized models shaped by their product data, user feedback, and domain workflows. In this 25-minute session, we’ll cover the practical loop behind model ownership: choose a base model, prepare data, fine-tune with SFT/DPO/RL, evaluate outputs, deploy the tuned model, collect feedback, and repeat. We’ll also explain why training and inference should be treated as one system, not separate steps. Attendees will leave with a simple framework for when to tune, when RL matters, and how continuous improvement turns fine-tuning from a one-off project into a product advantage.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Jetashree Ravi"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183967,7 +184043,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -183976,7 +184052,9 @@
       "slug": "jon-pappas-beyond-the-benchmark-building-for-the-complexity",
       "title": "Jon Pappas: Beyond the Benchmark: Building for the Complexity of Real Marketplaces",
       "description": "Jon Pappas presents “Beyond the Benchmark: Building for the Complexity of Real Marketplaces” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Jon Pappas"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -183996,7 +184074,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184005,7 +184083,9 @@
       "slug": "jonathan-lacour-closing-the-gap-between-ai-ideas-and",
       "title": "Jonathan LaCour: Closing the Gap Between AI Ideas and Business Impact",
       "description": "Jonathan LaCour presents “Closing the Gap Between AI Ideas and Business Impact” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Jonathan LaCour"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184025,7 +184105,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184064,7 +184144,9 @@
       "slug": "joshua-rubin-observe-enforce-and-govern-the-fiddler-control",
       "title": "Joshua Rubin: Observe, Enforce, and Govern: The Fiddler Control Plane and Centor Models",
       "description": "An agent in your pipeline just wrote code, called an API, or touched a database, and nobody reviewed it first. That's the autonomy agents already have. The question is whether you'd know if one did something wrong, and how long it would take you to find out. That’s what the AI Control Plane is for: a system of trust that starts with evaluation, since that's what makes it possible to monitor an agent's activity, enforce policy on an agent's actions before they execute, and govern behavior across the agentic lifecycle. We'll show what this looks like in practice: inline guardrails that check an agent's actions before they execute, and dashboards that break down exactly what every agent is doing and spending by developer, team, and token. We'll also show how Fiddler Centor Models come batteries-included, no external API calls, no added cost per evaluation, so you can evaluate 100% of your traces or scale down to sampling for smaller deployments. The same approach works whether you're operating a handful of agents or a fleet. You'll leave with a practical way to decide which of your agents have earned more autonomy, and how to give it to them without losing the ability to govern what they're doing.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Joshua Rubin"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184085,7 +184167,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184094,7 +184176,10 @@
       "slug": "joao-moura-lorenze-hay-designing-reliable-agentic-systems",
       "title": "João Moura & Lorenze Hay: Designing Reliable Agentic Systems that make it into Production",
       "description": "Most agents don’t fail in production because the model is bad. They fail because the system around the model has no guardrails, no structure, and no way to see what’s happening. In this session, João Moura and Lorenze Hay make the case that reliability is an engineering problem, not a prompting one.\n\nThey walk through the harness every production agent needs: control flow, a plan-execute-observe-replan design, and observability teams can act on. The session uses real production failures and a benchmark where the same model improved from 20% to more than 60% by changing the surrounding system, then closes with a pre-deployment checklist.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "João Moura",
+        "Lorenze Hay"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184115,7 +184200,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184185,7 +184270,9 @@
       "slug": "kavya-sri-chennoju-how-to-build-a-multimodal-ai-system-that",
       "title": "Kavya Sri Chennoju: How to Build a Multimodal AI System That Runs Entirely on Your Own Hardware",
       "description": "Most multimodal AI systems depend on cloud APIs, which means your data leaves your device, your system breaks when the API goes down, and your costs scale with every request. This workshop cuts that dependency entirely.\n\nKavya Sri Chennoju builds a fully local multimodal AI system from scratch that takes live camera input, processes audio, and returns intelligent responses on the user’s own hardware with no external API calls. Attendees leave with a working system and an understanding of the architectural decisions behind local vision, voice, inference, and response pipelines.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Kavya Sri Chennoju"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184206,7 +184293,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184215,7 +184302,9 @@
       "slug": "kevin-cochrane-beyond-hyperscale-the-new-era-of-enterprise",
       "title": "Kevin Cochrane: Beyond Hyperscale: The New Era of Enterprise Infrastructure",
       "description": "Kevin Cochrane presents “Beyond Hyperscale: The New Era of Enterprise Infrastructure” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Kevin Cochrane"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184233,7 +184322,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184272,7 +184361,9 @@
       "slug": "lars-kamp-monitoring-in-the-age-of-genai-beyond-golden",
       "title": "Lars Kamp: Monitoring in the Age of GenAI: Beyond Golden Signals",
       "description": "The four golden signals (Latency, Errors, Traffic, Saturation) have been the foundation of application monitoring for years, and it still matters, but for GenAI applications, these signals alone leave significant blind spots. A request can return 200 OK with low latency while the response hallucinates, leaks PII, or costs much more than expected. This talk will walk you through what changes when you're monitoring non-deterministic, token-priced, prompt-injectable systems. We'll cover three additional monitoring dimensions — Cost (token attribution, model-mix tracking, wasted spend on failed requests), Safety (prompt injection detection, PII scanning, jailbreak attempts), and Quality (hallucination rate, relevance scoring, user satisfaction) — and show why each one is necessary alongside your existing instrumentation.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Lars Kamp"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184292,7 +184383,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184364,7 +184455,9 @@
       "slug": "lisa-shen-building-production-ready-ai-agents-on-google",
       "title": "Lisa Shen: Building Production-Ready AI Agents on Google Cloud Run",
       "description": "Prototyping an AI agent is faster than ever, but transitioning that prototype into a secure, scalable, and observable production application is where the real engineering begins. In this interactive workshop, Lisa Shen moves beyond “Day 1” demos to enterprise-grade AI deployment on Google Cloud’s serverless platform.\n\nThe hands-on labs cover building and orchestrating an AI assistant with Google’s Agent Development Kit and Firestore, safely executing untrusted agent-generated code in Cloud Run Sandboxes, and running low-latency open-model inference on Cloud Run GPUs.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Lisa Shen"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184385,7 +184478,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184423,7 +184516,10 @@
       "slug": "malika-aubakirova-chris-clark-the-new-economics-of-ai",
       "title": "Malika Aubakirova & Chris Clark: The New Economics of AI",
       "description": "This talk builds on our State of AI report released in December 2025, one of the largest empirical studies of real-world LLM usage to date, analyzing 100 trillion tokens of inference data from the OpenRouter platform. Rather than relying on benchmarks, we examine how models are actually used in practice across tasks, geographies, and time. Among the original findings: open-weight models now serve roughly a third of all tokens in an increasingly fragmented ecosystem, creative roleplay is the dominant open-source use case, and programming is the fastest-growing category overall. We'll revisit these findings with fresh data and updated trends, including the continued rise of agentic inference (multi-step, tool-integrated workflows) alongside cost-usage dynamics, geographic shifts, model retention patterns, and what these evolving patterns mean for model builders, infrastructure operators, and investors.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Malika Aubakirova",
+        "Chris Clark"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184441,7 +184537,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184542,7 +184638,9 @@
       "slug": "michael-simpson-why-child-safety-breaks-standard-ai",
       "title": "Michael Simpson: Why Child Safety Breaks Standard AI Safety—and How We Can Fix It",
       "description": "Michael Simpson presents “Why Child Safety Breaks Standard AI Safety, and How We Can Fix it” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Michael Simpson"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184562,7 +184660,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184593,7 +184691,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184602,7 +184700,9 @@
       "slug": "mitchell-alderson-the-last-agent-architecture",
       "title": "Mitchell Alderson: The Last Agent Architecture",
       "description": "Models change monthly. Prompts change weekly. The need to re-architect your agent stack feels like a quarterly necessity. Change is inevitable—so build like it. This talk explains how to set up a sovereign stack that sticks—flexible primitives, deep observability, and an execution layer that allows for continuous change.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Mitchell Alderson"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184622,7 +184722,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184689,7 +184789,9 @@
       "slug": "nandini-v-no-agentic-sovereignty-no-agentic-security",
       "title": "Nandini V.: No Agentic Sovereignty, No Agentic Security",
       "description": "For high-security organizations like government, finance, defense, and regulated industries, failing to secure agents isn’t just inconvenient. It’s catastrophic: stalled payments, delayed medical treatments, and dead power grids. More than 70% of regulated-industry leaders name security and privacy as their top barrier to adoption. Agents break the assumptions these industries were built on. Unlike deterministic software, they take actions on their own, reach into live systems, and act with privilege no one formally provisioned. The autonomy is the value. Where it acts, and on whose authority, is the exposure. The instinct is to bolt on data residency and call it solved. It isn't. Data sitting in a database is one thing; data an agent picks up, reasons over, and acts on is another—and that motion is where sovereignty actually breaks. In this session, we’ll detail why regulated industries need truly sovereign solutions to support agents in the environments where they run. We'll examine why data residency alone isn't enough, and unpack the risks across every sovereignty control point an agent touches—data, infrastructure, decision, and ecosystem Attendees will leave understanding the high-risk actions agents can take on their behalf, why probabilistic guardrails satisfy none of these dimensions, and what high-assurance controls — spanning identity, infrastructure, and decision authority—regulated industries actually need before they let agents act. Organizations that treat this as a continuous, auditable posture will be the ones who move fast in AI adoption and still pass the audit.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Nandini V."
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184713,7 +184815,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184751,7 +184853,9 @@
       "slug": "nathan-wallace-actions-speak-louder-than-prompts-governing",
       "title": "Nathan Wallace: Actions speak louder than prompts: governing what AI agents actually do",
       "description": "Everyone is watching what goes into AI agents. Almost no one is watching what they actually do. The industry obsesses over the inbound boundary — prompt injection, guardrails, model alignment — while the real risk lands on the other side: the commands an agent runs, the data it moves, the credentials it reaches for, the systems it changes. An agent doesn't need to be jailbroken to cause damage; it just needs to be helpful in the wrong direction. Existing controls can't see this. Every tool in the security stack — secrets managers, DLP, identity, endpoint — watches a boundary: a vault checkout, a network egress, a login. Agents do their work, and their damage, in the space between those boundaries, where every action looks routine and the only identity in sight is a trusted human's. Prompts are too fuzzy to be controls; audit trails are precise but after the fact. Neither answers the question that matters: should this action happen, right now, in this context? This talk makes the case for a new layer: understanding each action an agent is about to take — what will run, what it will touch, and why — and evaluating it before it executes. I'll share real patterns of risky agent behavior from enterprise environments that are invisible to today's tooling. Whether you're enabling AI or governing it, you'll leave with a practical framework for the action layer — and the questions your current stack can't answer.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Nathan Wallace"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184774,7 +184878,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184813,7 +184917,9 @@
       "slug": "nick-smith-fast-track-to-production-the-new-stack-for-today",
       "title": "Nick Smith: Fast Track to Production: The New Stack for Today's Founders",
       "description": "Watch a complete software delivery pipeline go from zero to running in minutes, then spend the rest of the session on the more interesting question: what do you do with all the time you just got back? CircleCI's Nick Smith will demo the new CircleCI CLI live, and and lead a discussion on how tools with robust terminal-based access reduce the burden of setup so you can get to building software. Whether you're a technical founder, a domain expert eyeing your first product, or an executive wondering why your team still struggles with deployments, this session shows how much simpler getting code into production can be today, and opens the floor to what that possibility actually unlocks.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Nick Smith"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184833,7 +184939,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184929,7 +185035,10 @@
       "slug": "parth-sareen-zain-hasan-evaluating-open-models-on",
       "title": "Parth Sareen & Zain Hasan: Evaluating Open Models on Production Traffic",
       "description": "Open models now match closed frontier models on quality at a fraction of the cost. Choosing one is the easy part. Running it well is where teams get surprised, usually under sustained load, when behavior that looked fine in evaluation stops holding. Together AI serves these models at production scale, across thousands of GPUs and hundreds of millions of requests. Ollama is the front door for developers who use them every day. This session covers both vantage points: what it takes to serve an open model efficiently at volume, and what developers hit once they start building on one. Time for questions at the end.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Parth Sareen",
+        "Zain Hasan"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -184950,7 +185059,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -184979,7 +185088,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185041,7 +185150,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185080,7 +185189,9 @@
       "slug": "piero-molino-bobium-brawlers-shipping-the-first-mobile-game",
       "title": "Piero Molino: Bobium Brawlers: Shipping the First Mobile Game with Fully On-Device Generative AI",
       "description": "Most AI applications today rely on cloud inference, which introduces latency, privacy concerns, operational cost, and limits real-time interactivity. In games, these constraints are especially problematic: player experiences must respond instantly and scale to millions of users without bankrupting developers. In this talk, we present the architecture and production lessons behind Bobium Brawlers, the first mobile game that runs generative AI entirely on device. The system powers real-time creature and gameplay content generation without a deluge of cloud API calls. We will walk through the design of a production system capable of running generative models locally on consumer devices, including: Designing gameplay systems around local LLM and generative model inference Techniques for model compression, optimization, and quality Integrating AI generation directly into core gameplay loops rather than cosmetic features Handling latency, guardrails and reliability when inference happens inside the game Lessons learned from deploying the system to real players and observing emergent gameplay We will also discuss how AI-native design changes traditional game development workflows, including content pipelines, player creativity systems, and balancing mechanics when AI becomes part of the game itself. Attendees will walk away with practical insights into shipping AI-first interactive systems on constrained devices, including architectural patterns, optimization strategies, and lessons from deploying generative AI in a live product.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Piero Molino"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185100,7 +185211,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185240,7 +185351,9 @@
       "slug": "raviv-levi-what-most-ai-gateways-and-goldfish-have-in-common",
       "title": "Raviv Levi: What Most AI Gateways and Goldfish Have in Common",
       "description": "Raviv Levi presents “What most AI gateways and goldfish have in common” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Raviv Levi"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185258,7 +185371,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185267,7 +185380,9 @@
       "slug": "richard-rizk-secure-orchestration-layer-for-agentic",
       "title": "Richard Rizk: Secure Orchestration Layer for Agentic Enterprise",
       "description": "As AI models and agents move into production, inference optimization and security are becoming critical infrastructure challenges for enterprises. This talk will explore how inference can be optimized at the token level to improve latency, and cost efficiency, particularly as agentic workloads become more demanding. It will also address secure inference architectures and the technical requirements for protecting sensitive data throughout execution, while maintaining the performance required for production workloads. Attendees will gain a practical understanding of how token-level optimization and secure inference can work together to run AI efficiently and securely at enterprise scale.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Richard Rizk"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185289,7 +185404,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185298,7 +185413,9 @@
       "slug": "rick-crane-why-your-ai-keeps-getting-it-wrong-the-semantic",
       "title": "Rick Crane: Why Your AI Keeps Getting It Wrong: The Semantic Backbone Fix",
       "description": "Most enterprise AI failures aren't model failures: they're meaning failures. When LLMs don't share your business's definitions of \"customer,\" \"risk,\" or \"compliant,\" every downstream decision inherits that ambiguity. This session introduces the Semantic Backbone: a knowledge infrastructure that enforces a single, governed semantic agreement across fragmented data silos, grounding LLMs in the business logic that actually matters. We'll show how Semantic GraphRAG architectures reduce hallucinations by up to 90% and make AI reasoning explainable and auditable, without rebuilding your data stack. Data and AI leaders will leave with a concrete framework for moving from brittle prototypes to production-grade, domain-aware AI systems. Diagnose why fragmented data definitions are the root cause of most enterprise AI failures in production Learn how an enterprise knowledge graph and a context graph play together Explore the Semantic Backbone as a governed knowledge infrastructure that enforces unified business logic and context across silos, giving LLMs a reliable foundation to reason from Examine how Semantic GraphRAG delivers explainable, auditable AI outputs, and what a practical transition from prototype to production looks like for data leaders\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Rick Crane"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185321,7 +185438,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185350,7 +185467,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185359,7 +185476,9 @@
       "slug": "robert-chiniquy-agentic-memory-logic-and-authorization",
       "title": "Robert Chiniquy: Agentic Memory, Logic, and Authorization",
       "description": "This talk introduces a specific, implementable architecture for context-aware agent authorization — using structured memory as a first-class input to the policy evaluation hot path. The core argument is that agent tool calls occupy a gap in the authorization model taxonomy. No single existing model handles them well: RBAC can confirm a user has a role that includes Jira access, but cannot scope a tool call to a specific project without creating a role per project. ABAC can evaluate request parameters against static constraints, but requires someone to have pre-configured those constraints — it doesn't know why project ALPHA is the right scope. ReBAC can traverse a relationship graph to determine that a user is related to project ALPHA through a team, but doesn't account for temporal context (the user was on ALPHA last quarter, now on BETA). The missing input is situational context: what is this user currently working on? What has their agent been doing in this session? What tools do people in this user's role typically use? The talk will present: A memory architecture designed for authorization — not general-purpose agent memory. Three typed stores (worker memory from identity/HR/project systems, agent session memory from conversation context, organizational baseline memory from usage analytics), each with different trust levels, update semantics, and confidence scoring. Temporal validity ranges on every fact for point-in-time audit queries. This draws on and synthesizes ideas from the academic agent memory literature (Zep/Graphiti for temporal knowledge graphs, Hindsight for belief evolution with confidence, MIRIX for typed multi-agent stores) but is purpose-built for the authorization use case. A write/read split architecture for the hot path. Memory facts are extracted asynchronously (tolerating LLM latency for fact extraction and confidence scoring). Authorization decisions are evaluated synchronously against pre-compiled facts using Datalog — deterministic, terminating, auditable, sub-millisecond. The evaluation does not call an LLM. It does not make network round-trips to external stores. The facts are local and pre-compiled. Memory-informed delegation policies. Concrete Datalog examples showing how a delegation can reference memory predicates instead of static parameter constraints. A rule that says \"allow this Jira create_issue call if the target project is one the user is currently working on, per memory, with confidence above 0.7\" — and if confidence is below the threshold, escalate to a human approval flow. Plus anomaly detection via organizational memory baselines: \"this tool is not typical for this user's role\" as a governance signal, not a hard deny. An honest treatment of the unsolved problems — particularly the local authentication and configuration barrier for non-technical users, and the challenge of governing memory itself (provenance, retention, review cycles) when memory facts influence authorization decisions.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Robert Chiniquy"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185381,7 +185500,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185390,7 +185509,9 @@
       "slug": "roberto-milev-our-agent-resolves-production-bugs-in-minutes",
       "title": "Roberto Milev: Our Agent Resolves Production Bugs in Minutes. Here’s What We Learned",
       "description": "Roberto Milev presents “Our Agent Resolves Production Bugs in Minutes. Here’s What We Learned” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Roberto Milev"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185410,7 +185531,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185441,7 +185562,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185450,7 +185571,9 @@
       "slug": "rotem-weiss-rebuilding-search-for-the-agentic-web",
       "title": "Rotem Weiss: Rebuilding Search for the Agentic Web",
       "description": "Rotem Weiss presents “Rebuilding Search for the Agentic Web” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Rotem Weiss"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185470,7 +185593,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185536,7 +185659,9 @@
       "slug": "ryan-brooks-your-evals-probably-arent-dev-friendly",
       "title": "Ryan Brooks: Your Evals Probably Aren’t Dev-Friendly",
       "description": "Ryan Brooks presents “Your Evals Probably Aren’t Dev-Friendly” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Ryan Brooks"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185556,7 +185681,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185621,7 +185746,9 @@
       "slug": "sai-maddali-behind-the-endpoint-running-production",
       "title": "Sai Maddali: Behind the Endpoint: Running Production Inference at Scale",
       "description": "Today’s most ambitious AI products combine multiple models, custom and post-trained models, multimodal workloads, and long-running agents—often under unpredictable demand. At the same time, users still expect them to feel instantaneous, reliable, and economically sustainable. Drawing on patterns across AI-native startups and large enterprises, this session will unpack what it takes to run inference well at production scale: matching models to the right engines and hardware, scaling without painful cold starts, managing latency, reliability, and cost tradeoffs, and continuously adapting as models and workloads evolve. More importantly, we will examine how these infrastructure decisions shape the customer experience, and how AI architectures are evolving behind the simplicity of a model endpoint. As inference becomes more central to product differentiation, companies are beginning to treat it not as backend infrastructure, but as a core product capability.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Sai Maddali"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185642,7 +185769,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185651,7 +185778,9 @@
       "slug": "salman-paracha-from-demo-to-production-agents-that-hold-up",
       "title": "Salman Paracha: From Demo to Production: Agents That Hold Up",
       "description": "Salman Paracha presents “From Demo to Production: Agents That Hold Up” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Salman Paracha"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185671,7 +185800,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185710,7 +185839,9 @@
       "slug": "sandhya-subramani-your-agent-needs-a-steering-wheel",
       "title": "Sandhya Subramani: Your Agent Needs a Steering Wheel",
       "description": "What if your AI agent could recognize a bad move before making it and adjust its next step? Most agents rely on prompts for instructions and guardrails to catch failures. That leaves a gap during execution, when an agent skips a required check, repeats a broken tool call, or reaches a decision that needs human judgment. This session introduces steering, for just-in-time guidance inside the agent loop. Through a live demo using an open-source agent harness framework, attendees will learn how to inspect the proposed actions, guide recovery, enforce required steps, and add approval points without giving up the flexibility that makes agents useful.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Sandhya Subramani"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185730,7 +185861,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185821,7 +185952,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185859,7 +185990,9 @@
       "slug": "shuen-mei-actverifyrefine-the-future-of-adaptive-investment",
       "title": "Shuen Mei: Act–Verify–Refine: The Future of Adaptive Investment Agents",
       "description": "Shuen Mei presents “Act–Verify–Refine: The Future of Adaptive Investment Agents” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Shuen Mei"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185879,7 +186012,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -185888,7 +186021,9 @@
       "slug": "sijie-guo-five-lessons-from-building-an-open-source-managed",
       "title": "Sijie Guo: Five lessons from building an open-source managed agents runtime",
       "description": "Most agent tooling optimizes the agent loop. In production, that is almost never what breaks. We built a managed agents runtime — the layer between an agent framework and the infrastructure it actually runs on. Five lessons from that, across the three problems nobody demos: building agents that outlive your framework choice, running them so they survive failure, and governing what they can spend, touch, and see.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Sijie Guo"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -185908,7 +186043,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186008,7 +186143,17 @@
       "title": "Startup Showdown | The AI Conference 2026",
       "description": "Emerging AI companies take the stage to pitch live, demonstrate what they have built, and compete in front of investors and the broader AI ecosystem.\n\nHosted by Brady Forrest, the Startup Showdown features Emilio Andere, Matan Bar-Efrat, Maya Gosztyla, Akshat Jagga, Justin Poehnelt, Anthony Scodary, Sumanyu Sharma, Zach DeWitt, Max Abram, and Nick Giometti.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
       "speakers": [
-        "Startup Showdown"
+        "Brady Forrest",
+        "Emilio Andere",
+        "Matan Bar-Efrat",
+        "Maya Gosztyla",
+        "Akshat Jagga",
+        "Justin Poehnelt",
+        "Anthony Scodary",
+        "Sumanyu Sharma",
+        "Zach DeWitt",
+        "Max Abram",
+        "Nick Giometti"
       ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
@@ -186029,7 +186174,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186071,7 +186216,9 @@
       "slug": "stephen-malito-one-deployment-five-capabilities-building-a",
       "title": "Stephen Malito: One Deployment, Five Capabilities: Building a Production Voice Agent on Edge Compute",
       "description": "Stephen Malito presents “One Deployment, Five Capabilities: Building a Production Voice Agent on Edge Compute” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Stephen Malito"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -186092,7 +186239,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186101,7 +186248,9 @@
       "slug": "sudeep-das-from-recommendations-to-agents-building-goal",
       "title": "Sudeep Das: From Recommendations to Agents: Building Goal-Driven Consumer AI at DoorDash",
       "description": "Modern consumer AI is moving beyond one-shot predictions toward systems that actively reason, plan, and adapt. In this talk, Sudeep explores how personalization is evolving from static recommender systems into agentic, goal-driven AI experiences that operate across search, discovery, decision-making, and execution. Drawing from real-world production systems, the session covers how large language models, deep learning, and reinforcement-style feedback loops can be combined to build consumer-facing agents that understand intent, maintain context over time, and take coordinated actions on behalf of users. Topics include agentic product discovery, multi-step decision flows, trust and controllability in consumer agents, and practical evaluation strategies for these systems at scale. Attendees will leave with concrete frameworks for designing AI systems that feel helpful, adaptive, and human-centered—while remaining reliable, efficient, and grounded in real business constraints.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Sudeep Das"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -186123,7 +186272,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186250,7 +186399,9 @@
       "slug": "tim-tyler-why-are-we-still-governing-ai-like-software",
       "title": "Tim Tyler: Why Are We Still Governing AI Like Software?",
       "description": "The biggest mistake we may be making with AI agents is treating them like software. Organizations have faced this problem before: how do you delegate real authority without giving up control? The answer may already exist in a place few AI teams are looking.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Tim Tyler"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -186268,7 +186419,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186362,7 +186513,9 @@
       "slug": "vidya-srinivasan-human-safety-was-hard-enough-now-we-have",
       "title": "Vidya Srinivasan: Human Safety Was Hard Enough. Now We Have Agents.",
       "description": "Vidya Srinivasan presents “Human Safety Was Hard Enough. Now We Have Agents.” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Vidya Srinivasan"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -186383,7 +186536,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186392,7 +186545,9 @@
       "slug": "vijay-rangarajan-what-trusting-an-agent-with-65-000-files",
       "title": "Vijay Rangarajan: What Trusting an Agent With 65,000 Files Taught Us",
       "description": "What happens when an AI agent is trusted with 65,000 real files? Vijay Rangarajan shares lessons from putting AI to work across large volumes of business content and examines what it takes to make agents useful, grounded, trustworthy, and ready for real production workflows.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Vijay Rangarajan"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -186412,7 +186567,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186421,7 +186576,9 @@
       "slug": "vlad-luzin-every-agent-everywhere-all-at-once",
       "title": "Vlad Luzin: Every Agent, Everywhere, All at Once",
       "description": "Vlad Luzin presents “Every Agent, Everywhere, All at Once” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Vlad Luzin"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -186441,7 +186598,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186542,7 +186699,9 @@
       "slug": "yogiraj-awati-deploying-llms-in-production-to-enhance",
       "title": "Yogiraj Awati: Deploying LLMs in Production to Enhance Grocery Shopping",
       "description": "Yogiraj Awati presents “Deploying LLMs in Production to enhance grocery shopping” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Yogiraj Awati"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -186560,7 +186719,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186600,7 +186759,9 @@
       "slug": "zach-lloyd-building-a-self-improving-software-factory",
       "title": "Zach Lloyd: Building a Self-Improving Software Factory",
       "description": "Zach Lloyd presents “Building a self-improving software factory” at The AI Conference 2026.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Zach Lloyd"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -186618,7 +186779,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {
@@ -186627,7 +186788,9 @@
       "slug": "zairah-mustahsan-measuring-what-matters-statistical-rigor",
       "title": "Zairah Mustahsan: Measuring What Matters: Statistical Rigor in AI Accuracy Evaluations",
       "description": "Most teams evaluate AI accuracy by running a handful of test queries, picking whichever system looks best, and shipping. The problem is that ad-hoc testing doesn't reflect production behavior and isn't replicable; worse, standard benchmarks aren't calibrated to specific use cases. When you're making infrastructure decisions that cost hundreds of thousands of dollars, cherry-picked demos are not a measurement strategy. This talk introduces a rigorous framework for evaluating AI search quality that applies classical ML statistical principles to a problem the industry has largely treated as subjective. I’ll cover how to construct a golden test set that actually predicts production performance, how to validate LLMs-as-judge against human raters before trusting them at scale, and how to run controlled comparisons across providers. The deeper argument is about what most evaluations get wrong at the measurement level. LLM-based evaluation is inherently stochastic, so the same query, run through the same system, produces different outputs across trials. Reporting accuracy alone can't tell you whether a performance difference is real or just noise; I’ll explain how to decompose evaluation variance into signal and instability. You’ll leave with a methodology you can apply immediately to your own vendor comparisons and internal eval pipelines.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
-      "speakers": [],
+      "speakers": [
+        "Zairah Mustahsan"
+      ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
       "category": "Practitioner AI conferences",
@@ -186648,7 +186811,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {

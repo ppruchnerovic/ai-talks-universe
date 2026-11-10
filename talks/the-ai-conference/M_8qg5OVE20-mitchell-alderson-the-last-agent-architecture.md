@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Mitchell Alderson"]
 channel: "The AI Conference™"
 duration_min: 9
 published_at: 2026-10-07T23:08:45Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Mitchell Alderson: The Last Agent Architecture
 
-**Speaker not identified**
+**Mitchell Alderson**
 
 `The AI Conference` · `The AI Conference` · `2026` · `9 min`
 

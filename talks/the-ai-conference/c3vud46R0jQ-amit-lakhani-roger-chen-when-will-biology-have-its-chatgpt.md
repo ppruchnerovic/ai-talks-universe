@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Amit Lakhani", "Roger Chen"]
 channel: "The AI Conference™"
 duration_min: 22
 published_at: 2026-10-13T18:34:37Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Amit Lakhani & Roger Chen: When will biology have its ChatGPT moment?
 
-**Speaker not identified**
+**Amit Lakhani, Roger Chen**
 
 `The AI Conference` · `The AI Conference` · `2026` · `22 min`
 

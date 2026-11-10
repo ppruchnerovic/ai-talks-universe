@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Roberto Milev"]
 channel: "The AI Conference™"
 duration_min: 27
 published_at: 2026-10-13T18:15:46Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Roberto Milev: Our Agent Resolves Production Bugs in Minutes. Here’s What We Learned
 
-**Speaker not identified**
+**Roberto Milev**
 
 `The AI Conference` · `The AI Conference` · `2026` · `27 min`
 

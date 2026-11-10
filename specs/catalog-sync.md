@@ -3,7 +3,7 @@
 ## What
 
 This domain turns the registry (`conferences.json`) into the corpus
-(`data/talks.json`, `data/talks.csv`, `talks/**.md`). It owns four tools and
+(`data/talks.json`, `data/talks.csv`, `talks/**.md`). It owns five tools and
 three cache directories:
 
 | Stage | Tool | Network | Writes |
@@ -12,6 +12,7 @@ three cache directories:
 | Enrich | `enrich.py` | YouTube Data API v3 (or yt-dlp per video) | descriptions, dates, tags into the same catalog files |
 | InfoQ | `infoq.py` | infoq.com HTML at 3 s/page | `data/infoq/<edition>.json`, `data/transcripts/iq-*.json`, and onto matched records in `data/catalog/qcon-infoq.json` |
 | Import | `import_kb.py` | none | `data/seeds/<name>.json`, `data/transcripts/<vid>.json` |
+| Agenda | `agenda.py` | one conference agenda page, cached outside the repo, ≥1 s apart | `data/seeds/<conf>-<year>.json` (speakers for talks already in the corpus) |
 | Derive | `sync_catalog.py` (no flags) | none | `data/talks.json`, `data/talks.csv`, `talks/<conf>/<id>-<slug>.md` |
 
 Responsibilities:
@@ -32,8 +33,8 @@ registry schema and talk-record semantics (see `data-model.md`), CI workflows
 (see `publishing.md`).
 
 Numbers in the code's docstrings lag: `sync_catalog.py:4` says "46
-conferences"; the registry today has 53 conferences and 85 sources (83
-YouTube listings, one `videos` seed, one `infoq` source).
+conferences"; the registry today has 53 conferences and 87 sources (84
+YouTube listings, two `videos` seeds, one `infoq` source).
 
 ## Where
 
@@ -129,6 +130,61 @@ that is not part of this repository).
 | `convert_transcript(...)` | 104 | Re-keys a kb transcript to the YouTube id, adds `imported_from`. Never overwrites an existing transcript file. |
 | `main` | 120 | `--kb PATH`, `--conference SLUG`, `--name` (seed file), `--label`, `--year`, `--channel` (default: most common channel in the catalog), `--origin`, `--dry-run`. |
 
+### `tools/agenda.py` (357 lines)
+
+Speakers from a conference's own agenda, for talks the corpus already has.
+One run reads one agenda, matches its sessions onto that conference's talks
+of one year in `data/talks.json`, and writes `data/seeds/<conf>-<year>.json`,
+which `sync_seeds()` folds in. The rule the module exists to keep: **never
+guess a match** — `speakers` is weighted 4x in both rankers
+(`data-model.md`), so a wrong name costs more than a missing one.
+
+| Symbol | Purpose |
+|---|---|
+| `normalise_title(text)` | NFKC, casefold, `&` → `and`, every run of non-alphanumerics → one space. Case, punctuation, quote style and dashes never matter; words are never dropped, so a shortened subtitle is a different title. |
+| `match_sessions(sessions, talks, year=2026, variants=None)` | Returns `{matched[{talk, session}], unmatched_sessions[{session, reason}], unmatched_talks[{talk, reason}]}`. Rules below. |
+| `seed_videos(matched, catalog_videos)` | One seed entry per match, sorted by id: `video_id`, the catalogue's own `title`, `duration_s` and `label`, the session's `speakers`, and `session_title` (the audit trail). No `description`, `tags` or `published_at`, so enrichment's values stay. A match whose catalogue record has no `details_at` gets no entry: the seed would stamp it and `enrich.py` would skip it for good. |
+| `build_seed(conference, label, year, source, channel, videos, previous)` | The seed body in the format below; `generated_at` is kept from `previous` when nothing else changed, so a re-run is byte-identical. |
+| `unmatched_report(conference, result)` | Markdown for the PR body: the three counts, then every session without a talk and every talk without a session, with its reason. |
+| `parse_aiconference(page)` / `aiconference_variants(title)` | The first adapter, for `agenda.aiconference.com` (server-rendered HTML: `section.agenda-day#agenda-day-YYYY-MM-DD` → `button.session-card` → `strong.session-title`, `span.speaker-line` split on " · "; the placeholder "Conference session" means no speakers). The variants undo the channel's title shapes: "Speaker: Title", "Speaker \| Keynote: Title", "Title \| Panel", "Title \| The AI Conference 2026". |
+| `ADAPTERS` | `slug → {year, url, cache, parse, variants}`. One `parse`/`variants` pair per platform, shared by every site on it. |
+| `fetch(slug, url, name, refresh)` | The page from `~/.cache/ai-talks-universe/<slug>/<name>` (outside the repo); only a missing file or `--refresh` goes to the network, with `UA` (the same honest client string as `fetch_transcripts.py`) and `PACE` = 1 s before the request. |
+| `run(slug, refresh, dry_run)` / `main` | CLI: `python3 agenda.py <slug> [--refresh] [--dry-run] [--report FILE]`. Prints the report; adds the matches held back as not enriched and the guessed speakers the agenda replaced. |
+
+Matching rules, in order (decision D3 of the 2026 coverage plan):
+
+1. Only talks with `year == year` take part; a session dated in another
+   year is `wrong-year`. Collection is scoped to 2026 (`ARCHITECTURE.md`).
+2. A session without speakers never matches (`no-speakers`).
+3. A talk and a session are candidates only when a title candidate of the
+   talk — the title, or what the adapter's `variants()` strips it to —
+   normalises to exactly the session's title. A dropped word, a shortened
+   subtitle or a prefix match is no match (`no-talk` / `no-session`).
+4. A talk published before the session's date is not its recording.
+5. A variant that removed a speaker prefix counts only if the prefix shares
+   a name word with the session's speakers (`speaker-conflict` otherwise).
+   The speaker can reject a pair; it can never make one.
+6. One talk, one session. A tie may be broken only by a session speaker's
+   full name standing in the talk's own title; what is still tied is
+   `ambiguous` on both sides (two uploads of one panel are left alone).
+
+Tests: `tools/test_agenda.py` — `cd tools && python3 test_agenda.py`, 0.1 s,
+offline: the normaliser, each matching rule and reason, the seed writer, the
+report, the adapter on `tools/fixtures/agenda/the-ai-conference-2026.html`
+(a trimmed copy of the real page), and the seed override below through the
+real `enumerate_seed` / `merge_source`.
+
+**A seed on a video a channel also lists** (verified 2026-11-10, for
+`the-ai-conference`): `merge_source()` replaces the listing's record with the
+seed's. `speakers` come from the seed; `description`, `published_at` and
+`tags` are carried from the enriched record because the seed entry does not
+name them; `source_url` becomes the seed source's `url`, so that source's
+rules govern the record (an agenda seed carries no `scope`/`min_duration`
+override, so the conference's apply); `details_at` becomes the seed's
+`generated_at`. A `--refresh` of the channel rewrites the record from the
+listing, without speakers, and `sync_seeds()` — which `main` runs right after
+on every run — puts the seed's record back, so the speakers survive.
+
 ### Cache formats
 
 **`data/catalog/<conf>.json`** (written by `refresh_conference`, `sync_seeds`,
@@ -152,7 +208,7 @@ A video record (all keys seen in the caches today):
 `year_of(v)` (`atu.py:709`) resolves the year as: `year` → year in
 `published_at` → year in `label` → year in `title`.
 
-**`data/seeds/<name>.json`** (written by `import_kb.py`, read by
+**`data/seeds/<name>.json`** (written by `import_kb.py` and `agenda.py`, read by
 `enumerate_seed`):
 
 ```
@@ -164,6 +220,15 @@ A video record (all keys seen in the caches today):
 The registry source that reads it: `{"type": "videos", "seed":
 "<name>.json", "url": ..., "label": ..., "year": ..., "scope": "all",
 "min_duration": 0}` — the `url` is only an identifier for `source_url`.
+
+An agenda seed (`agenda.py`) names videos the conference's channel already
+lists, so its entries are narrower — `{video_id, title, duration_s, label,
+speakers, session_title}` — and its source carries no overrides:
+`{"type": "videos", "seed": "the-ai-conference-2026.json", "url":
+"https://agenda.aiconference.com/?embedded=1", "label": "The AI Conference",
+"year": 2026}`. `enumerate_seed` reads a per-video `label` before the
+source's, which is how the talk keeps its `edition`; `session_title` is not
+in `SEED_FIELDS` and stays in the seed file.
 
 **`data/infoq/<edition>.json`** (written by `run_edition`, read by
 `enumerate_infoq`):
@@ -224,6 +289,22 @@ Adding a conference (registry schema in `data-model.md`):
    format above) and register a `type: "videos"` source; it is folded in on
    every run without `--refresh`.
 
+Speakers from an agenda (the site research per conference is the
+"Agenda (2026)" line of its block in `ai-conferences.md`; a line marked
+**restricted** means ask before fetching):
+
+```bash
+python3 agenda.py <slug> --dry-run       # the match and the unmatched report, nothing written
+python3 agenda.py <slug>                 # writes data/seeds/<slug>-<year>.json
+# first time: register {"type": "videos", "seed": "<slug>-<year>.json", "url": <agenda URL>,
+#             "label": <the channel source's label>, "year": <year>} in conferences.json
+python3 sync_catalog.py && python3 build_index.py && python3 refresh_report.py
+```
+
+A new site needs an entry in `agenda.ADAPTERS`, a trimmed fixture under
+`tools/fixtures/agenda/` and its checks in `test_agenda.py`; a site on a
+platform that already has a parser reuses it.
+
 Invariants and caveats:
 
 - `sync_catalog.py` without `--refresh` must leave a clean tree clean. If a
@@ -263,6 +344,21 @@ Invariants and caveats:
   only re-select talks whose year is already known.
 - `talks/` is deleted and rewritten every derive; anything placed there by
   hand is lost.
+- An agenda seed never lowers the bar to raise the yield. The-ai-conference
+  matched 82 of 134 sessions on 2026-11-10; most of the rest are titles the
+  channel shortened, and they stay in the unmatched report. Do not add prefix,
+  fuzzy or speaker-only matching to `match_sessions`; fix a title *format*
+  in the adapter's `variants()` instead.
+- An agenda seed pins what it copied. The title and duration in the seed are
+  the catalogue's as of the day `agenda.py` ran, and a seeded video stays in
+  the catalogue even if the channel later drops it (its `source_url` is the
+  seed's). To pick up a retitled or removed video: delete the seed file, run
+  `sync_catalog.py --refresh -c <slug>`, then `agenda.py <slug>` again.
+- A previous edition's recordings uploaded in the edition's year carry that
+  `year` (it comes from `published_at`) and so take part in matching; the
+  date guard and the exact title keep them out. The 2025 talks of The AI
+  Conference, uploaded January–September 2026, are in its "talks without a
+  session" list for that reason and have no 2026 agenda entry to match.
 
 ## Diagrams
 
@@ -279,6 +375,7 @@ flowchart TD
     C["fetch_transcripts.py<br/><i>transcribe</i>: one Supadata credit per talk, or a metered per-IP sitting<br/>writes data/transcripts/&lt;id&gt;.json"]
     C2["infoq.py<br/>metadata + transcript per page at robots.txt's 3 s<br/>writes data/infoq/, data/transcripts/, and onto matched catalog records"]
     C3["import_kb.py<br/>offline: another corpus → data/seeds/ + data/transcripts/"]
+    C4["agenda.py<br/>a conference agenda, exact-title match<br/>→ data/seeds/ (speakers only)"]
     D["sync_catalog.py<br/><i>derive</i>: offline, idempotent<br/>catalog + seeds + infoq → talks.json, talks.csv, talks/**.md"]
     E["build_index.py<br/>offline, idempotent<br/>talks.json + transcripts → talks.db, search-meta.json, tindex/"]
     F["git push main → pages.yml → gh-pages"]
@@ -287,6 +384,7 @@ flowchart TD
     C --> D
     C2 --> D
     C3 --> D
+    C4 --> D
     D --> E --> F
     E -. "query.py / excerpt.py rebuild talks.db themselves when it is stale" .-> E
 ```

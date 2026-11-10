@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Ankit Sobti"]
 channel: "The AI Conference™"
 duration_min: 25
 published_at: 2026-10-07T22:18:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Ankit Sobti: The Agentic OS: a first-principles approach to building agents that get things done
 
-**Speaker not identified**
+**Ankit Sobti**
 
 `The AI Conference` · `The AI Conference` · `2026` · `25 min`
 

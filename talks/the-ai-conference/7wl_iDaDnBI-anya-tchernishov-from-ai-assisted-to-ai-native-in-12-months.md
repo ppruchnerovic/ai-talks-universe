@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Anya Tchernishov"]
 channel: "The AI Conference™"
 duration_min: 10
 published_at: 2026-10-07T15:37:33Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Anya Tchernishov: From AI-Assisted to AI-Native in 12 Months
 
-**Speaker not identified**
+**Anya Tchernishov**
 
 `The AI Conference` · `The AI Conference` · `2026` · `10 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Jetashree Ravi"]
 channel: "The AI Conference™"
 duration_min: 18
 published_at: 2026-10-07T22:53:05Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Jetashree Ravi: Stop Renting Intelligence: The Train-to-Deploy Loop for Specialized AI
 
-**Speaker not identified**
+**Jetashree Ravi**
 
 `The AI Conference` · `The AI Conference` · `2026` · `18 min`
 

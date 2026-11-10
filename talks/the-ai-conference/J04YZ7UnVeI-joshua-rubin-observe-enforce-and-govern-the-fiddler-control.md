@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Joshua Rubin"]
 channel: "The AI Conference™"
 duration_min: 27
 published_at: 2026-10-07T20:00:04Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Joshua Rubin: Observe, Enforce, and Govern: The Fiddler Control Plane and Centor Models
 
-**Speaker not identified**
+**Joshua Rubin**
 
 `The AI Conference` · `The AI Conference` · `2026` · `27 min`
 

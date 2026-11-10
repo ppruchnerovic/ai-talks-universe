@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Brian Yang"]
 channel: "The AI Conference™"
 duration_min: 33
 published_at: 2026-10-07T20:05:03Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Brian Yang: Lessons from Building a $100M Product in Six Weeks at OpenAI
 
-**Speaker not identified**
+**Brian Yang**
 
 `The AI Conference` · `The AI Conference` · `2026` · `33 min`
 

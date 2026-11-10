@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Carlos Acevedo"]
 channel: "The AI Conference™"
 duration_min: 25
 published_at: 2026-10-07T22:18:46Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Carlos Acevedo: True Zero Data Retention Is Structural, Not a Clause in a Contract
 
-**Speaker not identified**
+**Carlos Acevedo**
 
 `The AI Conference` · `The AI Conference` · `2026` · `25 min`
 

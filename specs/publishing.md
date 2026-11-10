@@ -47,7 +47,8 @@ Responsible for:
   2026-09-11; its design notes are in "The refresh branch" below.
 - `tests.yml` — every push to `main` and every pull request: `ruff check .`
   (Pyflakes only, configured in `pyproject.toml`), `check_registry.py`, then
-  the nine offline suites in one chain. No network, no `talks.db`; the
+  the ten offline suites in one chain (the refresh above runs nine of them:
+  `test_agenda.py` is not in `refresh_local.sh`). No network, no `talks.db`; the
   browser suites are not run here. This is the badge at the top of `README.md`.
 - The open-source set at the root: `LICENSE` (MIT, code), `DATA-NOTICE.md`
   (CC BY 4.0 for the curated data, no claim over transcripts, takedown
@@ -182,7 +183,7 @@ creates that file empty.
    `python3 tools/check_specs.py` — instant; fails if the spec map names a
    path that is gone, or a script in `tools/` that no spec names.
 2. Offline suites, in one chain so a failure stops the run:
-   `python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && python3 test_stem.py && python3 test_fetch_transcripts.py && python3 test_refresh_report.py`
+   `python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && python3 test_stem.py && python3 test_fetch_transcripts.py && python3 test_refresh_report.py && python3 test_agenda.py`
    (all ~0.1–1 s except `test_stem.py` ~6 s, which reads the corpus and runs
    node; `test_semantic.py` skips its end-to-end block when the layer is absent).
    `docs/STATE.md`'s block omits `test_semantic.py`; `docs/GUIDE.md` includes it. Run it.

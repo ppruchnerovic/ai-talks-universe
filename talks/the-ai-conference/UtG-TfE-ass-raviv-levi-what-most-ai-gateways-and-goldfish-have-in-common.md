@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Raviv Levi"]
 channel: "The AI Conference™"
 duration_min: 24
 published_at: 2026-10-13T17:51:51Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Raviv Levi: What Most AI Gateways and Goldfish Have in Common
 
-**Speaker not identified**
+**Raviv Levi**
 
 `The AI Conference` · `The AI Conference` · `2026` · `24 min`
 

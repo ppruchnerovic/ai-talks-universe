@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Anthony Annunziata"]
 channel: "The AI Conference™"
 duration_min: 25
 published_at: 2026-10-07T22:17:48Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Anthony Annunziata: Sovereign AI at Frontier Scale
 
-**Speaker not identified**
+**Anthony Annunziata**
 
 `The AI Conference` · `The AI Conference` · `2026` · `25 min`
 

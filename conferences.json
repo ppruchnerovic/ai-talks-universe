@@ -218,7 +218,8 @@
       "priority": 2,
       "min_duration": 240,
       "sources": [
-        {"type": "channel", "url": "https://www.youtube.com/@aiconference/videos", "label": "The AI Conference", "first": 400}
+        {"type": "channel", "url": "https://www.youtube.com/@aiconference/videos", "label": "The AI Conference", "first": 400},
+        {"type": "videos", "seed": "the-ai-conference-2026.json", "url": "https://agenda.aiconference.com/?embedded=1", "label": "The AI Conference", "year": 2026}
       ]
     },
     {

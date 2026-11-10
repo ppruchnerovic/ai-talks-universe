@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Brian Joe"]
 channel: "The AI Conference™"
 duration_min: 10
 published_at: 2026-10-07T23:08:34Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Brian Joe: Runtime is Where AI Lives
 
-**Speaker not identified**
+**Brian Joe**
 
 `The AI Conference` · `The AI Conference` · `2026` · `10 min`
 

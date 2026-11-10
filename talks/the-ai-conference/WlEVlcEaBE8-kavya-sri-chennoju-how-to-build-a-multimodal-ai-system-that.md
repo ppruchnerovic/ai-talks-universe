@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Kavya Sri Chennoju"]
 channel: "The AI Conference™"
 duration_min: 51
 published_at: 2026-10-07T22:41:14Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Kavya Sri Chennoju: How to Build a Multimodal AI System That Runs Entirely on Your Own Hardware
 
-**Speaker not identified**
+**Kavya Sri Chennoju**
 
 `The AI Conference` · `The AI Conference` · `2026` · `51 min`
 

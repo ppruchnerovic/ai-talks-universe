@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["João Moura", "Lorenze Hay"]
 channel: "The AI Conference™"
 duration_min: 92
 published_at: 2026-10-07T22:40:49Z
@@ -21,7 +21,7 @@ transcript: true
 
 # João Moura & Lorenze Hay: Designing Reliable Agentic Systems that make it into Production
 
-**Speaker not identified**
+**João Moura, Lorenze Hay**
 
 `The AI Conference` · `The AI Conference` · `2026` · `92 min`
 

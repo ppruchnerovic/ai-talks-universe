@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Lars Kamp"]
 channel: "The AI Conference™"
 duration_min: 11
 published_at: 2026-10-07T22:53:56Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Lars Kamp: Monitoring in the Age of GenAI: Beyond Golden Signals
 
-**Speaker not identified**
+**Lars Kamp**
 
 `The AI Conference` · `The AI Conference` · `2026` · `11 min`
 

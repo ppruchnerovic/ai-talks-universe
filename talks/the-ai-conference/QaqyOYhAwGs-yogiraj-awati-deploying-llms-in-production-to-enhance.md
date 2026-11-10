@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Yogiraj Awati"]
 channel: "The AI Conference™"
 duration_min: 30
 published_at: 2026-10-13T17:58:45Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Yogiraj Awati: Deploying LLMs in Production to Enhance Grocery Shopping
 
-**Speaker not identified**
+**Yogiraj Awati**
 
 `The AI Conference` · `The AI Conference` · `2026` · `30 min`
 
