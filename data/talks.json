@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T00:30:45+00:00",
+  "generated_at": "2026-11-10T07:20:24+00:00",
   "source": "YouTube playlists and channels listed in conferences.json, plus InfoQ's own presentation pages",
   "ai_filter": true,
   "min_year": 2023,
@@ -186143,7 +186143,17 @@
       "title": "Startup Showdown | The AI Conference 2026",
       "description": "Emerging AI companies take the stage to pitch live, demonstrate what they have built, and compete in front of investors and the broader AI ecosystem.\n\nHosted by Brady Forrest, the Startup Showdown features Emilio Andere, Matan Bar-Efrat, Maya Gosztyla, Akshat Jagga, Justin Poehnelt, Anthony Scodary, Sumanyu Sharma, Zach DeWitt, Max Abram, and Nick Giometti.\n\nVideo Recorded at The AI Conference. Copyright, The AI Conference, All Rights Reserved",
       "speakers": [
-        "Startup Showdown"
+        "Brady Forrest",
+        "Emilio Andere",
+        "Matan Bar-Efrat",
+        "Maya Gosztyla",
+        "Akshat Jagga",
+        "Justin Poehnelt",
+        "Anthony Scodary",
+        "Sumanyu Sharma",
+        "Zach DeWitt",
+        "Max Abram",
+        "Nick Giometti"
       ],
       "conference": "the-ai-conference",
       "conference_name": "The AI Conference",
@@ -186164,7 +186174,7 @@
       "conference_site": "https://aiconference.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@aiconference/videos",
+      "source_url": "https://agenda.aiconference.com/?embedded=1",
       "has_details": true
     },
     {

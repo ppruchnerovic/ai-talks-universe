@@ -349,15 +349,18 @@ Invariants and caveats:
 - `talks/` is deleted and rewritten every derive; anything placed there by
   hand is lost.
 - An agenda seed never lowers the bar to raise the yield. The-ai-conference
-  matched 82 of 134 sessions on 2026-11-10 (81 seeded); most of the rest are
+  matched 82 of 134 sessions on 2026-11-10 (all 82 seeded); most of the rest are
   titles the channel shortened, and they stay in the unmatched report. Do not add prefix,
   fuzzy or speaker-only matching to `match_sessions`; fix a title *format*
   in the adapter's `variants()` instead.
-- An agenda seed never removes a speaker. `bwcDajorABo` ("Startup Showdown |
-  The AI Conference 2026") matched its session, but the title heuristic had
-  already given it the speaker "Startup Showdown", which the agenda's eleven
-  names would replace; it is withheld as `would-remove-speakers` on every run
-  until a person decides (fixing the guess in `NOT_A_NAME` would release it).
+- An agenda seed never removes a speaker; a match that would is withheld as
+  `would-remove-speakers` until a person decides. When the speaker in the way
+  is a wrong guess, fix the guess, not the guard: `bwcDajorABo` ("Startup
+  Showdown | The AI Conference 2026") had been given the speaker "Startup
+  Showdown" by the title heuristic; the maintainer decided on 2026-11-10 to
+  take the agenda's eleven names, so "showdown" went into `NOT_A_NAME`, the
+  talk lost the guess on the next derive and `agenda.py` then seeded it.
+  Order matters: derive first, then `agenda.py`, then derive again.
 - An agenda seed pins what it copied. The title and duration in the seed are
   the catalogue's as of the day `agenda.py` ran, and a seeded video stays in
   the catalogue even if the channel later drops it (its `source_url` is the

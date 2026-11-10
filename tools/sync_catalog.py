@@ -433,7 +433,7 @@ platform platforms tools tooling infrastructure production scale scaling practic
 chief head officer director manager managers lead leads staff product products operations business
 strategy team teams needs architect architects founder founders ceo cto cio vp president senior
 principal engineer engineers scientist scientists analyst analytics advisor advocate evangelist member
-members professor assistant associate web hours speech
+members professor assistant associate web hours speech showdown
 """.split())
 
 PARTICLES = {"van", "von", "de", "der", "den", "del", "di", "da", "le", "la", "el", "bin",
