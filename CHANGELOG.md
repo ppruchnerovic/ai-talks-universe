@@ -12,9 +12,11 @@ session-by-session record with numbers and provenance is
 - Speakers from a conference's own agenda: `tools/agenda.py` matches agenda
   sessions to the corpus's talks by exact title and writes the stated speakers
   into a seed, leaving anything ambiguous unmatched. A seed adds
-  names and never removes one. First run: 73 more talks of The AI Conference
-  2026 carry their speakers (82 sessions matched and seeded), and the
-  mis-guessed speaker "Startup Showdown" gives way to the session's eleven names.
+  names and never removes one, and a rerun never drops a talk the seed
+  already holds: it is kept as it was and listed in the report. First run:
+  73 more talks of The AI Conference 2026 carry their speakers (82 sessions
+  matched and seeded), and the mis-guessed speaker "Startup Showdown" gives
+  way to the session's eleven names.
 - Where each conference with a speaker gap publishes its 2026 agenda, and
   whether its robots.txt and terms allow reading it (`ai-conferences.md`).
 - A 2026 coverage table in the daily refresh report and pull request: per

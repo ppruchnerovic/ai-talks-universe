@@ -130,12 +130,13 @@ that is not part of this repository).
 | `convert_transcript(...)` | 104 | Re-keys a kb transcript to the YouTube id, adds `imported_from`. Never overwrites an existing transcript file. |
 | `main` | 120 | `--kb PATH`, `--conference SLUG`, `--name` (seed file), `--label`, `--year`, `--channel` (default: most common channel in the catalog), `--origin`, `--dry-run`. |
 
-### `tools/agenda.py` (408 lines)
+### `tools/agenda.py` (446 lines)
 
 Speakers from a conference's own agenda, for talks the corpus already has.
 One run reads one agenda, matches its sessions onto that conference's talks
 of one year in `data/talks.json`, and writes `data/seeds/<conf>-<year>.json`,
-which `sync_seeds()` folds in. The rule the module exists to keep: **never
+which `sync_seeds()` folds in. A rerun adds entries to that file or replaces
+them and never drops one. The rule the module exists to keep: **never
 guess a match** — `speakers` is weighted 4x in both rankers
 (`data-model.md`), so a wrong name costs more than a missing one.
 
@@ -145,12 +146,13 @@ guess a match** — `speakers` is weighted 4x in both rankers
 | `match_sessions(sessions, talks, year=2026, variants=None)` | Returns `{matched[{talk, session}], unmatched_sessions[{session, reason}], unmatched_talks[{talk, reason}]}`. Rules below. |
 | `seed_videos(matched, catalog_videos)` | One seed entry per match, sorted by id: `video_id`, the catalogue's own `title`, `duration_s` and `label`, the session's `speakers`, and `session_title` (the audit trail). No `description`, `tags` or `published_at`, so enrichment's values stay. |
 | `withheld(matched, catalog_videos)` / `withheld_report(items)` | The matches `seed_videos` leaves out, with a reason: `not-in-catalog`; `not-enriched` (no `details_at`: the seed would stamp it and `enrich.py` would skip the video for good); `would-remove-speakers` (the talk already has a speaker the agenda does not name; a seed replaces the list, so it may add names and never drops one). The report lists them under "Matched but not seeded". |
+| `carry_forward(videos, previous, result, catalog_videos)` / `kept_report(kept)` | What makes a rerun safe. Returns `(videos, kept)`: the new entries plus every entry of the previous seed whose `video_id` is not among them, unchanged, sorted by id; `kept` is `[{entry, reason}]` for those. The reason is the withheld reason when the talk matched again but is withheld (`would-remove-speakers`, `not-enriched`, `not-in-catalog`), else the talk's unmatched reason (`no-session`, `ambiguous`, `speaker-conflict`), else `not-in-corpus` (the talk is no longer among the year's talks). Without it the entry would fall out of the seed and `merge_source` would delete the talk from the catalogue. The report lists them under "Kept from the previous seed". |
 | `build_seed(conference, label, year, source, channel, videos, previous)` | The seed body in the format below; `generated_at` is kept from `previous` when nothing else changed, so a re-run is byte-identical. |
 | `unmatched_report(conference, result)` | Markdown for the PR body: the three counts, then every session without a talk and every talk without a session, with its reason. |
 | `parse_aiconference(page)` / `aiconference_variants(title)` | The first adapter, for `agenda.aiconference.com` (server-rendered HTML: `section.agenda-day#agenda-day-YYYY-MM-DD` → `button.session-card` → `strong.session-title`, `span.speaker-line` split on " · "; the placeholder "Conference session" means no speakers). The variants undo the channel's title shapes: "Speaker: Title", "Speaker \| Keynote: Title", "Title \| Panel", "Title \| The AI Conference 2026". Only the adapter's own year is stripped: a title ending "\| The AI Conference 2025" says it is another edition's recording and stays whole, so it matches nothing. |
 | `ADAPTERS` | `slug → {year, url, cache, parse, variants}`. One `parse`/`variants` pair per platform, shared by every site on it. |
 | `fetch(slug, url, name, refresh)` | The page from `~/.cache/ai-talks-universe/<slug>/<name>` (outside the repo); only a missing file or `--refresh` goes to the network, with `UA` (the same honest client string as `fetch_transcripts.py`) and `PACE` = 1 s before the request. |
-| `run(slug, refresh, dry_run)` / `main` | CLI: `python3 agenda.py <slug> [--refresh] [--dry-run] [--report FILE]`. Prints the unmatched report followed by the withheld matches. |
+| `run(slug, refresh, dry_run)` / `main` | CLI: `python3 agenda.py <slug> [--refresh] [--dry-run] [--report FILE]`. Reads the existing seed, passes the new entries through `carry_forward`, writes the result (the `channel` and `label` of the file are the most common ones over all its entries, carried ones included). Prints the unmatched report followed by the withheld matches and the entries kept from the previous seed. |
 
 Matching rules, in order (decision D3 of the 2026 coverage plan):
 
@@ -175,8 +177,10 @@ Matching rules, in order (decision D3 of the 2026 coverage plan):
 Tests: `tools/test_agenda.py` — `cd tools && python3 test_agenda.py`, 0.1 s,
 offline: the normaliser, each matching rule and reason, the seed writer, the
 report, the adapter on `tools/fixtures/agenda/the-ai-conference-2026.html`
-(a trimmed copy of the real page), and the seed override below through the
-real `enumerate_seed` / `merge_source`.
+(a trimmed copy of the real page), the seed override below through the
+real `enumerate_seed` / `merge_source`, and a rerun through `run()` after
+the agenda changed (a dropped speaker, a renamed session, a talk gone from
+the corpus): the entries stay in the seed and the talks in the catalogue.
 
 **A seed on a video a channel also lists** (verified 2026-11-10, for
 `the-ai-conference`): `merge_source()` replaces the listing's record with the
@@ -364,7 +368,14 @@ Invariants and caveats:
 - An agenda seed pins what it copied. The title and duration in the seed are
   the catalogue's as of the day `agenda.py` ran, and a seeded video stays in
   the catalogue even if the channel later drops it (its `source_url` is the
-  seed's). **Do not delete a registered seed file to start over:**
+  seed's). A rerun of `agenda.py` keeps that promise: `merge_source` deletes
+  every video of a seed that the seed stopped listing, so `carry_forward`
+  keeps each previous entry the rerun did not produce again (the agenda
+  dropped one of its speakers, renamed the session, or the talk left the
+  year) exactly as it was and reports it under "Kept from the previous
+  seed". A kept entry is therefore as old as its last successful match. To
+  take one out, delete it from the seed file by hand, knowing the talk then
+  leaves the catalogue until a `--refresh` lists it again. **Do not delete a registered seed file to start over:**
   `sync_seeds()` then removes the seed's videos from the catalogue, and a
   `--refresh` brings them back without their descriptions. To redo a seed,
   restore `data/catalog/<slug>.json` from before the seed (git), delete the

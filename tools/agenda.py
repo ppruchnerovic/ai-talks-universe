@@ -15,6 +15,8 @@ one. A session and a talk match only when their normalised titles are equal;
 the date and the speaker are used to break a tie or to reject a pair, never
 to accept one; whatever is ambiguous or merely close goes into the unmatched
 report and not into the seed. Only one edition's year takes part at a time.
+A rerun adds entries to the seed or replaces them and never drops one, because
+a talk that leaves a seed leaves the catalogue with it.
 
     cd tools
     python3 agenda.py the-ai-conference --dry-run     # report only
@@ -237,6 +239,37 @@ def seed_videos(matched: list[dict], catalog_videos: dict) -> list[dict]:
     return sorted(out, key=lambda v: v["video_id"])
 
 
+def carry_forward(videos: list[dict], previous: dict | None, result: dict,
+                  catalog_videos: dict) -> tuple[list[dict], list[dict]]:
+    """The new entries plus every entry of the previous seed they do not replace.
+
+    sync_catalog.merge_source deletes each catalogue video of a seed that the
+    seed no longer lists, so an entry falling out of the seed on a rerun would
+    delete the talk, speakers included. A rerun therefore only adds entries or
+    replaces them: a previous entry whose talk is now withheld, no longer
+    matches or has left the year's talks is kept exactly as it was, and
+    returned a second time in `kept` as {entry, reason} for the report. Taking
+    an entry out is a person's edit of the seed file, never a side effect.
+    """
+    have = {v["video_id"] for v in videos}
+    why = {u["talk"]["id"]: u["reason"] for u in result.get("unmatched_talks", [])}
+    why.update((w["talk"]["id"], w["reason"]) for w in withheld(result.get("matched", []), catalog_videos))
+    kept = [{"entry": e, "reason": why.get(e["video_id"], "not-in-corpus")}
+            for e in (previous or {}).get("videos", [])
+            if e.get("video_id") and e["video_id"] not in have]
+    kept.sort(key=lambda k: k["entry"]["video_id"])
+    return sorted(videos + [k["entry"] for k in kept], key=lambda v: v["video_id"]), kept
+
+
+def kept_report(kept: list[dict]) -> str:
+    """Markdown for the entries a rerun carried over from the previous seed."""
+    if not kept:
+        return ""
+    lines = [f"**Kept from the previous seed ({len(kept)})**", ""]
+    lines += [f"- `{k['reason']}` {k['entry'].get('title')} (`{k['entry']['video_id']}`)" for k in kept]
+    return "\n".join(lines) + "\n"
+
+
 def build_seed(conference: str, label: str | None, year: int, source: str,
                channel: str | None, videos: list[dict], previous: dict | None = None) -> dict:
     """The seed file body. `generated_at` moves only when something else did."""
@@ -358,20 +391,23 @@ def fetch(slug: str, url: str, name: str, refresh: bool = False) -> str:
 
 
 def run(slug: str, refresh: bool = False, dry_run: bool = False) -> tuple[dict, dict, str]:
-    """Fetch (or read) the agenda, match, write the seed. Returns (result, seed, report)."""
+    """Fetch (or read) the agenda, match, write the seed. Returns (result, seed, report).
+
+    A rerun adds and replaces entries and never drops one: see carry_forward().
+    """
     ad = ADAPTERS[slug]
     conf = next(c for c in atu.load_registry()["conferences"] if c["slug"] == slug)
     sessions = ad["parse"](fetch(slug, ad["url"], ad["cache"], refresh))
     talks = [t for t in atu.load_talks() if t["conference"] == slug]
     result = match_sessions(sessions, talks, ad["year"], ad["variants"])
     catalog = atu.load_catalog(slug).get("videos", {})
-    videos = seed_videos(result["matched"], catalog)
-
-    channels = collections.Counter(catalog[v["video_id"]].get("channel") for v in videos)
-    channels.pop(None, None)
-    labels = collections.Counter(v["label"] for v in videos if v.get("label"))
     path = SEEDS / f"{slug}-{ad['year']}.json"
     previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+    videos, kept = carry_forward(seed_videos(result["matched"], catalog), previous, result, catalog)
+
+    channels = collections.Counter(catalog.get(v["video_id"], {}).get("channel") for v in videos)
+    channels.pop(None, None)
+    labels = collections.Counter(v["label"] for v in videos if v.get("label"))
     seed = build_seed(slug,
                       labels.most_common(1)[0][0] if labels else conf["name"],
                       ad["year"], ad["url"],
@@ -384,6 +420,8 @@ def run(slug: str, refresh: bool = False, dry_run: bool = False) -> tuple[dict, 
     held = withheld_report(withheld(result["matched"], catalog))
     if held:
         report += "\n" + held
+    if kept:
+        report += "\n" + kept_report(kept)
     return result, seed, report
 
 
