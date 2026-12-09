@@ -24,7 +24,11 @@ Turn backstop: 60 per session, 40 per milestone.
   a seed entry. One exception, decided by the maintainer on 2026-12-09 for
   ai-devcon-tessl (S3): an upload title that YouTube cut at its 100-character
   limit may match the start of the agenda title, under the conditions in S3's
-  "Maintainer's answer". Reworded titles still never match.
+  "Maintainer's answer". A second exception, decided on 2026-12-09 for the
+  Sched conferences kubecon, lf-ai-dev and mcp-dev-summit (S4): an upload
+  title cut with "..." before its speaker names may match the start of the
+  agenda title, under the conditions in S4's "Maintainer's answer". Reworded
+  titles still never match.
 - **D4 Supadata spend:** no paid call before S7's price check. S7 may do at most
   one 1-video smoke run (pre-approved 2026-11-09). S8: 5-video pilot, then
   batches up to 300 credits a day; the spend is pre-approved (2026-11-09) up to
@@ -272,6 +276,35 @@ kubecon, lf-ai-dev and mcp-dev-summit (2026 editions only; KubeCon has several
 Proof commands and gate: as Session 3, with `--unit S4 --base <S3 done commit>`.
 Red first: no. Review wave: milestone only.
 Stop and ask if: as Session 3.
+
+Maintainer's answer (2026-12-09) to the first attempt's stop-and-ask (the
+Sched agendas match under half; work so far in `5048c0156`, row S4 Notes;
+dry run `.lh/S4/cutrule-dryrun.py`). Resume from there. For kubecon,
+lf-ai-dev and mcp-dev-summit:
+1. Allow the "..." rule (D3 exception): an upload "Head... Names" may match
+   a session only if all of these hold: the normalised Head is at least 30
+   characters long and is the start of the session's bare agenda title; every
+   name after "..." is one of that session's speakers, each a different one;
+   the date and edition guards hold; exactly one session qualifies; and no
+   other upload is a candidate for that session. Otherwise it is reported as
+   unmatched. No "..." and no names means no start match.
+2. Names may be short: the full name, or "First L" (the first name equal and
+   the surname starting with the initial, e.g. "Ajay K" for Ajay Sundar
+   Karuppasamy). A last name cut off by the title limit ("Leona", "Viktó")
+   counts only as the start of a speaker's first name. Names only reject,
+   never make a pair. The dry run gave kubecon +76, lf-ai-dev +21,
+   mcp-dev-summit +9, and the maintainer read the 15 pairs that short names
+   add (all right).
+3. Seed all three even if they stay below half of their agenda sessions, and
+   do not stop again for it. Give the unmatched sessions, the reworded MCP
+   clips and the KubeCon co-located events page (403) a written reason in
+   `ai-conferences.md`.
+The rule needs red checks in `test_agenda.py`: a pair it accepts (full names
+and short names), and pairs it rejects (a wrong name, Head under 30
+characters, two sessions qualify, two uploads for one session, wrong
+edition). Then: seed the three, register each seed source in
+`conferences.json`, update `catalog-sync.md` for the rule and the exception,
+`IDEM`, `refresh_docs.py`, uitest, the review discussion and the gate.
 
 ## Session 5: code-with-claude, mlops-world-tmls, owasp-genai, ai-dev-deeplearning, pydata, then the rest   (est. 110k, branch `feat/agenda-remaining`)
 
