@@ -1534,6 +1534,9 @@ class TruncResp(Resp):
 
 
 def _sec(name, fn):
+    # GitHub Actions exports CI=true, and the e2e section's finally restores
+    # it; a generate main() must run without it here.
+    os.environ.pop("CI", None)
     try:
         fn()
     except Exception as e:
@@ -1629,7 +1632,9 @@ def _f3():
     check("F3: resuming charges nothing again", "VID" not in (getattr(F, "_generate_charged", None) or {}),
           getattr(F, "_generate_charged", None))
     jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
-    check("F3: a finished job leaves the cache", "VID" not in jobs, jobs)
+    # Gate review of 934dd4fad: the id is dropped by run_generate once the
+    # outcome is on disk, not by the fetch (a save failure would lose it).
+    check("F3: a finished job stays cached until its outcome is saved", jobs.get("VID", {}).get("jobId") == "job-9", jobs)
     _fresh()
     res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": "job-404"})),
                                  ("transcript/job-404", http(404, b'{"error":"not-found"}'))])
@@ -1641,7 +1646,8 @@ def _f3():
     res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": "job-f"})),
                                  ("transcript/job-f", Resp(200, {"status": "failed", "error": "x"}))])
     jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
-    check("F3: a failed job leaves the cache too", "VID" not in jobs and isinstance(exc, LookupError), (jobs, repr(exc)))
+    check("F3: a failed job stays cached until its miss is saved",
+          jobs.get("VID", {}).get("jobId") == "job-f" and isinstance(exc, LookupError), (jobs, repr(exc)))
 _sec("F3/F6", _f3)
 
 
@@ -1878,6 +1884,151 @@ def _r2d():
     check("N4: the ledger error still surfaces", isinstance(e, PermissionError), repr(e))
 _sec("repair 2d", _r2d)
 
+
+
+# =============================================================================
+# S7 repair 3 (gate review of 934dd4fad, .lh/S7/review-*): money edges.
+# =============================================================================
+import ssl
+
+
+def _miss(d="no captions", **extra):
+    return dict({"conference": "x", "reason": "LookupError", "detail": d}, **extra)
+
+
+print("\n-- generate repair 3: a caption-route retry keeps the generate-failed marker --")
+def _r3a():
+    _fresh()
+    talks = [_GT("gfmarkeraaa", dur=600)]
+    misses = {"gfmarkeraaa": _miss(F.GENERATE_FAILED + "job failed (no speech)")}
+    real = F.fetch_one
+    def still_none(eg, vid, source, key):
+        raise LookupError("Subtitles are disabled for this video")
+    F.fetch_one = still_none
+    try:
+        e, out, err = _run_main(["--source", "supadata", "--retry-misses", "--workers", "1",
+                                 "--min-year", "2026"], talks, misses, lambda req, timeout=None: None)
+    finally:
+        F.fetch_one = real
+    after = json.loads(F.MISSES.read_text())
+    check("R3a: the caption verdict is recorded", "Subtitles are disabled" in after["gfmarkeraaa"]["detail"],
+          after)
+    reqs = []
+    def fake(req, timeout=None):
+        reqs.append(req.full_url)
+        return Resp(200, {"lang": "en", "content": [{"text": "a", "offset": 0, "duration": 1000}]})
+    e, out, err = _run_main(_ARGV + ["--limit", "1"], talks, after, fake)
+    check("R3a: the next generate run does not pay for it again", not reqs, reqs)
+    a = argparse.Namespace(only=[], priority=None, min_duration=0, year=None, min_year=2026,
+                           include_unknown_year=False, retry_misses=True)
+    check("R3a: --retry-misses on the generate run still selects it",
+          [t["id"] for t in F.select_generate(talks, a, after)] == ["gfmarkeraaa"])
+_sec("repair 3a", _r3a)
+
+
+print("\n-- generate repair 3: an interrupted paid request is in the ledger --")
+def _r3b():
+    _fresh()
+    talks = [_GT("interrupta1", dur=1800)]
+    def ctrl_c(req, timeout=None):
+        raise KeyboardInterrupt
+    e, out, err = _run_main(["--source", "supadata-generate", "--workers", "1", "--min-year", "2026",
+                             "--limit", "1"], talks, {"interrupta1": _miss()}, ctrl_c)
+    led = F.CONFIG_DIR / f"credits-{date.today():%Y-%m}.log"
+    got = led.read_text() if led.exists() else "no ledger"
+    check("R3b: Ctrl-C during the paid request still writes the ledger line",
+          got == f"{date.today():%Y-%m-%d} 60\n", (got, repr(e)))
+_sec("repair 3b", _r3b)
+
+
+print("\n-- generate repair 3: a job id stays cached until its outcome is on disk --")
+def _r3c():
+    _fresh()
+    talks = [_GT("savefailaaa", dur=600)]
+    def fake(req, timeout=None):
+        if "transcript/job-s" in req.full_url:
+            return Resp(200, {"status": "completed", "lang": "en",
+                              "content": [{"text": "a", "offset": 0, "duration": 1000}]})
+        return Resp(202, {"jobId": "job-s"})
+    real = F.save
+    def disk_full(*a, **k):
+        raise OSError("disk full")
+    F.save = disk_full
+    try:
+        e, out, err = _run_main(_ARGV + ["--limit", "1"], talks, {"savefailaaa": _miss()}, fake)
+    finally:
+        F.save = real
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    after = json.loads(F.MISSES.read_text())
+    check("R3c: a failed save keeps the job id", jobs.get("savefailaaa", {}).get("jobId") == "job-s", jobs)
+    check("R3c: a failed save is not a verdict on the video", after.get("savefailaaa") == _miss(), after)
+    reqs = []
+    def fake2(req, timeout=None):
+        reqs.append(req.full_url)
+        return fake(req)
+    e, out, err = _run_main(_ARGV + ["--limit", "1"], talks, after, fake2)
+    check("R3c: the rerun resumes the job, no second submission",
+          reqs and not any("mode=generate" in u for u in reqs), reqs)
+    check("R3c: the rerun saves the transcript", F.atu.transcript_path("savefailaaa").exists())
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    check("R3c: once saved, the job id is dropped", "savefailaaa" not in jobs, jobs)
+    _fresh()
+    def failed_job(req, timeout=None):
+        if "transcript/job-ff" in req.full_url:
+            return Resp(200, {"status": "failed", "error": "no speech"})
+        return Resp(202, {"jobId": "job-ff"})
+    e, out, err = _run_main(_ARGV + ["--limit", "1"], talks, {"savefailaaa": _miss()}, failed_job)
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    after = json.loads(F.MISSES.read_text())
+    check("R3c: a failed job's id is dropped once its miss is saved",
+          "savefailaaa" not in jobs and after["savefailaaa"]["detail"].startswith(F.GENERATE_FAILED), (jobs, after))
+_sec("repair 3c", _r3c)
+
+
+print("\n-- generate repair 3: a request that never left is not charged --")
+def _r3d():
+    _fresh()
+    talks = [_GT("tlsfailaaaa", dur=600), _GT("tlsfailbbbb", dur=900)]
+    misses = {t["id"]: _miss() for t in talks}
+    def tls(req, timeout=None):
+        raise urllib.error.URLError(ssl.SSLCertVerificationError(1, "certificate verify failed"))
+    e, out, err = _run_main(_ARGV + ["--limit", "2"], talks, misses, tls)
+    led = F.CONFIG_DIR / f"credits-{date.today():%Y-%m}.log"
+    check("R3d: a TLS failure before sending writes no ledger line", not led.exists(),
+          led.read_text() if led.exists() else None)
+    check("R3d: and charges nothing", not F._generate_charged, F._generate_charged)
+    check("R3d: and records no miss", json.loads(F.MISSES.read_text()) == misses)
+    _fresh()
+    seen = []
+    def unreachable_then_ok(req, timeout=None):
+        seen.append(req.full_url)
+        if len(seen) == 1:
+            raise urllib.error.URLError(OSError(101, "Network is unreachable"))
+        return Resp(200, {"lang": "en", "content": [{"text": "a", "offset": 0, "duration": 1000}]})
+    urllib.request.urlopen = unreachable_then_ok
+    res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K"))
+    check("R3d: an unreachable network is retried", exc is None and len(seen) == 2, (repr(exc), seen))
+    _fresh()
+    class Html(Resp):
+        def __init__(self):
+            self.status, self._b = 200, b"<!DOCTYPE html><html>Browser Isolation</html>"
+    urllib.request.urlopen = lambda req, timeout=None: Html()
+    res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K"))
+    check("R3d: an intercepting proxy's HTML page is not a charge",
+          isinstance(exc, F.TransientError) and "VID" not in F._generate_charged, (repr(exc), F._generate_charged))
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", Resp(200, {"lang": "en", "content": [
+        None, {"text": "real words", "offset": 0, "duration": 1000}]}))])
+    check("R3e: a null item in the content list is not saved as text",
+          exc is None and res and "None" not in " ".join(x["text"] for x in res[0]), (repr(exc), res))
+_sec("repair 3d", _r3d)
+
+
+for _k, _v in _saved_env.items():
+    if _v is None:
+        os.environ.pop(_k, None)
+    else:
+        os.environ[_k] = _v
 
 print("\n" + (f"{len(FAILS)} FAILED: {FAILS}" if FAILS else
               "all checks passed"))
