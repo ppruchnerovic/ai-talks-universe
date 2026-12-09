@@ -211,6 +211,10 @@ Bullets:
   the 2026 edition, the seed, its source in `conferences.json`, and the
   unmatched report in the PR body. A site with no usable agenda gets its reason
   in `ai-conferences.md`.
+- If the offline-suites line of `.github/PULL_REQUEST_TEMPLATE.md` still differs
+  from the suite chain in `specs/publishing.md` §"Verifying a change", make it
+  match (left over from S1 and S2: it lacks `test_refresh_report` and
+  `test_agenda`). `publishing.md` asks for the two to change together.
 - `IDEM`, `refresh_docs.py`, uitest.
 
 Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → before/after for each of the three.
