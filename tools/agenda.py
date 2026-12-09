@@ -277,6 +277,7 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
         for candidate, prefix, *rest in candidates:
             company = rest[0] if rest else None
             kind = rest[1] if len(rest) > 1 else None
+            event = rest[2] if len(rest) > 2 else None   # the upload names its event: only that page's sessions
             if kind == "start":
                 starts[j].update(_start_hits(t, candidate, prefix, sessions, by_title))
                 continue
@@ -289,6 +290,8 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
                     continue                  # uploaded before the session was given
                 if s.get("edition") and t.get("edition") != s["edition"]:
                     continue                  # another event's recording
+                if event and s.get("event") != event:
+                    continue                  # the upload's own tag names another event
                 if s.get("video_id") and s["video_id"] != t.get("id"):
                     conflict.add(j)           # the agenda names another recording
                     continue
@@ -907,6 +910,7 @@ def _byline_names(byline: str, session: dict) -> bool:
 # --- TMLS / MLOps World: the speakers page ------------------------------------------
 
 TMLS_FIRST_DAY = "2026-06-16"              # TMLS 2026, 16-18 June; the cards carry no day
+TMLS_EDITION_RE = re.compile(r"Meet\s+2026\s+TMLS\s+Speakers", re.I)   # the yearless URL's heading
 TMLS_CARD_RE = re.compile(r'<a [^>]*href="#elementor-action[^"]*"[^>]*>(.*?)</a>', re.S)
 TMLS_NAME_RE = re.compile(r"<h5[^>]*>(.*?)</h5>", re.S)
 TMLS_TEXT_RE = re.compile(r'data-widget_type="text-editor\.default">\s*<div[^>]*>(.*?)</div>', re.S)
@@ -919,8 +923,12 @@ def parse_tmls_speakers(page: str) -> list[dict]:
     blocks: role, company, talk title. Cards with one title are one session;
     its speakers and companies are the cards' names and companies, in page
     order. A card without exactly three blocks is not a speaker card.
-    The page gives no day, so every session carries the first day.
+    The page gives no day, so every session carries the first day. The URL
+    has no year: a page whose heading is not "Meet 2026 TMLS Speakers" is
+    another edition and yields nothing.
     """
+    if not TMLS_EDITION_RE.search(page):
+        return []
     by_title: dict[str, dict] = {}
     for card in TMLS_CARD_RE.findall(page):
         name = TMLS_NAME_RE.search(card)
@@ -966,7 +974,9 @@ def parse_pretalx(page: str) -> list[dict]:
     return out
 
 
-PYDATA_EDITION_RE = re.compile(r"^(.+?)\s*(?:\|\s*PyData London 26|\[PyCon DE & PyData 2026\])\s*$", re.I)
+PYDATA_EDITION_RE = re.compile(r"^(.+?)\s*(?:\|\s*(PyData London 26)|\[(PyCon DE & PyData 2026)\])\s*$", re.I)
+PYDATA_LONDON = "PyData London 26"
+PYDATA_PYCONDE = "PyCon DE & PyData 2026"
 PYDATA_KEYNOTE_RE = re.compile(r"^Keynote\s*-\s*(.+)$", re.I)
 PYDATA_SPACED_RE = re.compile(r"^(.+?)\s+-\s+(.+)$")     # "Names - Title", the first " - "
 PYDATA_TIGHT_RE = re.compile(r"^([^-]+?)\s*-\s*(.+)$")    # "Names-Title" / "Names- Title", the first "-"
@@ -977,7 +987,8 @@ def pydata_variants(title: str) -> list[tuple]:
 
     The edition tag of this year's London or PyCon DE upload (" | Pydata
     London 26", " [PyCon DE & PyData 2026]") and a leading "Keynote - " are
-    dropped with no claim. "Names - Title" (also "Names-Title") offers the
+    dropped with no claim, but the tag restricts the upload to that event's
+    sessions (the adapter's `events`). "Names - Title" (also "Names-Title") offers the
     title with the names as a prefix claim: everybody named must be a session
     speaker (surnames alone allowed, see _prefix_names). Both the first
     spaced dash and the first dash are tried, since a name may hold a hyphen
@@ -985,9 +996,11 @@ def pydata_variants(title: str) -> list[tuple]:
     """
     t = " ".join((title or "").split())
     out: list[tuple] = []
+    event = None
     m = PYDATA_EDITION_RE.match(t)
     if m:
         t = m.group(1)
+        event = PYDATA_LONDON if m.group(2) else PYDATA_PYCONDE
         out.append((t, None))
     k = PYDATA_KEYNOTE_RE.match(t)
     if k:
@@ -997,7 +1010,9 @@ def pydata_variants(title: str) -> list[tuple]:
         n = rx.match(t)
         if n and (n.group(2), n.group(1)) not in out:
             out.append((n.group(2), n.group(1)))
-    return out
+    # A tagged upload names its event: every candidate carries it (fifth element),
+    # so it pairs only with that event's sessions (the adapter's `events`).
+    return [(c, pre, None, None, event) for c, pre in out] if event else out
 
 
 # --- AI Engineer: sessions.json ---------------------------------------------------
@@ -1047,8 +1062,11 @@ def parse_aie_companies(page: str) -> dict[str, str]:
 
 def with_companies(sessions: list[dict], companies: dict[str, str]) -> list[dict]:
     """The sessions with `companies` set from a name -> company map (a page
-    that lists them apart from the sessions). A speaker the map lacks adds none."""
-    return [dict(s, companies=sorted({companies[n] for n in s["speakers"] if companies.get(n)}))
+    that lists them apart from the sessions). A speaker the map lacks adds none. A company the byline
+    check would split ("Renaissance Geek, Inc.", "Cmd+Ctrl") also adds its parts."""
+    def names(company: str) -> set[str]:   # "Renaissance Geek, Inc." / "Cmd+Ctrl": the byline check splits them
+        return {company} | {" ".join(p) for p in _byline_parts(company)}
+    return [dict(s, companies=sorted({c for n in s["speakers"] if companies.get(n) for c in names(companies[n])}))
             for s in sessions]
 
 
@@ -1059,7 +1077,9 @@ def aie_variants(title: str) -> list[tuple]:
     least one a speaker (see _byline_names; `speakers.json` gives the
     companies, attached through the adapter's `companies`)."""
     m = AIE_BYLINE_RE.match(" ".join((title or "").split()))
-    return [(m.group(1), m.group(2), None, "byline")] if m else []
+    if not m or re.search(r"[\[\]]", m.group(2)):
+        return []          # a bracketed part would be dropped unchecked by _byline_parts
+    return [(m.group(1), m.group(2), None, "byline")]
 
 
 # One entry per conference; `parse` and `variants` are per platform, so two
@@ -1068,7 +1088,8 @@ def aie_variants(title: str) -> list[tuple]:
 # conference, e.g. two editions; `editions` ties a page to the playlist label
 # (`edition`) of its recordings, so one event's sessions never pair with
 # another event's uploads; `companies` names, for a page, the page that gives
-# its speakers' companies (url, cache, parse -> {name: company}).
+# its speakers' companies (url, cache, parse -> {name: company}); `events`
+# names a page's event for an upload whose own tag names it (pydata_variants).
 ADAPTERS = {
     "the-ai-conference": {
         "year": AICONF_YEAR,
@@ -1145,6 +1166,8 @@ ADAPTERS = {
             ("https://pretalx.com/pyconde-pydata-2026/schedule/export/schedule.json", "pretalx-pyconde-pydata-2026.json"),
             ("https://pretalx.com/pydata-global-2026/schedule/export/schedule.json", "pretalx-pydata-global-2026.json"),
         ],
+        "events": {"https://pretalx.com/pydata-london-2026/schedule/export/schedule.json": PYDATA_LONDON,
+                   "https://pretalx.com/pyconde-pydata-2026/schedule/export/schedule.json": PYDATA_PYCONDE},
         "parse": parse_pretalx,
         "variants": pydata_variants,
     },
@@ -1198,13 +1221,15 @@ def run(slug: str, refresh: bool = False, dry_run: bool = False) -> tuple[dict, 
     ad = ADAPTERS[slug]
     conf = next(c for c in atu.load_registry()["conferences"] if c["slug"] == slug)
     editions = ad.get("editions") or {}
+    events = ad.get("events") or {}
     sessions = []
     for url, name, parse in agenda_sources(ad):
         found = parse(fetch(slug, url, name, refresh))
         if url in (ad.get("companies") or {}):        # the companies live on a page of their own
             c_url, c_name, c_parse = ad["companies"][url]
             found = with_companies(found, c_parse(fetch(slug, c_url, c_name, refresh)))
-        sessions += [dict(x, page=url, **({"edition": editions[url]} if url in editions else {})) for x in found]
+        sessions += [dict(x, page=url, **({"edition": editions[url]} if url in editions else {}),
+                          **({"event": events[url]} if url in events else {})) for x in found]
     talks = [t for t in atu.load_talks() if t["conference"] == slug]
     result = match_sessions(sessions, talks, ad["year"], ad["variants"])
     catalog = atu.load_catalog(slug).get("videos", {})

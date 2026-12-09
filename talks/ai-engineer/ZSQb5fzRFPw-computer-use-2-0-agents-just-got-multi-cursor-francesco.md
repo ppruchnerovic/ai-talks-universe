@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Francesco Bonacci", "Dillon DuPont"]
+speakers: ["Francesco Bonacci"]
 channel: "AI Engineer"
 duration_min: 17
 published_at: 2026-07-15T00:00:00Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Computer-Use 2.0: Agents Just Got Multi-Cursor — Francesco Bonacci, Cua
 
-**Francesco Bonacci, Dillon DuPont**
+**Francesco Bonacci**
 
 `AI Engineer` · `AI Engineer` · `2026` · `17 min`
 

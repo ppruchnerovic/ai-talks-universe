@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Gabriel Preda"]
+speakers: []
 channel: "PyData"
 duration_min: 53
 published_at: 2026-08-23T07:00:01Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Benchmarking Historical Reasoning in LLMs: Tasks, Metrics, and Failure Modes
 
-**Gabriel Preda**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `53 min`
 

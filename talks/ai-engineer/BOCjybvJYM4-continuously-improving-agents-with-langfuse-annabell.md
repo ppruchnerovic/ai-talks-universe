@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Lotte Verheyden", "Annabell Schäfer"]
+speakers: ["Annabell Schäfer", "Lotte Verheyden"]
 channel: "AI Engineer"
 duration_min: 44
 published_at: 2026-10-11T18:00:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Continuously Improving Agents with Langfuse — Annabell Schäfer & Lotte Verheyden, ClickHouse
 
-**Lotte Verheyden, Annabell Schäfer**
+**Annabell Schäfer, Lotte Verheyden**
 
 `AI Engineer` · `AI Engineer` · `2026` · `44 min`
 

@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Sujee Maniyam"]
+speakers: []
 channel: "PyData"
 duration_min: 35
 published_at: 2026-06-17T15:40:36Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Sujee Maniyam- Using coding agents with open models | Pydata London 26
 
-**Sujee Maniyam**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `35 min`
 

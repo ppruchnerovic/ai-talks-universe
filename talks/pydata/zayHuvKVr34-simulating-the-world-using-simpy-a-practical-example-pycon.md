@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Niklas"]
+speakers: []
 channel: "PyData"
 duration_min: 23
 published_at: 2026-08-04T22:21:55Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Simulating the World using SimPy: A practical Example [PyCon DE & PyData 2026]
 
-**Niklas**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `23 min`
 

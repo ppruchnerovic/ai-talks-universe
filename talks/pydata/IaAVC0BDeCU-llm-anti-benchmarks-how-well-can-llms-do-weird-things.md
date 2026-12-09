@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Alex Dainiak"]
+speakers: []
 channel: "PyData"
 duration_min: 50
 published_at: 2026-08-23T07:00:20Z
@@ -21,7 +21,7 @@ transcript: true
 
 # LLM Anti-Benchmarks: How Well Can LLMs Do Weird Things?
 
-**Alex Dainiak**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `50 min`
 

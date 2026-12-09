@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Evgeny Potapov"]
+speakers: []
 channel: "PyData"
 duration_min: 39
 published_at: 2026-08-23T07:00:04Z
@@ -21,7 +21,7 @@ transcript: true
 
 # GPU Training Failures that Hide From Your Dashboard
 
-**Evgeny Potapov**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `39 min`
 

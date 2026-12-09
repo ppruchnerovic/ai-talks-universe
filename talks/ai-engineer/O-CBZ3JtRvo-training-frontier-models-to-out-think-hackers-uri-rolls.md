@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Uri Rolls", "Thom Wolf"]
+speakers: ["Uri Rolls"]
 channel: "AI Engineer"
 duration_min: 17
 published_at: 2026-07-24T05:19:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Training Frontier Models to Out-Think Hackers — Uri Rolls, Arithmetic & Thom Wolf, Hugging Face
 
-**Uri Rolls, Thom Wolf**
+**Uri Rolls**
 
 `AI Engineer` · `AI Engineer` · `2026` · `17 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Keegan McCallum"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 9
 published_at: 2026-08-18T00:00:00Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Generative Video at the Speed of Light — Keegan McCallum, uRun
 
-**Keegan McCallum**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `9 min`
 

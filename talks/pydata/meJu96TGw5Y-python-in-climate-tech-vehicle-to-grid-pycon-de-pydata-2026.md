@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Christopher Sedlaczek-Bock"]
+speakers: []
 channel: "PyData"
 duration_min: 30
 published_at: 2026-08-04T22:21:32Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Python in Climate Tech: Vehicle-to-Grid [PyCon DE & PyData 2026]
 
-**Christopher Sedlaczek-Bock**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `30 min`
 

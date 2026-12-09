@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Paul Klein IV"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 18
 published_at: 2026-08-14T00:00:00Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Bringing agents onto the world wide web — Paul Klein IV, Browserbase
 
-**Paul Klein IV**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `18 min`
 

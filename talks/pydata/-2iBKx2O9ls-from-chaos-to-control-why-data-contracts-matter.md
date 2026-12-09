@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Rudolf Eremyan"]
+speakers: []
 channel: "PyData"
 duration_min: 44
 published_at: 2026-08-23T07:00:20Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Chaos to Control: Why Data Contracts Matter
 
-**Rudolf Eremyan**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `44 min`
 

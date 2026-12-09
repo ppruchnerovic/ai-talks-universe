@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Pouya"]
+speakers: []
 channel: "PyData"
 duration_min: 32
 published_at: 2026-08-23T07:00:16Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Beyond OLS: Solving the Multicollinearity Trap in Marketing Mix Modeling with Python
 
-**Pouya**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `32 min`
 

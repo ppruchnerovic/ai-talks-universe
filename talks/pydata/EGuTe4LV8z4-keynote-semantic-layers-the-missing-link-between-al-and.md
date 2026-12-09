@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Gor Hayrapetyan"]
+speakers: []
 channel: "PyData"
 duration_min: 48
 published_at: 2026-08-23T07:00:30Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Keynote - Semantic Layers: The Missing Link Between Al and Business Knowledge
 
-**Gor Hayrapetyan**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `48 min`
 

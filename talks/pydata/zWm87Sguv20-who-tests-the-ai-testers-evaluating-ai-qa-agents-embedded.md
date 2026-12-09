@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Lilia Urmazova"]
+speakers: []
 channel: "PyData"
 duration_min: 42
 published_at: 2026-08-23T07:00:05Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Who Tests the AI Testers? Evaluating AI QA Agents embedded in TDD-based software generation
 
-**Lilia Urmazova**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `42 min`
 

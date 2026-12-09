@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Vladimir"]
+speakers: []
 channel: "PyData"
 duration_min: 48
 published_at: 2026-08-23T07:00:07Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Wrong, Scary, and “Illegal” Things with Python in PostgreSQL
 
-**Vladimir**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `48 min`
 

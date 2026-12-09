@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["swyx"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 7
 published_at: 2026-10-16T02:03:26Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Highest Loop — swyx
 
-**swyx**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `7 min`
 

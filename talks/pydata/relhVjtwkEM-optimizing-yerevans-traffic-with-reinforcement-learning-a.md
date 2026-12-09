@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Viktoria Melkumyan"]
+speakers: []
 channel: "PyData"
 duration_min: 24
 published_at: 2026-08-23T07:00:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Optimizing Yerevan’s Traffic with Reinforcement Learning: A Simulation-Driven Approach
 
-**Viktoria Melkumyan**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `24 min`
 

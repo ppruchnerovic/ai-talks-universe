@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Byung-Gon (Gon) Chun"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 15
 published_at: 2026-09-19T18:00:03Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Frontier AI Inference Cloud for Agents — Byung-Gon (Gon) Chun, FriendliAI
 
-**Byung-Gon (Gon) Chun**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `15 min`
 

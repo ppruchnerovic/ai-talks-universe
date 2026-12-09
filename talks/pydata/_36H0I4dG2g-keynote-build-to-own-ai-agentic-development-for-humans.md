@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Ines Montani"]
+speakers: []
 channel: "PyData"
 duration_min: 40
 published_at: 2026-08-23T07:00:25Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Keynote - Build-to-own AI: Agentic Development for Humans
 
-**Ines Montani**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `40 min`
 

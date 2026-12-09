@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Vaagn Toukharian"]
+speakers: []
 channel: "PyData"
 duration_min: 54
 published_at: 2026-08-23T07:00:12Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Agentic Hacking or Agents Hacked
 
-**Vaagn Toukharian**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `54 min`
 

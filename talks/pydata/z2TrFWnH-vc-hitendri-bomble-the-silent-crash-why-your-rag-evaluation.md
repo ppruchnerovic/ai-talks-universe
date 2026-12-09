@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Hitendri Bomble", "Arghyadeep Sarkar"]
+speakers: []
 channel: "PyData"
 duration_min: 33
 published_at: 2026-06-15T15:55:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Hitendri Bomble-The Silent Crash:Why Your RAG Evaluation Metrics Are Lying to You | PyData London 26
 
-**Hitendri Bomble, Arghyadeep Sarkar**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `33 min`
 

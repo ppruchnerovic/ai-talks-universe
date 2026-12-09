@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Pierluca D'Oro"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 17
 published_at: 2026-08-14T00:00:00Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Computer Use at the Edge of the Statistical Precipice — Pierluca D'Oro, Programma Labs
 
-**Pierluca D'Oro**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `17 min`
 

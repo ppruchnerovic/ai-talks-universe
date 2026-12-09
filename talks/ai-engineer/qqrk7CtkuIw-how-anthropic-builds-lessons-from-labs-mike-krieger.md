@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Mike Krieger", "swyx"]
+speakers: ["Mike Krieger"]
 channel: "AI Engineer"
 duration_min: 26
 published_at: 2026-08-27T16:00:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # How Anthropic Builds: Lessons from Labs — Mike Krieger, Anthropic
 
-**Mike Krieger, swyx**
+**Mike Krieger**
 
 `AI Engineer` · `AI Engineer` · `2026` · `26 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Angus J. McLean"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 17
 published_at: 2026-05-25T00:00:00Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Bounded Autonomy: Between Free Will and Determinism — Angus J. McLean, Oliver
 
-**Angus J. McLean**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `17 min`
 

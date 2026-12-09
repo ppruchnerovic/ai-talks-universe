@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Louis Knight-Webb"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 20
 published_at: 2026-05-02T21:00:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Software Engineering Is Becoming Plan and Review — Louis Knight-Webb, Vibe Kanban
 
-**Louis Knight-Webb**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `20 min`
 

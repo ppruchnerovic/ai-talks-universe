@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Giran Moodley", "Mayan Soni", "Oussama Hafferssas"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 99
 published_at: 2026-05-01T14:00:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Shipping complex AI applications — Braintrust & Trainline
 
-**Giran Moodley, Mayan Soni, Oussama Hafferssas**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `99 min`
 

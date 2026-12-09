@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Patricija Žemaitytė"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 19
 published_at: 2026-08-14T17:00:37Z
@@ -21,7 +21,7 @@ transcript: true
 
 # How Web Data Infrastructure Powers the Next Generation of AI — Patricija Žemaitytė, Oxylabs
 
-**Patricija Žemaitytė**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `19 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Jean-Denis Greze"]
+speakers: []
 channel: "AI Engineer"
 duration_min: 21
 published_at: 2026-09-03T15:00:25Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Agents' next frontier: agent-to-agent and network effects — Jean-Denis Greze, Town
 
-**Jean-Denis Greze**
+**Speaker not identified**
 
 `AI Engineer` · `AI Engineer` · `2026` · `21 min`
 

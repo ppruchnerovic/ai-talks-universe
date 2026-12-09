@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Venky B", "Vyas A"]
+speakers: ["Venky B"]
 channel: "AI Engineer"
 duration_min: 27
 published_at: 2026-09-15T15:30:09Z
@@ -21,7 +21,7 @@ transcript: true
 
 # 5 Voice Agent Failure Modes You'll Hit in Week One — Venky B, Plivo
 
-**Venky B, Vyas A**
+**Venky B**
 
 `AI Engineer` · `AI Engineer` · `2026` · `27 min`
 

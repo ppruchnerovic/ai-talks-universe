@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Kiyarash Fazeli"]
+speakers: []
 channel: "PyData"
 duration_min: 24
 published_at: 2026-08-23T07:00:31Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Reproducible Machine Learning Using DVC
 
-**Kiyarash Fazeli**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `24 min`
 

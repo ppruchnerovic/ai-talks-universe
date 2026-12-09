@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Martin O'Reilly"]
+speakers: []
 channel: "PyData"
 duration_min: 36
 published_at: 2026-06-16T14:23:36Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Keynote-Martin O'Reilly - LLMs and AI agents demystified | Pydata London 26
 
-**Martin O'Reilly**
+**Speaker not identified**
 
 `PyData` · `PyData` · `2026` · `36 min`
 
