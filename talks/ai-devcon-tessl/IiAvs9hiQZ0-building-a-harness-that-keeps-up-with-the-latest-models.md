@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Nicolas Carmont Zaragoza"]
 channel: "AI Native Dev"
 duration_min: 31
 published_at: 2026-11-08T07:37:08Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Building a Harness That Keeps Up With the Latest Models
 
-**Speaker not identified**
+**Nicolas Carmont Zaragoza**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `31 min`
 

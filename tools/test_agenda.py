@@ -652,8 +652,11 @@ for suffix in ("AI DevCon 2026", "AI DevCon June 2026", "AI Native DevCon June 2
     check(f"tessl: the edition suffix '{suffix}' is stripped", TV(f"Jane Doe - A Title - {suffix}") == [("A Title", "Jane Doe")],
           repr(TV(f"Jane Doe - A Title - {suffix}")))
 for title in ("Jane Doe - A Title - AI DevCon 2025", "Jane Doe - A Title | DevCon Fall 2025", "Jane Doe - A Title",
-              "A Title - AI Native DevCon June 2026", "Skills Everywhere: AI Native DevCon London 2026"):
+              "A Title - AI Native DevCon June 2026"):
     check(f"tessl: no variant for {title!r} (other year, no suffix, or no speaker)", TV(title) == [], repr(TV(title)))
+check("tessl: 'Skills Everywhere: AI Native DevCon London 2026' only offers a speaker claim the matcher checks",
+      TV("Skills Everywhere: AI Native DevCon London 2026") == [("AI Native DevCon London 2026", "Skills Everywhere")],
+      repr(TV("Skills Everywhere: AI Native DevCon London 2026")))
 tt = [talk("tessl000001", "Dana Lawson - Built for Humans. Now Agents Are Here. - AI Native DevCon June 2026"),
       talk("tessl000002", "Marc Sloan - Agents on the canvas with tldraw - AI Native DevCon June 2026"),
       talk("tessl000003", "Skills are the new Code", pub="2026-05-30T12:00:00Z"),

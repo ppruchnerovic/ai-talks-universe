@@ -81,7 +81,8 @@
       "min_duration": 240,
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM", "label": "AI DevCon NYC 2026", "year": 2026},
-        {"type": "channel", "url": "https://www.youtube.com/@tessl-ai/videos", "label": "Tessl", "first": 300}
+        {"type": "channel", "url": "https://www.youtube.com/@tessl-ai/videos", "label": "Tessl", "first": 300},
+        {"type": "videos", "seed": "ai-devcon-tessl-2026.json", "url": "https://sessionize.com/api/v2/dcbso6w5/view/All", "label": "Tessl", "year": 2026}
       ]
     },
     {

@@ -50,6 +50,9 @@ PACE = 1.0                       # seconds between two requests to an agenda hos
 
 # Written before a name, never part of it: "Dr. Jane Doe" is Jane Doe.
 HONORIFICS = {"dr", "prof", "mr", "mrs", "ms"}
+YT_TITLE_MAX = 100               # YouTube cuts a title at this many characters
+YT_CUT_MIN = 95                  # a title this long may have lost its end to that cut
+START_MIN = 30                   # the shortest normalised rest the start rule accepts
 # What joins the people a title prefix names: "A & B", "A, B and C", "A + B".
 PEOPLE_SPLIT_RE = re.compile(r"\s*(?:&|,|\+|\band\b)\s*", re.I)
 
@@ -122,6 +125,38 @@ def _names_company(company: str, session: dict) -> bool:
     return any(_same_company(company, n) for n in names)
 
 
+def _start_hits(talk: dict, rest: str, prefix: str | None, sessions: list[dict],
+                by_title: dict[str, list[int]]) -> list[int]:
+    """Sessions whose agenda title starts with the rest of a cut upload title.
+
+    The D3 exception (the maintainer's answer of 2026-12-09, for titles
+    YouTube cut at 100 characters): the upload title is 95 to 100 characters
+    long, a speaker prefix was removed and names only the session's speakers,
+    and the rest, normalised, is at least START_MIN characters and the start
+    of the normalised agenda title. Date and the agenda's `video_id` reject as
+    for an exact title. The caller counts it only when this returns exactly
+    one session and no other talk is a candidate for that session.
+    """
+    full = " ".join((talk.get("title") or "").split())
+    key = normalise_title(rest)
+    if prefix is None or not YT_CUT_MIN <= len(full) <= YT_TITLE_MAX or len(key) < START_MIN:
+        return []
+    published = (talk.get("published_at") or "")[:10]
+    hits = []
+    for agenda_title, idx in by_title.items():
+        if not agenda_title.startswith(key):
+            continue
+        for i in idx:
+            s = sessions[i]
+            if published and published < s["date"][:10]:
+                continue
+            if s.get("video_id") and s["video_id"] != talk.get("id"):
+                continue
+            if _prefix_names(prefix, s["speakers"]):
+                hits.append(i)
+    return sorted(hits)
+
+
 def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
                    variants=None) -> dict:
     """Match agenda sessions onto talks of one year by exact normalised title.
@@ -152,6 +187,9 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
     pool = [j for j, t in enumerate(talks) if t.get("year") == year]
     pairs: set[tuple[int, int]] = set()
     conflict: set[int] = set()
+    starts: set[tuple[int, int]] = set()     # (talk, session) by the start rule
+    start_tied: set[int] = set()              # talks the start rule found twice
+    start_amb: set[int] = set()               # sessions such a talk was found for
     for j in pool:
         t = talks[j]
         title = t.get("title") or ""
@@ -159,6 +197,14 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
         published = (t.get("published_at") or "")[:10]
         for candidate, prefix, *rest in candidates:
             company = rest[0] if rest else None
+            if len(rest) > 1 and rest[1] == "start":
+                hit = _start_hits(t, candidate, prefix, sessions, by_title)
+                if len(hit) == 1:
+                    starts.add((j, hit[0]))
+                elif hit:
+                    start_tied.add(j)
+                    start_amb.update(hit)
+                continue
             for i in by_title.get(normalise_title(candidate), ()):
                 s = sessions[i]
                 if published and published < s["date"][:10]:
@@ -174,6 +220,20 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
                     continue
                 pairs.add((j, i))
 
+    # The start rule counts only for a session nobody else is a candidate for:
+    # not another talk by exact title, not another cut title.
+    per_session = collections.Counter(i for _, i in starts)
+    start_won: set[tuple[int, int]] = set()
+    for j, i in starts:
+        if j in start_tied or per_session[i] > 1 or any(i == i2 and j != j2 for j2, i2 in pairs):
+            start_tied.add(j)
+            start_amb.add(i)
+            conflict.discard(j)
+        else:
+            start_won.add((j, i))
+    pairs |= start_won
+    start_tied -= {j for j, _ in pairs}
+
     def unique(ps: set[tuple[int, int]]) -> set[tuple[int, int]]:
         n_talk = collections.Counter(j for j, _ in ps)
         n_sess = collections.Counter(i for _, i in ps)
@@ -185,7 +245,8 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
     # else. What is still tied after that is nobody's.
     taken_t = {j for j, _ in won}
     taken_s = {i for _, i in won}
-    named = {(j, i) for j, i in tied if _names_speaker(talks[j], sessions[i])}
+    # A pair of the start rule is never decided by the tie-breaker.
+    named = {(j, i) for j, i in tied - start_won if _names_speaker(talks[j], sessions[i])}
     won |= {(j, i) for j, i in unique(named) if j not in taken_t and i not in taken_s}
 
     matched_t = {j for j, _ in won}
@@ -193,12 +254,12 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
     in_pair_t = {j for j, _ in pairs}
     in_pair_s = {i for _, i in pairs}
     for i in {i for v in by_title.values() for i in v} - matched_s:
-        s_reason[i] = "ambiguous" if i in in_pair_s else "no-talk"
+        s_reason[i] = "ambiguous" if i in in_pair_s or i in start_amb else "no-talk"
     t_reason = {}
     for j in pool:
         if j in matched_t:
             continue
-        t_reason[j] = ("ambiguous" if j in in_pair_t
+        t_reason[j] = ("ambiguous" if j in in_pair_t or j in start_tied
                        else "speaker-conflict" if j in conflict else "no-session")
     return {
         "matched": sorted(({"talk": talks[j], "session": sessions[i]} for j, i in won),
@@ -427,24 +488,76 @@ TESSL_YEAR = 2026
 TESSL_EDITION_RE = re.compile(
     r"\s+-\s+(?:(?:AI\s+)?(?:Native\s+)?DevCon(?:\s+London)?(?:\s+June)?(?:\s+(?:2026|'26|26))?|DevCon26)\s*$")
 TESSL_BYLINE_RE = re.compile(r"^(.+?)\s+-\s+(.+)$")
+TESSL_COLON_RE = re.compile(r"^([^:]+?):\s+(.+)$")
+# Every spelling TESSL_EDITION_RE strips, written out, so that a suffix cut
+# short by YouTube's 100-character limit can be recognised by its start.
+TESSL_SUFFIXES = sorted({f"{ai}{native}DevCon{city}{month}{year}"
+                         for ai in ("AI ", "") for native in ("Native ", "")
+                         for city in (" London", "") for month in (" June", "")
+                         for year in (" 2026", " '26", " 26", "")} | {"DevCon26"})
 
 
-def tessl_variants(title: str) -> list[tuple[str, str | None]]:
+def _cut_suffix(title: str) -> str | None:
+    """The title without an edition suffix that YouTube's limit cut short.
+
+    "… Every Quarter -" and "… AI Adoption - AI N" lose their tails; a tail
+    that starts no known suffix ("- Panel Q") is the title's own text.
+    """
+    if title.endswith(" -"):
+        return title[:-2].rstrip()
+    head, sep, tail = title.rpartition(" - ")
+    if sep and tail and any(s.casefold().startswith(tail.casefold()) for s in TESSL_SUFFIXES):
+        return head.rstrip()
+    return None
+
+
+def tessl_variants(title: str) -> list[tuple]:
     """What the @tessl-ai channel wraps around an agenda title.
 
     "Speaker[s] - Title - AI Native DevCon June 2026" and its spellings ("AI
     DevCon 2026", "DevCon26", "AI DevCon '26", no year). Only a 2026 or a
     yearless edition suffix is stripped, and only together with the speaker
-    prefix, which the matcher checks against the session's speakers. The
-    reworded titles of the other uploads ("… Will Change Your Mind") are not
-    undone: what was cut cannot be told from what was said.
+    prefix, which the matcher checks against the session's speakers.
+
+    Three more shapes (the maintainer's answer of 2026-12-09), each only with
+    a speaker prefix the matcher checks:
+    1. "Speaker[s]: Title", the NYC uploads, with or without a suffix.
+    2. A title of 95 to 100 characters, where YouTube's limit cut the
+       edition suffix short ("… -", "… - AI N") or off altogether: the byline
+       is stripped from what is left. The year of a cut suffix cannot be
+       read; the matcher only pairs 2026 talks with 2026 sessions.
+    3. The same title as a `"start"` candidate (fourth element): its rest
+       may match the start of an agenda title, under the conditions
+       match_sessions() checks (the D3 exception).
+    The reworded titles of the other uploads ("… Will Change Your Mind") are
+    not undone: what was cut cannot be told from what was said.
     """
     title = " ".join((title or "").split())
+    out: list[tuple] = []
+
+    def add(v: tuple) -> None:
+        if v not in out:
+            out.append(v)
+
     m = TESSL_EDITION_RE.search(title)
-    if not m:
-        return []
-    b = TESSL_BYLINE_RE.match(title[:m.start()])
-    return [(b.group(2), b.group(1))] if b else []
+    base = title[:m.start()] if m else title
+    if m:
+        b = TESSL_BYLINE_RE.match(base)
+        if b:
+            add((b.group(2), b.group(1)))
+    c = TESSL_COLON_RE.match(base)
+    if c:
+        add((c.group(2), c.group(1)))
+    if not m and YT_CUT_MIN <= len(title) <= YT_TITLE_MAX:
+        cut = _cut_suffix(title)
+        for rest in ([cut] if cut else []) + [title]:
+            b = TESSL_BYLINE_RE.match(rest)
+            if b:
+                add((b.group(2), b.group(1)))
+        b = TESSL_BYLINE_RE.match(cut or title)
+        if b:
+            add((b.group(2), b.group(1), None, "start"))
+    return out
 
 
 AICOUNCIL_PUSH_RE = re.compile(r'self\.__next_f\.push\(\[1,(".*?")\]\)</script>', re.S)

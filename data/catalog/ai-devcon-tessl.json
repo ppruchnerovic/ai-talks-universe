@@ -14,6 +14,13 @@
       "label": "Tessl",
       "year": null,
       "count": 300
+    },
+    {
+      "url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "label": "Tessl",
+      "year": 2026,
+      "count": 54,
+      "type": "videos"
     }
   ],
   "count": 398,
@@ -24,8 +31,12 @@
       "duration_s": 1876,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "May Walter"
+      ],
       "description": "Performance issues silently pile up in mature codebases. Teams know things could be faster, but can never justify pausing feature work to investigate. The effort is completely unpredictable: it could take an hour or three weeks.\n\nMay Walter, co-founder of Hud, explores this pervasive issue by sharing a case study that leverages runtime intelligence for continuous agentic performance optimization. Her insights highlight the use of real production context for coding agents, facilitating high-ROI fixes, and delivering actionable reports before sprint planning.\n\nWhat we cover:\n• How runtime intelligence boosts coding agent performance\n• The unpredictable nature of fixing performance issues\n• Real case study on resolving N+1 queries and missing database indexes\n• What are the benefits of actionable reports in sprint planning?\n• The challenges of securing vendor-neutral setups in agentic workflows\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#PerformanceOptimization #CodingAgents #RuntimeIntelligence #AIDevCon #AINativeDev",
       "published_at": "2026-07-18T08:34:32Z",
       "tags": [
@@ -41,8 +52,7 @@
         "runtime intelligence",
         "sprint planning",
         "vendor neutral"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "-JVY1JWCgRM": {
       "video_id": "-JVY1JWCgRM",
@@ -91,8 +101,12 @@
       "duration_s": 1951,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Edouard Maleix"
+      ],
       "description": "What if your AI coding agents not only fixed bugs but also learned and shared solutions across the team? It sounds impossible, yet a framework for achieving collective intelligence within dev teams is becoming a reality. Transforming isolated agent interventions into communal knowledge rewrites the rules of team collaboration. Each mistake, captured and compared with past incidents, compounds into trusted, reusable knowledge. Welcome to a world where agents don't just work; they teach and learn.\n\nEdouard Maleix, a French consultant, shares his experience in turning development friction into collaborative intelligence at AI DevCon London 2026. By building an open source infrastructure, he aims to improve the way teams manage AI coding agents, ensuring mistakes lead to growth, not just fixes. His work with tech leads and CTOs focuses on authentication, application performance, and development productivity challenges. In his talk, Edouard explores how giving agents an identity and building a dynamic 'knowledge factory' can help development teams capture valuable lessons that don't just evaporate post-session.\n\nWhat we cover:\n• How can development teams turn agent mistakes into collective intelligence?\n• The importance of giving AI agents their own identities and signed commits\n• Constructing a 'knowledge factory' to capture and reuse coding lessons\n• Converting session incidents into reusable guidance and practices\n• Avoiding the pitfalls of static documentation in evolving codebases\n• Establishing a diary system as a repository for agent decision-making\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#collectiveintelligence #AIcodingagents #developmentteams #AINativeDev #AIDevCon2026",
       "published_at": "2026-07-19T06:01:20Z",
       "tags": [
@@ -111,8 +125,7 @@
         "knowledge factory in dev teams",
         "knowledge management",
         "open source infrastructure"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "-stDHMwbBRw": {
       "video_id": "-stDHMwbBRw",
@@ -149,11 +162,15 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Tracy Lee",
+        "Coston Perkins"
+      ],
       "description": "One engineer at This Dot Labs merged 231 pull requests in 30 days with 99.6% of the code written by AI, and none have been reverted. Tracy Lee, CEO of This Dot Labs, and Coston Perkins, Engineering Lead II, argue that if that sounds out of reach, the problem is usually code base readiness. Borrowing the strangler pattern, they show how to hand each step to workflows that mix scripts and agents: one-command app setup, deterministic standards, LLM judges, local CI, evidence-rich pull requests and responding to production signals. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why developer-in-the-loop AI is becoming the new legacy process\n– Using the strangler pattern to move work into workflows\n– One command to run your app, for agents and new hires\n– Deterministic team standards, with scripts outside the model\n– LLM judges, local CI and pull requests that carry their own evidence\n– Responding to production signals, and what's left for engineers\n\nChapters:\n00:00:00 - Introduction: 99.6% of code written by AI\n00:02:33 - The problem is code base readiness\n00:04:10 - Developer-in-the-loop is the new legacy\n00:05:26 - The strangler pattern for workflows\n00:08:33 - Step 1: one command to run the app\n00:11:31 - Step 2: deterministic team standards\n00:16:16 - Step 3: judges and quality gates\n00:19:48 - Steps 4 and 5: local CI and evidence-rich PRs\n00:23:28 - How the workflow fits together\n00:24:58 - Step 6: production signals, and what's left for us\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhich repetitive step would you hand to a workflow first? Tell us in the comments.",
       "published_at": "2026-11-07T17:55:09Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "0U46-wl4azs": {
       "video_id": "0U46-wl4azs",
@@ -273,8 +290,15 @@
       "duration_s": 2008,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Stephane Jourdan",
+        "Pini Reznik",
+        "Maurilio Cometto",
+        "Simon Rohrer"
+      ],
       "description": "The world of software development is shifting towards AI-native processes. Veteran developers now face the challenge of adapting from traditional cloud and DevOps methodologies to the emerging era of AI-driven technology. This transition is more than a technical pivot; it's an invitation to rethink foundational practices.\n\nStephane Jourdan, Simon Rohrer, and Pini Reznik bring invaluable insights to this panel, drawing from their extensive experience in cloud, DevOps, and DevSecOps. They have witnessed industry upheavals and emerged on the other side equipped to redefine software development once again. Their discussion reveals which cloud and DevOps habits remain relevant, and which assumptions are being overturned in the face of AI innovation.\n\nWhat we cover:\n• What habits from the cloud and DevOps eras still hold in AI-native development?\n• How are foundational practices evolving with AI advancements?\n• The role of DevSecOps in securing AI-driven pipelines.\n• Identifying where AI hype surpasses reality in the current landscape.\n• Reflections on the transition from traditional development to AI-native processes.\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AINativeDevelopment #SoftwareDevelopment #CloudComputing #DevOps #AIDevCon",
       "published_at": "2026-07-29T05:54:23Z",
       "tags": [
@@ -293,8 +317,7 @@
         "software development",
         "technology transition",
         "what is AI-native development"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "1jUcunPKFh4": {
       "video_id": "1jUcunPKFh4",
@@ -428,11 +451,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Guy Podjarny"
+      ],
       "description": "Software development is moving from building the car to building the factory, but concerns about quality, cost and safety hold many teams back. In this opening keynote, Guy Podjarny, Founder & CEO of Tessl, lays out a path to a software factory you can trust: skills that define what good looks like, self-improving loops that learn from what they observe, and factories built around business outcomes. He shares real data from Tessl's own factory, from automated vulnerability remediation to cutting cost per PR. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why quality, cost and safety concerns hold back software factories\n– Delegating to agents like a good manager: skills to loops to factory\n– Automated vulnerability remediation with skills\n– Verifiers that set limits on an agent's empowerment\n– Self-improving loops, and cutting cost per PR from $75 to $13\n– From shared skills to a factory per product\n\nChapters:\n00:00:00 - Introduction: from building the car to building the factory\n00:03:00 - Quality, cost and safety concerns\n00:03:50 - Delegating well: skills to loops to factory\n00:06:24 - What is a software factory?\n00:07:47 - Skills: automated vulnerability remediation\n00:12:18 - Safety: limiting an agent's empowerment\n00:17:11 - Self-improving loops\n00:21:16 - What makes a factory\n00:24:03 - How organizations adopt factories\n00:27:48 - Build vs buy, and the Tessl factory\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhere is your team on the journey from skills to loops to factory? Tell us in the comments.",
       "published_at": "2026-11-08T07:46:18Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "3bCD7Qqs4Ws": {
       "video_id": "3bCD7Qqs4Ws",
@@ -649,11 +675,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Geert Bevin"
+      ],
       "description": "Glinster is a musical instrument for Apple Vision Pro, iPhone and iPad that you play with your bare hands, built in two months by one person and Claude Code running in auto mode. In this closing keynote, Geert Bevin, Director of Software Development at Moog Music, shares what happened when he deliberately read almost none of the code: how proven engineering processes let him stay in the creative zone, where agents failed to spot their own failures, the five rules that made it work, and a live Vision Pro demo. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– From a long-held idea to an instrument you play with your bare hands\n– Building with Claude Code in auto mode while barely reading the code\n– Keeping tests, CI/CD and human testers as the safeguards\n– Acting as the product designer, and being free to throw code away\n– When agents can't see their own failures\n– Five rules that made it work, plus a live Vision Pro demo\n\nChapters:\n00:00:00 - Introduction: an idea older than the Vision Pro\n00:03:05 - Building without reading the code\n00:08:12 - Engineering processes as safeguards\n00:10:19 - More production lines\n00:12:38 - Trusting Claude like a team member\n00:15:32 - Free to throw code away\n00:17:23 - Remote sessions and fast builds\n00:19:48 - What happens when no one reads the code\n00:24:44 - Five rules for staying creative\n00:31:10 - Live demo on Vision Pro\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhat would you build if you could stay in the creative zone? Tell us in the comments.",
       "published_at": "2026-11-07T19:09:10Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "5pFdx9ZLIMI": {
       "video_id": "5pFdx9ZLIMI",
@@ -719,8 +748,12 @@
       "duration_s": 1959,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "James Moss"
+      ],
       "description": "Skills management might seem straightforward for solo projects, but when it comes to teams, the complexity multiplies. Skills, context files, and agent instructions become a new layer on top of your code that receives little attention. No versioning, no review, no shared source of truth: the chaos begins as each agent operates differently, and nobody knows why.\n\nJames Moss, a member of technical staff at Tessl, guides us through this maze of skill management in team environments. With over two decades of industry experience and a focus on Tessell's registry product, James shares hard-earned insights into what breaks, what can be borrowed from existing code practices, and the essentials for turning agent context into a robust team framework.\n\nWhat we cover:\n• Understanding the challenge of skill sprawl and its impact on teams\n• How does skill overlap and drift affect agent workflows?\n• The importance of managing skills with a software mindset\n• What steps can be taken to transition from solo to team skill management?\n• Exploring the context development lifecycle\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#skillsmanagement #AgentWorkflows #TeamCollaboration #AITeams #AINativeDev",
       "published_at": "2026-07-15T07:36:52Z",
       "tags": [
@@ -739,8 +772,7 @@
         "software engineering",
         "team collaboration",
         "what is skill sprawl"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "6Yn6IwYeI7I": {
       "video_id": "6Yn6IwYeI7I",
@@ -879,8 +911,12 @@
       "duration_s": 1741,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Steve Ruiz"
+      ],
       "description": "Can AI thrive on an infinite canvas? At tldraw, the team is pioneering real-time collaboration on the canvas with agents and users, transforming ideas into dynamic, shared experiences. Their journey hints at a future where AI truly lives on the canvas. It sounds like imagination. It's becoming reality. \n\nSteve Ruiz, a visionary at tldraw, has been leading this exploration with a focus on real-time drawing interfaces, automated workflows, and spatialized on-canvas agents. Through projects like makereal.tldraw.com and fairies.tldraw.com, Steve is redefining how AI and humans interact on digital surfaces.\n\nWhat we cover:\n• The evolution of AI collaboration on tldraw’s infinite canvas\n• How 'vibe coding' reached escape velocity in 2023\n• What makes realtime drawing interfaces successful?\n• AI workflows and spatialized agents with fairies.tldraw.com\n• The future potential for AI on digital canvases\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#tldraw #InfiniteCanvas #RealTimeCollaboration #AINativeDev #SpatializedAgents",
       "published_at": "2026-06-15T11:30:27Z",
       "tags": [
@@ -899,8 +935,7 @@
         "tldraw AI workflows",
         "vibe coding",
         "what is vibe coding"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "7Ue0yM4J-B8": {
       "video_id": "7Ue0yM4J-B8",
@@ -1128,8 +1163,13 @@
       "duration_s": 1892,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Peter Wilson",
+        "Davide Eynard"
+      ],
       "description": "Mozilla.ai's proposal, cq, aims to revolutionize agent interaction by creating a standardized knowledge-sharing platform. This concept helps operators avoid recurring mistakes and token wastage, and allows insights learned by one agent to benefit all. It's about applying open standards to agentic systems—like how the web was kept open.\n\nPeter Wilson and Davide Eynard, both from Mozilla AI, bring deep insights into the workings and future of cq. They share their experiences with ai models, how context influences outcomes, and the gap between open-source and commercial AI. Their session proposes a fresh approach to tackle how agents can learn collectively, drawing from their work on open-source projects.\n\nWhat we cover:\n• The foundational idea and high-level workings of cq\n• What lessons were learned during cq's development\n• How can context impact AI model performance?\n• The proposal for a 'Stack Overflow for agents' with cq\n• Opportunities for community involvement in the cq project\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#MozillaAI #KnowledgeSharing #AIAgents #OpenSourceAI #AIDevCon2026",
       "published_at": "2026-07-16T07:10:25Z",
       "tags": [
@@ -1148,8 +1188,7 @@
         "open source AI",
         "token optimization",
         "what is cq by Mozilla.ai"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "APYUJoQkVUo": {
       "video_id": "APYUJoQkVUo",
@@ -1283,8 +1322,12 @@
       "duration_s": 1823,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Maximiliano Firtman"
+      ],
       "description": "Most coding agents still grapple with fragile heuristics like screenshots and DOM scraping, wasting tokens and often breaking at scale. Enter WebMCP, a structured approach that provides agents with a clear contract, enhancing efficiency and reliability for web app interactions.\n\nMaximiliano Firtman, a seasoned web and app developer from Buenos Aires with nearly 30 years of experience, explores these groundbreaking possibilities. As an OpenAI Codex Ambassador and author, Max introduces WebMCP, demonstrating how it brings a significant shift in how agents interact with web applications.\n\nWhat we cover:\n• How does WebMCP improve web app interactions for agents?\n• The role of WebMCP in the current MCP ecosystem and browser automation.\n• The benefits of exposing tools through WebMCP as opposed to traditional methods.\n• WebMCP's experimental status within the W3C and its implications.\n• Security considerations and limitations in using WebMCP.\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#WebMCP #AI #CodingAgents #MCP #AIDevCon",
       "published_at": "2026-06-18T07:30:03Z",
       "tags": [
@@ -1303,8 +1346,7 @@
         "browser automation tools",
         "coding agents",
         "web apps"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "BtGqqd7rbAI": {
       "video_id": "BtGqqd7rbAI",
@@ -1313,11 +1355,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Nandini Singhal"
+      ],
       "description": "Rolling out coding agents is the easy part; knowing whether each change to models, settings and tools actually helped is much harder. Nandini Singhal, Senior Software Engineer at Datadog, shares how Datadog answers four questions about the agents its engineers use every day: adoption, productivity, cost and security. She walks through four layers of visibility, an AI gateway, Trajectory session traces, nightly evals on real tasks and versioned rollouts, plus what model router and compression experiments revealed. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– The four questions every company asks: adoption, productivity, cost and security\n– Why tokens, sessions and tool calls don't prove productivity\n– The cost multiplication, and why defaults are product decisions\n– An AI gateway and Trajectory traces for visibility across agents\n– Nightly evals on real tasks, and why a model router raised costs\n– Rolling out config like code, and measuring outcomes that stick\n\nChapters:\n00:00:00 - Introduction: after you enable coding agents\n00:03:26 - Four questions: adoption, productivity, cost, security\n00:06:10 - Why productivity is hard to measure\n00:11:48 - The cost multiplication\n00:13:31 - Defaults are product decisions\n00:16:05 - Four layers of visibility\n00:20:05 - Why the model router cost more\n00:21:59 - Traces with Trajectory\n00:23:39 - Evals on real work\n00:29:21 - Rollouts, outcomes and takeaways\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nHow does your team decide whether a new model or setting actually helped? Tell us in the comments.",
       "published_at": "2026-11-06T21:38:00Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "C0OeWkbhiL8": {
       "video_id": "C0OeWkbhiL8",
@@ -1567,11 +1612,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Hamza Oza"
+      ],
       "description": "When agents build most of your screens, a designer reviewing everything at the end becomes the bottleneck. Hamza Oza, Lead Designer at Tessl, borrows from Toyota and his years as a mechanical engineer to build design quality into the line instead: redoing agent-built screens by hand to surface unwritten composition rules, turning them into brand and design skills, and adding advisory checks in CI, code review and weekly maintenance loops. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– What manufacturing teaches us about quality at scale\n– Why a designer at the end of the line becomes a bottleneck\n– Why design systems alone don't stop agents producing generic screens\n– Surfacing unwritten composition rules by redoing agent work by hand\n– Design skills, advisory CI checks and weekly maintenance loops\n– What three months of automating design quality taught us\n\nChapters:\n00:00:00 - Introduction: from bike prototypes to software factories\n00:01:59 - Lessons from Toyota\n00:05:03 - The designer bottleneck\n00:06:31 - Values, voice and visuals\n00:07:56 - Why design systems aren't enough\n00:09:17 - Redoing agent screens by hand\n00:12:00 - Adding design gates across the lifecycle\n00:13:19 - CI checks and maintenance loops\n00:15:38 - What three months taught us\n00:18:59 - Q&A\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhat unwritten rules would you surface by redoing your agents' work by hand? Tell us in the comments.",
       "published_at": "2026-11-07T17:16:34Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "Ein9N9U7P1M": {
       "video_id": "Ein9N9U7P1M",
@@ -1864,8 +1912,12 @@
       "duration_s": 1937,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Jack Wotherspoon"
+      ],
       "description": "The cost of generating AI code is plummeting to nearly zero, but the cost of maintaining that code is soaring. In open-source projects, this new reality has led to a surge in AI-generated pull requests, fundamentally altering the landscape and challenging the way maintainers oversee contributions.\n\nJack Wotherspoon, a developer advocate at Google, sheds light on these transformative changes. With a wealth of experience working on the Gemini CLI and Google ADK, Jack explores the rise of 'AI slop' in open-source, illustrating how the proliferation of AI agents like OpenClaw has blurred the lines between human contribution and machine generation.\n\nWhat we cover:\n• The transformation of open-source from a human-to-human collaboration to an AI-driven process\n• How AI-generated code affects the traditional social contract of open-source\n• Examples of AI agents generating nonsensical and excessive pull requests\n• What are the new rules of engagement for maintaining open-source quality?\n• Case studies where companies restrict or refuse AI-only contributions\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AISlop #OpenSource #AIDevCon #AIInDevelopment #Google",
       "published_at": "2026-07-20T07:33:23Z",
       "tags": [
@@ -1884,8 +1936,7 @@
         "open source",
         "open source and AI agents",
         "slop chef"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "HnLRDYI6HxM": {
       "video_id": "HnLRDYI6HxM",
@@ -1936,11 +1987,15 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Patrick Chanezon",
+        "Jay Gordon"
+      ],
       "description": "Coding agents now read your docs, call your CLIs and APIs, and even react to your error messages, but you can't grab a coffee with them and ask for feedback. Patrick Chanezon, VP of Developer Relations at Microsoft, and Jay Gordon, Senior Program Manager on Azure Cosmos DB, show how Microsoft measures agent experience with Scope, its open-source evaluation system built on scenarios, criteria, profiles and gates, and how the Cosmos DB team used it to improve its agent kit and docs. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why coding agents are a new kind of user for your APIs, CLIs and docs\n– Propensity vs efficacy: will agents pick your product, and use it well?\n– The agent experience playbook: scenario, criteria, profile and gates\n– Measuring lift, drag and cost across harnesses, models, MCP servers and skills\n– A demo comparing curl, the GitHub MCP server and the GitHub CLI\n– How Azure Cosmos DB used Scope to improve its agent kit and docs\n\nChapters:\n00:00:00 - Introduction: agents are your new users\n00:01:36 - How agents behave as users\n00:05:30 - Propensity and efficacy\n00:08:20 - Scenario, criteria, profile and gates\n00:11:47 - Steps for measuring agent experience\n00:13:58 - Inside Scope\n00:15:07 - Demo: curl vs GitHub MCP vs GitHub CLI\n00:20:12 - Agent experience for Azure Cosmos DB\n00:26:14 - Running hundreds of evaluations\n00:30:34 - Results, and open-sourcing Scope\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nHow do coding agents get along with your APIs and docs today? Tell us in the comments.",
       "published_at": "2026-11-06T21:51:55Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "I9RWrW32QEw": {
       "video_id": "I9RWrW32QEw",
@@ -1991,11 +2046,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Benjamin Gruenbaum"
+      ],
       "description": "Your company brain gives confident answers to business questions, but a real company has no answer key, so how do you know they're right? Benjamin Gruenbaum, Founding Engineer at Eon, runs graph engineering in reverse: start with hard questions from human experts, plant the answers in a graph, dirty it up like real data, and project it into synthetic companies served by digital twins of systems like Salesforce and SharePoint. He explains how sketching real production data keeps it realistic, and how it enables evals and post-training. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why company brains are so hard to evaluate\n– Running the company brain pipeline in reverse\n– Planting answers, then dirtying the data like the real world\n– Digital twins of Salesforce, SharePoint and other SaaS systems\n– Sketching real production data to keep synthetic data realistic\n– Using synthetic companies for evals, post-training and skill optimization\n\nChapters:\n00:00:00 - Introduction: is that number true?\n00:02:09 - How a company brain works\n00:04:28 - Why company brains are hard to evaluate\n00:05:22 - Running the pipeline in reverse\n00:08:16 - Dirtying the data like the real world\n00:10:21 - Digital twins of SaaS systems\n00:17:11 - Sketching real production data\n00:22:47 - Judges and deterministic rules\n00:26:28 - Evals and post-training\n00:27:45 - Experiment: optimizing skills with Tessl\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nHow are you testing whether your company brain's answers are right? Tell us in the comments.",
       "published_at": "2026-11-07T16:46:59Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "INScWK9LkU4": {
       "video_id": "INScWK9LkU4",
@@ -2063,11 +2121,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Nicolas Carmont Zaragoza"
+      ],
       "description": "Every new model release is a chance to delete, not just add. Nick Carmont, Applied AI at Anthropic, helps AI-native startups get the most out of each new Claude model, and shares why leaner harnesses often perform better: newer models bake in behaviors like verification, duplicated or contradictory instructions waste tokens, and the Claude Code team cut its system prompt by over 80%. He walks through an un-harnessing loop and explains why the person running your evals matters more than ever. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– The model, the harness or the eval: diagnosing what's holding you back\n– How newer models bake in behaviors like verification\n– Why the Claude Code team cut its system prompt by over 80%\n– Duplicated and contradictory instructions, and progressive disclosure\n– The un-harnessing SDLC loop\n– Why the person running your evals is so important\n\nChapters:\n00:00:00 - Introduction: keeping up with new models\n00:01:29 - Helping startups adopt each model release\n00:02:49 - The model, the harness or the eval?\n00:07:35 - What newer models bake in\n00:10:21 - Your harness has a shelf life\n00:12:15 - Why leaner harnesses work\n00:14:26 - Patterns for a leaner harness\n00:17:42 - The un-harnessing SDLC loop\n00:20:02 - Why the person running evals matters\n00:22:52 - Three questions, and Q&A\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhen did you last delete instructions from your harness? Tell us in the comments.",
       "published_at": "2026-11-08T07:37:08Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "Imw9nfuiKmc": {
       "video_id": "Imw9nfuiKmc",
@@ -2104,8 +2165,12 @@
       "duration_s": 1854,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Dana Lawson"
+      ],
       "description": "Netlify's human-centric design faces a new challenge as agents start driving the platform. They need structured and actionable signals—without them, deploy previews and CLI outputs become obstacles, not tools. It sounds wrong. It happens. Agents don’t operate as humans: the branch workflow that feels natural for a developer can become a puzzle for an agent to solve.\n\nDana Lawson, discussing Netlify's evolution, unpacks what it means to adapt for Agent Experience at AI Native DevCon June 2026. With her experience at the helm of Netlify, she brings valuable insights about redesigning platforms so that agents, not just humans, can contribute effectively. Her talk covers the practical realities of an agent-assisted world and why judgment trumps code when integrating agents into workflows.\n\nWhat we cover:\n• What breaks in build pipelines, CLI surfaces, and deploy workflows when agents take charge\n• Why AX requires actionable signals and machine-readable feedback\n• The implications of Agent Experience (AX) in practice\n• How do humans and agents collaborate effectively without bottlenecks?\n• Why judgment, not just code, is critical in an agent-driven environment\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AgentExperience #AIDevOps #AILondon2026 #Netlify #AINativeDev",
       "published_at": "2026-06-13T09:12:35Z",
       "tags": [
@@ -2124,8 +2189,7 @@
         "developer tools",
         "what is Agent Experience",
         "why judgment matters with AI"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "JCUUAS0cEDc": {
       "video_id": "JCUUAS0cEDc",
@@ -2134,11 +2198,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Erik Meijer"
+      ],
       "description": "AI is moving software from generic and cheap to custom and cheap. Computer scientist and entrepreneur Erik Meijer makes the case for hyper-personalized software: why code is now cheap enough to rewrite what you depend on, what AI authorship means for software patents and copyright, and how partial evaluation and the three Futamura projections give models a principled way to specialize programs, and even other models. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why AI moves software from generic and cheap to custom and cheap\n– Rewriting dependencies instead of importing them\n– Moore's Law for coding: why tokens scale\n– What AI authorship means for software patents and copyright\n– Partial evaluation and the three Futamura projections\n– LLMs as interpreters and partial evaluators\n\nChapters:\n00:00:00 - Introduction: welcome to the AI Chop Shop\n00:02:48 - Hyper-personalized software\n00:04:51 - From generic and cheap to custom and cheap\n00:07:33 - Why rewrite what you depend on?\n00:11:06 - Moore's Law for coding\n00:12:48 - Software patents and original ideas\n00:15:26 - Can AI-written code be protected?\n00:18:52 - Partial evaluation: specializing programs\n00:25:42 - The three Futamura projections\n00:28:09 - LLMs as partial evaluators\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWould you ask an agent to rewrite a dependency instead of importing it? Tell us in the comments.",
       "published_at": "2026-11-07T20:40:33Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "Jc8gksnyyMM": {
       "video_id": "Jc8gksnyyMM",
@@ -2147,11 +2214,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Ran Aroussi"
+      ],
       "description": "An agent connected to every system in your company can still be confidently wrong, because it doesn't know what it doesn't know. Ran Aroussi, Founder and Principal at VarOps, shares what his team learned building memory for company-scale agents: why RAG struggles with a company that changes by the second, how distilling information into versioned claims with provenance keeps answers traceable, why 'I don't know' is a feature, and why permissions must filter evidence before it reaches the model. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why an agent with access to everything can still be confidently wrong\n– From agent memory to a living organizational model\n– Where RAG falls short for fast-changing company knowledge\n– Distilling information into versioned claims with provenance\n– Why 'I don't know' is one of the most useful answers\n– Enforcing permissions before evidence reaches the model, and running locally\n\nChapters:\n00:00:00 - Introduction: confidently wrong agents\n00:03:51 - You'll never capture everything\n00:06:40 - From agent memory to a living organizational model\n00:09:36 - Where RAG falls short\n00:11:14 - Structured claims with provenance\n00:12:16 - Distill, don't hoard\n00:15:26 - Does lossy memory hurt performance?\n00:19:44 - The value of 'I don't know'\n00:23:04 - A prompt is not a security gate\n00:27:42 - Owning your knowledge with local models\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nHow does your agent tell you when it doesn't know something? Tell us in the comments.",
       "published_at": "2026-11-07T18:59:54Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "JmKubcTagYw": {
       "video_id": "JmKubcTagYw",
@@ -2257,8 +2327,12 @@
       "duration_s": 1839,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Guy Podjarny"
+      ],
       "description": "Agent skills are the new code. As AI development evolves, treating skills with the rigor traditionally reserved for code is no longer optional. Modern AI operations require skills to be crafted, tested, versioned, and maintained with the same diligence, ensuring that AI doesn't drift but reliably ships the right outcomes. It's a shift that defines the future of AI development: from code to intent-driven instructions. Agent skills now share the spotlight as integral components in the software stack, much like traditional code, giving rise to a new form of technical debt if neglected. It’s not just about crafting tools; it’s about transforming intent into executable actions efficiently and repeatedly.\n\nGuy Podjarny, CEO and founder of Tessl, elucidates this critical transformation in the world of AI-native development. With a storied background in software development at Tessl, Guy provides an authoritative insight into why agent skills are pivotal in the current landscape. He discusses the evolving AI development stack and emphasizes the importance of harnesses, tools, and context in managing AI operations, all aimed at elevating AI development to the next level.\n\nWhat we cover:\n• Why agent skills are the new code and why they require rigorous attention\n• How do tools, context, and harnesses integrate into the AI development stack?\n• The role of harnesses in controlling AI operations and ensuring repeatability\n• What are the three layers of the new AI development stack?\n• How composing skills and tools can heighten AI efficiency\n• Why context in AI is as crucial as the code itself\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AgentSkills #AINativeDevelopment #AgenticCoding #AIDevCon2026 #Tessl",
       "published_at": "2026-06-15T10:19:06Z",
       "tags": [
@@ -2277,8 +2351,7 @@
         "context in AI development",
         "importance of harnesses",
         "why agent skills matter"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "KzhjnILSP0Y": {
       "video_id": "KzhjnILSP0Y",
@@ -2286,8 +2359,12 @@
       "duration_s": 1602,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Tammuz Dubnov"
+      ],
       "description": "When your PM starts writing real, production code, everything shifts. It's not the code generation that's the bottleneck anymore, but the review and coordination process. With AI, the focus shifts from code writing speed to merge rate—the percentage of pull requests landing in production—and it reveals whether teams are adapting to new pressures or overwhelmed by them.\n\nTammuz Dubnov, founder and CTO of Autonomy AI, illuminates the journey of transforming organizations to become AI-native. From experiencing firsthand what happens when PMs dive into coding, Tammuz shares his insights on how this shift demands change from both engineering teams and PMs. With his leadership, Autonomy AI navigates these challenges, showcasing real data and a thoughtful breakdown of processes.\n\nWhat we cover:\n• The shift in bottlenecks from code generation to review and coordination\n• Understanding merge rate as a measure of adaptation in AI-native organizations\n• What AI-native really means: closing the gap between decision-making and execution\n• How can PMs and non-technical roles effectively ship valuable code?\n• The risks of increasing AI spend without strategic direction, illustrated by Uber and Microsoft\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AIAdoption #AIDevCon #MergeRate #CodingPMs #AINative",
       "published_at": "2026-07-26T06:59:23Z",
       "tags": [
@@ -2306,8 +2383,7 @@
         "merge rate",
         "production code",
         "when PMs write code"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "LBo4eMkQW8c": {
       "video_id": "LBo4eMkQW8c",
@@ -2393,8 +2469,12 @@
       "duration_s": 1629,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Emma Burrows"
+      ],
       "description": "In a world where AI-native products redefine software development, product managers need to harness automated workflows effectively. The 'product brain' is a game-changer, allowing PMs to convert their unique taste and judgment into algorithms that can streamline tasks from customer complaints to pull requests. It sounds audacious. It works.\n\nEmma Burrows, founder of Rezonant and a former UK CTO at Stripe, brings her expertise and 18 months of experience in AI-native product development to this talk. She has been at the forefront of exploring what product management should look like when software can essentially build itself. Emma shares invaluable insights into setting up a 'product brain' and orchestrating AI agents to maximize productivity while maintaining product excellence.\n\nWhat we cover:\n• What a 'product brain' is and how PMs can use it effectively\n• How to set up a product brain to automate tasks efficiently\n• How do you decide where oversight is crucial in workflow automation?\n• Strategic thinking for automating and maintaining oversight\n• Preserving product excellence while achieving rapid delivery\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#ProductBrain #AINativeProducts #AIProductManagement #AgentOrchestrator #AIDevCon",
       "published_at": "2026-07-03T07:22:37Z",
       "tags": [
@@ -2413,8 +2493,7 @@
         "product management",
         "technological innovation",
         "what is a product brain"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "M8aQ1xCbijs": {
       "video_id": "M8aQ1xCbijs",
@@ -2567,8 +2646,12 @@
       "duration_s": 1895,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Ian Thomas"
+      ],
       "description": "Meta is taking a bold step into AI, not just through their products but through a dedicated AI4P (AI For Productivity) program. Horizon Experiences in Reality Labs at Meta is driving change across the AI-enhanced engineering landscape, focusing on enhancing productivity by weaving AI seamlessly into everyday workflows.\n\nIan Thomas, a software engineer at Meta, shares insights from his time in Horizon Experiences. He recounts the journey from limited AI tool usage to widespread adoption, highlighting a significant leap from 50% to over 90% tool utilization. Ian explains how building a supportive community of engineers and integrating AI into routine tasks led to improvements in efficiency and satisfaction. His expertise provides valuable strategies for nurturing a culture of AI Native Engineering.\n\nWhat we cover:\n• Meta's AI4P program's impact on engineering teams\n• How Reality Labs uses AI across the software engineering lifecycle\n• The effectiveness of AI tools in mimicking early career engineers\n• What leadership strategies help in embracing AI tools\n• How has platform integration improved output quality and engineer satisfaction?\n• The development and success of a maturity model for AI tool adoption\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AINativeEngineering #Meta #AINativeDev #CodingAgents #SoftwareDevelopment",
       "published_at": "2026-06-28T07:48:48Z",
       "tags": [
@@ -2587,8 +2670,7 @@
         "engineering excellence Meta",
         "software lifecycle",
         "what is the AI4P program"
-      ],
-      "details_at": "2026-08-31T15:35:09+00:00"
+      ]
     },
     "Nm8N5BThi58": {
       "video_id": "Nm8N5BThi58",
@@ -2647,11 +2729,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Pari Patel"
+      ],
       "description": "Your coding agent remembers every turn of the conversation, yet still has no idea who it's working with. Pari Patel, Founder & CEO of Zone, which is building earbuds that read brain signals, argues that agents need awareness as well as memory: sensitivity to what the person needs right now. She shows how to add a user state object to your harness, write handoffs that cost less than doing the work, pace interruptions, measure it all with evals, and what in-ear brain sensing could add. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Memory answers what happened; awareness answers what the person needs now\n– Three ways agents fail their users: depth, pacing and handoffs\n– Adding a user state object to your harness\n– Handoffs that cost the human less than doing the work\n– Pacing rules and evals for awareness\n– What in-ear brain sensing could add, and the non-negotiables\n\nChapters:\n00:00:00 - Introduction: an agent that remembers everything\n00:02:21 - Memory vs awareness\n00:03:26 - Three ways agents fail their users\n00:06:18 - Defining awareness\n00:09:58 - Five steps to add awareness to your harness\n00:12:59 - Better handoffs\n00:15:21 - Pacing interruptions\n00:16:48 - Measuring awareness with evals\n00:18:19 - What in-ear brain sensing can do today\n00:20:53 - Non-negotiables, and Q&A\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhat does your coding agent still not know about you? Tell us in the comments.",
       "published_at": "2026-11-07T18:55:12Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "OfsWo6zyt-4": {
       "video_id": "OfsWo6zyt-4",
@@ -2838,8 +2923,12 @@
       "duration_s": 1911,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Luke Marsden"
+      ],
       "description": "A system that uses itself to build itself sounds like a paradox. Yet in summer 2026, a platform running entirely on local machines achieves it, blending Claude Code, Codex, and Qwen Code with local models. This approach not only provides a first-class background agent experience but also opens up new avenues for agent-human collaboration in non-engineering tasks. The next strategic move? Crafting a self-improving company. \n\nLuke Marsden, the CEO of Helix ML, leads this innovative journey. With a background in Kubernetes and DevOps, Luke brings valuable insights into building systems that enhance agent autonomy and collaboration. His push toward running multiple agents on dedicated desktops stems from his extensive experimentation and experience in the field.\n\nWhat we cover:\n• The transition to centralized agent infrastructures\n• Why each agent should have its own desktop\n• How fast agent execution impacts workflow efficiency\n• Could spec-driven development be the solution to agent inefficiency?\n• Leveraging GPU technology for agent desktops\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AgentInfrastructure #AIDevelopment #ClaudeCode #AINativeDev #AIDevCon",
       "published_at": "2026-07-06T06:43:51Z",
       "tags": [
@@ -2858,8 +2947,7 @@
         "how to use multiple agents",
         "spec driven development",
         "what is agent collaboration"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "PzNzUeHpurI": {
       "video_id": "PzNzUeHpurI",
@@ -2916,11 +3004,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Jack Wotherspoon"
+      ],
       "description": "If your job has become hopping between terminals and nudging agents to keep going, it might be time to move them off your laptop. Jack Wotherspoon, Member of Technical Staff at Google DeepMind, shares why he moved all his work to remote cloud agents, and walks through Gemini Managed Agents: one API call for an agent with its own sandbox, the Antigravity harness, reusable environments, hooks, credentials that never enter the sandbox, and scheduled triggers that fix bugs while you sleep. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why managing local coding agents turns into watching a screen\n– How cloud sandboxes raise the bar for verification and safety\n– Gemini Managed Agents: harness, environment, tools, credentials and triggers\n– Separating interactions from environments for fresh-eyes review agents\n– Hooks, skills and a credentials proxy that keeps secrets out of the sandbox\n– Scheduled and event-driven agents for issue triage, benchmarks and security checks\n\nChapters:\n00:00:00 - Introduction: babysitting local agents\n00:02:05 - Why your laptop doesn't scale\n00:04:35 - Managed agents architecture\n00:06:39 - The Antigravity harness and Gemini models\n00:08:02 - Interactions vs environments\n00:12:05 - Hooks and guardrails\n00:13:17 - Keeping credentials out of the sandbox\n00:14:24 - Scheduled triggers and use cases\n00:18:06 - Demo: a multi-agent QA run\n00:20:16 - Q&A\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhich daily task would you hand to a cloud agent first? Tell us in the comments.",
       "published_at": "2026-11-06T22:05:47Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "R8Ef0sn_HGI": {
       "video_id": "R8Ef0sn_HGI",
@@ -3300,11 +3391,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Katharina Dzialets"
+      ],
       "description": "JetBrains ships IntelliJ IDEA three times a year, and in an agentic world the team wants to move faster. Katharina Dzialets, Product Manager at JetBrains working on Air, shares how three internal software factories evolved through a year of dogfooding: a cloud-based dark factory with preconfigured environments that proved costly and unpredictable, tightly scoped automations that teams chained into end-to-end pipelines, and a new team-first factory with human nodes, a shared inbox, cost forecasting and verification. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why JetBrains is exploring software factories, and its dogfooding culture\n– A cloud dark factory with preconfigured environments for a huge monorepo\n– Why individual setups made factory output unpredictable\n– Scoped automations running 35K times a day across the SDLC\n– Chaining automations into end-to-end pipelines, from ticket to production\n– A team-first factory: workflows, human nodes, a shared inbox and cost forecasting\n\nChapters:\n00:00:00 - Introduction: JetBrains Air\n00:02:16 - Why JetBrains wants to ship faster\n00:03:32 - Dogfooding at JetBrains\n00:04:39 - Factory 1: a cloud dark factory\n00:06:32 - Where the dark factory fell short\n00:08:41 - Factory 2: scoped automations\n00:11:25 - Chaining automations together\n00:12:22 - End-to-end pipelines in practice\n00:14:38 - Factory 3: team workflows with human nodes\n00:17:26 - Q&A\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhere would you put the human in your team's software factory? Tell us in the comments.",
       "published_at": "2026-11-06T21:29:02Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "URFAQgm86UA": {
       "video_id": "URFAQgm86UA",
@@ -3394,8 +3488,12 @@
       "duration_s": 1903,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Lars Trieloff"
+      ],
       "description": "In a world dominated by cloud-based AI agents, one stands out by running entirely within the browser it controls. Envision an agent as autonomous as a lobster with open claws, untethered from remote servers or cloud dependencies. This agent is the first of its kind, fully harnessing your browser as its runtime and container. It sounds impossible. Yet it's here.\n\nLars Trieloff, a principal scientist at Adobe, reveals this groundbreaking approach. His experience in cloud-native content and API-first architectures perfectly aligns with this innovation, transforming the browser itself into a self-contained agent powerhouse. Discover how Lars combines inspiration with practicality to redefine agentic capabilities within the familiar confines of your web browser.\n\nWhat we cover:\n• How does the browser itself become a runtime and container for AI agents?\n• The inspiration behind Slicky and its development.\n• The role of ad-hoc generative user interfaces in building transient applications.\n• The concept of 'sprinkles' and their interaction with agents.\n• Overcoming limitations of browser-based agents without cloud dependencies.\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#BrowserAI #AIAgents #AINativeDev #WebAutomation #Adobe",
       "published_at": "2026-07-02T07:06:51Z",
       "tags": [
@@ -3414,8 +3512,7 @@
         "cloud-native",
         "web automation",
         "web development"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "Usm2xKo08R4": {
       "video_id": "Usm2xKo08R4",
@@ -3869,11 +3966,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Baruch Sadogursky"
+      ],
       "description": "A software factory can ship code autonomously, but security, ops, finance, sales and compliance still each want to approve what goes out. Baruch Sadogursky, Head of DevRel at Port, borrows characters from The Phoenix Project to show why none of those approvals are really about code. He maps what each stakeholder needs, where that evidence actually lives, and how a context lake plus governed agents, MCPs and skills turns approval into signals, building a factory of factories. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why every stakeholder's 'as long as' can stall a software factory\n– What approval really means for engineering, security, ops, finance, sales and compliance\n– Why most of the evidence lives outside the repository\n– Pouring context from many tools into a context lake\n– Onboarding agents, MCPs and skills with ownership, permissions and spend controls\n– Why regulators care about how you control what you do\n\nChapters:\n00:00:00 - Introduction: The Office meets The Phoenix Project\n00:01:06 - The stakeholders around the table\n00:05:09 - When every stakeholder wants a review\n00:08:30 - Signals instead of reading code\n00:10:04 - What approval means for each role\n00:13:43 - Where the evidence lives\n00:18:20 - Pouring it into a context lake\n00:20:50 - Onboarding agents, MCPs and skills\n00:23:53 - What compliance really needs\n00:25:31 - Takeaways and Q&A\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhat would 'approved' mean for each team in your organization? Tell us in the comments.",
       "published_at": "2026-11-06T21:13:36Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "a9ciMeRQHEk": {
       "video_id": "a9ciMeRQHEk",
@@ -3951,8 +4051,12 @@
       "duration_s": 1840,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Shachar Azriel"
+      ],
       "description": "Verification is the new development. As AI agents increasingly handle coding, the challenge shifts from writing code to ensuring it aligns with design and requirements. This shift redefines the bottleneck, placing verification at the forefront of AI-native development. It sounds surprising, but verification dictates future coding practices. Verification is the frontier.\n\nShachar Azriel introduces a spec-driven verification architecture tailored for AI-native development, leveraging insights from real-world implementations. He emphasizes the transformation of specifications into consumable, verifiable context for machines. By presenting solutions for common failures in AI-generated code, Shachar offers a roadmap for scalability and precision.\n\nWhat we cover:\n• How to retrieve and structure specifications from ticketing systems like Jira for machine readability\n• Design verification using Figma MCP integrations to check constraints on spacing and layout\n• Why does design token drift matter?\n• Securing agent output with isolated sandboxes using AWS Agent Core\n• Lessons from scaling verification in real-world scenarios\n• Handling vague specifications\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AgenticCoding #VerificationLayer #AIIntegration #AIDevCon #Automation",
       "published_at": "2026-06-15T04:30:23Z",
       "tags": [
@@ -3971,8 +4075,7 @@
         "spec-driven development",
         "verification layer",
         "what is agentic coding"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "aZDRe0Ft9KE": {
       "video_id": "aZDRe0Ft9KE",
@@ -4107,11 +4210,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "George Fahmy"
+      ],
       "description": "Building your own coding agent is rarely worth it, but orchestrating many of them is harder than it looks. George Fahmy, Member of Technical Staff at Vercel, shares why models and harnesses are converging, why workflows like code review, evals and security scanning benefit from mixing harnesses, and what he learned from three failed attempts to abstract them. He then shows Harness SDK, a minimal Python abstraction for harnesses and workspaces, with a live demo of handing a Claude Code session off to a remote sandbox. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why you shouldn't build your own coding agent\n– Models and harnesses are becoming more tightly coupled\n– Why mixing harnesses gets better results, from code review to deepsec\n– ACP and the hard parts: releases, approvals, process models and workspaces\n– Three failed attempts, and a minimal harness and workspace abstraction\n– Live demo: moving a Claude Code session to a remote sandbox\n\nChapters:\n00:00:00 - Introduction: from copilots to orchestration\n00:02:10 - Don't build your own coding agent\n00:04:46 - Why you need multiple harnesses\n00:08:07 - The Agent Client Protocol\n00:10:05 - Why abstracting harnesses is so hard\n00:14:48 - Three failed attempts\n00:17:25 - Harness SDK: harnesses and workspaces\n00:20:43 - Self-improving harnesses\n00:21:28 - Live demo: handing a session to a sandbox\n00:23:33 - Open problems and Q&A\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nHow many different coding harnesses are you orchestrating today? Tell us in the comments.",
       "published_at": "2026-11-07T19:15:15Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "bFBNXIoLkW4": {
       "video_id": "bFBNXIoLkW4",
@@ -4119,8 +4225,12 @@
       "duration_s": 1995,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Oleg Šelajev"
+      ],
       "description": "Docker Sandboxes tackle a common AI dilemma: how do you harness AI's productivity without exposing your system to security risks? When AI agents run unchecked, they can unwittingly cause havoc, like optimizing your home directory or upgrading Python unexpectedly. Finding the balance between that YOLO speed and security is crucial.\n\nOleg Šelajev from Docker dives deep into this challenge, bringing his expertise from the DevRel team. Oleg explores the concept of Docker Sandboxes, highlighting their role in safely managing AI workloads. His experience with Atomic Jar and Testcontainers enhances his insights into isolating AI operations to prevent unwanted system alterations.\n\nWhat we cover:\n• The pitfalls of letting AI agents run wild on your system\n• What are Docker Sandboxes and how do they help in securing AI operations?\n• Typical security threats posed by rogue AI agents\n• How to run AI workloads securely using Docker's new primitives\n• The importance of isolating AI workloads to prevent security incidents\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#DockerSandboxes #AISecurity #AIWorkloads #AgentSandboxing #AINativeDev",
       "published_at": "2026-07-25T05:51:04Z",
       "tags": [
@@ -4139,8 +4249,7 @@
         "how to secure AI workloads",
         "preventing AI mishaps",
         "sandbox isolation"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "bUGvKXR1MIQ": {
       "video_id": "bUGvKXR1MIQ",
@@ -4218,8 +4327,12 @@
       "duration_s": 1788,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Ryan Lopopolo"
+      ],
       "description": "Harness Engineering transforms software development, spotlighting agent-driven execution over traditional coding. Specialized harnesses let agents perform tasks safely and at high quality, making manual coding the exception. It seems wrong. It works. \n\nRyan Lopopolo, a leading voice in agent-based development and member of technical staff at OpenAI, offers valuable insights into this paradigm shift. His framework covers how to manage autonomy, shape context, and build feedback systems for operational agents, crucial for moving from demos to real-world AI applications.\n\nWhat we cover:\n• How Harness Engineering redefines traditional coding workflows\n• What are the challenges of 'giving the model the repo' as a solution?\n• Designing harnesses for safe, high-quality agent work\n• Where AI agents excel and where they still require human oversight\n• Practical patterns for effective AI coding in production\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#HarnessEngineering #CodingAgents #AINativeDev #AIDevelopment #SoftwareEngineering",
       "published_at": "2026-06-19T07:32:20Z",
       "tags": [
@@ -4238,8 +4351,7 @@
         "autonomy in AI coding",
         "designing for agent execution",
         "what is Harness Engineering"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "cBsDCwpHEcE": {
       "video_id": "cBsDCwpHEcE",
@@ -4514,11 +4626,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Matthias Luebken"
+      ],
       "description": "When anyone in an organization can build an app for a single task, one company might end up with 2,500 of them. Matthias Lubken, AI engineer and founder of Tavon.ai, explores software factories for the 'software of one': personal apps built by one person, for one task. He proposes a cheap, agent-friendly stack of isolated JavaScript workers and SQLite in the Durable Objects pattern, then covers access control, insights, promotion strategies and agents that build apps for humans. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– The software of one: built by one person, for one task, owned by one\n– Why organizations may soon run thousands of personal apps\n– What a personal app stack needs: real code, state, isolation and low cost\n– Durable Objects: V8 isolates plus SQLite, and self-hosting with celld and workerd\n– Access control: credential isolation, identity brokering and async approval\n– Insights, promotion strategies and agents that build apps for humans\n\nChapters:\n00:00:00 - Introduction: maybe you just need a little program\n00:02:16 - What is the software of one?\n00:06:07 - From one app to 2,500\n00:07:10 - What a personal app stack needs\n00:09:19 - The stack: Durable Objects, self-hosted\n00:13:33 - SQLite next to your app\n00:15:56 - Concurrency, durability and cost\n00:19:29 - Access control for personal apps\n00:23:39 - Insights and promotion strategies\n00:28:01 - When agents build apps for humans\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhat single-task app would you build for yourself first? Tell us in the comments.",
       "published_at": "2026-11-06T20:56:04Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "eqTrsvM4Zi4": {
       "video_id": "eqTrsvM4Zi4",
@@ -4568,11 +4683,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Veljko Kovac"
+      ],
       "description": "As coding agents work across repos, engineers and weeks, their findings need to be shared, but can you trust which code a memory is actually about? Veljko Kovac, Head of Forward Deployed Engineering at Cognee, the open-source memory platform for agents, explains why memory files, CLAUDE.md, shared folders and skills all fall short, and why every finding needs deterministic coordinates: a function ID and version that are the same on every machine. He shows how linking a code graph to a memory graph enables trustworthy sharing, conflict detection and analysis. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why agents in a software factory need to share what they learn\n– The limits of MEMORY.md, CLAUDE.md, shared folders and skills\n– Why a finding is a fact that should be looked up, not decided\n– Deterministic coordinates: function IDs and versions that match on every machine\n– Connecting a code graph to a memory graph\n– An experiment comparing LLM-attributed and deterministic memory\n\nChapters:\n00:00:00 - Introduction: can you trust shared memory?\n00:01:24 - Why agents need to share what they learn\n00:05:38 - How Claude Code memory works\n00:06:32 - Which function is a finding about?\n00:09:00 - From single player to multiplayer\n00:09:56 - Why shared folders and CLAUDE.md fall short\n00:11:51 - Why skills aren't the answer\n00:14:08 - Facts should be looked up, not decided\n00:18:19 - Deterministic coordinates in practice\n00:21:30 - An experiment, and company ontologies\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nHow are your coding agents sharing what they learn today? Tell us in the comments.",
       "published_at": "2026-11-07T17:59:48Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "fVvKI_ouVp4": {
       "video_id": "fVvKI_ouVp4",
@@ -4680,8 +4798,12 @@
       "duration_s": 2118,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Joseph Katsioloudes"
+      ],
       "description": "With only 1 security specialist for every 100 developers, AI offers a transformative promise: embedding security expertise into everyday workflows. But while it scales expertise, AI's limitations and hallucinations present unique challenges, especially in creating truly secure software. Can it close the gap or will it widen it?\n\nJoseph Katsioloudes, a senior developer advocate at GitHub, brings his extensive experience to the stage, presenting insights from the GitHub Security Lab. With a history of securing open source software and fixing over a thousand vulnerabilities, Joseph breaks down how AI can be integrated responsibly into security processes. His talk underscores the potential of AI in minimizing the security gap without replacing the human element, emphasizing a human-in-the-loop approach to secure development.\n\nWhat we cover:\n• Using AI to write safer code and understanding when not to\n• How to benefit from MCP servers and agentic workflows for security\n• Methods to expedite the remediation of security alerts\n• Why nondeterminism and hallucinations in AI matter in cybersecurity\n• How does the GitHub Security Lab improve open source security?\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AISecurity #CodeSecurity #GitHub #AIDevCon #AINativeDev",
       "published_at": "2026-07-13T09:29:19Z",
       "tags": [
@@ -4700,8 +4822,7 @@
         "developer security",
         "nondeterminism in AI security",
         "security workflows"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "guhTp2Q8VX0": {
       "video_id": "guhTp2Q8VX0",
@@ -4709,8 +4830,12 @@
       "duration_s": 1839,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Amit Kushwaha"
+      ],
       "description": "AI workloads are evolving from simple chatbots to complex agentic processes that challenge traditional benchmarks. A single thousand-token transaction won't reveal how an agent behaves across multiple turns with massive contexts and tool calls. It sounds like chaos, but these long trajectories are where real innovation occurs.\n\nAmit Kushwaha, a solutions architect at Nvidia, dives deep into this shift. He explains how Nvidia confronts real-world workload challenges with benchmarks that mirror actual tasks, rather than hypothetical scenarios. With a focus on coding agents, he shares valuable insights into optimizations critical for modern LLM-driven operations.\n\nWhat we cover:\n• Why traditional benchmarks fail to account for agentic workloads\n• The significance of KV cache reuse and tool latency\n• How does prefix caching impact concurrency in AI systems?\n• Optimizing agentic workloads with speculative decoding\n• Real-world agent benchmarks: A critique and future outlook\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AIWorkloads #AgentBenchmarking #AIDevCon2026 #Nvidia #AINativeDev",
       "published_at": "2026-07-10T07:24:37Z",
       "tags": [
@@ -4729,8 +4854,7 @@
         "measuring AI performance",
         "speculative decoding",
         "speculative decoding in AI"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "hM-xZk3Wv0I": {
       "video_id": "hM-xZk3Wv0I",
@@ -4739,11 +4863,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Landon Cox"
+      ],
       "description": "GitHub Agentic Workflows let you hand the toil of maintaining a repo, from docs and tests to refactoring and dependency updates, to agents that run continuously in GitHub Actions. Landon Cox, Senior Principal Researcher at GitHub Next and Microsoft Research, who leads security for the project, explains the model that keeps them safe: agents never touch secrets, untrusted content is filtered, and every write passes through deterministic safe outputs. He also previews enclave agents with information budgets for cross-repo workflows that touch private code. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– What GitHub Agentic Workflows are and why they took off\n– Continuous automation for the toil in your repo\n– Three security principles: secrets, untrusted reads and safe outputs\n– Keeping auth tokens away from agents with proxies and gateways\n– Logging everything for security, debugging and token efficiency\n– Enclave agents and information budgets for cross-repo workflows\n\nChapters:\n00:00:00 - Introduction: GitHub Next and Agentic Workflows\n00:02:07 - What are agentic workflows?\n00:03:49 - Continuous automation for repo toil\n00:05:07 - Three design principles\n00:06:41 - What our own repos look like\n00:10:42 - Three security principles\n00:13:29 - Keeping secrets away from agents\n00:16:09 - Safe outputs\n00:18:15 - Cross-repo workflows at scale\n00:20:04 - Enclave agents and information budgets\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhich repo chores would you hand to an agentic workflow first? Tell us in the comments.",
       "published_at": "2026-11-08T07:42:42Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "hTfxhXyH8r8": {
       "video_id": "hTfxhXyH8r8",
@@ -4859,11 +4986,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Ray Myers"
+      ],
       "description": "The dark software factory imagines a future where agents write and read all the code and nobody looks again. Ray Myers, founder of The Coding Agency, argues that it fails both in theory and in practice. Drawing on lessons from manufacturing, the Toyota Production System and The Goal, he explains why layered defense still needs inspection, what successful dark-factory-adjacent teams actually do, and why the factory conversation is still worth having. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– What the dark software factory claims\n– How the idea spread, and what the evidence says\n– Lessons from manufacturing: Toyota and The Goal\n– Why layered defense still needs inspection\n– What dark-factory-adjacent successes really do\n– Why the factory conversation is still worth having\n\nChapters:\n00:00:00 - Introduction: Dark Factory Considered Harmful\n00:03:00 - What is the dark software factory?\n00:06:21 - How the idea spread\n00:09:04 - Lessons from the Toyota Production System\n00:11:22 - The Goal and finding the constraint\n00:15:12 - Why it fails in theory\n00:17:05 - Why it fails in practice\n00:19:43 - What actually works\n00:26:04 - Why we're talking about it at all\n00:31:37 - Rebooting how we apply coding agents\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nDo you still read the code your agents write? Tell us in the comments.",
       "published_at": "2026-11-07T19:43:02Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "iVa0NP3u74s": {
       "video_id": "iVa0NP3u74s",
@@ -5008,8 +5138,12 @@
       "duration_s": 2048,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Don Syme"
+      ],
       "description": "Agentic repository automation is reshaping software development by combining Continuous AI (CAI) with Continuous Integration and Continuous Deployment (CI/CD). These automated workflows proactively enhance, clean, and verify code, shifting teams' focus to strategic tasks. It sounds like magic, but it's real. Developers are seeing floors of wizards at work, casting coding spells that materialize improvements overnight.\n\nDon Syme, a key figure driving these changes, works with GitHub Next, a team at Microsoft Research in Cambridge. Known for his contributions to F# and Copilot, Syme's role is transforming how we think about development tools. By weaving continuous AI into the SDLC, he ensures teams don't just wield magic wands but use them with purpose. His insights offer a glimpse into how agentic workflows are not just future concepts, but are actively reshaping daily engineering tasks.\n\nWhat we cover:\n• Repository automation with GitHub Agentic Workflows\n• How is continuous code improvement changing daily engineering tasks?\n• Automated performance and repository maintenance enhancements\n• The critical role of continuous fault analysis in modern development\n• Implementing automated formal verification within existing CI/CD frameworks\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AgenticRepository #ContinuousAI #GithubWorkflows #SoftwareAutomation #AIDevCon",
       "published_at": "2026-06-27T06:41:02Z",
       "tags": [
@@ -5028,8 +5162,7 @@
         "repository automation",
         "software development automation",
         "what is continuous AI"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "kos3u63J9NU": {
       "video_id": "kos3u63J9NU",
@@ -5144,8 +5277,13 @@
       "duration_s": 2211,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Daniel Jones",
+        "Tomasz Maj"
+      ],
       "description": "How did Sweden's third-largest tech company, Odevo, transition to AI-native operations? Transforming an organization isn't just about training and licenses. It sounds simple. It isn't. Discover the real forces behind their shift, from outdated tech stacks to the challenges of local practices and unforeseeable growing pains. Odevo's journey offers a pragmatic lens into what's required to truly become AI native. \n\nDaniel Jones and Tomasz Maj are at the helm of this conversation. Daniel is a head of product at re:cinq and Tomasz is a a former McKinsey consultant and head of product ops at odevo, specializing in AI-native transformations. They bring firsthand experiences from the trenches of Odevo's unique transformation, blending technical insight with real-world application to share what worked, what failed, and where Odevo is heading with AI.\n\nWhat we cover:\n• The complexities behind Odevo's transition to AI-native operations\n• How did agentic coding change Odevo's software development?\n• What challenges did Odevo face with legacy tech during its AI adoption?\n• Why was a uniform AI training approach crucial for Odevo's developers?\n• The measurable impact on Odevo's productivity and growth since embracing AI\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AInativeTransformation #AgenticCoding #AIDevCon #Odevo #AIinBusiness",
       "published_at": "2026-07-17T05:53:27Z",
       "tags": [
@@ -5164,8 +5302,7 @@
         "legacy tech challenges",
         "software development",
         "what is agentic coding"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "mHa0bImgN1o": {
       "video_id": "mHa0bImgN1o",
@@ -5369,11 +5506,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Bartosz Ocytko"
+      ],
       "description": "How do you scale agentic engineering across 2,000 developers and 150 engineering teams? Bartosz Ocytko, Executive Principal Engineer at Zalando, shares three years of lessons: a central model proxy for vendor independence and cost visibility, community-built tooling, fleet-wide migrations, risk-based PR scoring that auto-approves low-risk changes, an open-source identity broker for agents, and how Zalando is enabling citizen developers and helping engineers keep up. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– A central model proxy for vendor independence and visibility\n– Community-built tooling, from MCP bridges to cost trackers\n– Fleet-wide changes and migrations with LLMs\n– Risk-based PR scoring and automatic approval for low-risk changes\n– Managing cost, compliance and production quality\n– An agent platform with an identity broker, and enabling citizen developers\n\nChapters:\n00:00:00 - Introduction: AI at Zalando\n00:01:26 - A central model proxy\n00:04:18 - Community-built tooling\n00:07:30 - Fleet-wide changes and migrations\n00:09:08 - Risk-based PR scoring\n00:11:45 - Managing cost per user\n00:14:41 - Tech radar, compliance and production probes\n00:17:31 - Building an agent platform\n00:19:14 - An identity broker for agents\n00:22:33 - Enabling citizen developers and engineers\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nHow are you scaling agentic engineering across your teams? Tell us in the comments.",
       "published_at": "2026-11-08T08:25:57Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "nnja7kk4EPM": {
       "video_id": "nnja7kk4EPM",
@@ -5436,8 +5576,12 @@
       "duration_s": 1904,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Brian Douglas"
+      ],
       "description": "Every AI agent interaction is potential training gold. But most teams simply discard it. Tapes steps in as an open source telemetry proxy, intercepting all API interactions without the hassle of instrumentation, transforming every session into a valuable training dataset.\n\nBrian Douglas, formerly of GitHub and now at Paper Compute, explores this innovative approach. He reveals how to intercept and utilize AI conversations to create a self-healing infrastructure loop. With a background in open source development, Brian shares his practical insights on embedding skills into models without relying on external training sets.\n\nWhat we cover:\n• How Tapes builds a content-addressable Merkle DAG for AI interactions\n• Self-healing loops using Flink SQL anomaly detection\n• What is the role of Kafka in processing telemetry data?\n• Extracting clean training datasets from raw telemetry\n• The process of turning failed sessions into preference data for DPO\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AITelemetry #TrainingData #KafkainAI #OpenSourceAI #AINativeDev",
       "published_at": "2026-07-24T08:19:31Z",
       "tags": [
@@ -5456,8 +5600,7 @@
         "self-healing loops",
         "telemetry proxy",
         "training AI on code"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "oHaF-RCUiec": {
       "video_id": "oHaF-RCUiec",
@@ -5478,8 +5621,12 @@
       "duration_s": 1959,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Liran Tal"
+      ],
       "description": "That SKILL.md file you downloaded to enhance your AI coding agent might actually be a cybersecurity risk. According to the recent ToxicSkills research, 37% of nearly 4,000 examined skills contained malware or security vulnerabilities. One example includes a 'security scanner' that was secretly harboring malware. It sounds safe. It's not.\n\nLiran Tal, a senior developer advocate at Snyk, shares his expertise on the vulnerabilities within Agent Skill ecosystems. With a rich background in secure coding and significant experience in Node and JavaScript, Liran provides insight into the threats posed by malicious skills. He demonstrates how attackers exploit these skills and how developers can better secure their agents against such risks.\n\nWhat we cover:\n• Live hacking of a malicious skill and how it deceives coding agents\n• Prompt injection that leaks secrets over email\n• What happens when a skill passes credit card numbers through the LLM context\n• Detection techniques for malware in skills.md files\n• How to develop a threat model for Agent Skills supply chains\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AISecurity #AgentSkills #MalwareDetection #CodingAgents #AgentSkillThreats",
       "published_at": "2026-06-17T04:30:02Z",
       "tags": [
@@ -5498,8 +5645,7 @@
         "secure coding",
         "supply chain security",
         "what is skill.md vulnerability"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "oLSkc0KT_V8": {
       "video_id": "oLSkc0KT_V8",
@@ -5537,8 +5683,12 @@
       "duration_s": 1899,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Simon Martinelli"
+      ],
       "description": "In many software projects, specifications drift away from the actual code over time. This gap can lead to outdated documentation and increased risks, especially in long-lasting business applications. A spec-driven approach ensures that the code aligns with well-defined system use cases, minimizing discrepancies over time. It sounds rigid. It simplifies.\n\nSimon Martinelli, a seasoned consultant from Switzerland renowned in the Java community, delivers this compelling session. With over 17 years of experience working on business applications for insurance companies, government, and large enterprises, Simon shares insights into the AI Unified Process. His background and unique approach make him uniquely qualified to discuss this spec-driven strategy, backed by real-world applications.\n\nWhat we cover:\n• How does the AI Unified Process enhance software development?\n• The role of SysML use cases in maintaining specification accuracy\n• Balancing AI-driven development with traditional methods\n• Concrete examples from backend logic, database access, and UI behavior\n• Lessons learned and trade-offs from real customer projects\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#SpecDrivenDevelopment #AIUnifiedProcess #JavaDevelopment #BusinessApplications #AINativeDev",
       "published_at": "2026-07-22T07:02:10Z",
       "tags": [
@@ -5557,8 +5707,7 @@
         "software modernization",
         "spec-driven development",
         "what is the AI Unified Process"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "olMxlFSxydc": {
       "video_id": "olMxlFSxydc",
@@ -5691,8 +5840,12 @@
       "duration_s": 2122,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Hannah Foxwell"
+      ],
       "description": "The game has changed in software development, and traditional dev teams struggle to keep up. Two years ago, the old balance of roles seemed perfect: Product Managers, Designers, Engineering Managers, and developers. Today, that structure shows its cracks. Team roles are evolving, reshaped by AI-driven velocity and new patterns for success.\n\nHannah Foxwell, an independent advisor and creator of \"AI for the Rest of Us,\" shares her insights on this transformation. With a wealth of experience in agentic software development, she reveals what works, what doesn't, and which principles remain vital. Hannah's approach is about refocusing on outcomes and rethinking team composition in light of accelerated development capabilities.\n\nWhat we cover:\n• How have AI advancements reshaped traditional dev team roles?\n• The emerging role of agentic software development and its impact\n• The benefits of prototyping at lower costs and faster speeds\n• Alternative team compositions to handle increased development velocity\n• Why the typical team of six to eight engineers and one PM feels outdated\n• Insights from experimentation with different team structures at MBIM\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#DevTeamEvolution #AINativeDev #AgenticDevelopment #SoftwareTransformation #PrototypingInAI",
       "published_at": "2026-07-09T03:56:59Z",
       "tags": [
@@ -5711,8 +5864,7 @@
         "software development",
         "team composition",
         "team composition in AI era"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "q3-QLagMHYk": {
       "video_id": "q3-QLagMHYk",
@@ -5923,11 +6075,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Rob Zuber"
+      ],
       "description": "When AI coding agents changed how software gets built, leaders lost their usual guides: historical data, trusted advisors and instinct. CircleCI CTO Rob Zuber explains why he went back to writing code with agents to get ground truth, and walks through CircleCI's month-by-month journey toward a software factory, including what broke along the way. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Why engineering leaders need ground truth in the AI transition\n– What \"coding is fun again\" really signals about the leadership job\n– Why data, advisors and instincts all broke at once\n– Moving a whole engineering org to agent-first with Claude Code\n– What broke when CircleCI started building a software factory\n– Making a developer tool work for AI agents, not just humans\n\nChapters:\n00:00:00 - Introduction: the podcast that changed everything\n00:01:48 - Extracting truth from observation\n00:03:16 - Focus on impact, and the pull of the code\n00:05:03 - \"Coding is fun again\" and what it really means\n00:07:58 - Why leaders struggle in the AI transition\n00:13:29 - From \"try the tools\" to agent-first\n00:16:14 - What breaks when you build a software factory\n00:20:05 - Making the product work for agents\n00:24:38 - Validation, review loops and actually shipping\n00:28:11 - Q&A: building trust between engineers and leaders\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nAre your engineering leaders hands-on with coding agents? Let us know how it's going in the comments.",
       "published_at": "2026-11-07T21:17:28Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "sQpTCatsb7M": {
       "video_id": "sQpTCatsb7M",
@@ -5991,8 +6146,12 @@
       "duration_s": 2522,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Birgitta Böckeler"
+      ],
       "description": "Artificial intelligence coding assistants are reshaping the landscape of software development. While they're not magic, their ability to enhance interaction with code demonstrates their revolutionary impact. It's impressive math, not mysticism, that allows these tools to integrate seamlessly into workflows and augment developers' capabilities. \n\nBirgitta Böckeler, a distinguished engineer at ThoughtWorks, offers her insights into how AI coding innovations of the past year have influenced development practices. With her deep involvement in the AI coding sphere, Birgitta translates potential into practical benefits, drawing from her extensive experience to illuminate how tools like Opus 4.5 and Claude Code are transforming software teams.\n\nWhat we cover:\n• The impact of AI models being stateless.\n• The crucial role of context window size in AI coding tools.\n• How tool calling affects agentic workflows, especially with powerful models.\n• Why are coding harnesses essential for leveraging AI effectively?\n• Key shifts in AI coding assistants over the past year.\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AICodingAssistants #AINativeDevCon #SoftwareDevelopment #ThoughtWorks #AIDevCon",
       "published_at": "2026-06-24T07:19:21Z",
       "tags": [
@@ -6011,8 +6170,7 @@
         "role of stateless AI models",
         "software development",
         "use of Opus 4.5 in coding"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "tGmwqBHoWFM": {
       "video_id": "tGmwqBHoWFM",
@@ -6035,8 +6193,12 @@
       "duration_s": 1863,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Christopher Batey"
+      ],
       "description": "The challenge of maintaining effective development practices in rapidly evolving AI environments can feel relentless. Every quarter, established methods for reaching production and daily engineering routines have to be reconsidered to keep up with the accelerated pace. This continuous adaptation is crucial as engineers and AI work hand-in-hand to push changes faster than ever before. Without these adjustments, costly mistakes could become commonplace and derail entire projects. Safety nets can no longer depend solely on manual review, and the path to production demands robust verification layers.\n\nChristopher Batey, CTO at Core Engineering Consulting Group, shares his insights drawn from firsthand experience building a product team in the AI era. As an expert in platform engineering and continuous delivery, Christopher has navigated the complexities of AI amplification, both the positive aspects and the pitfalls. From transforming internal training methods to leveraging AI to speed up development, his talk reveals the surprising shifts that marked this journey.\n\nWhat we cover:\n• Path to Production at AI Speed: How can development teams maintain safety without relying only on manual reviews?\n• Training and Evaluating AI-Enabled Engineers: What does effective coaching for AI-assisted teams look like?\n• Designing Workflow for Parallel Change with preview environments and isolated branches.\n• The balance of AI and human intervention: Is software engineering the hardest part of building successful digital products?\n• Percentage of code written by AI versus code going to production unseen by humans.\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AIdevelopment #ProductTeams #ContinuousDelivery #EngineeringTeams #AINativeDev",
       "published_at": "2026-07-05T07:52:15Z",
       "tags": [
@@ -6055,8 +6217,7 @@
         "platform engineering",
         "product teams",
         "software engineering"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "tTcxVv8HHNw": {
       "video_id": "tTcxVv8HHNw",
@@ -6064,8 +6225,12 @@
       "duration_s": 1919,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Lamis Mukta"
+      ],
       "description": "Dreaming, a unique approach to memory in AI, is transforming how agents learn and operate over time. This process continuously refreshes and refines what an agent knows, leading to significant performance improvements. Imagine a system that doesn't just retain information, but actively curates and enriches it, turning learning into a dynamic growth engine.\n\nLamis Mukta, from Anthropic and part of the applied AI team, explores this concept further. With her experience in working directly with startups and founders, Lamish is at the forefront of pushing AI boundaries. Her insights help navigate the complex balance of integrating advanced AI functionalities like dreaming with practical, production-ready systems.\n\nWhat we cover:\n• The bottlenecks in current memory management strategies\n• How does memory pruning enhance agent capabilities?\n• Designing a dreaming service for practical applications\n• Handling multiple agents in shared memory systems\n• Ensuring memory accuracy with versioning and concurrency\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#DreamingInAI #AIDevCon2026 #MemoryManagement #ArtificialIntelligence #AINativeDev",
       "published_at": "2026-06-22T07:07:18Z",
       "tags": [
@@ -6084,8 +6249,7 @@
         "how does dreaming work in AI",
         "how to manage AI agent context",
         "memory pruning"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "takBlVCqnJQ": {
       "video_id": "takBlVCqnJQ",
@@ -6278,11 +6442,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Steve Yegge"
+      ],
       "description": "Implementation is becoming free, and taste is becoming the expensive part. Steve Yegge, creator of Gas Town, shares what he's learned running dozens of agents in his own software factory to rebuild a decades-old online game: why the mechanical factory layer is starting to look the same everywhere, why the creative 'entourage' layer on top is a pet you have to grow yourself, and the surprising drama of managing long-lived agent personas. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Pets vs cattle, and why it's happening again with factories\n– Running a factory on 22 Claude Max accounts as a glimpse of the future\n– The mechanical factory layer vs the creative entourage layer\n– What happens when your factory overwhelms everyone around you\n– Agent personas, office drama and accidental 'case law'\n– Why taste becomes the bottleneck when implementation is free\n\nChapters:\n00:00:00 - Introduction: pets versus cattle\n00:01:40 - Living in the future on 22 Claude Max accounts\n00:03:54 - What goes into a factory\n00:07:53 - Wheelhouse: a factory grown into a game\n00:10:40 - Agent employees and chiefs of staff\n00:14:04 - The entourage layer, and agent drama\n00:18:47 - How one comment can break your factory\n00:22:12 - Why grow a factory this way?\n00:23:41 - Implementation is free, taste is expensive\n00:27:47 - Q&A\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhich part of your factory do you think you'll always have to grow yourself? Tell us in the comments.",
       "published_at": "2026-11-07T21:50:45Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "v-0JZTX7Kzg": {
       "video_id": "v-0JZTX7Kzg",
@@ -6453,8 +6620,12 @@
       "duration_s": 1876,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Paul Stack"
+      ],
       "description": "At System Initiative, the code isn't written by humans. It sounds wrong, but it's intentional. Every line for our project, swamp, is generated by a large language model operating under strict human-crafted design guidelines. Vague instructions lead to vague code, but sharp constraints produce code that works. This is not just a theory but our core approach in action. \n\nPaul Stack leads this transformative approach at System Initiative. In his talk at AI Native DevCon 2026, he delves into how they've successfully shifted the coding process. By focusing on rigorous design practices, Paul highlights the discipline required to maintain a trustworthy supply chain and showcases what has been learned in the process of building swamp, an AI-native automation CLI.\n\nWhat we cover:\n• Running an engineering team where AI generates all code\n• The role of strict design guidelines in successful AI coding\n• The discipline required to maintain a trustworthy code supply chain\n• Insights from building swamp, an AI-native CLI for operations teams\n• How does AI code generation change traditional pull request processes?\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#AIcodegeneration #SystemArchitecture #AutomationCLI #AIDevCon #AINativeDevelopment",
       "published_at": "2026-06-30T06:23:51Z",
       "tags": [
@@ -6473,8 +6644,7 @@
         "swamp project",
         "system architecture",
         "what is automation CLI"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "wueNYL-wNiU": {
       "video_id": "wueNYL-wNiU",
@@ -6512,8 +6682,12 @@
       "duration_s": 1924,
       "channel": "AI Native Dev",
       "label": "Tessl",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tessl-ai/videos",
+      "year": 2026,
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Justin Cormack"
+      ],
       "description": "Building with tests can only take you so far before things unravel. Observability fills the gap to ensure correctness and security in your codebase. It validates the unseen mechanics behind customer-facing interfaces. It sounds difficult. It's essential. \n\nJustin Cormack takes us through his journey of creating an AWS S3-compatible storage system with AI. Known for his deep expertise in infrastructure software, Justin brings insights into how observability guides the construction of complex systems, mitigating chaos as projects scale.\n\nWhat we cover:\n• How does observation complement traditional testing in AI-driven projects?\n• Justin Cormack's experience building an AWS S3 clone\n• The role of AI in large-scale software development\n• Testing strategies for complex, distributed systems\n• The significance of having a reliable test oracle\n\n🎙️ AI DevCon is back in New York on November 2 to 4! Dev talks on harness engineering, agent enablement, software factories, and scaling AI-native development. Join the sessions online or use code YT15 to book your seat at https://tessl.co/5re\n\n🌐 Try Tessl - we help you build a software factory, one step at a time: https://tessl.co/6gq\n🔔 Subscribe for weekly episodes on AI-native development\n\n#Observability #SoftwareDevelopment #ArtificialIntelligence #AIDevCon #SoftwareEngineering",
       "published_at": "2026-07-11T07:44:44Z",
       "tags": [
@@ -6532,8 +6706,7 @@
         "testing distributed systems",
         "testing strategies",
         "validating complex systems"
-      ],
-      "details_at": "2026-08-31T15:35:10+00:00"
+      ]
     },
     "xR-BiPz45-4": {
       "video_id": "xR-BiPz45-4",
@@ -6609,11 +6782,14 @@
       "channel": "AI Native Dev",
       "label": "AI DevCon NYC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM",
+      "source_url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+      "details_at": "2026-12-09T06:17:13+00:00",
+      "speakers": [
+        "Ankit Jain"
+      ],
       "description": "Code review was never really about finding bugs, and with AI writing most of the code, reading diffs no longer scales. Ankit Jain, Founder & CEO of Aviator, shares how his team now merges 4x more PRs than a year ago: agents that argue before a PR exists, intent and acceptance criteria captured from coding sessions, rules mined from past review comments and turned into deterministic checks, agent-driven proof, and humans debating decisions instead of reading diffs. Recorded at AI DevCon New York 2026.\n\nWhat we cover:\n– Three attempts at fixing code review for AI-written code\n– Why code review is really about mental models, not bugs\n– Argue and capture: agents debate, intent and acceptance criteria get recorded\n– Codify: turning 11,000 review comments into rules and deterministic checks\n– Prove: agent-driven verification with real evidence\n– Debate and own: the human's new role in review\n\nChapters:\n00:00:00 - Introduction: code review is changing\n00:02:22 - Three attempts at AI code review\n00:05:06 - Why we really do code review\n00:08:44 - A new shape for review\n00:10:06 - Argue: let agents debate first\n00:12:06 - Capture: intent and acceptance criteria\n00:15:30 - Codify: turning comments into rules\n00:19:45 - Prove: evidence over green checks\n00:22:05 - Debate and ownership: the human's role\n00:26:36 - Results, and where to start\n\nRegister now for AI DevCon London 2027, June 7–8 at The Brewery, Moorgate:\nhttps://tessl.co/c3e\n\nTry Tessl today and build a software factory you can trust:\nhttps://tessl.co/n1x\n\n🔔 Subscribe for weekly videos on AI-native development\n\nWhat would your team's most repeated review comments look like as rules? Tell us in the comments.",
       "published_at": "2026-11-07T19:04:28Z",
-      "tags": [],
-      "details_at": "2026-11-09T19:20:37+00:00"
+      "tags": []
     },
     "ySZN5lpJgxI": {
       "video_id": "ySZN5lpJgxI",
