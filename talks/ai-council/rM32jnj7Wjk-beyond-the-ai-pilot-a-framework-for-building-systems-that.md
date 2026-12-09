@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Kanishk Mittal"]
 channel: "AI Council"
 duration_min: 21
 published_at: 2026-06-16T18:45:29Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Beyond the AI Pilot: A Framework for Building Systems That Actually Deliver | InterSystems
 
-**Speaker not identified**
+**Kanishk Mittal**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `21 min`
 

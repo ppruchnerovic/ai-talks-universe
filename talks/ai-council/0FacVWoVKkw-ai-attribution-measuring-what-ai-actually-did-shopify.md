@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Jill Cates"]
 channel: "AI Council"
 duration_min: 21
 published_at: 2026-06-17T22:22:04Z
@@ -21,7 +21,7 @@ transcript: true
 
 # AI Attribution: Measuring What AI Actually Did | Shopify
 
-**Speaker not identified**
+**Jill Cates**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `21 min`
 

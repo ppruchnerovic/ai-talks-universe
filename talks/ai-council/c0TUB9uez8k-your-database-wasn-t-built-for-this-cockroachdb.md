@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Andy Kimball"]
 channel: "AI Council"
 duration_min: 33
 published_at: 2026-06-16T18:30:09Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Your Database Wasn't Built for This | CockroachDB
 
-**Speaker not identified**
+**Andy Kimball**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `33 min`
 

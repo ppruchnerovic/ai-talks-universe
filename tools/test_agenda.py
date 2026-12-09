@@ -630,5 +630,131 @@ with tempfile.TemporaryDirectory() as tmp:
 check("the rerun test restored what it replaced",
       (S.SEEDS, A.SEEDS, A.fetch, A.atu.load_registry, A.atu.load_talks, A.atu.load_catalog) == saved and "x-conf" not in A.ADAPTERS)
 
+# ── 15. Sessionize (ai-devcon-tessl) ─────────────────────────────────────────
+FIX = pathlib.Path(__file__).parent / "fixtures" / "agenda"
+tsess = A.parse_sessionize((FIX / "ai-devcon-tessl-2026-sessionize.json").read_text(encoding="utf-8"))
+check("sessionize: service sessions are skipped, every other session is kept",
+      len(tsess) == 6 and "Lunch" not in [x["title"] for x in tsess], repr([x["title"] for x in tsess]))
+check("sessionize: speakers are resolved from ids to fullName, in the session's order",
+      next(x for x in tsess if x["title"].startswith("From Pipelines"))["speakers"]
+      == ["Stephane Jourdan", "Pini Reznik", "Maurilio Cometto", "Simon Rohrer"], repr(tsess))
+check("sessionize: the date is the local day of startsAt", {x["date"] for x in tsess} == {"2026-06-01"}, repr(tsess))
+check("sessionize: a session without speakers keeps an empty list",
+      next(x for x in tsess if x["title"].startswith("Book Signing"))["speakers"] == [], repr(tsess))
+TV = A.tessl_variants
+check("tessl: 'Speaker - Title - AI Native DevCon June 2026' gives the title and the speaker claim",
+      TV("Dana Lawson - Built for Humans. Now Agents Are Here. - AI Native DevCon June 2026")
+      == [("Built for Humans. Now Agents Are Here.", "Dana Lawson")])
+check("tessl: a title that itself holds ' - ' splits at the first one only",
+      TV("Dave Farley - Vibe Coding - Is this really the best we can do? - AI Native DevCon June 2026")
+      == [("Vibe Coding - Is this really the best we can do?", "Dave Farley")])
+for suffix in ("AI DevCon 2026", "AI DevCon June 2026", "AI Native DevCon June 26", "DevCon26", "AI DevCon '26", "AI Native DevCon"):
+    check(f"tessl: the edition suffix '{suffix}' is stripped", TV(f"Jane Doe - A Title - {suffix}") == [("A Title", "Jane Doe")],
+          repr(TV(f"Jane Doe - A Title - {suffix}")))
+for title in ("Jane Doe - A Title - AI DevCon 2025", "Jane Doe - A Title | DevCon Fall 2025", "Jane Doe - A Title",
+              "A Title - AI Native DevCon June 2026", "Skills Everywhere: AI Native DevCon London 2026"):
+    check(f"tessl: no variant for {title!r} (other year, no suffix, or no speaker)", TV(title) == [], repr(TV(title)))
+tt = [talk("tessl000001", "Dana Lawson - Built for Humans. Now Agents Are Here. - AI Native DevCon June 2026"),
+      talk("tessl000002", "Marc Sloan - Agents on the canvas with tldraw - AI Native DevCon June 2026"),
+      talk("tessl000003", "Skills are the new Code", pub="2026-05-30T12:00:00Z"),
+      talk("tessl000004", "Stephane Jourdan, Simon Rohrer & Pini Reznik - From Pipelines to Prompts: Surviving the Shift to AI - AI DevCon '26")]
+tr = A.match_sessions(tsess, tt, 2026, TV)
+check("tessl: the speaker-prefixed upload matches its session", ("tessl000001", "Built for Humans. Now Agents Are Here.") in ids(tr), show(tr))
+check("tessl: a prefix naming a person the agenda does not list is a speaker-conflict",
+      ("tessl000002", "speaker-conflict") in why_t(tr), show(tr))
+check("tessl: an upload older than the session does not match it", ("tessl000003", "no-session") in why_t(tr), show(tr))
+check("tessl: a prefix naming a subset of the session's speakers matches",
+      ("tessl000004", "From Pipelines to Prompts: Surviving the Shift to AI") in ids(tr), show(tr))
+ad = A.ADAPTERS["ai-devcon-tessl"]
+check("tessl: the adapter reads both 2026 editions from Sessionize and never tessl.io",
+      [u for u, _, _ in A.agenda_sources(ad)] == ["https://sessionize.com/api/v2/24edz0ti/view/All",
+                                                  "https://sessionize.com/api/v2/dcbso6w5/view/All"]
+      and all("tessl.io" not in u for u, _, _ in A.agenda_sources(ad)) and ad["year"] == 2026)
+
+# ── 16. AI Council: the agenda links each recording ──────────────────────────
+csess = A.parse_aicouncil((FIX / "ai-council-2026.html").read_text(encoding="utf-8"))
+check("aicouncil: the talks are read from the joined flight chunks, the 2025 talk left out",
+      [x["title"] for x in csess] == ["Great Infra for Background Agents", "What comes after Deep Learning?",
+                                       "How we made Trail of Bits AI-Native (so far)", "Modern Inference for Modern Workloads",
+                                       "A Talk Without a Recording"], repr([x["title"] for x in csess]))
+check("aicouncil: speakers, companies and the video id come along",
+      csess[0]["speakers"] == ["Neil Movva"] and csess[0]["companies"] == ["Sail Research"]
+      and csess[0]["video_id"] == "Gpjr-PlehnQ" and csess[0]["date"] == "2026-05-12", repr(csess[0]))
+check("aicouncil: a '$undefined' video id is no video id", csess[-1]["video_id"] is None, repr(csess[-1]))
+CV = A.aicouncil_variants
+check("aicouncil: 'Title | Company' gives the title with a company claim",
+      CV("Great Infra for Background Agents | Sail") == [("Great Infra for Background Agents", None, "Sail")])
+check("aicouncil: a title without ' | ' has no variant", CV("Great Infra for Background Agents") == [])
+ct = [talk("Gpjr-PlehnQ", "Great Infra for Background Agents | Sail", pub="2026-06-16T12:00:00Z"),
+      talk("otherid0001", "What comes after Deep Learning? | Together AI", pub="2026-06-16T12:00:00Z"),
+      talk("otherid0002", "How we made Trail of Bits AI-Native (so far)", pub="2026-06-16T12:00:00Z"),
+      talk("novid000001", "A Talk Without a Recording | NoVidCo", pub="2026-06-16T12:00:00Z")]
+cr = A.match_sessions(csess, ct, 2026, CV)
+check("aicouncil: a company spelt differently still matches when the agenda links this very video",
+      ("Gpjr-PlehnQ", "Great Infra for Background Agents") in ids(cr), show(cr))
+check("aicouncil: the right title and company on another video than the agenda links is a speaker-conflict",
+      ("otherid0001", "speaker-conflict") in why_t(cr), show(cr))
+check("aicouncil: the exact title on another video than the agenda links is a speaker-conflict too",
+      ("otherid0002", "speaker-conflict") in why_t(cr), show(cr))
+check("aicouncil: without a video id the company has to be the session's", ("novid000001", "A Talk Without a Recording") in ids(cr), show(cr))
+check("aicouncil: the video id alone never makes a match (the title stays the key)",
+      ("Modern Inference for Modern Workloads", "no-talk") in why_s(A.match_sessions(
+          csess, [talk("B3axq9qPOVw", "Beyond the API: Modern Inference for Modern Workloads", pub="2026-06-16T12:00:00Z")], 2026, CV)))
+
+# ── 17. company claims ───────────────────────────────────────────────────────
+SC = A._same_company
+for a_, b_, want in (("Microsoft AI", "Microsoft", True), ("DeepMind", "Google DeepMind", True), ("Google", "Google DeepMind", True),
+                     ("Together AI", "Together AI", True), ("Uber", "Spotify", False), ("AI", "Together AI", False),
+                     ("Labs", "Incept Labs", False), ("Deep", "DeepMind", False), ("Mind", "Google DeepMind", False), ("", "X", False)):
+    check(f"same company: {a_!r} vs {b_!r} is {want}", SC(a_, b_) is want)
+check("a company claim reads each side of the agenda's 'A / B'",
+      A._names_company("Gemma", {"companies": ["Google DeepMind / Gemma"]})
+      and A._names_company("Together AI", {"companies": ["Together AI / LightSeek"]}))
+check("a session that lists no company vouches for none", not A._names_company("Discord", {"companies": []}))
+
+# ── 18. Ray Summit: the vLLM schedule and the featured speakers ──────────────
+vsess = A.parse_vllm_conference((FIX / "ray-summit-2026-vllm.html").read_text(encoding="utf-8"))
+check("vllm: only articles after 'Conference schedule' are sessions (the speaker cards are not)",
+      len(vsess) == 6 and all(x["speakers"] for x in vsess), repr([x["title"] for x in vsess]))
+check("vllm: the day header gives the date, in the 2026 edition",
+      [x["date"] for x in vsess] == ["2026-08-25"] * 3 + ["2026-08-26"] * 3, repr([x["date"] for x in vsess]))
+check("vllm: 'Name (Company)' splits into the speaker and the company",
+      vsess[0]["speakers"] == ["Woosuk Kwon", "Zachary Xi"] and vsess[0]["companies"] == ["Inferact"], repr(vsess[0]))
+check("vllm: a company with a slash inside the brackets stays one company",
+      vsess[2]["companies"] == ["PyTorch / Meta"] and vsess[2]["speakers"] == ["Richard Zou"], repr(vsess[2]))
+check("vllm: a page without the schedule gives nothing", A.parse_vllm_conference("<html>no schedule</html>") == [])
+rsess = A.parse_raysummit_speakers((FIX / "ray-summit-2026-anyscale.html").read_text(encoding="utf-8"))
+check("ray summit: 'Presenting Keynote' cards and non-speaker entries are skipped",
+      [x["title"] for x in rsess] == ["Scaling Machine Learning at Discord: Our Journey with Ray and Anyscale",
+                                      "Apple Maps on Ray: Batch Inference and LLM Evaluation at Scale", "Ray and MAI-Thinking-1"],
+      repr([x["title"] for x in rsess]))
+check("ray summit: the affiliation is the company; a speaker without one has none",
+      rsess[2]["companies"] == ["Microsoft"] and rsess[0]["companies"] == [] and rsess[1]["speakers"] == ["Jack Li"], repr(rsess))
+check("ray summit: the first day of the summit stands in for the date", {x["date"] for x in rsess} == {"2026-08-24"})
+RV = A.raysummit_variants
+check("ray summit: 'Title | Company | Ray Summit 2026' gives the title with a company claim",
+      RV("Ray and MAI-Thinking-1 | Microsoft AI | Ray Summit 2026") == [("Ray and MAI-Thinking-1", None, "Microsoft AI")])
+check("ray summit: 'Title | Ray Summit 2026' gives the title alone", RV("A Talk | Ray Summit 2026") == [("A Talk", None)])
+for title in ("A Talk | Capital One | Ray Summit 2025", "A Talk | Ray Summit 2025", "A Talk | Apple"):
+    check(f"ray summit: no variant for {title!r}", RV(title) == [], repr(RV(title)))
+rt = [talk("raysummit01", "Ray and MAI-Thinking-1 | Microsoft AI | Ray Summit 2026", pub="2026-09-17T12:00:00Z"),
+      talk("raysummit02", "Apple Maps on Ray: Batch Inference and LLM Evaluation at Scale | Uber | Ray Summit 2026", pub="2026-09-17T12:00:00Z"),
+      talk("raysummit03", "Scaling Machine Learning at Discord: Our Journey with Ray and Anyscale | Discord | Ray Summit 2026",
+           pub="2026-09-17T12:00:00Z"),
+      talk("raysummit04", "State of vLLM 2026 | Inferact | Ray Summit 2026", pub="2026-09-17T12:00:00Z"),
+      talk("raysummit05", "PyTorch <3 vLLM | Ray Summit 2025", pub="2026-09-17T12:00:00Z")]
+rr = A.match_sessions(vsess + rsess, rt, 2026, RV)
+check("ray summit: the company claim matches a spelling of the speaker's company", ("raysummit01", "Ray and MAI-Thinking-1") in ids(rr), show(rr))
+check("ray summit: another company on the right title is a speaker-conflict", ("raysummit02", "speaker-conflict") in why_t(rr), show(rr))
+check("ray summit: a session without a company vouches for no company claim", ("raysummit03", "speaker-conflict") in why_t(rr), show(rr))
+check("ray summit: a vLLM schedule session matches", ("raysummit04", "State of vLLM 2026") in ids(rr), show(rr))
+check("ray summit: another edition's suffix is not stripped", ("raysummit05", "no-session") in why_t(rr), show(rr))
+check("ray summit: each page has its own parser",
+      [p for _, _, p in A.agenda_sources(A.ADAPTERS["ray-summit"])] == [A.parse_vllm_conference, A.parse_raysummit_speakers])
+check("agenda_sources: a one-page adapter is its url, cache and parse",
+      A.agenda_sources(A.ADAPTERS["the-ai-conference"])
+      == [(A.ADAPTERS["the-ai-conference"]["url"], "agenda-app.html", A.parse_aiconference)])
+check("every adapter is for the 2026 edition", {a["year"] for a in A.ADAPTERS.values() if isinstance(a.get("year"), int)} == {2026})
+
 print(f"\n{len(FAILS)} failed" if FAILS else "\nall agenda checks passed")
 sys.exit(1 if FAILS else 0)

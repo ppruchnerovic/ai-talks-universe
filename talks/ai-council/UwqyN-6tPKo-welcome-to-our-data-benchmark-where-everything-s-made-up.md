@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Izzy Miller"]
 channel: "AI Council"
 duration_min: 34
 published_at: 2026-06-17T22:34:18Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Welcome to Our Data Benchmark, Where Everything's Made Up and the Points Don't Matter
 
-**Speaker not identified**
+**Izzy Miller**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `34 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Avik Basu"]
 channel: "AI Council"
 duration_min: 32
 published_at: 2026-06-17T22:23:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Prediction to Uplift: Causal Modeling for Better Decisions | Intuit
 
-**Speaker not identified**
+**Avik Basu**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `32 min`
 

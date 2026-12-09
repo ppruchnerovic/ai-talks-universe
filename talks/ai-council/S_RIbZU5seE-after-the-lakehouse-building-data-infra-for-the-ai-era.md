@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Yury Izrailevsky", "Nikita Shamgunov", "Jamin Ball", "Carl Perry"]
 channel: "AI Council"
 duration_min: 45
 published_at: 2026-06-16T17:00:24Z
@@ -21,7 +21,7 @@ transcript: true
 
 # After the Lakehouse: Building Data Infra for the AI Era
 
-**Speaker not identified**
+**Yury Izrailevsky, Nikita Shamgunov, Jamin Ball, Carl Perry**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `45 min`
 

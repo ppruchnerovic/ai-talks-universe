@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Amruta Moktali"]
 channel: "AI Council"
 duration_min: 30
 published_at: 2026-06-16T18:45:07Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Agents Break Data Security — And Here's What You Do About It | Skyflow
 
-**Speaker not identified**
+**Amruta Moktali**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `30 min`
 

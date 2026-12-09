@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Neil Movva"]
 channel: "AI Council"
 duration_min: 22
 published_at: 2026-06-21T18:12:03Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Great Infra for Background Agents | Sail
 
-**Speaker not identified**
+**Neil Movva**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `22 min`
 

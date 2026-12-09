@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Omead Pooladzandi"]
 channel: "AI Council"
 duration_min: 22
 published_at: 2026-06-17T23:59:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Making Neural Networks Smaller: Quantization and Pruning | PrismML
 
-**Speaker not identified**
+**Omead Pooladzandi**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `22 min`
 

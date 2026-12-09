@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Kaushik Iska"]
 channel: "AI Council"
 duration_min: 15
 published_at: 2026-06-16T18:45:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Postgres to ClickHouse and Back: Building a Unified OLTP + OLAP Database for AI Workloads
 
-**Speaker not identified**
+**Kaushik Iska**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `15 min`
 

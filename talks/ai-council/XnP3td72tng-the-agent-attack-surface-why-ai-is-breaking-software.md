@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Feross Aboukhadijeh"]
 channel: "AI Council"
 duration_min: 42
 published_at: 2026-06-17T22:35:52Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Agent Attack Surface: Why AI Is Breaking Software Security As We Know It | Socket
 
-**Speaker not identified**
+**Feross Aboukhadijeh**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `42 min`
 

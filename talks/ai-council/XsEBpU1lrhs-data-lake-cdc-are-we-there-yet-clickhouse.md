@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Marta Paes"]
 channel: "AI Council"
 duration_min: 16
 published_at: 2026-06-18T22:16:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Data Lake CDC: Are we there yet? | ClickHouse
 
-**Speaker not identified**
+**Marta Paes**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `16 min`
 

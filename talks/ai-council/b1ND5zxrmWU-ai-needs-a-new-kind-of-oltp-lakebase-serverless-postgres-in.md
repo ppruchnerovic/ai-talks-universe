@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Stas Kelvich"]
 channel: "AI Council"
 duration_min: 15
 published_at: 2026-06-16T18:45:02Z
@@ -21,7 +21,7 @@ transcript: true
 
 # AI Needs a New Kind of OLTP: Lakebase & Serverless Postgres in the Agent Era | Databricks
 
-**Speaker not identified**
+**Stas Kelvich**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `15 min`
 

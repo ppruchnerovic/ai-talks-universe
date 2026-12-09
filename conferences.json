@@ -175,7 +175,8 @@
       "match": "Ray Summit|RaySummit",
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLzTswPQNepXnD-PksryocyeOPdK6CyZw6", "label": "Ray Summit 2025 keynotes", "year": 2025},
-        {"type": "channel", "url": "https://www.youtube.com/@anyscale/videos", "label": "Anyscale", "first": 400}
+        {"type": "channel", "url": "https://www.youtube.com/@anyscale/videos", "label": "Anyscale", "first": 400},
+        {"type": "videos", "seed": "ray-summit-2026.json", "url": "https://www.anyscale.com/ray-summit/2026", "label": "Anyscale", "year": 2026}
       ]
     },
     {
@@ -263,7 +264,8 @@
       "priority": 2,
       "min_duration": 300,
       "sources": [
-        {"type": "channel", "url": "https://www.youtube.com/c/DataCouncil/videos", "label": "Data Council / AI Council", "first": 500}
+        {"type": "channel", "url": "https://www.youtube.com/c/DataCouncil/videos", "label": "Data Council / AI Council", "first": 500},
+        {"type": "videos", "seed": "ai-council-2026.json", "url": "https://www.aicouncil.com/past-events/2026", "label": "Data Council / AI Council", "year": 2026}
       ]
     },
     {

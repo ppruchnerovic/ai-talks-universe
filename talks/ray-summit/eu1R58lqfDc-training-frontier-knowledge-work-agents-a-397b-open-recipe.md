@@ -7,7 +7,7 @@ conference_name: "Ray Summit (Anyscale)"
 category: "Practitioner AI conferences"
 edition: "Anyscale"
 year: 2026
-speakers: []
+speakers: ["Edward Hu"]
 channel: "Anyscale"
 duration_min: 39
 published_at: 2026-09-17T16:01:51Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Training Frontier Knowledge Work Agents: A 397B Open Recipe with SkyRL | Mercor | Ray Summit 2026
 
-**Speaker not identified**
+**Edward Hu**
 
 `Ray Summit (Anyscale)` · `Anyscale` · `2026` · `39 min`
 

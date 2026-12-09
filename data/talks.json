@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T07:20:24+00:00",
+  "generated_at": "2026-12-09T00:30:57+00:00",
   "source": "YouTube playlists and channels listed in conferences.json, plus InfoQ's own presentation pages",
   "ai_filter": true,
   "min_year": 2023,
@@ -143546,7 +143546,9 @@
       "slug": "amd-and-vllm-what-s-new-amd-ray-summit-2026",
       "title": "AMD and vLLM: What's New | AMD | Ray Summit 2026",
       "description": "vLLM and AMD AITER are moving ROCm support beyond simple porting through workload-aware kernel orchestration, with benchmarks showing 1.2 to 4.4x throughput gains across AMD Instinct GPUs.\n\nAt Ray Summit 2026, Douglas Lehr, Engineering Fellow at AMD, covers ROCM_AITER_FA's explicit routing of mixed prefill, extend, and decode traffic to specialized kernels, along with batch reordering, chunked long-context processing, hardware-optimized KV cache layouts, and AITER MLA backends for DeepSeek-class models.\n\nYou'll leave with a clear picture of how software-hardware co-design turns ROCm into a high-performance production serving platform.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Douglas Lehr"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -143566,7 +143568,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -144291,7 +144293,9 @@
       "slug": "highly-compressed-gemma-models-with-custom-quantization",
       "title": "Highly Compressed Gemma Models with Custom Quantization-Aware Training | DeepMind | Ray Summit 2026",
       "description": "Gemma's custom quantization work produces highly compressed quantization-aware training checkpoints while preserving model quality.\n\nAt Ray Summit 2026, Sara Smoot, Software Engineering Manager at Google DeepMind, covers how quantization methods, checkpoint design, and serving integration work together to reduce memory requirements and inference costs, along with practical considerations for deploying these compressed models with vLLM.\n\nYou'll leave knowing what it takes to serve highly compressed Gemma models in production.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Sara Smoot"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -144311,7 +144315,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -144851,7 +144855,9 @@
       "slug": "nvidia-and-vllm-full-stack-collaboration-for-deepseek-and",
       "title": "NVIDIA and vLLM Full-Stack Collaboration for DeepSeek and MiniMax Performance | Ray Summit 2026",
       "description": "NVIDIA and the vLLM community collaborated to deliver record-setting DeepSeek and MiniMax performance in the SemiAnalysis InferenceX benchmark.\n\nAt Ray Summit 2026, Siyuan Fu, Software Engineer at NVIDIA, covers the full-stack optimization path, from kernel-level improvements powered by FlashInfer to distributed serving capabilities enabled by NVIDIA Dynamo, and shows how these contributions help vLLM users reach higher throughput, lower latency, and more efficient inference on NVIDIA GPUs.\n\nYou'll leave with a map of the optimizations and where they land in your stack.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Siyuan Fu"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -144871,7 +144877,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -144941,7 +144947,9 @@
       "slug": "performant-training-for-all-workstreams-latitude-ai-ray",
       "title": "Performant Training for All Workstreams | Latitude AI | Ray Summit 2026",
       "description": "GPU utilization is a useful first signal, but past a point it decorrelates from real progress: a busy GPU is not always a fast one. Throughput maps directly to faster training, lower cost, and shorter iteration loops, so it is the metric Latitude optimizes against.\n\nAt Ray Summit 2026, Nicolas Cebron and Krishna Toshniwal from Latitude AI show how they tune the three stages that determine throughput together, the Ray Data pipeline, data transfer onto the GPU, and the training step, measuring each with Ray actors that report per-stage speed and rolling the signals into a fleet-wide live dashboard with one-click profiles for any run.\n\nYou'll leave with the throughput gains this made possible and a blueprint for making training throughput a metric your whole org watches and steadily drives up.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLZNaJyYZRPdo\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Krishna Toshniwal"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -144961,7 +144969,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -145150,7 +145158,9 @@
       "slug": "ray-and-mai-thinking-1-microsoft-ai-ray-summit-2026",
       "title": "Ray and MAI-Thinking-1 | Microsoft AI | Ray Summit 2026",
       "description": "Microsoft AI adopted Ray to support end-to-end large reasoning model development, from pretraining and evals to RL post-training.\n\nAt Ray Summit 2026, Shaowei Su, Cheng Liu, and Pawel Beza from Microsoft AI cover Ray with heterogeneous support across Kubernetes and Slurm, scaling Ray with multi-cluster setups, topology-aware scheduling, and benchmarks around GCS, and fault tolerance for both pretraining and RL.\n\nYou'll leave with lessons from building MAI-Thinking-1 on Ray.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLZNaJyYZRPdo\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Shaowei Su"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -145171,7 +145181,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -145901,7 +145911,10 @@
       "slug": "serving-vllm-on-agentic-production-workloads-inferact-ray",
       "title": "Serving vLLM on Agentic Production Workloads | Inferact | Ray Summit 2026",
       "description": "Agentic production traffic brings long multi-turn sessions, heavy prefix reuse, and bursty, heterogeneous requests that challenge conventional serving.\n\nAt Ray Summit 2026, Yifan Qiao and Zijing Liu from Inferact explain how vLLM addresses those patterns through independently scaled prefill/decode disaggregation, turn-aware serving, and session and correlation hints that improve prefix caching, prefetching, and eviction. They also cover distributed KV cache transfer and storage with Mooncake and multi-tier offloading, allowing cached context to move across turns and instances instead of being recomputed.\n\nYou'll leave with practical guidance for architecting and tuning vLLM deployments for production agents.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Yifan Qiao",
+        "Zijing Liu"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -145922,7 +145935,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -145931,7 +145944,9 @@
       "slug": "serving-vllm-on-intel-gpus-cpus-and-gaudi-intel-ray-summit",
       "title": "Serving vLLM on Intel GPUs, CPUs, and Gaudi | Intel | Ray Summit 2026",
       "description": "A technical deep dive into vLLM on Intel platforms.\n\nAt Ray Summit 2026, Chendi Xue, AI Software Engineer at Intel, introduces Intel's optimized attention, mixture-of-experts, and GEMM operators powered by Triton and SYCL, shows how Intel's next-generation GPUs support native sub-8-bit microscaling formats (MXFP8/MXFP4), demonstrates how decoupling compute-bound prefill and memory-bound decode onto dedicated nodes eliminates inter-token latency spikes, and highlights Intel's backend support for vLLM-Omni for any-to-any multimodal models spanning text, video, and audio.\n\nYou'll leave with a map of vLLM performance across Intel GPUs, CPUs, and Gaudi.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Chendi Xue"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -145951,7 +145966,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -146021,7 +146036,10 @@
       "slug": "state-of-vllm-2026-inferact-ray-summit-2026",
       "title": "State of vLLM 2026 | Inferact | Ray Summit 2026",
       "description": "vLLM's engine, ecosystem, and contributor base are all growing fast. This talk surveys where the project stands and the roadmap ahead.\n\nAt Ray Summit 2026, Woosuk Kwon and Zachary Xi of Inferact cover the Flat Model and Model Runner V2 migrations, disaggregated serving with multi-tier KV offloading, speculative decoding toward 1000+ TPS, and production-grade quantized KV cache compression, plus the infrastructure, CI, and security work needed to support a rapidly growing contributor base and the expanding ecosystem around quantization, speculation, RL frameworks, and vLLM-Omni for real-time multimodal models.\n\nYou'll leave current on vLLM across its engine, ecosystem, and open-source practices.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Woosuk Kwon",
+        "Zachary Xi"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -146041,7 +146059,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -146140,7 +146158,9 @@
       "slug": "torchspec-speculative-decoding-training-at-scale-together",
       "title": "TorchSpec: Speculative Decoding Training at Scale | Together AI | Ray Summit 2026",
       "description": "TorchSpec is a torch-native speculative decoding training framework built on Ray, with a disaggregated design that lets each side of drafter training scale independently. Draft models trained with TorchSpec for large models such as Kimi K2.5 have accumulated more than 500K downloads on Hugging Face.\n\nAt Ray Summit 2026, Yubo Wang, ML Research Engineer at Together AI / LightSeek, introduces the framework and the disaggregated approach to training speculative decoding draft models.\n\nYou'll leave knowing how to train drafters for large models at scale.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Fred Wang"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -146160,7 +146180,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -146230,7 +146250,9 @@
       "slug": "training-frontier-knowledge-work-agents-a-397b-open-recipe",
       "title": "Training Frontier Knowledge Work Agents: A 397B Open Recipe with SkyRL | Mercor | Ray Summit 2026",
       "description": "Mercor RL-post-trained agents to climb APEX-Agents, its benchmark of real knowledge work tasks in investment banking, consulting, and law, scaling model size from 35B to 397B using 20 H200 nodes on Ray, with a headline run improving Pass@1 from 16.11% to 27.29%. The full recipe is open source.\n\nAt Ray Summit 2026, Edward Hu and Charlie Ruan from Mercor walk through making data RL-ready and driving harness error rates near zero before training starts, making agent loops token-in-token-out, the algorithmic choices that mattered in practice, generalization studies across held-out harnesses and datasets, and a transparent per-step cost breakdown of what a run like this actually costs.\n\nYou'll leave seeing why Mercor treats post-training as a platform decision across compute backends, harnesses, and data.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLZNaJyYZRPdo\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Edward Hu"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -146251,7 +146273,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -146501,7 +146523,9 @@
       "slug": "why-current-ai-cannot-truly-see-the-world-elorian-ai-ray",
       "title": "Why Current AI Cannot Truly See the World | Elorian AI | Ray Summit 2026",
       "description": "Frontier AI models score 80 to 90 percent on standard benchmarks like MMMU, yet fall to pieces on visual tasks any 6-year-old handles effortlessly, like counting objects in an image or navigating a maze.\n\nAt Ray Summit 2026, Andrew Dai, co-founder of Elorian AI, draws on 12 years at Google Brain and DeepMind, where he co-led development on GLaM, PaLM 2, and Gemini, to describe the challenges in visual reasoning for current models and a new approach to solving them.\n\nYou'll leave understanding why the gap exists and what closing it takes.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLZNaJyYZRPdo\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nX: https://x.com/anyscalecompute",
-      "speakers": [],
+      "speakers": [
+        "Andrew Dai"
+      ],
       "conference": "ray-summit",
       "conference_name": "Ray Summit (Anyscale)",
       "category": "Practitioner AI conferences",
@@ -146519,7 +146543,7 @@
       "conference_site": "https://www.anyscale.com/ray-summit/2026",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
       "has_details": true
     },
     {
@@ -200047,7 +200071,9 @@
       "slug": "5-lessons-from-the-classroom-for-evaluating-agents-dev",
       "title": "5 Lessons from the Classroom for Evaluating Agents | Dev Interrupted",
       "description": "[2026 - DAY 2 - ANALYTICS & DATA SCI] Education researchers have spent a century figuring out how to build environments where complex, unpredictable systems self-correct through structured feedback. Software engineers building AI agents are solving the exact same problem from scratch and ignoring all of it. This talk bridges that gap. I'm a former classroom teacher turned AI engineer, and I'll walk you through five pedagogical frameworks that map directly to eval design patterns for AI agents: backward design (define success criteria before you build), formative assessment (eval continuously, not just at the end), rubric design (multi-dimensional scoring instead of pass/fail), error analysis (categorize failure modes because same symptom doesn't mean same cause), and differentiated feedback (the agent, the user, and the knowledge base each need their own signal channel). What ties them together is back pressure: each framework is a way to capture signal from problems and route it to where it drives change. That's what makes a system self-correcting instead of just self-reporting. Most AI observability is still about watching systems after the fact. This talk is about designing systems where the eval layer captures back pressure from failures and feeds it back upstream, so the system iterates on itself. I've built production agents and won hackathons with this approach, and the core insight is simple: the best eval systems aren't tests, they're environments. And nobody knows more about designing those environments than teachers.\n\nSPEAKER:\nAndrew Zigler - GTM Engineer, LinearB & Podcast Host, Dev Interrupted\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Andrew Zigler"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200071,7 +200097,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200113,7 +200139,12 @@
       "slug": "after-the-lakehouse-building-data-infra-for-the-ai-era",
       "title": "After the Lakehouse: Building Data Infra for the AI Era",
       "description": "[2026 - Day 2 - KEYNOTE] The lakehouse architecture solved a real problem — but AI has rewritten the requirements. Latency, compute separation, vector workloads, real-time inference pipelines: the demands look nothing like they did five years ago. Three engineers who helped build the modern data stack join us to debate what's actually changing under the hood, what's being thrown out, and what the next five years look like for the teams who have to ship on top of it.\n\nPANELISTS:\nYury Izrailevsky - Co-founder & President, ClickHouse\nNikita Shamgunov - VP of Engineering, Databricks\nCarl Perry - Head of Analytics, Snowflake\nJamin Ball - Partner, Altimeter (Moderator)\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Yury Izrailevsky",
+        "Nikita Shamgunov",
+        "Jamin Ball",
+        "Carl Perry"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200136,7 +200167,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200145,7 +200176,9 @@
       "slug": "agentic-ai-from-risk-awareness-to-practical-control-noma",
       "title": "Agentic AI: From Risk Awareness to Practical Control | Noma Security",
       "description": "[2026 - DAY 3 - AI SECURITY & SAFETY] If you would not hand an intern your credentials, payment data, and production access, do not hand them to an AI agent without understanding the risk. Agentic systems do more than generate content. They take action across tools, data stores, and workflows with delegated authority. That shifts the trust boundary, expands identity and data risk, and stretches governance. This session explores practical controls security teams can apply now.\n\nSPEAKER:\nDiana Kelley - CISO, Noma Security\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Diana Kelley"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200168,7 +200201,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200177,7 +200210,9 @@
       "slug": "agents-are-eating-the-semantic-layer-zenlytic",
       "title": "Agents Are Eating the Semantic Layer | Zenlytic",
       "description": "[2026 - DAY 2 - ANALYTICS & DATA SCI] When LLMs first hit the scene, the consensus was clear: you need a semantic layer for reliable, accurate results. The benchmarks proved it. The research confirmed it. I believed it too (and was one of the first voices saying so).\n\nThen the models got better. And the consensus stopped being true.\n\nToday, a semantic layer doesn't give your agent accuracy. It gives your agent a ceiling. It limits flexibility, constrains the questions your agent can answer, and forces you to anticipate every question in advance. That's not how data in enterprises actually works.\n\nThis talk covers where the semantic layer falls short, what we built instead, and how to architect agents that gather and create business context dynamically, without sacrificing governance or trust.\n\nSPEAKER:\nPaul Blankley - CTO & Co-founder, Zenlytic\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Paul Blankley"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200200,7 +200235,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200209,7 +200244,9 @@
       "slug": "agents-break-data-security-and-here-s-what-you-do-about-it",
       "title": "Agents Break Data Security — And Here's What You Do About It | Skyflow",
       "description": "[2026 - DAY 1 - WORKSHOP] AI Engineering teams are trying to secure AI systems built from components that didn't exist a year ago: agents, tools, memory, context graphs, orchestration frameworks. Traditional security wasn't built for any of this.\n\nHere are 3 things practitioners are getting wrong right now:\n- Agents are the new microservices\n- Memory is where sensitive data goes to retire\n- Your AI supply chain just got bigger than your software supply chain.\n\nThis session covers real architectures, real failure modes, and what runtime data control actually needs to look like when agents are making access decisions you never anticipated.\n\nSPEAKER:\nAmruta Moktali - Chief Product Officer, Skyflow\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Amruta Moktali"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200232,7 +200269,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200241,7 +200278,9 @@
       "slug": "agents-will-need-trillions-of-databases-let-s-give-it-to",
       "title": "Agents will need trillions of databases. Let's give it to them! | Turso",
       "description": "[2026 - DAY 1 - AGENT INFRASTRUCTURE] The same way computing for agents is evolving into sandboxes, data infrastructure for agents will necessitate the provisioning and maintenance of trillions of databases. From agent memory, session data, to the mind-boggling number of databases vibe-coded applications will need, it is clear we need databases that come online instantly and are individually cheap. SQLite is widely acknowledged to have the right shape for this, but it also at the same time lacks the extended feature set that modern applications need. In this talk we will present Turso, an open- source rewrite of SQLite in Rust, that keeps full compatibility with its file-based nature while expanding what it can do.\n\nSPEAKER:\nGlauber Costa - CEO, Turso\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Glauber Costa"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200263,7 +200302,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200272,7 +200311,9 @@
       "slug": "ai-attribution-measuring-what-ai-actually-did-shopify",
       "title": "AI Attribution: Measuring What AI Actually Did | Shopify",
       "description": "[2026 - DAY 2 - ANALYTICS & DATA SCI] As AI features become standard across products, teams face a critical measurement challenge: understanding how much AI actually contributed to user outcomes.\n\nThis talk introduces a practical framework for AI attribution — measuring not just whether users engaged with an AI feature, but the degree to which AI shaped the final result. We'll cover the full spectrum: from full acceptance, to partial edits, to abandoned attempts where users generated output but ultimately reverted to manual input. We'll explore AI attribution measurement approaches and a clearer understanding of how to assess AI feature impact.\n\nSPEAKER:\nJill Cates - Senior Data Scientist, Shopify\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Jill Cates"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200294,7 +200335,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200303,7 +200344,10 @@
       "slug": "ai-launchpad-2026-cocoindex",
       "title": "AI Launchpad 2026: CocoIndex",
       "description": "CocoIndex fills the gap of context layer for AI where it continuously takes source and transforms it incrementally on source change or logic change to serve live AI agents, at scale\n\nSPEAKERS:\nLinghua Jin - Co-founder & CEO, CocoIndex\nGeorge He - Co-founder & CTO, CocoIndex\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Linghua Jin",
+        "George He"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200325,7 +200369,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200334,7 +200378,9 @@
       "slug": "ai-launchpad-2026-golden-analytics",
       "title": "AI Launchpad 2026: Golden Analytics",
       "description": "Golden Analytics is an AI-native business intelligence (BI) platform designed to automate mechanical data tasks like data prep, visualization, and presentation generation\n\nSPEAKER:\nFrancois Ajenstat - Founder & CEO, Golden Analytics\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Francois Ajenstat"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200357,7 +200403,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200366,7 +200412,9 @@
       "slug": "ai-launchpad-2026-logicstar-ai",
       "title": "AI Launchpad 2026: LogicStar AI",
       "description": "LogicStar finds, investigates, and resolves code issues that matter before they become incidents\n\nSPEAKER:\nMark Niklas Mueller - Co-founder & CTO, LogicStar AI\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Mark Niklas Mueller"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200386,7 +200434,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200395,7 +200443,9 @@
       "slug": "ai-launchpad-2026-mixtrain",
       "title": "AI Launchpad 2026: Mixtrain",
       "description": "Mixtrain provides infrastructure for the full post-training lifecycle, spanning data curation, training, evaluation, and deployment\n\nSPEAKER:\nDharmesh Kakadia - Founder & CEO, Mixtrain\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Dharmesh Kakadia"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200417,7 +200467,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200426,7 +200476,9 @@
       "slug": "ai-launchpad-2026-pavo",
       "title": "AI Launchpad 2026: Pavo",
       "description": "Pavo builds systems-first intelligence for the enterprise: self-evolving knowledge systems, agent societies, and world models that learn from experience to optimize business outcomes.\n\nSPEAKER:\nRishabh Mehrotra - Co-founder & CEO, Pavo AI\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Rishabh Mehrotra"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200448,7 +200500,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200457,7 +200509,10 @@
       "slug": "ai-launchpad-2026-sutro",
       "title": "AI Launchpad 2026: Sutro",
       "description": "Sutro enables AI teams to build high-volume, expert-aligned models they can trust at scale, reducing manual review time by 90% and inference costs by 80%\n\nSPEAKERS:\nSeth Kimmel - Founder & CEO, Sutro\nColin Parsons - COO, Sutro\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Seth Kimmel",
+        "Colin Parsons"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200479,7 +200534,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200488,7 +200543,9 @@
       "slug": "ai-needs-a-new-kind-of-oltp-lakebase-serverless-postgres-in",
       "title": "AI Needs a New Kind of OLTP: Lakebase & Serverless Postgres in the Agent Era | Databricks",
       "description": "[2026 - DAY 1 - DATA ENG & DATABASES] AI agents are driving a new category of operational databases, creating workloads that look nothing like traditional SaaS traffic. In Lakebase today, over 80 percent of new databases are created programmatically by agents rather than humans, resulting in extreme burstiness, highly ephemeral environments, and large volumes of short lived databases. These patterns push classic OLTP assumptions, including always on instances, steady traffic, and tightly coupled storage and compute, beyond their limits. In this talk, we will explain why existing databases struggle with agent workloads and how a new OLTP design emerges from separating storage and compute, enabling fast autoscaling, true scale to zero, and database branching that allows agents to run experiments and roll back state instantly. Using Lakebase and serverless Postgres as a concrete example, we will share practical design lessons for anyone building data infrastructure in the agent era.\n\nSPEAKER:\nStas Kelvich - Principal Software Engineer, Databricks & Neon.com co-founder\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Stas Kelvich"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200511,7 +200568,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200520,7 +200577,10 @@
       "slug": "benchmarking-ai-agents-against-realistic-analytical-tasks",
       "title": "Benchmarking AI Agents Against Realistic Analytical Tasks with ADE-bench",
       "description": "[2026 - DAY 2 - CODING AGENTS] There are many benchmarks that attempt to measure how well LLMs and AI agents can write SQL queries or do complicated statistical analysis. But as most practitioners know, this is only a small part of our job. Before we can write a query, we have to figure out the business context behind the question. We have figure out which tables to use in a messy database. We have to make subjective decisions about vaguely defined problems. All of this makes benchmarking analytical agents difficult.\n\nWe built a new benchmark—ADE-bench—that aspires to do exactly that. It gives agents complex analytical environments to work in and ambiguous tasks to solve, and measures how well they perform.\n\nIn this talk, we'll share how we built the benchmark, the results of our tests, a bunch of things we learned along the way, and what we think is coming next.\n\nThe benchmark harness is open source, and can be found here: https://github.com/dbt-labs/ade-bench\n\nSPEAKERS:\nBenn Stancil - Founder, Mode (acquired by ThoughtSpot)\nJason Ganz - Director, DX + AI, dbt Labs\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Benn Stancil",
+        "Jason Ganz"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200544,7 +200604,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200553,7 +200613,9 @@
       "slug": "beyond-the-ai-pilot-a-framework-for-building-systems-that",
       "title": "Beyond the AI Pilot: A Framework for Building Systems That Actually Deliver | InterSystems",
       "description": "[2026 - DAY 3 - APPLIED AI] Most enterprise AI initiatives do not fail because models are weak. They fail for two more basic reasons: 1) AI is not given a reliable way to read business context or take action across systems, and 2) organizations do not translate ambitious AI visions into clearly defined outcomes, projects, and next steps.\nIn other words, the problem is often both architectural and operational.\n\nThis session introduces a practical framework for making enterprise AI actually work. On the technical side, I will outline two core ideas: a Read Contract, which gives AI governed and auditable access to live business context, and a Write Contract, which defines how AI can safely and reliably execute actions across enterprise systems. On the execution side, I will show why AI initiatives also need a more disciplined planning model - one that breaks the vision down into concrete outcomes, projects, and tasks rather than leaving teams stuck with broad aspirations and disconnected pilots. Attendees will leave with a clear framework for diagnosing why AI efforts stall, designing stronger foundations for production use, and turning AI strategy into executable enterprise delivery.\n\nSPEAKER:\nKanishk Mittal - Principal Technology Architect, InterSystems\nLink to worksheet: https://kanishkmittal.com/talks/ai-council-2026-worksheet.pdf\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Kanishk Mittal"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200575,7 +200637,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200616,7 +200678,12 @@
       "slug": "born-different-how-ai-natives-build-startups",
       "title": "Born Different: How AI Natives Build Startups",
       "description": "[2026 - Day 1 - KEYNOTE] The playbook for building a startup hasn't changed much in 20 years - until now. Fewer people, different skills, and a completely different sense of what's possible. A new generation of founders is shipping products with smaller teams, moving faster, and using AI across every function. Join a group of AI-native founders for a candid look at how they're actually using AI inside their own companies - in their workflows, their code, their ops - and what the shape of their teams looks like as a result.\n\nPANELISTS:\nAlex Mashrabov - Co-founder & CEO, Higgsfield\nSilas Alberti - Founding Team, Cognition\nNikhil Benesch - CTO,  turbopuffer\nBrie Wolfson - Chief Marketing Officer, Colossus / Positive Sum (Moderator)\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Nikhil Benesch",
+        "Alex Mashrabov",
+        "Silas Alberti",
+        "Brie Wolfson"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200638,7 +200705,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200647,7 +200714,9 @@
       "slug": "breaking-the-proof-of-concept-cycle-stop-prototyping-and",
       "title": "Breaking the Proof-of-Concept Cycle: Stop Prototyping and Get Into Production | GitLab",
       "description": "[2026 - DAY 3 - APPLIED AI] Most organizations are experimenting with AI at work. Proof of concepts are thriving in small-scale silos, but how can you scale those wins across an enterprise? This talk discusses the symptoms that trap teams in the cycle of perpetual prototyping and provides a practical framework for breaking through common technical, organizational, and cultural barriers to scale. Learn how to plan for production from day one and turn your AI experiments into solutions that stick.\n\nSPEAKER:\nNaheil McAvinue - Director, Enterprise Analytics & Data Science, Gitlab\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Naheil McAvinue"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200669,7 +200738,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200678,7 +200747,9 @@
       "slug": "build-trustworthy-llm-apps-powered-by-agentic-evals-meta",
       "title": "Build Trustworthy LLM Apps Powered by Agentic Evals | Meta",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] Agentic AI has certainly secured mindspace of industry. As more & more people continue to play with LLMs, they begin developing an intuition aka vibes around whether LLM is performing the task at hand well or not. While usecases like math problem, classification are easier to verify; generative content creation etc are not. Adding agents to the mix makes things lot more complex. This talk will highlight the particular challenges one may face as they continue their journey towards productionizing their Agentic application: outputs are non deterministic, ground truth is hard to find, and what used to work before no longer does. Yet \"\"\"\"LGTM\"\"\"\" isn't a deployment strategy.\n\nWhile typical LLM chatbot can be seen as a more sophisticated Google search, we're beginning to expect more from Agents: Don't just give an answer but actually perform the task. Security, bias, privacy etc suddenly become non-negotiable. Only after we handle these complexities, we can unblock real usecases in healthcare, finance, legal etc.\n\nThis talk tackles why agent evaluation is fundamentally harder than traditional ML testing: multi-step reasoning chains, tool use side effects & more. How to build evaluation datasets that actually reflect production scenarios, not just cherry-picked examples. We'll cover automated evaluation pipelines using LLM-as-judge patterns, and when you can not avoid human in the loop. The session addresses detecting regressions before users do: setting up continuous evaluation that catches model degradation. Tricky cases when agent aces public evals but fails in production, and how to build evaluations that predict real-world performance.\n\nSPEAKER:\nRushabh Mehta - Tech Lead, Meta\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Rushabh Mehta"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200703,7 +200774,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200712,7 +200783,9 @@
       "slug": "building-a-data-native-agent-cortex-code-snowflake",
       "title": "Building a Data Native Agent: Cortex Code | Snowflake",
       "description": "[2026 - DAY 2 - WORKSHOP] We built Cortex Code to solve the context gap in AI development by engineering the industry's first data-native coding agent that is deeply coupled with the underlying data platform. We architected a system that directly interfaces with Snowflake's metadata, compute, and governance layers, giving the agent real-time environment awareness of table structures, operational semantics, and security.\n\nIn this session, we will dive into how we constructed this context-aware reasoning loop, utilized open standards like MCP and agents skills for extensibility, and solved the challenge of delivering an agent that accelerates complex data engineering and ML workflows while remaining secure-by-design. We will also share our experiences with benchmarking and optimizing Cortex Code on public and internal benchmarks.\n\nSPEAKER:\nUmesh Unnikrishnan - AI Research Lead, Snowflake\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Umesh Unnikrishnan"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200735,7 +200808,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200744,7 +200817,9 @@
       "slug": "building-agentic-rag-systems-with-clickhouse",
       "title": "Building Agentic RAG Systems with ClickHouse",
       "description": "[2026 - DAY 2 - WORKSHOP] This training walks step by step through a hands-on project using the Agentic Data Stack, all running in a single Docker Compose. You’ll explore how ClickHouse, MCP, LibreChat, and Langfuse work together in a ready-to-run setup for building agentic AI systems. We’ll focus on the end-to-end workflow with data ingestion and retrieval in ClickHouse to agent interaction and observability, using a practical, production-inspired project you can run locally. You don’t need to be a ClickHouse expert to follow along. Familiarity with RAG or agent-based systems is helpful, but the stack is designed to be approachable and easy to get started with.\n\nPrerequisites: Attendees will need a ClickHouse cloud account or the Open source version on their laptops, either works, API key from Anthropic, and Docker.\n\nSPEAKER:\nDustin Healy - Software Engineer, ClickHouse\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Dustin Healy"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200768,7 +200843,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200811,7 +200886,9 @@
       "slug": "building-the-blueprint-for-scalable-data-products-in-public",
       "title": "Building the Blueprint for Scalable Data Products in Public Sector | City of San Francisco",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] This talk will provide a practical framework for moving past \"innovation theater\" to build durable, production-grade data tools within public sector constraints. We’ll explore how to navigate legacy infrastructure and strict compliance requirements to deliver real value to citizens.\n\nSPEAKER:\nSoumya Kalra - Chief Data Officer, City and County of San Francisco\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Soumya Kalra"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200834,7 +200911,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200843,7 +200920,9 @@
       "slug": "building-the-database-for-trillion-scale-ai-search",
       "title": "Building the Database for Trillion-Scale AI Search | turbopuffer",
       "description": "[2026 - DAY 1 - DATA ENG & DATABASES] This talk goes beyond architecture diagrams to share what actually happens when you operate an agentic search engine on trillions of documents. We'll dig into how an object storage-native design allows a small team of engineers to manage an AI search engine that scales to:\n\n• Peak load of 1M+ writes per second and 30k+ searches per second\n• 1+ trillion documents\n• 5+ PB of logical data\n• 400+ tenants\n• p90 query latency less than 100 ms\n\nTopics include:\n• How using a modern storage architecture decreases COGS by 10x or more\n• Optimizing traditional vector and FTS indexes for the high latency of object storage\n• Building search algorithms that are fine-tuned for LLM-initiated searches\n• A simple rate-limiting technique that provides strong performance isolation in multi-tenant environments\n• Observability, reliability, and performance lessons learned from production incidents.\n\nViewers will leave with a concrete understanding of how separating storage from compute-and treating object storage as the primary database changes not only the cost structure, but the entire operational model of large-scale AI search.\n\nSPEAKER:\nNikhil Benesch - CTO, turbopuffer\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Nikhil Benesch"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200865,7 +200944,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200874,7 +200953,9 @@
       "slug": "calvin-french-owen-on-the-future-of-agentic-coding",
       "title": "Calvin French-Owen on the Future of Agentic Coding",
       "description": "[2026 - DAY 2 - CODING AGENTS] Coding agents are constantly changing — what works in Claude Code one week might not make sense in Codex the next. When working with coding agents, you can lean into a few core principles rooted in how they are trained and built. In this talk Calvin will share some of the high-level takeaways from building one of the first coding agents, as well as an in-the-weeds perspective on what's currently working. Calvin previously cofounded Segment and while working at OpenAI was on the team that created Codex.\n\nSPEAKER:\nCalvin French-Owen - Co-founder & CTO, Segment (acquired by Twilio)\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Calvin French-Owen"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200897,7 +200978,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -200940,7 +201021,9 @@
       "slug": "context-engineering-2-0-unifying-mcp-agentic-rag-and-memory",
       "title": "Context Engineering 2.0: Unifying MCP, Agentic RAG, and Memory | Redis",
       "description": "[2026 - DAY 2 - AI ENGINEERING] As AI systems move from single-shot chatbots to long-running, autonomous agents, the biggest bottleneck is no longer model capability—it’s context. Most production failures today stem from agents having the wrong information, at the wrong time, in the wrong shape. Prompt engineering and basic RAG pipelines were enough for early demos, but they collapse under real-world requirements like state, memory, structured data access, and safety.\n\nThis talk introduces Context Engineering 2.0: a systems-level approach to building agentic AI where context is treated as first-class infrastructure. We’ll explore why traditional RAG is insufficient on its own, why text-to-SQL and naive tool calling are brittle (and often dangerous), and why REST-style APIs are a poor abstraction for agent reasoning. From there, we’ll examine three foundational pillars for modern agent systems: agentic RAG (retrieval that adapts to an agent’s plan), memory (short- and long-term, searchable and governed), and MCP-style semantic access layers that allow agents to safely explore and reason over structured data.\n\nThe core argument is simple but consequential: scalable agentic systems require a context engine—a unified layer that dynamically assembles state, memory, structured and unstructured data, and constraints into the model’s working context. Attendees will leave with a clearer mental model for designing agent architectures that are more reliable, extensible, and aligned with how reasoning systems actually work—independent of any specific framework or vendor.\n\nSPEAKER:\nSimba Khadder - Head of Context Engine, Redis & Founder of Featureform\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Simba Khadder"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -200964,7 +201047,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201006,7 +201089,9 @@
       "slug": "context-engineering-for-video-intelligence-beyond-model",
       "title": "Context Engineering for Video Intelligence: Beyond Model Scale to Real-World Impact | TwelveLabs",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] Video streams combine vision, audio, time-series and semantics at a scale and complexity unlike text alone. At TwelveLabs, we’ve found that tackling this challenge doesn’t start with ever-bigger models — it starts with engineering the right context. In this session, we’ll walk engineers and infrastructure leads through how to build production-grade video AI by systematically designing what information the model receives, how it's selected, compressed, and isolated. You’ll learn our four pillars of video context engineering (Write, Select, Compress, Isolate), see how our foundation models (Marengo & Pegasus) and agent product (Jockey) use them, and review real-world outcomes in media, public-safety and advertising pipelines. We’ll also dive into how you measure context effectiveness — tokens per minute, retrieval hit rates, versioned context pipelines — and how this insight drives cost, latency and trust improvements. If you’re deploying AI video solutions in the wild, you’ll leave with a blueprint for turning raw video into deployable insight — not by model size alone, but by targeted context engineering.\n\nSPEAKER:\nJames Le - Head of Developer Experience, TwelveLabs\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "James Le"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201028,7 +201113,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201037,7 +201122,9 @@
       "slug": "data-lake-cdc-are-we-there-yet-clickhouse",
       "title": "Data Lake CDC: Are we there yet? | ClickHouse",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] The idea of incremental reads from data lakes has been cooking for years, but few are serving it up. As a user, you must wrangle change feeds, snapshots, time travel, that one corrupted manifest file. Do you need to be a \"Big Data Engineer\" to get it right? In this lightning talk, we’ll explore what’s broken, what's just hard, and why making data lake CDC accessible is a problem worth solving.\n\nSPEAKER:\nMarta Paes - Senior Product Manager, ClickHouse\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Marta Paes"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201059,7 +201146,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201068,7 +201155,9 @@
       "slug": "democratizing-analytics-via-self-service",
       "title": "Democratizing Analytics via Self Service",
       "description": "[2026 - DAY 1 - DATA ENG & DATABASES] Visualization tools like Tableau have long been essential for data analysis, but their steep learning curves often make them inaccessible to non-technical business users, slowing decision-making and hindering opportunities. The future of data analytics lies in empowering business and non-technical users to interact with data, draw insights, and make real-time decisions, without relying on expertise working with complex visualization tools. Semantic layers are key to this transformation, abstracting metric definitions and forming the foundation for no-code self-service analytics solutions. This session will explore how semantic layers bridge the gap between data silos and business needs. Attendees will gain insights into designing metrics with semantic layers and building high-performance, low-latency data storage solutions to enable seamless self-service analytics, empowering teams to make faster, more effective data-driven decisions.\n\nSPEAKER:\nBhargavi Reddy Dokuru - Staff Data Engineer, Netflix\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Bhargavi Reddy Dokuru"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201091,7 +201180,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201100,7 +201189,9 @@
       "slug": "designing-memory-systems-for-ai-agents-mongodb",
       "title": "Designing Memory Systems for AI Agents | MongoDB",
       "description": "[2026 - DAY 2 - WORKSHOP] AI agents need memory to maintain context across sessions, learn from experience, and handle long-running tasks. The challenge? Deciding what to remember, where to store it, and how to retrieve it when it matters. In this workshop, you'll learn a practical framework for architecting memory systems that actually work in production. We'll cover:\n\n- Types of memory in agentic systems\n- Storage patterns: Where to persist memories and how to structure them for retrieval\n- Retrieval strategies: Combining vector search with metadata, recency, and other signals\n- Memory lifecycle: When to create, update, or prune memories to keep your system performant\n\nYou'll apply this framework by building memory into an AI agent and seeing how different design choices impact behavior.\n\nSPEAKER:\nApoorva Joshi - Staff Developer Advocate, AI/ML, MongoDB\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Apoorva Joshi"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201123,7 +201214,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201132,7 +201223,9 @@
       "slug": "do-the-boring-stuff-to-make-open-source-ai-win-mozilla-ai",
       "title": "Do the Boring Stuff to Make Open Source AI Win | Mozilla.ai",
       "description": "[2026 - DAY 1 - INFERENCE SYSTEMS] Needing to reach performance parity with closed source frontier models is the prevailing north star for open source AI - and this is an important goal!  Here, I’ll make the case for a different north star: ease of use.  Open source AI can win if it becomes dead easy to use, the simple default option for the 99% of AI use cases that don’t require the newest frontier mega-model.  The missing piece is being so easy to install, maintain, and use that customers aren’t tempted to default elsewhere.  That means our community moving beyond benchmarks to beautifying UI/UX, reducing jargon, building catchy apps, and meeting the modal end-user where they are - *not* just on GitHub or Hugging Face, but rather in the address bar of a browser or the app store.\n\nThroughout, I’ll talk about some of the decisions we are making at Mozilla to support our “choice-first stack,” a portfolio of commercially-licensed open source AI projects meant to take steps toward making open source AI more approachable, maintainable, and usable.\n\nSPEAKER:\nJohn Dickerson = CEO, Mozilla.ai\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "John Dickerson"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201154,7 +201247,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201163,7 +201256,12 @@
       "slug": "enabling-highly-autonomous-trusted-agents",
       "title": "Enabling Highly Autonomous Trusted Agents",
       "description": "[2026 - DAY 3 - AI SECURITY & SAFETY] As AI agents become more autonomous, organizations face both unprecedented opportunities and emerging risks. Organizations need trusted agents not only to drive productivity but also to defend against emerging AI-powered threats.\n\nSo why aren’t more agents in production? This panel unpacks the key technical, organizational, and trust barriers, and explains why success requires buy-in beyond security, spanning CIOs, developers, and product teams.\n\nWe’ll close with what it takes to run agents safely at scale: governance, monitoring, and controls that build trust in real-world deployments. As AI agents become more autonomous, organizations face both unprecedented opportunities and emerging risks. Organizations need trusted agents not only to drive productivity but also to defend against emerging AI-powered threats.\n\nPANELISTS:\nHeather Ceylan - CISO, Box\nDiana Kelley - CISO, Noma Security\nFeross Aboukhadijeh - CEO, Socket\nAllie Howe - Host, Insecure Agents podcast (moderator)\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Diana Kelley",
+        "Feross Aboukhadijeh",
+        "Heather Ceylan",
+        "Allie Howe"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201187,7 +201285,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201196,7 +201294,9 @@
       "slug": "evals-101-intro-to-evals-for-engineers-braintrust",
       "title": "Evals 101: Intro to Evals for Engineers | Braintrust",
       "description": "[2026 - DAY 1 - WORKSHOP] It’s challenging to understand how complex agents are improving over time and they have many ways that they could go wrong. It is important for AI Engineers to incorporate a disciplined evaluation process as a result. In this session, Curtis Galione will walk through the process of evaluating an agent end-to-end with a hands-on example. Feel free to follow along!\n\nSPEAKER:\nCurtis Galione - Solutions Engineer, Braintrust\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Curtis Galione"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201218,7 +201318,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201262,7 +201362,9 @@
       "slug": "five-years-of-openlineage-how-we-built-an-industry-standard",
       "title": "Five years of OpenLineage: How we built an industry standard and why agents need it | Datadog",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] Over the past five years, OpenLineage has become the de facto standard for data lineage metadata, adopted across the industry by leading platforms and enterprises. In this talk, we'll trace the journey of building an open standard. You'll learn what changed in the ecosystem that made standardization possible, the critical features that drove adoption (column-level lineage, streaming support, unified facets), and where OpenLineage stands today - five years since its initial release. Most importantly, we'll explore why this matters now: as AI agents increasingly make decisions about data - where to read from, what to trust, how fresh it is - they need a shared understanding of data context. Lineage metadata is the knowledge graph that transforms agents from black boxes into informed decision-makers. The talk covers the standards perspective, the pragmatic integration challenges, and a forward-looking vision for how great metadata enables intelligent data systems.\n\nSPEAKER:\nHarel Shein - Senior Engineering Manager, Datadog\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Harel Shein"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201284,7 +201386,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201293,7 +201395,9 @@
       "slug": "forgiveness-not-permission-running-agents-on-production",
       "title": "Forgiveness, Not Permission: Running Agents On Production Data | Bauplan",
       "description": "[2026 - DAY 1 - AGENT INFRASTRUCTURE] As coding assistants ramp up adoption, the data industry’s focus is rapidly shifting on making agents trustworthy by sacrificing capabilities for trustworthiness. We argue that this is the wrong problem to solve, as systems should not need to trust agents, but be robust to mistakes and correct under concurrency. To that end, we introduce a correct-by-design lakehouse, where illegal states are (provably) unrepresentable: ill-typed pipelines should not be planned, inconsistent plans should not be run, failed runs should not be published. This results in agentic infrastructure with correctness guarantees for humans and agents, by combining Git-like APIs with MVCC-style transactions: data changes are always immutable but never fatal. We conclude by sharing best practices from the trenches for automation in data engineering, and outlining open challenges as we re-think OLAP infrastructure for agentic AI.\n\nSPEAKER:\nJacopo Tagliabue - Founder, Bauplan\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Jacopo Tagliabue"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201316,7 +201420,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201325,7 +201429,9 @@
       "slug": "from-postgres-to-clickhouse-and-back-building-a-unified",
       "title": "From Postgres to ClickHouse and Back: Building a Unified OLTP + OLAP Database for AI Workloads",
       "description": "[2026 - DAY 1 - DATA ENG & DATABASES] Databases are starting to look a lot less “either OLTP or OLAP” and a lot more “both, at once”. Data volumes are growing faster than most application architectures were designed for, and teams are being pushed to adopt OLAP systems earlier in their lifecycle. At the same time, AI-driven products are creating new workloads that need low-latency transactional behavior and high-throughput analytics together. The result is a clear trend: OLTP and OLAP are converging, and the idea of a unified database stack is becoming practical.\n\nWorking on ClickHouse’s managed Postgres effort, I have a front-row seat to this shift. Before ClickHouse, I co-founded PeerDB, where we saw data movement from Postgres to ClickHouse accelerate by orders of magnitude over the last couple of years, and it is still growing. That growth is not just about ETL, it signals what users actually want: transactional simplicity with analytics-grade performance, without stitching together a dozen systems.\n\nIn this talk, I will explain the pattern we are seeing, why it is accelerating now, and what it implies for the next generation of database platforms. I will then walk through the approach ClickHouse is taking, including managed Postgres, tighter Postgres and ClickHouse integration, and new primitives like pg_clickhouse and pg_stat_ch. We will also cover the replication story (including new “logical replication v2” style ideas), and the set of levers required to get closer to sub-second freshness and low operational overhead.\n\nFinally, I will zoom out to the bigger picture: a unified database is not just “Postgres + OLAP”. It requires re-architecting parts of the stack so applications do not have to carry the abstraction burden. I will share what “world-class” looks like here, the remaining technical challenges, and a realistic path to making unified OLTP + OLAP the default for fast-growing AI workloads.\n\nSPEAKER:\nKaushik Iska - Engineering Lead, Managed Postgres, ClickHouse\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Kaushik Iska"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201345,7 +201451,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201354,7 +201460,9 @@
       "slug": "from-prediction-to-uplift-causal-modeling-for-better",
       "title": "From Prediction to Uplift: Causal Modeling for Better Decisions | Intuit",
       "description": "[2026 - DAY 2 - ANALYTICS & DATA SCI] Most AI/ML systems in production rely on predictive models. Businesses score users for churn risk, conversion likelihood, or click probability, and then make decisions based on those scores. But accurate predictions do not imply better decisions. A model that answers the question “Who will convert anyway?” very well is often a terrible guide for deciding who to target with an offer, notification, or intervention. More often than not, what we really care about is answering the question “Whose behavior will actually change because of our intervention?” rather than “Who will do X?”.\n\nThis gap between prediction and decision-making shows up in more and more places, such as marketing campaigns, product experiments, and even healthcare and risk interventions. Uplift modeling is a way to bridge this gap by estimating the causal effect of an intervention at the individual level—who is persuadable, who is a sure thing, who is a lost cause, and who might even be harmed or annoyed if we intervene. At Intuit, we use uplift modeling to enhance targeting and experimentation, helping us allocate marketing and product interventions more effectively across millions of customers.\n\nIn this talk, I will introduce uplift modeling as a practical form of causal AI that fits into existing experimentation and ML workflows. I will start by contrasting predictive and causal thinking, followed by core concepts like treatment effects and counterfactuals, using concrete examples. After that, I will dive into uplift modeling techniques, specifically using meta-learners in Python. Finally, we will go over evaluation techniques that are unique to uplift modeling and causal inference, and how they differ from standard ML metrics like F1 score or AUC.\n\nThis talk is aimed at data scientists and ML engineers at any level, including those with no background in causal inference. Basic familiarity with Python and machine learning concepts is helpful but not required. Attendees will leave with a clear mental model of when predictive models are not enough, an intuitive understanding of uplift modeling and its causal foundations, and a sense of how to start applying uplift models in their own AI/ML systems to target the right people.\n\nSPEAKER:\nAvik Basu - Staff Data Scientist, Intuit\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Avik Basu"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201376,7 +201484,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201385,7 +201493,9 @@
       "slug": "from-spans-to-trajectories-observability-for-long-running",
       "title": "From Spans to Trajectories: Observability for Long-Running Agents | HoneyHive",
       "description": "[2026 - DAY 2 - AI ENGINEERING] Agents have evolved. We've moved from orchestration frameworks — where agents operate through definite steps and turns you defined upfront — to harnesses, where the LLM uses skills and tools to chart its own trajectory. Modern agents run for hours or days, producing hundreds to thousands of steps in a single session. This calls for a fundamentally different methodology for monitoring and evaluating them in production.\n\nThis talk shares what we've learned building observability infrastructure for agent harnesses at HoneyHive. We'll start with why the harness — not the model — has become the hardest engineering problem in production AI, and why traditional APM breaks down when traces are 10,000 spans deep and failures happen four tool calls deep. We'll walk through a live trajectory view to see what long-running agent traces actually look like at scale, and the specific challenges they create: context rot, semantic failure modes, and the needle-in-a-haystack problem of finding the moment that mattered.\n\nThen we'll dig into skills as the new unit of behavior and the dual role of clustering in agent development: unsupervised clustering for discovering emergent patterns and identifying where guardrails are needed, and supervised classifiers for production evaluation at scale. We'll close on what comes next — swarm observability for multi-agent systems.\n\nSPEAKER:\nSunny Bakhda - Founding Engineer, HoneyHive\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Sunny Bakhda"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201408,7 +201518,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201417,7 +201527,9 @@
       "slug": "from-spans-to-trajectories-observability-for-long-running",
       "title": "From Spans to Trajectories: Observability for Long-Running Agents | HoneyHive",
       "description": "[2026 - DAY 2 - AI ENGINEERING] Agents have evolved. We've moved from orchestration frameworks — where agents operate through definite steps and turns you defined upfront — to harnesses, where the LLM uses skills and tools to chart its own trajectory. Modern agents run for hours or days, producing hundreds to thousands of steps in a single session. This calls for a fundamentally different methodology for monitoring and evaluating them in production.\n\nThis talk shares what we've learned building observability infrastructure for agent harnesses at HoneyHive. We'll start with why the harness — not the model — has become the hardest engineering problem in production AI, and why traditional APM breaks down when traces are 10,000 spans deep and failures happen four tool calls deep. We'll walk through a live trajectory view to see what long-running agent traces actually look like at scale, and the specific challenges they create: context rot, semantic failure modes, and the needle-in-a-haystack problem of finding the moment that mattered.\n\nThen we'll dig into skills as the new unit of behavior and the dual role of clustering in agent development: unsupervised clustering for discovering emergent patterns and identifying where guardrails are needed, and supervised classifiers for production evaluation at scale. We'll close on what comes next — swarm observability for multi-agent systems.\n\nSPEAKER:\nSunny Bakhda - Founding Engineer, HoneyHive\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Sunny Bakhda"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201440,7 +201552,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201449,7 +201561,9 @@
       "slug": "great-infra-for-background-agents-sail",
       "title": "Great Infra for Background Agents | Sail",
       "description": "[2026 - DAY 1 - INFERENCE SYSTEMS] Sail is building the compute stack for background agents, from silicon to API. We'll discuss the unique infra challenges of agents that run for hours without human intervention, and why Sail is building a new stack here. The focus will start on token processing, and what tradeoffs we can make between throughput and latency. Then we'll move to the sandbox world, and explore our options to give every agent a cloud computer. Finally, we'll close with some examples of what customers do with massively parallel baclground agents on Sail.\n\nSPEAKER:\nNeil Movva - Co-founder & CEO, Sail Research\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Neil Movva"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201472,7 +201586,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201481,7 +201595,9 @@
       "slug": "how-action-bias-breaks-autonomous-software-maintenance",
       "title": "How Action Bias Breaks Autonomous Software Maintenance | LogicStar.ai",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] Coding agents are increasingly trusted to resolve issues end-to-end: investigate, patch, ship, without a human in the loop. But in real-world maintenance tasks, a large fraction of incoming bug reports describe issues that are already fixed. A competent maintainer moves on. Current agents don't. In our new benchmark FixedBench, frontier models apply unnecessary edits to already-correct code in 35-65% of cases, even with full git history and a working environment. More reasoning doesn't help. Better prompts help, but trade one failure mode for another. Today's training rewards producing patches, not deciding whether one is needed. At scale, that quietly compounds into technical debt. The fix starts with framing inaction as a valid success state.\n\nSPEAKER:\nMark Niklas Mueller - Co-founder & CTO, LogicStar.ai\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Mark Niklas Mueller"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201504,7 +201620,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201547,7 +201663,10 @@
       "slug": "how-product-and-research-build-together-at-the-frontier-hex",
       "title": "How Product and Research Build Together at the Frontier | Hex",
       "description": "[2026 - DAY 1 - WORKSHOP] What do you build when underlying model capabilities keep changing every few weeks? How do you balance long-horizon bets with the pressure to deliver value now? What even is product management in 2026? In this practical, AMA-style conversation, Hex’s AI research and core product leads will share what they’ve learned building agentic products together at the frontier: how product and research challenge each other, make decisions under uncertainty, what has worked (and what hasn’t), and how they turn fast-moving capabilities into complex products that people actually use.\n\nSPEAKERS:\nIzzy Miller - AI Research Lead, Hex\nOlivia Koshy - Core Product Lead, Hex\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Izzy Miller",
+        "Olivia Koshy"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201567,7 +201686,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201576,7 +201695,9 @@
       "slug": "how-to-unlock-enterprise-value-by-training-your-own",
       "title": "How to Unlock Enterprise Value by Training Your Own Language Models | Snowflake",
       "description": "[2026 - DAY 3 - APPLIED AI] At Snowflake I have been straddling between product engineering and model training. I have been involved with training snowflake's own embedding model series arctic embed v1 and arctic embed v2, and snowflake's text2sql model. So the talk will be about how at Snowflake we decided when to train a model vs when to take advantage of open source models / partner with frontier model providers. I could then go on to describe briefly the models we have trained and the technical learnings we discovered along the way.\n\nSPEAKER:\nGaurav Nuti - Software Engineer, Snowflake\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Gaurav Nuti"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201599,7 +201720,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201642,7 +201763,9 @@
       "slug": "identity-is-the-bottleneck-why-agents-force-a-new-security",
       "title": "Identity Is the Bottleneck: Why Agents Force a New Security Model | Keycard",
       "description": "[2026 - DAY 3 - AI SECURITY & SAFETY] Agents don’t just call APIs. They plan, iterate, and take action across systems. As they move into real workflows, they expose a core issue: identity and access systems weren’t built for software that behaves like this. The current model assumes stable actors, predictable workflows, and permissions defined ahead of time. Agents don’t fit that model. They’re dynamic, they cross boundaries, and they operate in ways that can’t be fully anticipated.\n\nThis talk breaks down where that gap shows up and why it matters. It then looks at what needs to change. Identity becomes the control plane, with access decisions made at execution time using the full context of the user, the agent, and the environment, and enforced on every action.\n\nSPEAKER:\nJared Hanson - Co-founder, Keycard\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Jared Hanson"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201665,7 +201788,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201674,7 +201797,9 @@
       "slug": "inference-for-async-agents-in-production-doubleword",
       "title": "Inference for Async Agents in Production | Doubleword",
       "description": "[2026 - Day 1 - AGENT INFRASTRUCTURE] As models improve, we are starting to build long-running, asynchronous agents such as deep research agents and browser agents that can execute multi-step workflows autonomously. These systems unlock new use cases, but they use orders of magnitude more tokens and compute, creating scaling bottlenecks.\n\nThis talk discusses practical strategies builders can use to maximize async agent performance while keeping inference costs under control. Topics covered include context engineering, compaction, cache maintenance, model routing, and batch inference. This talk is aimed at use case developers, with secondary relevance to platform engineers.\n\nSPEAKER:\nMeryem Arik - Co-founder & CEO, Doubleword\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Meryem Arik"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201697,7 +201822,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201737,7 +201862,9 @@
       "slug": "lessons-from-rl-systems-that-looked-fine-until-they-didn-t",
       "title": "Lessons From RL Systems That Looked Fine Until They Didn't | Aethon",
       "description": "[2026 - DAY 3 - MODEL SYSTEMS] Reinforcement learning systems often fail not because rewards are wrong, but because optimization pressure is unbounded. Policies exploit edge cases, drift over time, and converge to brittle strategies that look fine in training but break in deployment, especially under bounded actions, safety requirements, resource budgets, and long-term user impact.\n\nThis talk focuses on controlling optimization directly: practical techniques for training RL agents that remain stable and predictable under hard constraints. Rather than modifying rewards, we explore structural and system-level approaches that shape behavior by construction.\n\nTopics include:\n- Why reward penalties alone fail to enforce hard constraints under scale and distribution shift\n- Structural constraint mechanisms such as action masking, feasibility filters, and sandboxed execution\n- How training inside hard boundaries changes policy behavior and improves long-horizon stability, including across retraining cycles\n- Detecting constraint violations and failure modes that do not appear in aggregate return metrics\n- Lessons from applying constrained RL in production-like systems, including failures only discovered after deployment and what ultimately stopped them\n\nThe goal is to share concrete algorithmic and system design strategies for deploying reinforcement learning in settings where violations are suboptimal.\n\nSPEAKER:\nEzi Ozoani - Co-founder & CTO, Aethon\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Ezi Ozoani"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201760,7 +201887,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201769,7 +201896,9 @@
       "slug": "lets-teach-claude-code-semantic-code-search-with-turbopuffer",
       "title": "Let’s Teach Claude Code Semantic Code Search With turbopuffer",
       "description": "[2026 - DAY 2 - WORKSHOP] Many AI code editors use semantic search to improve the quality of code retrieval and the performance of agent coding tasks. Cursor reports up to 23.5% higher accuracy in answering questions about the codebase and increased code retention by combining grep with semantic search.\n\nNotably, Claude Code does not use semantic search in code retrieval. Let’s change that!\n\nIn this workshop, we’ll index our codebases on turbopuffer and give Claude Code (or any agent) a suite of code search tools – including semantic search, full-text search, and regex search. You’ll build a practical tool while learning how to maximize performance and recall on turbopuffer’s object-storage-native search database.\n\nWhat you’ll learn:\n\n- How to index code and other documents on turbopuffer for vector search, full-text search, regex search, and attribute filtering – optimizing for cost and performance\n- Tips for improving search performance and recall on turbopuffer\n- How to build code search tools for agents that reduce token consumption and improve agent code quality\n\nBring your own codebase, or index the Linux kernel.\n\nSPEAKER:\nKuba Rogut - Deployed Engineer, turbopuffer\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Kuba Rogut"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201792,7 +201921,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201801,7 +201930,9 @@
       "slug": "make-vibe-coding-safe-how-to-test-with-playwright-amazon",
       "title": "Make Vibe Coding Safe: How to Test with Playwright | Amazon AGI Lab",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] Vibe coding is fast, but it often skips the safety rails: features look fine in a demo and then break in real user flows. Especially when you iterate on them. This talk shows how to make vibe-coded web apps reliable by adding end-to-end tests with Playwright that are quick to write, stable in CI, and focused on what actually matters.\n\nA big shift is that modern coding assistants like Cursor and Claude Code can run commands and iterate on real failures. Whats missing is the glue, between e.g. Claude Code to run a test and gets its state. I will show practical workflows for writing tests faster using MCP Skills and Playwright MCP, both in an editor and inside Claude Code environments.\n\nBased on lessons from building multiple websites over the last months, I will share a repeatable approach for growing a small, high-signal test suite that keeps up with rapid development and gives you the confidence to ship more changes without fear.\n\nSPEAKER:\nMax Schmitt - Member of Technical Staff, Amazon AGI Lab (and prior core contributor to Microsoft Playwright)\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Max Schmitt"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201823,7 +201954,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201832,7 +201963,9 @@
       "slug": "making-neural-networks-smaller-quantization-and-pruning",
       "title": "Making Neural Networks Smaller: Quantization and Pruning | PrismML",
       "description": "[2026 - DAY 1 - INFERENCE SYSTEMS] Large language models are increasingly powerful but remain bottlenecked by memory, both for storing weights and for the KV cache that grows with context length. Reducing this footprint unlocks faster inference and makes deployment practical at scale. This talk traces the evolution of quantization and pruning methods from early network compression to today's frontier techniques, highlighting recurring challenges such as outliers, the quantization gap, and the tension between algorithmic compression and real-world speedups, along with recent work on KV cache compression — what everyone building and using AI needs to know about making models fit and run.\n\nSPEAKER:\nOmead Pooladzandi - Co-Founder and Co-Head of Research, PrismML\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Omead Pooladzandi"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201855,7 +201988,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201864,7 +201997,9 @@
       "slug": "no-dropped-frames-designing-a-vlm-around-a-latency-budget",
       "title": "No Dropped Frames: designing a VLM around a latency budget | Moondream",
       "description": "[2026 - Day 1 - INFERENCE SYSTEMS] Moondream is a vision language model that runs in real time on video streams. This talk covers the model-side work behind it.\n\nI'll start with architecture: upcycling from dense to MoE, and the tradeoffs when you're optimizing for latency rather than just parameter count. Then tokenization: why we built a custom SuperBPE tokenizer and what it bought us. The goal throughout was to avoid modeling decisions that would hurt us at inference time.\n\nI'll also cover training infrastructure. We wrote custom training engines and RL systems because existing open source projects were pushing us toward design decisions that didn't fit. I'll talk about where we diverged and what we got out of it.\n\nFinally, inference. Real-time VLM isn't just a serving problem or a modeling problem. We built a custom inference engine alongside the model, and I'll cover how the two informed each other.\n\nSPEAKER:\nVik Korrapati - CTO, Moondream\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Vik Korrapati"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201888,7 +202023,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201928,7 +202063,9 @@
       "slug": "powering-agents-with-context-graphs-ontologies-datalinks",
       "title": "Powering Agents with Context Graphs & Ontologies | Datalinks",
       "description": "[2026 - DAY 2 - WORKSHOP] To move to autonomous AI Agents, we need to solve the problem of memory. Agents need more than just retrieval; they need a way to collaborate, query shared knowledge, trace their reasoning, and cache decisions for efficiency. The solution lies in self-modeling context graphs and ontologies.\n\nHowever, implementing thes architectures introduces two massive challenges: defining the \"\"Agent Experience\"\" (how agents interact with the graph) and operating these complex structures at scale. In this session, we will move past theory and dive into practical patterns for building and querying context graphs. Join us to learn how to architect a system where Agents and Humans can seamlessly collaborate on a foundation of shared, scalable knowledge.\n\nSPEAKER:\nFrancisco Ferreira - CEO, Datalinks\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Francisco Ferreira"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201950,7 +202087,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201959,7 +202096,11 @@
       "slug": "pricing-ai-agents-orb",
       "title": "Pricing AI Agents | Orb",
       "description": "[2026 - DAY 2 - AI ENGINEERING] Pricing AI Agents is a highly practical talk on how to design pricing systems for AI-native products where cost, value, and customer behavior change continuously. As AI agents move from experiments to mission-critical workflows, pricing can no longer be static. It must be engineered.\n\nIn this session, a team from Orb explains how to build pricing infrastructure with extreme accuracy, high transparency, and the intelligence to make fast, iterative pricing changes. The talk covers why precise cost attribution matters even when AI features are not directly monetized yet, how transparent usage and controls build customer trust, and why flexibility is essential as workloads, margins, and buying processes evolve.\n\nThe session is grounded in real-world examples from high-growth AI and SaaS companies. It shows how teams are pricing AI agents in practice using usage-based models, prepaid credits, outcome-aligned pricing, and guardrails that protect margins as scale increases. Attendees will leave with concrete guidance on how to design pricing as a system that aligns incentives, adapts over time, and turns AI pricing into a durable competitive advantage.\n\nSPEAKERS:\nEllen Perfect - Product Marketing Lead, Orb\nEduardo Olivares - Senior Technical Support Engineer, Orb\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Kshitij Grover",
+        "Ellen Perfect",
+        "Eduardo Olivares"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -201982,7 +202123,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -201991,7 +202132,9 @@
       "slug": "prompt-to-production-building-from-traditional-saas-to-true",
       "title": "Prompt to Production: Building from Traditional SaaS to True AI-Native SaaS | Webflow",
       "description": "[2026 - DAY 3 - APPLIED AI] Shifting from traditional SaaS to AI-native products demands a new approach to workflows, permissions, and end-to-end product design—while raising the bar for trust, reliability, and organizational readiness. Utkarsh distills lessons from leading AI-native transformations, including how to architect trustworthy AI systems, reorganize teams for high-velocity innovation, and build the cultural momentum required to make AI real inside an organization. Attendees will:\n\n- Learn how to evolve core SaaS architectures into AI-native products without compromising governance or trust\n- Gain strategies for reshaping teams, incentives, and hiring practices to accelerate AI adoption\n- Explore practical frameworks for driving AI-first transformation across an organization\n\nSPEAKER:\nUtkarsh Sengar - VP of Engineering, Webflow\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Utkarsh Sengar"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202015,7 +202158,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202132,7 +202275,9 @@
       "slug": "recursively-self-improving-agents-as-autonomous-software",
       "title": "Recursively Self-Improving Agents as Autonomous Software Engineering | Factory",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] How people use agents changes every day. Capabilities expand, use cases broaden, and the surface of workflows, stacks, codebases, and models keeps growing with them. To keep pace and ship the highest-performing product, the agent has to continuously learn without human intervention. At Factory, we close the loop between production behavior and improvements, and our agent Droid now ships its own fixes back into our codebase every day.\n\nWe will trace one full cycle of Droid improving itself, from detecting user friction in production to a Droid-authored PR, validated against our regression suites and merged. We will use the cycle to address key design questions: how to privately extract and cluster signal from sessions in aggregate, how to ensure quality as the agent and evals coevolve, and how to reduce human review burden as the loop scales.\n\nThe signal-to-fix loop is a general architecture pattern for autonomous software engineering: telemetry and logs for input, tests and evals for validation, merging for deployment, and monitoring for feedback. Any production AI system that can describe its own behavior, validate its own changes, and ship its own code compounds itself.\n\nSPEAKER:\nAbhay Singhal - Member of Technical Staff, Factory\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Abhay Singhal"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202154,7 +202299,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202163,7 +202308,9 @@
       "slug": "rlvr-in-practice-from-synthetic-data-to-grpo-nvidia",
       "title": "RLVR in Practice: From Synthetic Data to GRPO | NVIDIA",
       "description": "[2026 - DAY 3 - MODEL SYSTEMS] Reinforcement Learning from Verifiable Rewards (RLVR) is increasingly common in post-training pipelines, but the practical details are often glossed over. How do you design reward functions that programmatically verify model outputs? What makes synthetic training data effective? How do you build a custom RL environment that doesn't silently break your training?\n\nSPEAKER: Chris Alexiuk - Product Research Engineer, NVIDIA\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Chris Alexiuk"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202186,7 +202333,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202195,7 +202342,9 @@
       "slug": "running-enterprise-agents-in-production-architecture-and",
       "title": "Running Enterprise Agents in Production: Architecture and Secure Execution Models | Salesforce",
       "description": "[2026 - DAY 2 - AI ENGINEERING] I lead large-scale AI implementations and design agents for some of the most security-sensitive enterprises in the world. The pattern is always the same: prototypes and MVPs are easy, running agents in production is not. The moment an agent touches real data and real systems, security, policy, identity, orchestration, and auditability dominate the design. You also discover how many teams must align to make it safe. Without a shared and evolving playbook, the deployment stalls. In this talk I outline the approach I use to build enterprise agents that actually run in production. I cover the core architecture, the supervisory runtime, and the secure execution model that keeps agents predictable: identity boundaries, retrieval controls, RBAC and ABAC alignment, sandboxed tools, and evaluation loops. Through this talk I'd like to show what it really takes to operate agents inside large organizations and provide a practical blueprint you can adapt to your own environment.\n\nThe views, opinions, and content shared in this presentation are my own and do not represent those of any employer, past or present. I’d also like to note that my book, Data Engineering for Multimodal AI (O’Reilly), is authored independently and is neutral in perspective. It is not sponsored by Salesforce and does not represent Salesforce’s viewpoints.\n\nSPEAKER:\nVasundra Srinivasan - Director, AI Architect Lead, Salesforce\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Vasundra Srinivasan"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202219,7 +202368,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202259,7 +202408,9 @@
       "slug": "scaling-cdc-to-trillions-of-rows-what-broke-what-we-rebuilt",
       "title": "Scaling CDC to Trillions of Rows: What Broke, What We Rebuilt, and What AI Demands Next | Artie",
       "description": "[2026 - DAY 1 - DATA ENG & DATABASES] Most CDC pipelines work fine when you're building an MVP. Ours did too - until they didn't. Artie is a real-time data replication platform that processes 20-30 billion events per day across thousands of pipelines with sub-minute latency on 90% of them. Three years ago we were running a forked version of Debezium with Kafka processing millions of rows. Along the way, many assumptions we started with broke.\n\nThis talk is a post-mortem of what failed, what we rebuilt, and the decisions that matter at scale:\n\n• Why we replaced Debezium - single-threaded capture, limited extensibility, and no built-in recovery forced us to build a proprietary Reader from scratch to increase fault tolerance\n• Parallel backfills without data loss - running historical loads alongside live CDC using primary-key range chunking and exactly-once merge semantics, following Netflix's DBLog pattern\n• Fan-in from thousands of single-tenant databases - consolidating sharded or single-tenant sources into unified destination schemas without bespoke ETL per tenant\n• Edge cases at scale - five-digit-year timestamps, negative years, non-JSON in JSONB, non-UTF8 encodings, and why we chose to fail hard rather than silently skip data (and the recovery mechanisms that make that practical in production)\n• Schema evolution - automatic column adds, type changes, drops, and notifications so teams know what changed\n\nFinally: AI workloads have the same freshness problem databases have always had, but the sources are no longer just databases - they are filesystems, object stores, git repos, and documents. We will share how Artie is extending its core primitives beyond databases to become the sync layer for any data AI systems depend on.\n\nViewers will leave with concrete architectural patterns for building CDC systems that survive at scale, a checklist of failure modes, and a framework for thinking about real-time data as AI infrastructure.\n\nSPEAKER:\nRobin Tang - Co-founder & CTO, Artie\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Robin Tang"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202284,7 +202435,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202293,7 +202444,9 @@
       "slug": "should-agents-be-durable-render",
       "title": "Should agents be durable? | Render",
       "description": "Most AI agents never make it to production. The infrastructure underneath simply wasn't built for workloads that are unpredictable by design.\n\nIn this workshop, Joey Baker walks through why traditional infrastructure breaks down under agentic workloads, what durability actually means at the task level, and how to express operational guarantees directly in your Python code.\n\nYou’ll leave with a working production demo of self-orchestrating agents that don’t require any pre-provisioned infrastructure, custom retry logic, or separate config to maintain. Just annotated functions that handle parallel execution, survive failures, and give you full visibility into what happened and why.\n\nIf you’ve ever watched an agent nail a demo and then spent months trying to make it reliable in staging, this one is for you.\n\nSPEAKER:\nJoey Baker - Senior Engineering Manager, Render\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Joey Baker"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202315,7 +202468,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202357,7 +202510,9 @@
       "slug": "super-secret-next-big-thing-for-duckdb",
       "title": "Super-Secret Next Big Thing for DuckDB",
       "description": "[2026 - DAY 1 - DATA ENG & DATABASES] DuckDB has been quietly working on something big. At AI Council 2026, co-creator Hannes Mühleisen finally reveals it.\n\nFor years, DuckDB has taken a deliberately embedded, in-process approach to analytical data — powerful, but with one persistent limitation: multiple processes can't write to the same database at once. Until now.\n\nHannes takes the stage to unveil Quack — a new remote protocol that gives DuckDB client-server capabilities for the first time. With a single extension, any two DuckDB instances on a network can become client and server over HTTP, with the full DuckDB feature set over the wire.\n\nSPEAKER:\nHannes Mühleisen - Co-founder & CEO, Duck Labs\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Hannes Mühleisen"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202377,7 +202532,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202386,7 +202541,9 @@
       "slug": "systematic-llm-prompt-optimization-with-dspy-and-databricks",
       "title": "Systematic LLM Prompt Optimization with DSPy and Databricks",
       "description": "[2026 - DAY 2 - WORKSHOP] Sustainable prompt engineering is a challenge. Every time we change a model, update the distribution of input data, or extend a pipeline, we often find ourselves manually editing LLM prompts without fully understanding the consequences of doing so. DSPy takes steps towards addressing this by treating prompts as learnable parameters, not hand-crafted strings.\n\nThis workshop introduces DSPy's building blocks - signatures as semantic contracts, modules as composable pipeline steps, and optimizers as the training loop - then demonstrates how they combine to produce pipelines that improve themselves systematically.\n\nDuring the workshop, we will demo a pattern that is still underused in practice: optimize the evaluator first, then let the evaluator drive the optimizer. Starting from a retrieval and generation pipeline, we’ll explore how a small set of human-generated labels can be used to align an LLM judge to expert judgment. DSPy tools can then use that aligned judge’s feedback signal to iteratively restructure and improve the pipeline itself.\n\nThe workflow runs on the Databricks technology stack: We’ll use Databricks Foundation Model endpoints as the LLM backend, instrument everything with MLflow tracing, and inspect the before-and-after prompts to build intuition for what optimization actually does under the hood. We'll close with a look at recent Databricks research on program evolution and meta-optimization, and the benchmark results showing why chaining optimizers compounds their individual gains.\n\nSPEAKER:\nRobert Martin-Short - Forward Deployed AI Engineer, Databricks\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Robert Martin-Short"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202410,7 +202567,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202454,7 +202611,9 @@
       "slug": "the-agent-attack-surface-why-ai-is-breaking-software",
       "title": "The Agent Attack Surface: Why AI Is Breaking Software Security As We Know It | Socket",
       "description": "[2026 - DAY 3 - AI SECURITY & SAFETY] For decades, software security has followed a simple mental model: developers write code, security teams review it, and vulnerabilities get patched one by one. AI agents are about to break that model entirely.\n\nAgents don't just run code — they choose tools, write new code, and select dependencies throughout the development process, often without any human in the loop. They lack the context to make safe decisions about what they're pulling in: whether a package is malicious, maintained, or a typosquat of something legitimate. The software supply chain becomes dramatically harder to reason about when the software itself is deciding what to include.\n\nAt the same time, AI is supercharging vulnerability discovery, finding hundreds of new flaws at a pace the current model can't absorb. Putting the burden on individual developers is no longer acceptable.\n\nWe'll discuss what a new security model looks like — one that operates at the ecosystem level and responds automatically to emerging threats.\n\nSPEAKER:\nFeross Aboukhadijeh = CEO, Socket\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Feross Aboukhadijeh"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202477,7 +202636,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202517,7 +202676,10 @@
       "slug": "the-deconstructed-database-at-datadog",
       "title": "The Deconstructed Database at Datadog",
       "description": "[2026 - DAY 1 - DATA ENG & DATABASES] Datadog has grown from a startup focused on infrastructure monitoring into a platform processing over a hundred trillion events daily.\n\nOver the years, we expanded beyond metrics to include traces, logs, profiling, real user monitoring, and security. Our user base has broadened from operations to developers, analysts, and business users. More recently, automated agents have also become key consumers of our platform.\n\nOur bottom-up culture encourages teams to take initiative. Consequently, we developed multiple specialized ingestion pipelines and query engines. These were built to satisfy strict real-time requirements and interactive experience, providing users with the insights necessary for success.\n\nThis focus on efficiency led to custom-built, proprietary solutions designed for our unique constraints. Today, however, the evolving landscape allows us to reconcile these specialized engines with open standards, blending the versatility of the ecosystem with our purpose-built designs.\n\nIn recent years, we have refactored the interfaces of these query engines to create a composable data system. This allows us to better leverage shared capabilities, enabling cross-dataset querying, advanced analytics, and more versatile access patterns. Our goal is to scale our bottom up culture. By defining clear contracts and high-level components, we enable decentralized decision-making. This improves performance, efficiency, and flexibility across the platform, while reducing silos.\n\nBy adopting a deconstructed stack, we combine the efficiency of the open-source ecosystem with our internal capabilities to build a truly composable system. This architecture provides the flexibility to adapt to immediate and future demands, specifically addressing requirements for scale, velocity, and operational resilience, while ensuring readiness for growing challenges such as data intensive operations like AI.\n\nIn this talk, we will discuss how we rely on and contribute to key projects in the data ecosystem: Arrow for data interchange, Substrait for plans, Calcite as an optimizer, DataFusion as an execution core, and Parquet for columnar storage.\n\nSPEAKERS:\nJulien Le Dem - Principal Engineer, Datadog\nPierre Lacave - Staff Engineer, Datadog\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Julien Le Dem",
+        "Pierre Lacave"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202539,7 +202701,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202548,7 +202710,10 @@
       "slug": "the-end-of-the-internet-as-we-know-it",
       "title": "The End of the Internet As We Know It",
       "description": "[2026 - Day 3 - KEYNOTE] In a recent New York Times op-ed, Mozilla CTO Raffi Krikorian warned that the informal detente that kept the internet secure — where writing software and finding vulnerabilities were equally hard — is over.\n\nRaffi sits down with Pete Soderling to go deeper: what the Mythos moment means for builders right now, how teams should think about AI as co-author rather than tool, the economics of open source in a world of expensive foundation models, and whether open models can offer a credible alternative to the frontier labs.\n\nRead Raffi's NYT essay: https://www.nytimes.com/2026/04/15/opinion/mythos-open-souce-internet.html\n\nSPEAKERS:\nRaffi Krikorian - Chief Technology Officer, Mozilla\nPete Soderling - Founder & General Partner, Zero Prime\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Raffi Krikorian",
+        "Pete Soderling"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202571,7 +202736,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202580,7 +202745,9 @@
       "slug": "the-modern-data-stack-lost-the-war-stop-building-more",
       "title": "The Modern Data Stack Lost the War: Stop Building more DataFrame APIs | OpenAI",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] After more than a decade of limited innovation, the modern data stack is still slow, fragmented, and painfully repetitive. Every new dataframe library promises better ergonomics or performance, yet converges on the same API with the same limitations. The failure isn’t execution or scale, it is ignoring that appearance doesn't matter anymore: Agents and AI-first developers couldn't care less about how an API looks today. In this talk we’ll examine why the dataframe paradigm keeps reproducing itself, why it consistently underdelivers, and why the data stack’s biggest problems were never going to be solved at the API layer first. Princess Leia once put her trust into Obi-Wan Kenobi - what if we did the same with simple Python functions? Could we defeat the evil empire of DataFrame APIs?\n\nSPEAKER:\nLeonhard Spiegelberg - Member of Technical Staff, OpenAI\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Leonhard Spiegelberg"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202600,7 +202767,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202609,7 +202776,9 @@
       "slug": "the-mythical-agent-month-posit",
       "title": "The Mythical Agent-Month | Posit",
       "description": "[2026 - DAY 2 - CODING AGENTS] Code generation is converging to free. Agents run in parallel. A single developer can burn 10 billion tokens a month. So why isn't the software getting better? Drawing on Fred Brooks's fifty-year-old Mythical Man-Month, this talk argues agentic engineering is repeating software's oldest mistakes at machine speed: generating technical debt at unprecedented scale while making scope creep unstoppable. Agents can demolish accidental complexity but struggle to distinguish this from essential complexity, and they produce new accidental complexity if not kept in check. The bottleneck was never typing speed. Design taste and knowing when to say \"no\" were always the hard part. Agents are making this paradoxically even harder.\n\nSPEAKER:\nWes McKinney - Principal Architect, Posit and creator of pandas\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Wes McKinney"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202633,7 +202802,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202642,7 +202811,12 @@
       "slug": "the-open-layer-how-open-models-routing-and-inference-are",
       "title": "The Open Layer: How Open Models, Routing, and Inference Are Reshaping Agentic Engineering",
       "description": "[2026 - DAY 2 - CODING AGENTS] Closed frontier models get the headlines, but the agentic revolution is being built on something more flexible and more interesting: a hybrid stack of open-weight models, intelligent routing, and high-throughput inference infrastructure. In this panel, founders building the open AI ecosystem — from fine-tuned model deployment to multi-model orchestration to optimized routing and serving — get into what \"\"open\"\" actually means in 2026, and where it falls short.\n\nWe'll dig into the real engineering tradeoffs: when open models win in agentic pipelines, when they don't, how routing and inference choices shape latency and cost at scale, and what it takes to build reliable agents in this open ecosystem as always-on agents become an increasingly core part of agentic engineering.\n\nPANELISTS:\nChris Clark - Co-Founder & COO, OpenRouter\nDima Dzhulgakov - Co-Founder & CTO, Fireworks AI\nLucas Atkins - CTO, Arcee AI\nScott Breitenother - Co-founder & CEO, Kilo Code (moderator)\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Scott Breitenother",
+        "Lucas Atkins",
+        "Chris Clark",
+        "Dima Dzhulgakov"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202668,7 +202842,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202677,7 +202851,12 @@
       "slug": "the-world-is-not-enough-rls-environment-problem",
       "title": "The World Is Not Enough: RL’s Environment Problem",
       "description": "[2026 - Day 1 - KEYNOTE] While researchers may still opine about access to compute, most are hitting a new bottleneck: access to high-quality environments in which to post-train agents. Expanding agent capabilities will depend on how we curate and utilize data, much of which exists only in the minds of human experts today. This panel will explore the challenge of building environments, including the need to improve infrastructure reliability, the obstacles posed by subjective domains, and the challenge of achieving high variety. We’ll also discuss future opportunities, such as environments for long-horizon reasoning and continual learning, and what it will take to evolve environment design from a bespoke craft into a more automated, scalable discipline that consistently drives generalization.\n\nPANELISTS:\nNic Ouporov - Co-founder & CEO, Fleet\nVincent Weisser - Co-founder & CEO, Prime Intellect\nThais Castello Branco - Founder & CEO, Taste\nSarah Catanzaro - General Partner, Amplify Partners (Moderator)\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Thais Castello Branco",
+        "Vincent Weisser",
+        "Nic Ouporov",
+        "Sarah Catanzaro"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202700,7 +202879,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202709,7 +202888,9 @@
       "slug": "towards-reliable-financial-agents-how-a-4b-model-outsmarted",
       "title": "Towards Reliable Financial Agents: How a 4B Model Outsmarted a 235B Giant | Snorkel AI",
       "description": "[2026 - DAY 1 - WORKSHOP] Large generalist models have excellent reasoning but this does not necessarily imply specialized knowledge and tool calling capabilities. They can still hallucinate column names, ignore constraints, and generate SQL that returns nonsensical results. The problem isn’t intelligence—it’s reliability and specialization.\n\nIn this talk we’ll show how a 4B model was fine-tuned to outperform a 235B model on real financial analysis tasks. The key was not adding more reasoning ability, but enforcing tool discipline. Using synthetic data generation and reinforcement learning with the open-source rLLM framework, the model learned to explore schemas, validate outputs, and retry failures instead of hallucinating confident nonsense.\n\nOne key result: tool-use fundamentals generalize. Training on simple tool interactions transferred to much harder, multi-step financial tasks. If you’re building LLM systems that interact with databases, APIs, or internal tools, this talk focuses on the behaviors that actually matter — and how to teach them without frontier-scale compute.\n\nSPEAKER:\nCharles Dickens - Senior Research Scientist, Snorkel AI\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Charles Dickens"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202734,7 +202915,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202743,7 +202924,10 @@
       "slug": "trillion-is-the-new-billion-managing-really-large",
       "title": "Trillion is the New Billion: Managing Really Large Multimodal Datasets for AI | LanceDB",
       "description": "[2026 - DAY 2 - AI ENGINEERING] Most AI problems are really data problems. AI workloads bring with them ever larger amounts of data from multiple modalities (e.g., text, images, audio, video, sensor data). If you were indexing say, the internet, you need to solve a number of new data infra challenges:\n\n1. Storing large blobs and avoiding copying them over and over during processing\n2. Dealing with much larger table sizes: trillion rows with a capital T\n3. Supporting workloads like Search, Curation, and Training directly from your dataset instead of having to move data to/from point-solution systems\n4. Dealing with *really* distributed pipelines: what happens when your storage, CPUs, and GPUs are with different clouds / vendors?\n\nIn this talk we will dive into detail on why it's challenging to manage trillion scale wide tables with multimodal data. We'll see why existing data infra doesn't support new these data types, workloads, or scale. And we'll do a quick under the hood peek at how Lance format and LanceDB solves these problems at a foundational level. Zooming out, we'll cover how LanceDB fits into the existing data stack alongside Iceberg. Finally, we'll talk through our roadmap and show you the big improvements we're working on in 2026.\n\nWhether you're looking to do large scale search or building the next frontier model, this will help you scale easier, get to production faster, and save on infra cost.\n\nSPEAKER:\nLei Xu - Co-founder & CTO, LanceDB\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Chang She",
+        "Lei Xu"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202765,7 +202949,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202774,7 +202958,9 @@
       "slug": "trinity-training-a-400b-moe-from-scratch-without-losing",
       "title": "Trinity: Training a 400B MoE from Scratch Without Losing Your Mind | Arcee",
       "description": "[2026 - DAY 3 - MODEL SYSTEMS] Training sparse Mixture-of-Experts models at scale is notoriously unstable. Experts collapse, routers drift, and loss spikes appear out of nowhere. This talk covers how we built Trinity Large, a 400B parameter MoE (13B active), trained on 17 trillion tokens with zero loss spikes.\n\nWe'll walk through the decisions that actually mattered: why we replaced standard aux-loss-free balancing with a momentum-based approach (SMEBU), how interleaved local/global attention made context extension surprisingly smooth, and what broke when we first tried running Muon at scale.\n\nI'll also cover the less glamorous stuff: our Random Sequential Document Buffer to reduce batch heterogeneity, recovering from B300 GPU faults on brand-new hardware, and the six changes we shipped at once when routing started collapsing mid-run.\n\nPractical lessons for teams training their own MoEs or scaling up sparse architectures\n\nSPEAKER:\nLucas Atkins - CTO, Arcee AI\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Lucas Atkins"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202797,7 +202983,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202839,7 +203025,9 @@
       "slug": "we-solved-agent-building-vercel",
       "title": "We Solved Agent Building | Vercel",
       "description": "[2026 - DAY 3 - LIGHTNING TALK] The evolution of building our successful internal text-to-SQL agent that currently fields over 1200 requests a day from Vercel. From a simple prompt, to sophisticated agent, and all the steps we built and learned along the way.\n\nSPEAKER:\nAndrew Qu - Chief of Software, Vercel\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Andrew Qu"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202861,7 +203049,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202870,7 +203058,9 @@
       "slug": "welcome-to-our-data-benchmark-where-everything-s-made-up",
       "title": "Welcome to Our Data Benchmark, Where Everything's Made Up and the Points Don't Matter",
       "description": "[2026 - DAY 2 - ANALYTICS & DATA SCI] SPIDER, DSBench, and every other analytics benchmark treat data work like a pub quiz: here's a question, here's the answer, did you match? But real analytics is arguing about whether \"revenue\" means bookings or collections, discovering that Stripe amounts are in cents while your platform stores dollars, and figuring out why the numbers don't tie to last quarter's deck. Current benchmarks can't express any of that—they just check if you got 47.3. Worse: smarter models keep making the same mistakes. Opus is clearly more intelligent than Sonnet, but it falls into the same traps—path of least resistance, accepts the first answer, doesn't ask clarifying questions. We'll show specific examples where industry standard benchmarks fail (including our own) and share some ideas for evals that test what analysts actually do: learn a messy warehouse over time, not answer a frozen question on day zero.\n\nSPEAKER:\nIzzy Miller - AI Engineer & AI Research Lead, Hex\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Izzy Miller"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202892,7 +203082,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202901,7 +203091,9 @@
       "slug": "what-comes-after-deep-learning-incept-labs",
       "title": "What comes after Deep Learning? | Incept Labs",
       "description": "[2026 - DAY 1 - INFERENCE SYSTEMS] I will go over the history of building blocks that are underlying the foundations of modern learning algorithms. These building blocks are outdated and the recent agentic revolution makes them ripe to be disrupted. This has potential to disrupt existing AI ecosystem and the way we do AI research.\n\nSPEAKER:\nYaroslav Bulatov - Principal Researcher, Incept Labs\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Yaroslav Bulatov"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202923,7 +203115,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202932,7 +203124,9 @@
       "slug": "what-happens-to-bi-in-an-ai-first-world-evidence",
       "title": "What Happens to BI in an AI-First World? | Evidence",
       "description": "[2026 - DAY 2 - ANALYTICS & DATA SCI] Are dashboards dead? Will BI tools disappear? Will analytics move entirely to chat? In this session, we’ll run a thought experiment: in a world where AI is exceptionally good, what do organizations actually need from data - and what does the data stack look like to support it? This exercise reveals a new operating model for analytics: much of the technical work becomes automated, and data teams shift toward managing systems of AI agents that generate and refine data products. A similar shift is already underway in software engineering, where teams are building self-reinforcing feedback loops that continuously improve software. Drawing on real examples from our team’s development workflows, we’ll explore how data teams can apply these patterns to analytics - and how they can prepare for an AI-first future while maintaining strong governance and security.\n\nSPEAKER:\nSean Hughes - Co-Founder, Evidence\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Sean Hughes"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202955,7 +203149,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202964,7 +203158,9 @@
       "slug": "what-it-takes-to-build-reliable-ai-systems-for-production",
       "title": "What It Takes to Build Reliable AI Systems for Production Operations | Resolve AI",
       "description": "[2026 - DAY 3 - APPLIED AI] As AI systems move from assisting engineers to taking action across production workflows, the technical bar rises fast. Real-world environments are noisy, fragmented, and high-stakes, making reliability, context, and control core design problems rather than afterthoughts.\n\nIn this talk, Steven Karis, Chief Architect at Resolve AI, will share practical lessons from building AI systems that operate across incidents, debugging, and daily production operations. He will cover the architectural patterns required to make these systems useful in practice, including context aggregation across fragmented tools, coordinated reasoning and planning, and enforcement of safe action boundaries in complex environments. The session will also explore a broader industry shift: engineers are moving from being direct operators to supervisors who define policy, review decisions, and manage exceptions. The goal is not just to make AI more capable, but to make it dependable for engineers to collaborate with and delegate to.\n\nSPEAKER:\nSteven Karis - Chief Architect, Resolve AI\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Steven Karis"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -202986,7 +203182,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -202995,7 +203191,9 @@
       "slug": "when-your-ai-agent-runs-for-16-days-straight-factory",
       "title": "When Your AI Agent Runs for 16 Days Straight | Factory",
       "description": "[2026 - DAY 2 - CODING AGENTS] Most AI coding agents top out at short, interactive sessions - a few minutes of back-and-forth before context degrades. At Factory, we built a system that sustains autonomous software development for hours, days, and even weeks. An orchestrator decomposes large projects into features, spawns focused workers with clean context, coordinates through git, and validates at every milestone. This talk covers the architecture behind multi-day agentic workloads: managing context limits, multi-model orchestration, balancing serial reliability with parallel speed. We also share production data on what actually changes when agents shift from 8-minute conversations to 16-day autonomous runs.\n\nSPEAKER:\nEno Reyes - CTO, Factory\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Eno Reyes"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -203018,7 +203216,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {
@@ -203027,7 +203225,9 @@
       "slug": "your-database-wasn-t-built-for-this-cockroachdb",
       "title": "Your Database Wasn't Built for This | CockroachDB",
       "description": "[2026 - DAY 2 - WORKSHOP] Databases were built for a world where humans were the primary users. That world is changing fast. As AI moves from copilots to autonomous systems, agents are starting to create environments, test queries, assist migrations, coordinate workflows, and make operational decisions at a speed and scale that humans cannot match. One useful way to think about this shift is that traditional software is crystallized intelligence: fast, reliable, and optimized for known paths. Agents are fluid intelligence: less optimized step by step, but far better at adapting to new situations and conditions. Production systems will increasingly need both, which means databases will need to serve not only human developers and operators, but also agents acting on their behalf.\n\nThis talk explores what that shift means for the data layer. As agents create more databases, generate machine scale traffic, run constant experiments, and operate continuously across systems and regions, old assumptions begin to break down. Databases must work efficiently across many scales, from tiny agent created databases to very large production systems. They must support safe sandboxes for experimentation, whether through instant cloning, isolated environments, or strong resource governance within shared systems. They must provide fine grained, on demand scoped permissions, strong governance, and full auditability for autonomous actions. And they must stay available through outages and failures, while providing the resource accounting and automatic cleanup needed for a world of temporary, agent driven infrastructure. The core argument is simple: production AI systems need more than a familiar transactional database. They need truth, governance, and control at machine scale, with the resilience to handle concurrency, growth, experimentation, and failure without losing correctness. Attendees will leave with a practical framework for thinking about database architecture in the agent era and what it takes to support agents and workflows in production.\n\nSPEAKER:\nAndy Kimball - Fellow, CockroachDB\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nX: https://x.com/aicouncilconf",
-      "speakers": [],
+      "speakers": [
+        "Andy Kimball"
+      ],
       "conference": "ai-council",
       "conference_name": "AI Council (formerly Data Council)",
       "category": "Practitioner AI conferences",
@@ -203050,7 +203250,7 @@
       "conference_site": "https://www.aicouncil.com/",
       "availability": "free",
       "priority": 2,
-      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "source_url": "https://www.aicouncil.com/past-events/2026",
       "has_details": true
     },
     {

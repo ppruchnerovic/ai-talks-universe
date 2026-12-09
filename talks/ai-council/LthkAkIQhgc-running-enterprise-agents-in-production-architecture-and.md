@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Vasundra Srinivasan"]
 channel: "AI Council"
 duration_min: 47
 published_at: 2026-06-16T18:45:05Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Running Enterprise Agents in Production: Architecture and Secure Execution Models | Salesforce
 
-**Speaker not identified**
+**Vasundra Srinivasan**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `47 min`
 

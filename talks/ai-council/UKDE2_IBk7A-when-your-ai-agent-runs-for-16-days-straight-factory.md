@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Eno Reyes"]
 channel: "AI Council"
 duration_min: 38
 published_at: 2026-06-16T18:45:38Z
@@ -21,7 +21,7 @@ transcript: true
 
 # When Your AI Agent Runs for 16 Days Straight | Factory
 
-**Speaker not identified**
+**Eno Reyes**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `38 min`
 

@@ -9,6 +9,12 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- Speakers from three more agendas: AI Council 2026 (76 talks), Ray Summit 2026
+  (11, from the vLLM track's schedule and the featured speakers; no full agenda
+  survives) and an adapter for any Sessionize event, used for AI DevCon (Tessl)
+  but not yet seeded. A stripped " | Company" suffix must name a session
+  speaker's company, and an agenda that links a recording rejects any other
+  video with the same title. The 2026 speaker gap falls from 1,507 to 1,420.
 - Speakers from a conference's own agenda: `tools/agenda.py` matches agenda
   sessions to the corpus's talks by exact title and writes the stated speakers
   into a seed, leaving anything ambiguous unmatched. A seed adds

@@ -95,6 +95,33 @@ def _names_speaker(talk: dict, session: dict) -> bool:
                for n in (normalise_title(s) for s in session["speakers"]))
 
 
+COMPANY_GENERIC = {"ai", "lab", "labs", "inc", "research", "the", "and", "co"}
+
+
+def _same_company(a: str, b: str) -> bool:
+    """Two spellings of one company: equal, or one is the start or the end of
+    the other ("Microsoft" / "Microsoft AI", "DeepMind" / "Google DeepMind").
+    The shorter form must hold a word that is not generic ("AI", "Labs")."""
+    x, y = normalise_title(a).split(), normalise_title(b).split()
+    if not x or not y:
+        return False
+    short, long_ = sorted((x, y), key=len)
+    if not set(short) - COMPANY_GENERIC:
+        return False
+    return long_[:len(short)] == short or long_[-len(short):] == short
+
+
+def _names_company(company: str, session: dict) -> bool:
+    """True when the stripped suffix is the company of one of the session's speakers.
+
+    The agenda writes "Google DeepMind / Gemma" for one company under two
+    names, so each side of a "/" counts. A session that lists no company
+    vouches for none.
+    """
+    names = [n for k in session.get("companies") or [] if k for n in k.split("/") if n.strip()]
+    return any(_same_company(company, n) for n in names)
+
+
 def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
                    variants=None) -> dict:
     """Match agenda sessions onto talks of one year by exact normalised title.
@@ -103,7 +130,14 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
     returns `(candidate_title, prefix)` tuples, where `prefix` is the removed
     text when that text claims to name the speaker, else None. A candidate with
     a prefix counts only if everybody the prefix names is one of the session's
-    speakers, so stripping can reject a pair but never invent one.
+    speakers, so stripping can reject a pair but never invent one. A third
+    element, `company`, is a removed suffix that claims to name the speaker's
+    company: it counts only if it is one of the session's `companies`, or if
+    the agenda itself links this very recording (`video_id`).
+
+    A session that carries a `video_id` (the agenda links its recording) pairs
+    with that video only: the id can reject a pair, never make one, so the
+    title stays the key (D3 of the plan).
     """
     s_reason: dict[int, str] = {}
     by_title: dict[str, list[int]] = collections.defaultdict(list)
@@ -123,13 +157,20 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
         title = t.get("title") or ""
         candidates = [(title, None)] + list(variants(title) if variants else [])
         published = (t.get("published_at") or "")[:10]
-        for candidate, prefix in candidates:
+        for candidate, prefix, *rest in candidates:
+            company = rest[0] if rest else None
             for i in by_title.get(normalise_title(candidate), ()):
                 s = sessions[i]
-                if published and published < s["date"]:
+                if published and published < s["date"][:10]:
                     continue                  # uploaded before the session was given
+                if s.get("video_id") and s["video_id"] != t.get("id"):
+                    conflict.add(j)           # the agenda names another recording
+                    continue
                 if prefix is not None and not _prefix_names(prefix, s["speakers"]):
                     conflict.add(j)           # right title, somebody else's name
+                    continue
+                if company is not None and s.get("video_id") != t.get("id") and not _names_company(company, s):
+                    conflict.add(j)           # right title, somebody else's company
                     continue
                 pairs.add((j, i))
 
@@ -361,8 +402,194 @@ def aiconference_variants(title: str) -> list[tuple[str, str | None]]:
     return out
 
 
+def parse_sessionize(page: str) -> list[dict]:
+    """Sessions of one Sessionize event, from its public `/api/v2/<id>/view/All` JSON.
+
+    Any Sessionize event has this shape: `sessions[]` name their speakers by
+    id, `speakers[]` give each id a `fullName`; `startsAt` is local time.
+    Service sessions (breaks, registration) are the event's own and skipped.
+    """
+    data = json.loads(page)
+    names = {p["id"]: " ".join((p.get("fullName") or "").split()) for p in data.get("speakers", [])}
+    out = []
+    for s in data.get("sessions", []):
+        if s.get("isServiceSession"):
+            continue
+        out.append({"title": " ".join((s.get("title") or "").split()),
+                    "speakers": [names[i] for i in s.get("speakers") or [] if names.get(i)],
+                    "date": (s.get("startsAt") or "")[:10]})
+    return out
+
+
+TESSL_YEAR = 2026
+
+
+TESSL_EDITION_RE = re.compile(
+    r"\s+-\s+(?:(?:AI\s+)?(?:Native\s+)?DevCon(?:\s+London)?(?:\s+June)?(?:\s+(?:2026|'26|26))?|DevCon26)\s*$")
+TESSL_BYLINE_RE = re.compile(r"^(.+?)\s+-\s+(.+)$")
+
+
+def tessl_variants(title: str) -> list[tuple[str, str | None]]:
+    """What the @tessl-ai channel wraps around an agenda title.
+
+    "Speaker[s] - Title - AI Native DevCon June 2026" and its spellings ("AI
+    DevCon 2026", "DevCon26", "AI DevCon '26", no year). Only a 2026 or a
+    yearless edition suffix is stripped, and only together with the speaker
+    prefix, which the matcher checks against the session's speakers. The
+    reworded titles of the other uploads ("… Will Change Your Mind") are not
+    undone: what was cut cannot be told from what was said.
+    """
+    title = " ".join((title or "").split())
+    m = TESSL_EDITION_RE.search(title)
+    if not m:
+        return []
+    b = TESSL_BYLINE_RE.match(title[:m.start()])
+    return [(b.group(2), b.group(1))] if b else []
+
+
+AICOUNCIL_PUSH_RE = re.compile(r'self\.__next_f\.push\(\[1,(".*?")\]\)</script>', re.S)
+AICOUNCIL_EDITION = "2026"
+
+
+def parse_aicouncil(page: str) -> list[dict]:
+    """Talks of aicouncil.com/past-events/<year>, from the page's React payload.
+
+    The Next.js app streams its data in `self.__next_f.push([1, "…"])` chunks;
+    joined and unescaped, one element carries `{"talks": [...]}`, each talk
+    with its speakers (`name`, `company`) and the YouTube `videoId` of its
+    recording. The page gives no day per talk, only `conferenceStartDate`.
+    """
+    flight = "".join(json.loads(p) for p in AICOUNCIL_PUSH_RE.findall(page))
+    key = '{"talks":'
+    at = flight.index(key) + len(key)
+    while flight[at].isspace():
+        at += 1
+    talks, _ = json.JSONDecoder().raw_decode(flight, at)
+    out = []
+    for t in talks:
+        if str(t.get("year")) != AICOUNCIL_EDITION:
+            continue
+        people = [p for p in t.get("speakers") or [] if (p.get("name") or "").strip()]
+        vid = t.get("videoId")
+        out.append({"title": " ".join((t.get("title") or "").split()),
+                    "speakers": [" ".join(p["name"].split()) for p in people],
+                    "companies": sorted({" ".join(p["company"].split()) for p in people if p.get("company")}),
+                    "date": t.get("conferenceStartDate") or "",
+                    "video_id": vid if vid and vid != "$undefined" else None})
+    return out
+
+
+AICOUNCIL_COMPANY_RE = re.compile(r"^(.+?)\s*\|\s*([^|]+?)\s*$")
+
+
+def aicouncil_variants(title: str) -> list[tuple]:
+    """"Title | Company": the suffix is a company and must be one of the
+    session's speakers' companies (the agenda's own video id guards it too)."""
+    m = AICOUNCIL_COMPANY_RE.match(" ".join((title or "").split()))
+    return [(m.group(1), None, m.group(2))] if m else []
+
+
+VLLM_DAY_RE = re.compile(r"<h3[^>]*>[A-Z][a-z]+day, ([A-Z][a-z]+) (\d{1,2})</h3>")
+VLLM_ARTICLE_RE = re.compile(r"<article.*?</article>", re.S)
+VLLM_TITLE_RE = re.compile(r'<span class="block text-\[15px\] font-bold[^"]*">(.*?)</span>', re.S)
+VLLM_PEOPLE_RE = re.compile(r'<span class="mt-1 block text-sm[^"]*">(.*?)</span></span>(?=<button|<span class="h-8)', re.S)
+VLLM_PERSON_RE = re.compile(r"^(.*?)\s*(?:\((.*)\))?$")
+RAY_YEAR = 2026
+MONTHS = {m: i for i, m in enumerate(["January", "February", "March", "April", "May", "June", "July",
+                                      "August", "September", "October", "November", "December"], 1)}
+
+
+def parse_vllm_conference(page: str) -> list[dict]:
+    """Sessions of the vLLM conference schedule (vllm.ai/events/vllm-conference/<year>).
+
+    Static HTML: after "Conference schedule", one `<h3>Weekday, Month D</h3>`
+    per day (no year: the page is one edition's, RAY_YEAR), one `<article>`
+    per session with a bold title and "Name (Company), …" below it.
+    """
+    at = page.find("Conference schedule")
+    if at < 0:
+        return []
+    parts = VLLM_DAY_RE.split(page[at:])
+    out = []
+    for month, day, body in zip(parts[1::3], parts[2::3], parts[3::3]):
+        date = f"{RAY_YEAR}-{MONTHS[month]:02d}-{int(day):02d}"
+        for art in VLLM_ARTICLE_RE.findall(body):
+            title = VLLM_TITLE_RE.search(art)
+            if not title:
+                continue
+            people = VLLM_PEOPLE_RE.search(art)
+            speakers, companies = [], set()
+            for part in re.split(r",\s*(?![^()]*\))", _text(people.group(1))) if people else []:
+                pm = VLLM_PERSON_RE.match(part.strip())
+                if pm and pm.group(1):
+                    speakers.append(pm.group(1))
+                    if pm.group(2):
+                        companies.add(pm.group(2).strip())
+            out.append({"title": _text(title.group(1)), "speakers": speakers,
+                        "companies": sorted(companies), "date": date})
+    return out
+
+
+RAY_NEXT_RE = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
+RAY_PLACEHOLDER = "presenting keynote"     # a speaker card with no talk title yet
+RAY_FIRST_DAY = f"{RAY_YEAR}-08-24"        # the page gives "August 24–26" and no day per talk
+
+
+def _rich_text(node) -> str:
+    if isinstance(node, dict):
+        return node.get("value", "") + "".join(_rich_text(c) for c in node.get("content", []))
+    return ""
+
+
+def parse_raysummit_speakers(page: str) -> list[dict]:
+    """Featured speakers of anyscale.com/ray-summit/<year>, each with one talk.
+
+    The Contentful `speaker` entries in `__NEXT_DATA__` give `name`,
+    `affiliation` and the talk as rich text. Cards that only say "Presenting
+    Keynote" name no talk and are skipped. No day per talk: the first day of
+    the summit stands in, which only keeps earlier uploads out.
+    """
+    m = RAY_NEXT_RE.search(page)
+    if not m:
+        return []
+    out = []
+    for sec in json.loads(m.group(1))["props"]["pageProps"].get("sections") or []:
+        for sub in (sec.get("fields") or {}).get("subsections") or []:
+            for e in (sub.get("fields") or {}).get("subsections") or []:
+                if ((e.get("sys") or {}).get("contentType") or {}).get("sys", {}).get("id") != "speaker":
+                    continue
+                f = e.get("fields") or {}
+                title = " ".join(_rich_text(f.get("sessionInfoRaySummit")).split())
+                name = " ".join((f.get("name") or "").split())
+                if not title or not name or title.casefold() == RAY_PLACEHOLDER:
+                    continue
+                aff = " ".join((f.get("affiliation") or "").split())
+                out.append({"title": title, "speakers": [name], "companies": [aff] if aff else [],
+                            "date": RAY_FIRST_DAY})
+    return out
+
+
+RAY_SUFFIX_RE = re.compile(rf"^(.+?)\s*\|\s*([^|]+?)\s*\|\s*Ray Summit {RAY_YEAR}\s*$")
+RAY_EDITION_RE = re.compile(rf"^(.+?)\s*\|\s*Ray Summit {RAY_YEAR}\s*$")
+
+
+def raysummit_variants(title: str) -> list[tuple]:
+    """"Title | Company | Ray Summit 2026" and "Title | Ray Summit 2026".
+
+    Only this edition's suffix is decoration; the company must be one of the
+    session's speakers' companies.
+    """
+    title = " ".join((title or "").split())
+    m = RAY_SUFFIX_RE.match(title)
+    if m:
+        return [(m.group(1), None, m.group(2))]
+    m = RAY_EDITION_RE.match(title)
+    return [(m.group(1), None)] if m else []
+
+
 # One entry per conference; `parse` and `variants` are per platform, so two
-# sites on the same platform share them.
+# sites on the same platform share them (parse_sessionize reads any Sessionize
+# event). `sources` lists several pages of one conference, e.g. two editions.
 ADAPTERS = {
     "the-ai-conference": {
         "year": AICONF_YEAR,
@@ -370,6 +597,31 @@ ADAPTERS = {
         "cache": "agenda-app.html",
         "parse": parse_aiconference,
         "variants": aiconference_variants,
+    },
+    # Read from Sessionize only: tessl.io's terms forbid automated access (D6).
+    "ai-devcon-tessl": {
+        "year": TESSL_YEAR,
+        "url": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+        "sources": [("https://sessionize.com/api/v2/24edz0ti/view/All", "sessionize-24edz0ti.json"),   # London, June
+                    ("https://sessionize.com/api/v2/dcbso6w5/view/All", "sessionize-dcbso6w5.json")],  # NYC, November
+        "parse": parse_sessionize,
+        "variants": tessl_variants,
+    },
+    "ai-council": {
+        "year": int(AICOUNCIL_EDITION),
+        "url": "https://www.aicouncil.com/past-events/2026",
+        "cache": "past-events-2026.html",
+        "parse": parse_aicouncil,
+        "variants": aicouncil_variants,
+    },
+    # No full agenda survives (ai-conferences.md): the vLLM track's schedule
+    # and the featured speakers of the summit page.
+    "ray-summit": {
+        "year": RAY_YEAR,
+        "url": "https://www.anyscale.com/ray-summit/2026",
+        "sources": [("https://vllm.ai/events/vllm-conference/2026", "vllm-conference-2026.html", parse_vllm_conference),
+                    ("https://www.anyscale.com/ray-summit/2026", "ray-summit-2026.html", parse_raysummit_speakers)],
+        "variants": raysummit_variants,
     },
 }
 
@@ -390,6 +642,15 @@ def fetch(slug: str, url: str, name: str, refresh: bool = False) -> str:
     return text
 
 
+def agenda_sources(ad: dict) -> list[tuple]:
+    """(url, cache name, parser) for each page of one adapter, in reading order.
+
+    An adapter names one page (`url`, `cache`, `parse`) or several (`sources`
+    of `(url, cache)` or `(url, cache, parse)`; `parse` is the default)."""
+    pages = ad.get("sources") or [(ad["url"], ad["cache"])]
+    return [(p[0], p[1], p[2] if len(p) > 2 else ad["parse"]) for p in pages]
+
+
 def run(slug: str, refresh: bool = False, dry_run: bool = False) -> tuple[dict, dict, str]:
     """Fetch (or read) the agenda, match, write the seed. Returns (result, seed, report).
 
@@ -397,7 +658,8 @@ def run(slug: str, refresh: bool = False, dry_run: bool = False) -> tuple[dict, 
     """
     ad = ADAPTERS[slug]
     conf = next(c for c in atu.load_registry()["conferences"] if c["slug"] == slug)
-    sessions = ad["parse"](fetch(slug, ad["url"], ad["cache"], refresh))
+    sessions = [x for url, name, parse in agenda_sources(ad)
+                for x in parse(fetch(slug, url, name, refresh))]
     talks = [t for t in atu.load_talks() if t["conference"] == slug]
     result = match_sessions(sessions, talks, ad["year"], ad["variants"])
     catalog = atu.load_catalog(slug).get("videos", {})

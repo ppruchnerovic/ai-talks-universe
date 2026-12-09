@@ -14,6 +14,13 @@
       "label": "Anyscale",
       "year": null,
       "count": 400
+    },
+    {
+      "url": "https://www.anyscale.com/ray-summit/2026",
+      "label": "Anyscale",
+      "year": 2026,
+      "count": 11,
+      "type": "videos"
     }
   ],
   "count": 508,
@@ -909,12 +916,15 @@
       "duration_s": 1682,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Shaowei Su"
+      ],
       "description": "Microsoft AI adopted Ray to support end-to-end large reasoning model development, from pretraining and evals to RL post-training.\n\nAt Ray Summit 2026, Shaowei Su, Cheng Liu, and Pawel Beza from Microsoft AI cover Ray with heterogeneous support across Kubernetes and Slurm, scaling Ray with multi-cluster setups, topology-aware scheduling, and benchmarks around GCS, and fault tolerance for both pretraining and RL.\n\nYou'll leave with lessons from building MAI-Thinking-1 on Ray.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLZNaJyYZRPdo\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:06:15Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "7fDiui8cAVQ": {
       "video_id": "7fDiui8cAVQ",
@@ -1676,12 +1686,15 @@
       "duration_s": 1938,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Douglas Lehr"
+      ],
       "description": "vLLM and AMD AITER are moving ROCm support beyond simple porting through workload-aware kernel orchestration, with benchmarks showing 1.2 to 4.4x throughput gains across AMD Instinct GPUs.\n\nAt Ray Summit 2026, Douglas Lehr, Engineering Fellow at AMD, covers ROCM_AITER_FA's explicit routing of mixed prefill, extend, and decode traffic to specialized kernels, along with batch reordering, chunked long-context processing, hardware-optimized KV cache layouts, and AITER MLA backends for DeepSeek-class models.\n\nYou'll leave with a clear picture of how software-hardware co-design turns ROCm into a high-performance production serving platform.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:06:56Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "HRo90WL4Znc": {
       "video_id": "HRo90WL4Znc",
@@ -2066,12 +2079,15 @@
       "duration_s": 1832,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Fred Wang"
+      ],
       "description": "TorchSpec is a torch-native speculative decoding training framework built on Ray, with a disaggregated design that lets each side of drafter training scale independently. Draft models trained with TorchSpec for large models such as Kimi K2.5 have accumulated more than 500K downloads on Hugging Face.\n\nAt Ray Summit 2026, Yubo Wang, ML Research Engineer at Together AI / LightSeek, introduces the framework and the disaggregated approach to training speculative decoding draft models.\n\nYou'll leave knowing how to train drafters for large models at scale.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:01:47Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "M9Mkrxm9rdY": {
       "video_id": "M9Mkrxm9rdY",
@@ -2890,12 +2906,16 @@
       "duration_s": 2195,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Yifan Qiao",
+        "Zijing Liu"
+      ],
       "description": "Agentic production traffic brings long multi-turn sessions, heavy prefix reuse, and bursty, heterogeneous requests that challenge conventional serving.\n\nAt Ray Summit 2026, Yifan Qiao and Zijing Liu from Inferact explain how vLLM addresses those patterns through independently scaled prefill/decode disaggregation, turn-aware serving, and session and correlation hints that improve prefix caching, prefetching, and eviction. They also cover distributed KV cache transfer and storage with Mooncake and multi-tier offloading, allowing cached context to move across turns and instances instead of being recomputed.\n\nYou'll leave with practical guidance for architecting and tuning vLLM deployments for production agents.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:01:47Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "RtEPrSrryQY": {
       "video_id": "RtEPrSrryQY",
@@ -4344,12 +4364,15 @@
       "duration_s": 2325,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Edward Hu"
+      ],
       "description": "Mercor RL-post-trained agents to climb APEX-Agents, its benchmark of real knowledge work tasks in investment banking, consulting, and law, scaling model size from 35B to 397B using 20 H200 nodes on Ray, with a headline run improving Pass@1 from 16.11% to 27.29%. The full recipe is open source.\n\nAt Ray Summit 2026, Edward Hu and Charlie Ruan from Mercor walk through making data RL-ready and driving harness error rates near zero before training starts, making agent loops token-in-token-out, the algorithmic choices that mattered in practice, generalization studies across held-out harnesses and datasets, and a transparent per-step cost breakdown of what a run like this actually costs.\n\nYou'll leave seeing why Mercor treats post-training as a platform decision across compute backends, harnesses, and data.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLZNaJyYZRPdo\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:01:51Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "f-Bwru7TJSc": {
       "video_id": "f-Bwru7TJSc",
@@ -4708,12 +4731,16 @@
       "duration_s": 1829,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Woosuk Kwon",
+        "Zachary Xi"
+      ],
       "description": "vLLM's engine, ecosystem, and contributor base are all growing fast. This talk surveys where the project stands and the roadmap ahead.\n\nAt Ray Summit 2026, Woosuk Kwon and Zachary Xi of Inferact cover the Flat Model and Model Runner V2 migrations, disaggregated serving with multi-tier KV offloading, speculative decoding toward 1000+ TPS, and production-grade quantized KV cache compression, plus the infrastructure, CI, and security work needed to support a rapidly growing contributor base and the expanding ecosystem around quantization, speculation, RL frameworks, and vLLM-Omni for real-time multimodal models.\n\nYou'll leave current on vLLM across its engine, ecosystem, and open-source practices.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:07:46Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "hwZfXCYgWNQ": {
       "video_id": "hwZfXCYgWNQ",
@@ -4981,12 +5008,15 @@
       "duration_s": 1523,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Sara Smoot"
+      ],
       "description": "Gemma's custom quantization work produces highly compressed quantization-aware training checkpoints while preserving model quality.\n\nAt Ray Summit 2026, Sara Smoot, Software Engineering Manager at Google DeepMind, covers how quantization methods, checkpoint design, and serving integration work together to reduce memory requirements and inference costs, along with practical considerations for deploying these compressed models with vLLM.\n\nYou'll leave knowing what it takes to serve highly compressed Gemma models in production.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:06:58Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "ki5N_hpRNOk": {
       "video_id": "ki5N_hpRNOk",
@@ -5393,12 +5423,15 @@
       "duration_s": 1675,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Krishna Toshniwal"
+      ],
       "description": "GPU utilization is a useful first signal, but past a point it decorrelates from real progress: a busy GPU is not always a fast one. Throughput maps directly to faster training, lower cost, and shorter iteration loops, so it is the metric Latitude optimizes against.\n\nAt Ray Summit 2026, Nicolas Cebron and Krishna Toshniwal from Latitude AI show how they tune the three stages that determine throughput together, the Ray Data pipeline, data transfer onto the GPU, and the training step, measuring each with Ray actors that report per-stage speed and rolling the signals into a fleet-wide live dashboard with one-click profiles for any run.\n\nYou'll leave with the throughput gains this made possible and a blueprint for making training throughput a metric your whole org watches and steadily drives up.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLZNaJyYZRPdo\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:06:58Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "p4_WM_9TSZc": {
       "video_id": "p4_WM_9TSZc",
@@ -5523,12 +5556,15 @@
       "duration_s": 1870,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Chendi Xue"
+      ],
       "description": "A technical deep dive into vLLM on Intel platforms.\n\nAt Ray Summit 2026, Chendi Xue, AI Software Engineer at Intel, introduces Intel's optimized attention, mixture-of-experts, and GEMM operators powered by Triton and SYCL, shows how Intel's next-generation GPUs support native sub-8-bit microscaling formats (MXFP8/MXFP4), demonstrates how decoupling compute-bound prefill and memory-bound decode onto dedicated nodes eliminates inter-token latency spikes, and highlights Intel's backend support for vLLM-Omni for any-to-any multimodal models spanning text, video, and audio.\n\nYou'll leave with a map of vLLM performance across Intel GPUs, CPUs, and Gaudi.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:01:51Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "qBPCIawHcB8": {
       "video_id": "qBPCIawHcB8",
@@ -6345,12 +6381,15 @@
       "duration_s": 1370,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Siyuan Fu"
+      ],
       "description": "NVIDIA and the vLLM community collaborated to deliver record-setting DeepSeek and MiniMax performance in the SemiAnalysis InferenceX benchmark.\n\nAt Ray Summit 2026, Siyuan Fu, Software Engineer at NVIDIA, covers the full-stack optimization path, from kernel-level improvements powered by FlashInfer to distributed serving capabilities enabled by NVIDIA Dynamo, and shows how these contributions help vLLM users reach higher throughput, lower latency, and more efficient inference on NVIDIA GPUs.\n\nYou'll leave with a map of the optimizations and where they land in your stack.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:06:59Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "yKt-CpfrOIE": {
       "video_id": "yKt-CpfrOIE",
@@ -6475,12 +6514,15 @@
       "duration_s": 1919,
       "channel": "Anyscale",
       "label": "Anyscale",
-      "year": null,
-      "source_url": "https://www.youtube.com/@anyscale/videos",
+      "year": 2026,
+      "source_url": "https://www.anyscale.com/ray-summit/2026",
+      "details_at": "2026-12-09T00:30:32+00:00",
+      "speakers": [
+        "Andrew Dai"
+      ],
       "description": "Frontier AI models score 80 to 90 percent on standard benchmarks like MMMU, yet fall to pieces on visual tasks any 6-year-old handles effortlessly, like counting objects in an image or navigating a maze.\n\nAt Ray Summit 2026, Andrew Dai, co-founder of Elorian AI, draws on 12 years at Google Brain and DeepMind, where he co-led development on GLaM, PaLM 2, and Gemini, to describe the challenges in visual reasoning for current models and a new approach to solving them.\n\nYou'll leave understanding why the gap exists and what closing it takes.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLZNaJyYZRPdo\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:01:53Z",
-      "tags": [],
-      "details_at": "2026-09-26T14:31:27+00:00"
+      "tags": []
     },
     "zQKScuKy58Q": {
       "video_id": "zQKScuKy58Q",
