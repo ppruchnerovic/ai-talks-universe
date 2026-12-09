@@ -320,6 +320,20 @@ Proof commands and gate: as Session 3, with `--unit S5 --base <S4 done commit>`.
 Red first: no. Review wave: milestone only.
 Stop and ask if: as Session 3.
 
+Maintainer's answer (2026-12-09) to the first attempt's stop-and-ask
+(ai-engineer 272 of 865, pydata 132 of 295; work so far up to `6656110ce`,
+row S5 Notes; dry runs `.lh/S5/s5-ai-engineer.md`, `s5-pydata.md`). Resume
+from there; mlops-world-tmls is seeded and the written reasons are done.
+Seed ai-engineer and pydata even though they stay below half of their agenda
+sessions, for the same reason as the Sched three in S4: the corpus holds only
+part of these agendas, and the match is still the exact title, with the
+checks the adapters already have. This is not a D3 exception: no new title
+rule, no wider match. Re-seed from the dry runs (263 and 129 entries), register
+both seed sources in `conferences.json`, then `IDEM`, `refresh_docs.py`,
+uitest, the review discussion and the gate. Do not stop again on the match
+rate for these two. S5b (devoxx, berkeley-agentic-ai-summit) stays its own
+row; it is not part of this resume.
+
 ## Milestone M2: cumulative review of S3-S5 (speaker phase)   (est. 60k)
 
 /goal Milestone M2 of plans/coverage-speakers-transcripts.goal.md is done: the transcript shows a `GATE PASS unit=M2` line from the milestone's gate line, or a `GATE FAIL` whose repair tasks are written as new rows in plans/coverage-speakers-transcripts.progress.md and committed, and the final message summarises the verdict and prints the next /goal line. Or stop after 40 turns.
