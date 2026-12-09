@@ -920,6 +920,597 @@ check("a retried miss that still has none stays, with the new verdict",
       _after.get("bbbbbbbbbbb", {}).get("detail") == "still no captions", _after)
 
 
+
+# =============================================================================
+# S7: --source supadata-generate (Supadata mode=generate, paid per minute).
+# Red-first: written against .lh/S7.api.md before the code exists, so every
+# call into a new name is guarded — a missing attribute FAILs its checks and
+# the rest of the file still runs.
+# =============================================================================
+import pathlib
+from datetime import date
+
+GEN = "supadata-generate"
+GF_DEFAULT = "supadata generate failed: "
+_saved_env = {k: os.environ.get(k) for k in ("CI", "SUPADATA_API_KEY", "ATU_ENV_FILE")}
+os.environ.pop("CI", None)
+os.environ["SUPADATA_API_KEY"] = "K"
+
+
+def _gf():
+    return getattr(F, "GENERATE_FAILED", GF_DEFAULT)
+
+
+def _fresh():
+    """A clean module: transcripts, misses and the config dir all in a temp dir."""
+    global F
+    tmp = pathlib.Path(tempfile.mkdtemp())
+    (tmp / "transcripts").mkdir()
+    F.atu.TRANSCRIPTS = tmp / "transcripts"
+    # reload() keeps names the new source does not define: drop the recorder
+    # the routing section installs, so a missing route cannot pass as present.
+    F.__dict__.pop("_route_supadata_generate", None)
+    F = importlib.reload(F)
+    F.time.sleep = lambda s: None
+    F.time.time = _REAL_TIME
+    F.atu.TRANSCRIPTS = tmp / "transcripts"
+    F.MISSES = tmp / "transcripts" / "_misses.json"
+    F.CONFIG_DIR = tmp / "config"
+    F._supadata_off.clear()
+    if hasattr(F, "_generate_charged"):
+        F._generate_charged.clear()
+    urllib.request.urlopen = _REAL_URLOPEN
+    return tmp
+
+
+def _call(fn, *a, **k):
+    """(result, exception) — never raises."""
+    try:
+        return fn(*a, **k), None
+    except BaseException as e:      # SystemExit too
+        return None, e
+
+
+def _gen_fetch(script):
+    """Serve `script`, run fetch_supadata_generate("VID", "K"): (result, exc, seen)."""
+    F._supadata_off.clear()
+    if hasattr(F, "_generate_charged"):
+        F._generate_charged.clear()
+    seen = serve(list(script))
+    res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K"))
+    return res, exc, seen
+
+
+print("\n-- supadata-generate: unreachable from every other source --")
+try:
+    _fresh()
+    gcalls = []
+
+    def _rec(name, exc=None, timing="exact"):
+        def run(*a, **k):
+            gcalls.append(name)
+            if exc:
+                raise exc
+            return [{"start": 0.0, "duration": 1.0, "text": "hi"}], "en", True, timing
+        return run
+
+    def _routes(yt=None, ytdlp=None, supa=None, kome=None):
+        F._route_yta = _rec("yt", yt)
+        F._route_ytdlp = _rec("ytdlp", ytdlp)
+        F._route_supadata = _rec("supa", supa)
+        F._route_kome = _rec("kome", kome, "estimated")
+        F._route_supadata_generate = _rec("gen")
+
+    _miss = LookupError("no captions")
+    SCENARIOS = {
+        "every route succeeds": {},
+        "every route misses": dict(yt=_miss, ytdlp=_miss, supa=_miss, kome=_miss),
+        "a block, then misses": dict(yt=F.BlockedError("429"), ytdlp=_miss, supa=_miss, kome=_miss),
+        "a block everywhere": dict(yt=F.BlockedError("429"), ytdlp=F.BlockedError("429"),
+                                   supa=_miss, kome=_miss),
+        "an AccountError on supadata": dict(yt=_miss, ytdlp=_miss, supa=F.AccountError("402"), kome=_miss),
+    }
+    reached = []
+    for src in ("auto", "exact", "supadata", "youtube", "ytdlp", "kome"):
+        for scen, excs in SCENARIOS.items():
+            for egx in (F.Egress("http://a:1"), None):
+                for key in ("K", None):
+                    gcalls.clear(); F._supadata_off.clear(); _routes(**excs)
+                    _call(F.fetch_one, egx, "VID", src, key)
+                    if "gen" in gcalls:
+                        reached.append((src, scen, egx is not None, key))
+        # A retired native route is one more way for a plan to come up empty.
+        gcalls.clear(); _routes(); F._supadata_off.append("out of credits")
+        _call(F.fetch_one, None, "VID", src, "K")
+        if "gen" in gcalls:
+            reached.append((src, "native route retired", False, "K"))
+        F._supadata_off.clear()
+        check(f"--source {src} never calls the generate route", not any(r[0] == src for r in reached),
+              [r for r in reached if r[0] == src][:3])
+
+    gcalls.clear(); _routes()
+    r, e = _call(F.fetch_one, None, "VID", GEN, "K")
+    check("--source supadata-generate calls the generate route alone",
+          e is None and gcalls == ["gen"], (gcalls, repr(e)))
+    check("and its result is labelled supa-gen", r is not None and r[4] == "supa-gen", r and r[4])
+    gcalls.clear(); _routes()
+    r, e = _call(F.fetch_one, F.Egress("http://a:1"), "VID", GEN, "K")
+    check("an egress on hand changes nothing: still the generate route alone",
+          e is None and gcalls == ["gen"], (gcalls, repr(e)))
+    gcalls.clear(); _routes(); F._route_supadata_generate = _rec("gen", _miss)
+    r, e = _call(F.fetch_one, None, "VID", GEN, "K")
+    check("a generate miss is not followed by any other route",
+          isinstance(e, LookupError) and gcalls == ["gen"], (gcalls, repr(e)))
+    gcalls.clear(); _routes()
+    r, e = _call(F.fetch_one, None, "VID", GEN, None)
+    check("no key: the generate route is not called", e is not None and gcalls == [], (gcalls, repr(e)))
+    check("uses_our_ip(supadata-generate) is False", F.uses_our_ip(GEN) is False)
+    check("GEN_ROUTE is 'supa-gen'", getattr(F, "GEN_ROUTE", None) == "supa-gen")
+    check("GENERATE is 'supadata-generate'", getattr(F, "GENERATE", None) == GEN)
+    check("GENERATE_FAILED is the documented prefix", getattr(F, "GENERATE_FAILED", None) == GF_DEFAULT)
+    check("MEMBERS_ONLY matches refresh_report", getattr(F, "MEMBERS_ONLY", None) == "requires channel membership")
+    check("GEN_CREDITS_PER_MIN is 2", getattr(F, "GEN_CREDITS_PER_MIN", None) == 2)
+    check("GEN_JOB_DEADLINE is an hour", getattr(F, "GEN_JOB_DEADLINE", None) == 3600)
+
+    _out = io.StringIO()
+    _argv = sys.argv
+    sys.argv = ["fetch_transcripts.py", "--help"]
+    with contextlib.redirect_stdout(_out):
+        _r, _e = _call(F.main)
+    sys.argv = _argv
+    check("--source supadata-generate is an argparse choice",
+          isinstance(_e, SystemExit) and _e.code == 0 and "supadata-generate" in _out.getvalue(),
+          _out.getvalue()[:200])
+except Exception as e:
+    check("supadata-generate unreachability section runs", False, repr(e))
+
+
+print("\n-- supadata-generate: main() refuses before any HTTP request --")
+_GT = lambda vid, conf="x", dur=1800, year=2026, prio=1: {
+    "id": vid, "title": vid, "conference": conf, "priority": prio,
+    "duration_min": dur // 60, "duration_s": dur, "year": year}
+
+
+def _run_main(argv, talks, misses, urlopen):
+    """main() against fake talks and a temp _misses.json: (exc, stdout, stderr)."""
+    F.atu.load_talks = lambda: talks
+    F.atu.write_json(F.MISSES, misses)
+    urllib.request.urlopen = urlopen
+    out, err = io.StringIO(), io.StringIO()
+    saved = sys.argv
+    sys.argv = ["fetch_transcripts.py"] + argv
+    try:
+        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+            _r, e = _call(F.main)
+    finally:
+        sys.argv = saved
+        urllib.request.urlopen = _REAL_URLOPEN
+    return e, out.getvalue(), err.getvalue()
+
+
+def _recording_urlopen():
+    reqs = []
+
+    def fake(req, timeout=None):
+        reqs.append(req.full_url)
+        return Resp(200, {"lang": "en", "content": [{"text": "x", "offset": 0, "duration": 1000}]})
+    return reqs, fake
+
+
+REFUSALS = [
+    ("without --limit", ["--source", GEN, "--workers", "1"], {}),
+    ("with --limit 0", ["--source", GEN, "--limit", "0", "--workers", "1"], {}),
+    ("without SUPADATA_API_KEY", ["--source", GEN, "--limit", "2", "--workers", "1"],
+     {"SUPADATA_API_KEY": None}),
+    ("with --probe", ["--source", GEN, "--limit", "2", "--probe"], {}),
+    ("with CI set", ["--source", GEN, "--limit", "2", "--workers", "1"], {"CI": "true"}),
+]
+for name, argv, env in REFUSALS:
+    try:
+        _fresh()
+        old = {k: os.environ.get(k) for k in env}
+        for k, v in env.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+        reqs, fake_open = _recording_urlopen()
+        try:
+            e, out, err = _run_main(argv, [_GT("refuseaaaaa")],
+                                    {"refuseaaaaa": {"conference": "x", "reason": "LookupError",
+                                                     "detail": "no captions"}}, fake_open)
+        finally:
+            for k, v in old.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+        check(f"refuses {name}: SystemExit, not an argparse rejection of the source",
+              isinstance(e, SystemExit) and "invalid choice" not in err, (repr(e), err[-160:]))
+        check(f"refuses {name}: no HTTP request", reqs == [], reqs)
+        if name == "with --probe":
+            check("refuses --probe: no probe was run", "usable route" not in out, out[-200:])
+    except Exception as e:
+        check(f"refusal {name} section runs", False, repr(e))
+os.environ.pop("CI", None)
+os.environ["SUPADATA_API_KEY"] = "K"
+
+
+print("\n-- supadata-generate: select_generate spends only on known misses --")
+try:
+    _fresh()
+    _gfp = _gf()
+    _SEL_TALKS = [
+        _GT("missaaaaaaa", dur=1200),
+        _GT("missbbbbbbb", dur=2400),                       # longer: sorts first
+        _GT("nomissaaaaa", dur=3600),                       # no miss entry at all
+        _GT("membersaaaa", dur=3000),
+        _GT("genfailedaa", dur=1500),
+        _GT("ondiskaaaaa", dur=1600),
+        _GT("otherconfaa", conf="y", dur=1700),
+        _GT("oldyearaaaa", year=2024, dur=1900),
+        _GT("lowprioaaaa", prio=3, dur=5000),
+        {**_GT("iq-only-on-infoq"), "id": "iq-only-on-infoq"},
+    ]
+    _m = lambda d: {"conference": "x", "reason": "LookupError", "detail": d}
+    _SEL_MISSES = {
+        "missaaaaaaa": _m("supadata: no timed transcript for this video"),
+        "missbbbbbbb": _m("kome: HTTP 404"),
+        "membersaaaa": _m("goto: this talk requires channel membership"),
+        "genfailedaa": _m(_gfp + "job failed (no speech detected)"),
+        "ondiskaaaaa": _m("no captions"),
+        "otherconfaa": _m("no captions"),
+        "oldyearaaaa": _m("no captions"),
+        "lowprioaaaa": _m("no captions"),
+        "iq-only-on-infoq": _m("no captions"),
+    }
+    F.atu.write_json(F.atu.transcript_path("ondiskaaaaa"), {"segments": []})
+
+    def gsel(**kw):
+        a = types.SimpleNamespace(only=[], priority=None, min_duration=0, year=None, min_year=None,
+                                  include_unknown_year=False, retry_misses=False, source=GEN)
+        a.__dict__.update(kw)
+        r, e = _call(lambda *a: F.select_generate(*a), _SEL_TALKS, a, dict(_SEL_MISSES))
+        return [t["id"] for t in r] if e is None else repr(e)
+
+    base = gsel()
+    check("select_generate: only misses, in select()'s order",
+          base == ["missbbbbbbb", "oldyearaaaa", "otherconfaa", "missaaaaaaa", "lowprioaaaa"], base)
+    check("select_generate: a talk with no miss entry is never selected",
+          isinstance(base, list) and "nomissaaaaa" not in base, base)
+    check("select_generate: a members-only miss is skipped",
+          isinstance(base, list) and "membersaaaa" not in base, base)
+    check("select_generate: a failed generate is not re-charged by default",
+          isinstance(base, list) and "genfailedaa" not in base, base)
+    rm = gsel(retry_misses=True)
+    check("select_generate: --retry-misses re-selects a failed generate",
+          isinstance(rm, list) and "genfailedaa" in rm, rm)
+    check("select_generate: --retry-misses still skips members-only and non-misses",
+          isinstance(rm, list) and "membersaaaa" not in rm and "nomissaaaaa" not in rm, rm)
+    check("select_generate: a transcript on disk is skipped",
+          isinstance(base, list) and "ondiskaaaaa" not in base and "ondiskaaaaa" not in rm, (base, rm))
+    check("select_generate: an InfoQ-only id is skipped",
+          isinstance(base, list) and not any(i.startswith("iq-") for i in base), base)
+    check("select_generate: the conference filter",
+          gsel(only=["y"]) == ["otherconfaa"], gsel(only=["y"]))
+    check("select_generate: the year filter",
+          gsel(min_year=2026) == ["missbbbbbbb", "otherconfaa", "missaaaaaaa", "lowprioaaaa"],
+          gsel(min_year=2026))
+    check("select_generate: --year", gsel(year=[2024]) == ["oldyearaaaa"], gsel(year=[2024]))
+    check("select_generate: the priority filter, then select()'s sort",
+          gsel(priority=1) == ["missbbbbbbb", "oldyearaaaa", "otherconfaa", "missaaaaaaa"],
+          gsel(priority=1))
+    check("select_generate: --min-duration",
+          gsel(min_duration=30) == ["missbbbbbbb", "oldyearaaaa", "lowprioaaaa"], gsel(min_duration=30))
+except Exception as e:
+    check("select_generate section runs", False, repr(e))
+
+
+print("\n-- supadata-generate: request shape, sync and async answers --")
+try:
+    _fresh()
+    res, e, seen = _gen_fetch([("mode=generate", Resp(200, {"lang": "en", "content": [
+        {"text": "Never gonna", "offset": 18400, "duration": 2040, "lang": "en"},
+        {"text": "  give you   up ", "offset": 20440, "duration": 100, "lang": "en"},
+        {"text": "", "offset": 21000, "duration": 900}]}))])
+    check("generate: asks for mode=generate", bool(seen) and "mode=generate" in seen[0], seen)
+    check("generate: sends no lang (generate ignores it)", bool(seen) and "lang=" not in seen[0], seen)
+    check("generate: the watch url is encoded", bool(seen) and "watch%3Fv%3DVID" in seen[0], seen)
+    check("generate: one request for a sync answer", len(seen) == 1, seen)
+    segs, lang, timing = res if e is None else ([], None, None)
+    check("generate: ms -> seconds, like the native route",
+          segs[:2] == [{"start": 18.4, "duration": 2.04, "text": "Never gonna"},
+                       {"start": 20.44, "duration": 0.5, "text": "give you up"}] and len(segs) == 2,
+          (segs, repr(e)))
+    check("generate: per-segment offsets are 'exact' timing", timing == "exact", timing)
+    check("generate: the language is the response's", lang == "en", lang)
+    check("generate: a 200 is recorded as charged",
+          list(getattr(F, "_generate_charged", [])) == ["VID"], getattr(F, "_generate_charged", None))
+
+    res, e, seen = _gen_fetch([("mode=generate", Resp(200, {"lang": "de", "content": [
+        {"text": "hallo", "offset": 0, "duration": 1000}]}))])
+    check("generate: a non-English answer is filed as such", e is None and res[1] == "de", (res, repr(e)))
+    res, e, seen = _gen_fetch([("mode=generate", Resp(200, {"content": [
+        {"text": "hello", "offset": 0, "duration": 1000}]}))])
+    check("generate: no language named -> 'und', never a guessed 'en'",
+          e is None and F.named_lang(res[1]) == "und", (res, repr(e)))
+
+    res, e, seen = _gen_fetch([
+        ("mode=generate", Resp(202, {"jobId": "job-g"})),
+        ("transcript/job-g", Resp(200, {"status": "queued"})),
+        ("transcript/job-g", Resp(200, {"status": "active"})),
+        ("transcript/job-g", Resp(200, {"status": "completed", "lang": "fr",
+                                        "content": [{"text": "bonjour", "offset": 1500, "duration": 700}]})),
+    ])
+    check("generate: a 202 job is polled to completion", e is None and len(seen) == 4, (seen, repr(e)))
+    check("generate: the job's segments and language come back",
+          e is None and res[0] == [{"start": 1.5, "duration": 0.7, "text": "bonjour"}]
+          and res[1] == "fr" and res[2] == "exact", (res, repr(e)))
+    check("generate: a 202 job is recorded as charged",
+          list(getattr(F, "_generate_charged", [])) == ["VID"], getattr(F, "_generate_charged", None))
+
+    _words = " ".join(f"w{i}" for i in range(60))
+    res, e, seen = _gen_fetch([("mode=generate", Resp(200, {"lang": "en", "content": _words}))])
+    check("generate: plain-text content is accepted, not refused", e is None, repr(e))
+    if e is None:
+        segs, lang, timing = res
+        check("generate: plain text is labelled 'estimated'", timing == "estimated", timing)
+        # One long line, as an untimed transcript arrives: it must still be cut
+        # into ~25-word segments, not filed as a single talk-long segment.
+        check("generate: plain text becomes ~25-word segments, even on one line",
+              len(segs) >= 2 and all({"start", "duration", "text"} <= set(s) for s in segs), segs[:2])
+        check("generate: no word lost from the plain text",
+              " ".join(s["text"] for s in segs).split() == _words.split())
+        check("generate: plain text keeps the response's language", lang == "en", lang)
+    else:
+        for n in ("plain text is labelled 'estimated'", "plain text becomes ~25-word segments, even on one line",
+                  "no word lost from the plain text", "plain text keeps the response's language"):
+            check("generate: " + n, False, repr(e))
+    check("generate: plain text is charged too",
+          list(getattr(F, "_generate_charged", [])) == ["VID"], getattr(F, "_generate_charged", None))
+
+    F._supadata_off.clear()
+    serve([("mode=generate", Resp(200, {"lang": "en", "content": [{"text": "x", "offset": 0, "duration": 1000}]}))])
+    r, e = _call(lambda: F._route_supadata_generate("K", "VID"))
+    check("_route_supadata_generate returns (segments, lang, True, timing)",
+          e is None and len(r) == 4 and r[1] == "en" and r[2] is True and r[3] == "exact", (r, repr(e)))
+except Exception as e:
+    check("generate request-shape section runs", False, repr(e))
+
+
+print("\n-- supadata-generate: the four failure classes --")
+try:
+    _fresh()
+
+    def verdict(name, script):
+        res, e, seen = _gen_fetch(script)
+        check(f"generate: {name} is a LookupError", isinstance(e, LookupError), repr(e))
+        check(f"generate: {name} says '{GF_DEFAULT.strip()}'",
+              e is not None and str(e).startswith(_gf()) and str(e).startswith(GF_DEFAULT), str(e))
+        check(f"generate: {name} is about the video", isinstance(e, LookupError) and F.about_the_video(e),
+              repr(e))
+        check(f"generate: {name} leaves the route on", isinstance(e, LookupError) and not F._supadata_off,
+              (repr(e), F._supadata_off))
+        return seen
+
+    verdict("a failed job", [("mode=generate", Resp(202, {"jobId": "j-f"})),
+                             ("transcript/j-f", Resp(200, {"status": "failed", "error": "no audio"}))])
+    check("generate: a failed job was still charged",
+          list(getattr(F, "_generate_charged", [])) == ["VID"], getattr(F, "_generate_charged", None))
+    verdict("HTTP 404", [("mode=generate", http(404, b'{"error":"video-not-found"}'))])
+    check("generate: a 404 is not recorded as charged",
+          list(getattr(F, "_generate_charged", ["?"])) == [], getattr(F, "_generate_charged", None))
+    verdict("HTTP 403", [("mode=generate", http(403, b'{"error":"forbidden"}'))])
+    verdict("a 206", [("mode=generate", Resp(206, {"content": None}))])
+    verdict("an empty content list", [("mode=generate", Resp(200, {"lang": "en", "content": []}))])
+    verdict("missing content", [("mode=generate", Resp(200, {"lang": "en"}))])
+
+    for code in (401, 402):
+        res, e, seen = _gen_fetch([("mode=generate", http(code))])
+        check(f"generate: {code} is an AccountError", isinstance(e, F.AccountError), repr(e))
+        check(f"generate: {code} is not about the video", e is not None and not F.about_the_video(e), repr(e))
+        check(f"generate: {code} is not an IP block", e is not None and not F.is_block(e), repr(e))
+        check(f"generate: {code} retires the route", bool(F._supadata_off), F._supadata_off)
+        check(f"generate: off_ip_sources is False after {code}", F.off_ip_sources(GEN, "K") is False)
+        reqs, fake_open = _recording_urlopen()
+        urllib.request.urlopen = fake_open
+        r, e2 = _call(F.fetch_one, None, "VID", GEN, "K")
+        urllib.request.urlopen = _REAL_URLOPEN
+        check(f"generate: after {code} fetch_one raises without a request",
+              e2 is not None and reqs == [], (reqs, repr(e2)))
+    F._supadata_off.clear()
+    check("off_ip_sources(supadata-generate) with a key and the route on", F.off_ip_sources(GEN, "K") is True)
+    check("off_ip_sources(supadata-generate) without a key", F.off_ip_sources(GEN, None) is False)
+
+    res, e, seen = _gen_fetch([("mode=generate", http(500))] * 4)
+    check("generate: 5xx x4 is a TransientError", isinstance(e, F.TransientError), repr(e))
+    check("generate: 5xx x4 is not a miss", e is not None and not F.about_the_video(e), repr(e))
+    check("generate: 5xx x4 leaves the route on", isinstance(e, F.TransientError) and not F._supadata_off,
+          (repr(e), F._supadata_off))
+    res, e, seen = _gen_fetch([("mode=generate", http(429))] * 4)
+    check("generate: 429 x4 is RateLimited", isinstance(e, F.RateLimited), repr(e))
+    check("generate: 429 x4 is not a miss", e is not None and not F.about_the_video(e), repr(e))
+    check("generate: 429 x4 leaves the route on", isinstance(e, F.RateLimited) and not F._supadata_off,
+          (repr(e), F._supadata_off))
+    res, e, seen = _gen_fetch([("mode=generate", urllib.error.URLError("connection reset"))] * 4)
+    check("generate: a dropped connection is transient, not a miss",
+          isinstance(e, F.TransientError) and not F.about_the_video(e), repr(e))
+
+    _clock = [1000.0]
+    F.time.time = lambda: _clock[0]
+    F.time.sleep = lambda s: _clock.__setitem__(0, _clock[0] + 300)    # 5 min a poll
+    try:
+        res, e, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": "j-slow"}))]
+                                  + [("transcript/j-slow", Resp(200, {"status": "active"}))] * 60)
+    finally:
+        F.time.time, F.time.sleep = _REAL_TIME, (lambda s: None)
+    check("generate: a job past GEN_JOB_DEADLINE is a TransientError",
+          isinstance(e, F.TransientError), repr(e))
+    check("generate: a stalled job is not a miss", e is not None and not F.about_the_video(e), repr(e))
+    check("generate: polled past the native route's 15 minutes", _clock[0] - 1000.0 > 900, _clock[0] - 1000.0)
+    check("generate: gave up within the hour (+ one poll)",
+          isinstance(e, F.TransientError) and _clock[0] - 1000.0 <= 3600 + 600, _clock[0] - 1000.0)
+    check("generate: a stalled job was still charged",
+          list(getattr(F, "_generate_charged", [])) == ["VID"], getattr(F, "_generate_charged", None))
+except Exception as e:
+    check("generate failure-class section runs", False, repr(e))
+finally:
+    F.time.time, F.time.sleep = _REAL_TIME, (lambda s: None)
+    urllib.request.urlopen = _REAL_URLOPEN
+
+
+print("\n-- supadata-generate: the credits ledger --")
+try:
+    _tmpc = _fresh()
+    F.CONFIG_DIR = _tmpc / "nested" / "config"          # does not exist yet
+    gc = lambda d: _call(lambda *a: F.generate_credits(*a), d)[0]
+    check("generate_credits(1800) == 60", gc(1800) == 60, gc(1800))
+    check("generate_credits(61) == 4 (a started minute is a minute)", gc(61) == 4, gc(61))
+    check("generate_credits(60) == 2", gc(60) == 2, gc(60))
+    check("generate_credits(0) == 2 (at least a minute)", gc(0) == 2, gc(0))
+    check("generate_credits(None) == 2", gc(None) == 2, gc(None))
+    lp, e = _call(lambda *a: F.ledger_path(*a), date(2026, 12, 9))
+    check("ledger_path names the month", lp == F.CONFIG_DIR / "credits-2026-12.log", (lp, repr(e)))
+    lp_today, e = _call(lambda *a: F.ledger_path(*a))
+    check("ledger_path defaults to this month",
+          lp_today == F.CONFIG_DIR / f"credits-{date.today():%Y-%m}.log", (lp_today, repr(e)))
+    p1, e = _call(lambda *a: F.record_spend(*a), 10, date(2026, 12, 9))
+    _ledger = F.CONFIG_DIR / "credits-2026-12.log"
+    check("record_spend creates the directory and returns the path", p1 == _ledger and _ledger.exists(),
+          (p1, repr(e)))
+    check("record_spend writes 'YYYY-MM-DD N'",
+          _ledger.exists() and _ledger.read_text() == "2026-12-09 10\n",
+          _ledger.read_text() if _ledger.exists() else None)
+    _call(lambda *a: F.record_spend(*a), 4, date(2026, 12, 9))
+    check("a second record_spend appends, keeping the first line",
+          _ledger.exists() and _ledger.read_text() == "2026-12-09 10\n2026-12-09 4\n",
+          _ledger.read_text() if _ledger.exists() else None)
+    p0, e = _call(lambda *a: F.record_spend(*a), 0, date(2026, 11, 3))
+    check("record_spend(0) writes nothing and returns None",
+          e is None and p0 is None and not (F.CONFIG_DIR / "credits-2026-11.log").exists(), (p0, repr(e)))
+    check("record_spend(0) leaves an existing ledger alone",
+          _ledger.read_text() == "2026-12-09 10\n2026-12-09 4\n" if _ledger.exists() else False)
+
+    # CONFIG_DIR follows $ATU_ENV_FILE, as refresh_local.sh sets it. Read only.
+    os.environ["ATU_ENV_FILE"] = str(_tmpc / "elsewhere" / "env")
+    F = importlib.reload(F)
+    check("CONFIG_DIR is $ATU_ENV_FILE's directory",
+          getattr(F, "CONFIG_DIR", None) == _tmpc / "elsewhere", getattr(F, "CONFIG_DIR", None))
+    os.environ.pop("ATU_ENV_FILE", None)
+    F = importlib.reload(F)
+    check("CONFIG_DIR defaults to ~/.config/ai-talks-universe",
+          getattr(F, "CONFIG_DIR", None) == pathlib.Path.home() / ".config" / "ai-talks-universe",
+          getattr(F, "CONFIG_DIR", None))
+except Exception as e:
+    check("ledger section runs", False, repr(e))
+finally:
+    if _saved_env["ATU_ENV_FILE"] is None:
+        os.environ.pop("ATU_ENV_FILE", None)
+    else:
+        os.environ["ATU_ENV_FILE"] = _saved_env["ATU_ENV_FILE"]
+
+
+print("\n-- supadata-generate: end to end through main() --")
+_E2E_TALKS = [_GT("genokaaaaaa", dur=1800), _GT("genfailaaaa", dur=61),
+              _GT("genmembersx", dur=3000), _GT("gennomissxx", dur=4000),
+              _GT("genoldyearx", dur=2000, year=2025)]
+_old = lambda d: {"conference": "x", "reason": "LookupError", "detail": d}
+_MEMBERS = _old("yt-dlp: ERROR: this video requires channel membership")
+_E2E_MISSES = {"genokaaaaaa": _old("supadata: no timed transcript for this video"),
+               "genfailaaaa": _old("kome: HTTP 404"),
+               "genmembersx": _MEMBERS,
+               "genoldyearx": _old("no captions")}
+
+
+def _e2e_urlopen(reqs, refuse=None):
+    def fake(req, timeout=None):
+        url = req.full_url
+        reqs.append(url)
+        assert req.get_header("X-api-key") == "K", req.headers
+        if refuse:
+            raise http(refuse)
+        if "transcript/job-fail" in url:
+            return Resp(200, {"status": "failed", "error": "no speech detected"})
+        if "genokaaaaaa" in url:
+            return Resp(200, {"lang": "de", "content": [
+                {"text": "guten tag", "offset": 0, "duration": 1500},
+                {"text": "und willkommen", "offset": 1500, "duration": 2000}]})
+        if "genfailaaaa" in url:
+            return Resp(202, {"jobId": "job-fail"})
+        raise http(404, b'{"error":"unexpected request in test"}')
+    return fake
+
+
+_ARGV = ["--source", GEN, "--workers", "1", "--min-year", "2026"]
+try:
+    _tmpe = _fresh()
+    reqs = []
+    e, out, err = _run_main(_ARGV + ["--limit", "2"], _E2E_TALKS, _E2E_MISSES, _e2e_urlopen(reqs))
+    check("e2e: the run completes", e is None or (isinstance(e, SystemExit) and e.code in (0, None)),
+          (repr(e), err[-200:]))
+    _ok = F.atu.transcript_path("genokaaaaaa")
+    rec = json.loads(_ok.read_text()) if _ok.exists() else {}
+    check("e2e: the generated transcript is on disk", _ok.exists())
+    check("e2e: source is supa-gen", rec.get("source") == "supa-gen", rec.get("source"))
+    check("e2e: auto_generated is true", rec.get("auto_generated") is True, rec.get("auto_generated"))
+    check("e2e: timing is exact", rec.get("timing") == "exact", rec.get("timing"))
+    check("e2e: language is the response's", rec.get("language") == "de", rec.get("language"))
+    check("e2e: segments in seconds", rec.get("segments", [{}])[-1:] == [
+        {"start": 1.5, "duration": 2.0, "text": "und willkommen"}], rec.get("segments"))
+    after = json.loads(F.MISSES.read_text()) if F.MISSES.exists() else {}
+    check("e2e: the failed generate is a miss with the generate prefix",
+          after.get("genfailaaaa", {}).get("detail", "").startswith(GF_DEFAULT), after.get("genfailaaaa"))
+    check("e2e: the fetched talk left _misses.json", "genokaaaaaa" not in after, list(after))
+    check("e2e: the members-only miss is untouched", after.get("genmembersx") == _MEMBERS, after.get("genmembersx"))
+    check("e2e: the off-year miss is untouched", after.get("genoldyearx") == _E2E_MISSES["genoldyearx"])
+    check("e2e: no miss is invented for a talk never sent", "gennomissxx" not in after, list(after))
+    check("e2e: the members-only talk was never requested", not any("genmembersx" in u for u in reqs), reqs)
+    check("e2e: a talk without a miss was never requested", not any("gennomissxx" in u for u in reqs), reqs)
+    check("e2e: an off-year miss was never requested", not any("genoldyearx" in u for u in reqs), reqs)
+    check("e2e: every request was mode=generate or a job poll",
+          bool(reqs) and all("mode=generate" in u or "transcript/job-" in u for u in reqs), reqs)
+    _today = date.today()
+    _led = F.CONFIG_DIR / f"credits-{_today:%Y-%m}.log"
+    check("e2e: the ledger gets one line for the run, 60 + 4 credits",
+          _led.exists() and _led.read_text() == f"{_today:%Y-%m-%d} 64\n",
+          _led.read_text() if _led.exists() else "no ledger")
+    check("e2e: the spend is printed", "64" in out, out[-300:])
+
+    # --limit 1: one talk, the first in select()'s order (longest).
+    _fresh()
+    reqs1 = []
+    e, out, err = _run_main(_ARGV + ["--limit", "1"], _E2E_TALKS, _E2E_MISSES, _e2e_urlopen(reqs1))
+    _vids = {v for v in ("genokaaaaaa", "genfailaaaa", "genmembersx", "gennomissxx", "genoldyearx")
+             if any(v in u for u in reqs1)}
+    check("e2e: --limit 1 attempts exactly one talk", _vids == {"genokaaaaaa"}, reqs1)
+    _led = F.CONFIG_DIR / f"credits-{_today:%Y-%m}.log"
+    check("e2e: --limit 1 charges that one talk",
+          _led.exists() and _led.read_text() == f"{_today:%Y-%m-%d} 60\n",
+          _led.read_text() if _led.exists() else "no ledger")
+
+    # 402: the account, not the video — no miss, no spend.
+    _fresh()
+    reqs2 = []
+    e, out, err = _run_main(_ARGV + ["--limit", "2"], _E2E_TALKS, _E2E_MISSES, _e2e_urlopen(reqs2, refuse=402))
+    after = json.loads(F.MISSES.read_text()) if F.MISSES.exists() else {}
+    check("e2e 402: the source was accepted and a request was made",
+          "invalid choice" not in err and len(reqs2) >= 1, (reqs2, err[-160:]))
+    check("e2e 402: no miss recorded or rewritten", after == _E2E_MISSES, after)
+    check("e2e 402: one request, then the route is retired", len(reqs2) == 1, reqs2)
+    _led = F.CONFIG_DIR / f"credits-{_today:%Y-%m}.log"
+    check("e2e 402: nothing charged, no ledger line", not _led.exists() or _led.read_text() == "",
+          _led.read_text() if _led.exists() else None)
+except Exception as e:
+    check("end-to-end section runs", False, repr(e))
+finally:
+    urllib.request.urlopen = _REAL_URLOPEN
+    for _k, _v in _saved_env.items():
+        if _v is None:
+            os.environ.pop(_k, None)
+        else:
+            os.environ[_k] = _v
+
+
 print("\n" + (f"{len(FAILS)} FAILED: {FAILS}" if FAILS else
               "all checks passed"))
 sys.exit(1 if FAILS else 0)
