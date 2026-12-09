@@ -68,6 +68,7 @@ Output: data/transcripts/<video_id>.json
 from __future__ import annotations
 
 import argparse
+import contextlib
 import datetime as dt
 import glob
 import http.client
@@ -77,6 +78,7 @@ import os
 import random
 import re
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
@@ -398,12 +400,22 @@ def retry_after_seconds(e: urllib.error.HTTPError) -> float:
         return 0.0        # an HTTP-date; the backoff is close enough
 
 
-def _supadata_get(url: str, key: str) -> tuple[int, dict]:
+def _error_body(e: urllib.error.HTTPError) -> str:
+    """The error body, squashed, or "" if it cannot be read (cut off, closed)."""
+    try:
+        return " ".join(e.read().decode("utf-8", "replace").split())[:160]
+    except (OSError, http.client.HTTPException, ValueError):
+        return ""
+
+
+def _supadata_get(url: str, key: str, pace=None) -> tuple[int, dict]:
     req = urllib.request.Request(url, headers={"x-api-key": key, "User-Agent": UA})
     last = None
     for attempt in range(4):
         if attempt:
             time.sleep(2 ** attempt + random.uniform(0, 1.5))
+        if pace:
+            pace()      # the generate route's polls: every attempt is paced
         try:
             with urllib.request.urlopen(req, timeout=120) as resp:
                 body = resp.read().decode("utf-8")
@@ -447,8 +459,7 @@ def _supadata_get(url: str, key: str) -> tuple[int, dict]:
                 # it.
                 raise AccountError(f"supadata: {why}")
             if e.code < 500:
-                detail = " ".join(e.read().decode("utf-8", "replace").split())[:160]
-                raise LookupError(f"supadata: HTTP {e.code} {detail}")
+                raise LookupError(f"supadata: HTTP {e.code} {_error_body(e)}")
             last = e
         except (urllib.error.URLError, TimeoutError, ConnectionError,
                 json.JSONDecodeError, http.client.HTTPException) as e:
@@ -605,8 +616,10 @@ _generate_charged: dict[str, int] = {}
 # Talk durations for the route, set by run_generate(): untimed text is spread
 # over the real runtime, not over its own word count.
 _gen_durations: dict[str, float] = {}
-_gen_lock = threading.Lock()
+_gen_lock = threading.Lock()          # the pacer
+_gen_jobs_lock = threading.Lock()     # the job cache
 _gen_last = [0.0]
+_gen_paced = 0                        # requests the pacer has let through
 
 
 def generate_credits(duration_s) -> int:
@@ -639,11 +652,13 @@ def record_spend(credits: int, day: dt.date | None = None) -> Path | None:
 
 def _gen_pace() -> None:
     """Hold each generate request until a second after the previous one started."""
+    global _gen_paced
     with _gen_lock:
         wait = _gen_last[0] + GEN_MIN_INTERVAL - time.time()
         if wait > 0:
             time.sleep(wait)
         _gen_last[0] = time.time()
+        _gen_paced += 1
 
 
 def _gen_jobs_load() -> dict:
@@ -653,9 +668,19 @@ def _gen_jobs_load() -> dict:
         return {}
 
 
+def _gen_job_get(video_id: str) -> str | None:
+    with _gen_jobs_lock:
+        return (_gen_jobs_load().get(video_id) or {}).get("jobId")
+
+
 def _gen_job_set(video_id: str, job: str | None) -> None:
-    """Remember (or forget, with None) the accepted job for a video."""
-    with _gen_lock:
+    """Remember (or forget, with None) the accepted job for a video.
+
+    The file is replaced whole (a temp file, then os.replace), so a reader or
+    an interrupt never sees it half written; the lock keeps two workers from
+    losing each other's entries.
+    """
+    with _gen_jobs_lock:
         jobs = _gen_jobs_load()
         if job is None:
             if jobs.pop(video_id, None) is None:
@@ -663,7 +688,27 @@ def _gen_job_set(video_id: str, job: str | None) -> None:
         else:
             jobs[video_id] = {"jobId": job, "at": int(time.time())}
         GEN_JOBS.parent.mkdir(parents=True, exist_ok=True)
-        GEN_JOBS.write_text(json.dumps(jobs, indent=1, sort_keys=True), encoding="utf-8")
+        fd, tmp = tempfile.mkstemp(dir=GEN_JOBS.parent, prefix=".jobs-", suffix=".json")
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                json.dump(jobs, f, indent=1, sort_keys=True)
+            os.replace(tmp, GEN_JOBS)
+        except BaseException:
+            with contextlib.suppress(OSError):
+                os.unlink(tmp)
+            raise
+
+
+def _gen_job_try(video_id: str, job: str | None) -> None:
+    """_gen_job_set, but a cache that cannot be written costs nothing.
+
+    The job is already paid for; failing here would leave it unpolled and,
+    worse, turn a local disk error into a miss.
+    """
+    try:
+        _gen_job_set(video_id, job)
+    except OSError as e:
+        print(f"   ({video_id}: could not update the generate job cache {GEN_JOBS}: {e})")
 
 
 def _billed(resp) -> int:
@@ -694,6 +739,9 @@ def _gen_submit(video_id: str, key: str) -> tuple[int, dict]:
             with urllib.request.urlopen(req, timeout=120) as resp:
                 status = resp.status
                 billed = _billed(resp)
+                # Recorded before the body is read: the header is the charge,
+                # whether or not the rest of the answer arrives.
+                _generate_charged[video_id] = max(_generate_charged.get(video_id, 0), billed)
                 body = resp.read().decode("utf-8")
         except urllib.error.HTTPError as e:
             if e.code == 429:
@@ -711,16 +759,23 @@ def _gen_submit(video_id: str, key: str) -> tuple[int, dict]:
                 _supadata_off.append(why)
                 raise AccountError(f"supadata: {why}")
             if e.code < 500:
-                detail = " ".join(e.read().decode("utf-8", "replace").split())[:160]
-                raise LookupError(f"{GENERATE_FAILED}HTTP {e.code} {detail}")
+                raise LookupError(f"{GENERATE_FAILED}HTTP {e.code} {_error_body(e)}")
             last = e
             continue
-        except (urllib.error.URLError, TimeoutError, ConnectionError,
-                http.client.HTTPException) as e:
+        except (urllib.error.URLError, ConnectionRefusedError, socket.gaierror) as e:
+            reason = getattr(e, "reason", e)
+            if isinstance(reason, (socket.gaierror, ConnectionRefusedError)):
+                # The request never left: no name, or nobody listening. Not
+                # charged, so retried like a 5xx.
+                last = e
+                continue
             _generate_charged.setdefault(video_id, 0)
             raise TransientError(f"supadata generate: {type(e).__name__} after submitting, "
                                  f"not resent ({str(e)[:100]})") from None
-        _generate_charged[video_id] = max(_generate_charged.get(video_id, 0), billed)
+        except (TimeoutError, ConnectionError, http.client.HTTPException) as e:
+            _generate_charged.setdefault(video_id, 0)
+            raise TransientError(f"supadata generate: {type(e).__name__} after submitting, "
+                                 f"not resent ({str(e)[:100]})") from None
         if body.lstrip()[:9].lower().startswith(("<!doctype", "<html")):
             raise TransientError("supadata: an intercepting proxy returned HTML, not the "
                                  "API's JSON — see the UA note at the top of this file")
@@ -743,9 +798,9 @@ def _gen_poll(job: str, key: str) -> dict:
     deadline = time.time() + GEN_JOB_DEADLINE
     while True:
         time.sleep(6)
-        _gen_pace()
         try:
-            _s, data = _supadata_get(f"{SUPADATA_API}/{urllib.parse.quote(job)}", key)
+            _s, data = _supadata_get(f"{SUPADATA_API}/{urllib.parse.quote(job)}", key,
+                                     pace=_gen_pace)
         except LookupError as e:
             raise TransientError(f"supadata generate: job {job} is gone ({str(e)[:100]})") from None
         state = data.get("status")
@@ -768,7 +823,7 @@ def fetch_supadata_generate(video_id: str, key: str,
     their classes; only a verdict on the video becomes a LookupError, and
     every one of those says it came from generate.
     """
-    job = (_gen_jobs_load().get(video_id) or {}).get("jobId")
+    job = _gen_job_get(video_id)
     if job:
         print(f"   ({video_id}: resuming generate job {job}, nothing charged again)")
         status, data = 202, {"jobId": job}
@@ -776,15 +831,15 @@ def fetch_supadata_generate(video_id: str, key: str,
         status, data = _gen_submit(video_id, key)
         if status == 202 and data.get("jobId"):
             job = str(data["jobId"])
-            _gen_job_set(video_id, job)
+            _gen_job_try(video_id, job)
     if status == 202 and job:
         try:
             data = _gen_poll(job, key)
         except TransientError as e:
             if "is gone" in str(e):
-                _gen_job_set(video_id, None)
+                _gen_job_try(video_id, None)
             raise
-        _gen_job_set(video_id, None)
+        _gen_job_try(video_id, None)
         if data.get("status") == "failed":
             err = data.get("error")
             if isinstance(err, dict):
@@ -796,9 +851,11 @@ def fetch_supadata_generate(video_id: str, key: str,
     lang = named_lang(data.get("lang") or first.get("lang"))
     total = float(duration_s if duration_s is not None else _gen_durations.get(video_id) or 0)
     if isinstance(content, list) and content and not all(
-            isinstance(c, dict) and isinstance(c.get("offset"), (int, float)) for c in content):
-        # A list without an offset on every segment has no measured timing to
-        # give: keep the words, estimate the starts.
+            isinstance(c, dict) and type(c.get("offset")) in (int, float) and c["offset"] >= 0
+            for c in content):
+        # A list without a real offset (a number, not a bool, not negative)
+        # on every segment has no measured timing to give: keep the words,
+        # estimate the starts.
         content = " ".join(str(c.get("text") or "") if isinstance(c, dict) else str(c)
                            for c in content)
     if isinstance(content, str) and content.strip():
@@ -1511,11 +1568,15 @@ def run_generate(talks, misses, fresh, pool, args, key) -> None:
         # the repo's _misses.json must not lose the record of it.
         credits = sum(max(generate_credits(durations.get(v)), billed)
                       for v, billed in _generate_charged.items())
-        where = record_spend(credits)
-        print(f"\ncredits: {credits} charged by {len(_generate_charged)} accepted request(s)"
-              + (f", recorded in {where}" if where else ""))
-        save_misses(misses, fresh)
-        print(f"done: {ok} fetched, {fail} missed. Misses recorded in {MISSES.name}")
+        try:
+            where = record_spend(credits)
+            print(f"\ncredits: {credits} charged by {len(_generate_charged)} accepted "
+                  f"request(s)" + (f", recorded in {where}" if where else ""))
+        finally:
+            # A ledger that cannot be written must not cost the verdicts: a
+            # failed generate left unrecorded would be bought again.
+            save_misses(misses, fresh)
+            print(f"done: {ok} fetched, {fail} missed. Misses recorded in {MISSES.name}")
     if ok:
         print("Next:  python3 sync_catalog.py && python3 build_index.py")
 
