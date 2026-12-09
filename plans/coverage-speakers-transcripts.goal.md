@@ -21,7 +21,10 @@ Turn backstop: 60 per session, 40 per milestone.
   any other with ≥25 2026 talks without speakers in the S1 report.
 - **D3 Matching:** exact normalised title; date (and speaker, where the agenda
   has one) only to break ties. Ambiguous or near-miss → unmatched report, never
-  a seed entry.
+  a seed entry. One exception, decided by the maintainer on 2026-12-09 for
+  ai-devcon-tessl (S3): an upload title that YouTube cut at its 100-character
+  limit may match the start of the agenda title, under the conditions in S3's
+  "Maintainer's answer". Reworded titles still never match.
 - **D4 Supadata spend:** no paid call before S7's price check. S7 may do at most
   one 1-video smoke run (pre-approved 2026-11-09). S8: 5-video pilot, then
   batches up to 300 credits a day; the spend is pre-approved (2026-11-09) up to
@@ -228,6 +231,36 @@ GATE --unit S3 --base <S2 done commit> \
 Red first: no (fixture tests come with each adapter). Review wave: milestone only.
 Stop and ask if: robots or terms forbid (D6); fewer than half of a conference's
 agenda sessions match (look for a title-format problem; the bar stays exact).
+
+Maintainer's answer (2026-12-09) to the first attempt's stop-and-ask
+(ai-devcon-tessl, 46 of 116; work so far in `baa079194`, row S3 Notes). Resume
+from there; ai-council and ray-summit are done. For ai-devcon-tessl:
+1. Add the "Speaker[s]: Title" byline (colon instead of " - ") to
+   `tessl_variants`, with the same speaker-prefix check. A dry run gave +3
+   (Guy Podjarny, Ray Myers, Steve Yegge, NYC uploads). Exact title.
+2. Strip an edition suffix that YouTube's 100-character limit cut off (a title
+   of 95 to 100 characters ending in " -" or in the start of a known suffix,
+   such as " - AI Native DevCo" or " - AI N"), only together with a checked
+   speaker prefix. The dry run gave +7 (Batey, Burrows, Trieloff, Marsden,
+   Lopopolo, Jourdan/Rohrer/Reznik, Dubnov). Exact title.
+3. D3 exception: when the upload title is 95 to 100 characters long and its
+   speaker prefix checks out, the rest of the title (at least 30 characters,
+   normalised) may match the start of the agenda title of a session by the
+   same speaker(s). It counts only if exactly one session qualifies and that
+   session has no other candidate; otherwise it is reported as unmatched. It
+   never applies without a checked speaker prefix. The dry run gave +3
+   (Maleix, Roberts, Walter). With 1-3 the count was 59 of 116.
+Each rule needs red checks in `test_agenda.py`: one pair it accepts, and at
+least one it rejects (wrong speaker, title under 95 characters, two sessions
+qualify). Then seed ai-devcon-tessl
+(`python3 agenda.py ai-devcon-tessl`, register the Sessionize source in
+`conferences.json` as the row's Notes say) even if the count stays below half,
+and do not stop again for it. Give the reworded NYC uploads and the London
+sessions with no upload a written reason in `ai-conferences.md`, and update
+`catalog-sync.md` for the three rules and the D3 exception. Do not use
+Supadata for this (D4): titles and descriptions are already in
+`data/talks.json`. The 4 tessl matches withheld as `would-remove-speakers`
+stay withheld (left for a later unit that covers `sync_catalog.py`).
 
 ## Session 4: black-hat and the Sched adapter   (est. 100k, branch `feat/agenda-blackhat-sched`)
 
