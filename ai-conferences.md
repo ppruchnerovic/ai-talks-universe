@@ -251,7 +251,7 @@ also most of what these three have — 36 of DEF CON AI Village's 37 talks are
 - Site: https://www.rsaconference.com/
 - YouTube: https://www.youtube.com/@OneRSAC
 - World's largest security conference with a big AI security track. ⚠️ partial — keynotes/highlights on YouTube; most breakouts in the registration-gated site library.
-- Transcripts (checked 2026-12-09, plan S6): **restricted, not a route.** The terms (https://www.rsaconference.com/legal-notices) forbid robots, scrapers and AI agents collecting RSAC content, so no talk page was fetched. `4yeO-165LRc` ("Mean Time to Adapt") has YouTube captions turned off and waits for the opt-in transcription route (plan S7/S8).
+- Transcripts (checked 2026-12-09, plan S6): **restricted, not a route.** The terms (https://www.rsaconference.com/legal-notices) forbid robots, scrapers and AI agents collecting RSAC content, and the site's WAF blocks a headless browser. A by-hand look in a headed browser (2026-12-09, at the maintainer's request) found no transcript: the public video page (`/library/video/2026-mean-time-to-adapt`) only embeds the same YouTube upload, and the presentation page offers AI summaries, mind maps and slides behind a free member sign-in. `4yeO-165LRc` ("Mean Time to Adapt") has YouTube captions turned off and waits for the opt-in transcription route (plan S7/S8).
 
 ## Vendor events (AI adoption at scale)
 
@@ -289,7 +289,7 @@ also most of what these three have — 36 of DEF CON AI Village's 37 talks are
 - Site: https://www.databricks.com/dataaisummit
 - YouTube: https://www.youtube.com/@Databricks — [DAIS 2026 (35 videos)](https://www.youtube.com/playlist?list=PLTPXxbhUt-YV2itez3KGq_6FY1xgl8NKd); breakouts on https://www.youtube.com/@Databricks-Events — [2025 AI track](https://www.youtube.com/playlist?list=PLdcsMc3thIRw3qMnFcsaDAbi9zgwKIWQ1)
 - Lakehouse + agentic AI platforms, 800+ sessions. ✅ free — keynotes + many breakouts across two channels; full catalog on the site behind free login.
-- Transcripts (checked 2026-12-09, plan S6): **restricted, not a route.** The terms (https://www.databricks.com/legal/terms-of-use) forbid any robot, crawler or scraper, so no session page was fetched. `GezX9a_9bwI` (Agent Bricks, Kasey Uhlenhuth) has YouTube captions turned off and waits for the opt-in transcription route (plan S7/S8).
+- Transcripts (checked 2026-12-09, plan S6): **restricted, not a route.** The terms (https://www.databricks.com/legal/terms-of-use) forbid any robot, crawler or scraper. A by-hand look in a headed browser (2026-12-09, at the maintainer's request) found that session pages (`/dataaisummit/session/<slug>`) embed a Kaltura player with a full timestamped transcript panel and an AI "Full summary", with no sign-in; the terms still rule out a fetching route. `GezX9a_9bwI` (Agent Bricks, Kasey Uhlenhuth) is not in the session catalogue (no agenda search hit for its title), so it has no session page; its YouTube captions are turned off and it waits for the opt-in transcription route (plan S7/S8).
 
 ### Snowflake Summit
 - Site: https://www.snowflake.com/en/summit/

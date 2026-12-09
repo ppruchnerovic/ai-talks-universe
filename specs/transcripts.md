@@ -30,7 +30,8 @@ Not responsible for:
   (plan S6) for every conference with a 2026 miss: apart from InfoQ, none
   publishes one that an anonymous client may fetch (slides, AI summaries or
   a signed-in app at most; RSAC's and Databricks' terms forbid automated
-  access). So `infoq.py` stays the only site route; the per-conference
+  access, though Databricks' session pages show a timestamped Kaltura
+  transcript to anyone). So `infoq.py` stays the only site route; the per-conference
   findings are in `ai-conferences.md`.
 - Folding transcripts into markdown or the indexes: `sync_catalog.py` then
   `build_index.py` (`catalog-sync.md`, `search-cli.md`, `search-browser.md`).
