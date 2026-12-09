@@ -15,9 +15,10 @@ session-by-session record with numbers and provenance is
   an upload to that event, "Keynote - " and a checked "Names - " prefix are
   stripped) and AI Engineer's `sessions.json` (the " — Name, Company" byline is
   checked against the session's speakers and their companies from
-  `speakers.json`). The 2026 speaker gap falls from 1,282 to 1,232 talks.
-  PyData and AI Engineer are not seeded yet: they match fewer than half of
-  their agenda sessions, which waits for the maintainer. Code with Claude, AI Dev, WeAreDevelopers, OWASP GenAI, SANS and
+  `speakers.json`). PyData (129 talks seeded) and AI Engineer (263) match
+  fewer than half of their agenda sessions, because the corpus holds only
+  part of those agendas; they are seeded on the maintainer's answer, by exact
+  title. The 2026 speaker gap falls from 1,282 to 1,176 talks. Code with Claude, AI Dev, WeAreDevelopers, OWASP GenAI, SANS and
   LangChain Interrupt have a written reason in `ai-conferences.md` instead.
 - A Sched adapter in `agenda.py`, shared by KubeCon EU 2026, Open Source
   Summit NA 2026 and MCP Dev Summit NA 2026. It checks an upload's

@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Naira"]
 channel: "PyData"
 duration_min: 28
 published_at: 2026-08-23T07:00:23Z
@@ -21,7 +21,7 @@ transcript: true
 
 # NLP and Graph-Based Product Tracing in Supply Chains
 
-**Speaker not identified**
+**Naira**
 
 `PyData` · `PyData` · `2026` · `28 min`
 

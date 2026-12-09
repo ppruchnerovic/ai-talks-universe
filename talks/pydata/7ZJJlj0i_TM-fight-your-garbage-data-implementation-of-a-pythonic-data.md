@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Rostislaw Krassow"]
+speakers: ["Rostislaw Krassow", "Joshua Finger"]
 channel: "PyData"
 duration_min: 44
 published_at: 2026-08-04T22:21:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Fight your garbage data: implementation of a pythonic data quality monitoring framework in PySpark
 
-**Rostislaw Krassow**
+**Rostislaw Krassow, Joshua Finger**
 
 `PyData` · `PyData` · `2026` · `44 min`
 

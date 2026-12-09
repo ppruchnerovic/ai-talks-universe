@@ -21,7 +21,8 @@
       "priority": 1,
       "min_duration": 240,
       "sources": [
-        {"type": "channel", "url": "https://www.youtube.com/@aiDotEngineer/videos", "label": "AI Engineer", "first": 900}
+        {"type": "channel", "url": "https://www.youtube.com/@aiDotEngineer/videos", "label": "AI Engineer", "first": 900},
+        {"type": "videos", "seed": "ai-engineer-2026.json", "url": "https://ai.engineer/worldsfair/2026/sessions.json", "label": "AI Engineer", "year": 2026}
       ]
     },
     {
@@ -208,7 +209,8 @@
       "min_duration": 600,
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLGVZCDnMOq0qmerwB1eITnr5AfYRGm0DF", "label": "PyData Global 2025", "year": 2025},
-        {"type": "channel", "url": "https://www.youtube.com/@PyDataTV/videos", "label": "PyData", "first": 600}
+        {"type": "channel", "url": "https://www.youtube.com/@PyDataTV/videos", "label": "PyData", "first": 600},
+        {"type": "videos", "seed": "pydata-2026.json", "url": "https://pretalx.pycon.am/pydata-pycon-2026/schedule/", "label": "PyData", "year": 2026}
       ]
     },
     {

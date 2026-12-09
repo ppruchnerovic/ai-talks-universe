@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Elizaveta Afanaseva"]
 channel: "PyData"
 duration_min: 42
 published_at: 2026-08-23T07:00:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Cleaning Large Text Corpora, or Why CulturaX Is Uncultured
 
-**Speaker not identified**
+**Elizaveta Afanaseva**
 
 `PyData` · `PyData` · `2026` · `42 min`
 

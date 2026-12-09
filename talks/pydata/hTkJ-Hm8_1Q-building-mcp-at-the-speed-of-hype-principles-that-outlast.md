@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Rahkakavee Baskaran"]
+speakers: ["Rahkakavee Baskaran", "Friederike Bauer"]
 channel: "PyData"
 duration_min: 28
 published_at: 2026-08-04T22:20:40Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Building MCP at the Speed of Hype: Principles That Outlast the Trends [PyCon DE & PyData 2026]
 
-**Rahkakavee Baskaran**
+**Rahkakavee Baskaran, Friederike Bauer**
 
 `PyData` · `PyData` · `2026` · `28 min`
 

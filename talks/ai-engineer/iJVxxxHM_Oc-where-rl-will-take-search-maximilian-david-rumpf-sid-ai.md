@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: []
+speakers: ["Maximilian-David Rumpf", "Lotte Seifert"]
 channel: "AI Engineer"
 duration_min: 10
 published_at: 2026-09-16T16:30:16Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Where RL Will Take Search — Maximilian-David Rumpf, SID.ai
 
-**Speaker not identified**
+**Maximilian-David Rumpf, Lotte Seifert**
 
 `AI Engineer` · `AI Engineer` · `2026` · `10 min`
 

@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Ryan (Sobhan)"]
 channel: "PyData"
 duration_min: 25
 published_at: 2026-08-23T07:00:20Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Tiny, Framework-Aware Code Diffusion: Training a Mixture-of-Experts on a Consumer GPU
 
-**Speaker not identified**
+**Ryan (Sobhan)**
 
 `PyData` · `PyData` · `2026` · `25 min`
 

@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Grigor Bezirganyan"]
 channel: "PyData"
 duration_min: 39
 published_at: 2026-08-23T07:00:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # When AI Says 'I Don't Know': Uncertainty Quantification in Multimodal Classification
 
-**Speaker not identified**
+**Grigor Bezirganyan**
 
 `PyData` · `PyData` · `2026` · `39 min`
 
