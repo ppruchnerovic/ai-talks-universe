@@ -367,7 +367,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → t
 Gate:
 ```
 GATE --unit S6 --base <S5 done commit> \
-  --scope "tools/*.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md .github/workflows/tests.yml plans/**" \
+  --scope "tools/*.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** README.md CHANGELOG.md CONTRIBUTING.md .github/workflows/tests.yml plans/**" \
   --tests "tools/test_*.py" \
   --fast "<IDEM> && cd tools && python3 test_fetch_transcripts.py" --full "<FULL>" --baseline .lh/baseline.txt
 ```
