@@ -918,7 +918,7 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Shaowei Su"
       ],
@@ -1688,10 +1688,11 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Douglas Lehr"
       ],
+      "session_page": "https://vllm.ai/events/vllm-conference/2026",
       "description": "vLLM and AMD AITER are moving ROCm support beyond simple porting through workload-aware kernel orchestration, with benchmarks showing 1.2 to 4.4x throughput gains across AMD Instinct GPUs.\n\nAt Ray Summit 2026, Douglas Lehr, Engineering Fellow at AMD, covers ROCM_AITER_FA's explicit routing of mixed prefill, extend, and decode traffic to specialized kernels, along with batch reordering, chunked long-context processing, hardware-optimized KV cache layouts, and AITER MLA backends for DeepSeek-class models.\n\nYou'll leave with a clear picture of how software-hardware co-design turns ROCm into a high-performance production serving platform.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:06:56Z",
       "tags": []
@@ -2081,10 +2082,11 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Fred Wang"
       ],
+      "session_page": "https://vllm.ai/events/vllm-conference/2026",
       "description": "TorchSpec is a torch-native speculative decoding training framework built on Ray, with a disaggregated design that lets each side of drafter training scale independently. Draft models trained with TorchSpec for large models such as Kimi K2.5 have accumulated more than 500K downloads on Hugging Face.\n\nAt Ray Summit 2026, Yubo Wang, ML Research Engineer at Together AI / LightSeek, introduces the framework and the disaggregated approach to training speculative decoding draft models.\n\nYou'll leave knowing how to train drafters for large models at scale.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit breakout session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4\n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:01:47Z",
       "tags": []
@@ -2908,11 +2910,12 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Yifan Qiao",
         "Zijing Liu"
       ],
+      "session_page": "https://vllm.ai/events/vllm-conference/2026",
       "description": "Agentic production traffic brings long multi-turn sessions, heavy prefix reuse, and bursty, heterogeneous requests that challenge conventional serving.\n\nAt Ray Summit 2026, Yifan Qiao and Zijing Liu from Inferact explain how vLLM addresses those patterns through independently scaled prefill/decode disaggregation, turn-aware serving, and session and correlation hints that improve prefix caching, prefetching, and eviction. They also cover distributed KV cache transfer and storage with Mooncake and multi-tier offloading, allowing cached context to move across turns and instances instead of being recomputed.\n\nYou'll leave with practical guidance for architecting and tuning vLLM deployments for production agents.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:01:47Z",
       "tags": []
@@ -4366,7 +4369,7 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Edward Hu"
       ],
@@ -4733,11 +4736,12 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Woosuk Kwon",
         "Zachary Xi"
       ],
+      "session_page": "https://vllm.ai/events/vllm-conference/2026",
       "description": "vLLM's engine, ecosystem, and contributor base are all growing fast. This talk surveys where the project stands and the roadmap ahead.\n\nAt Ray Summit 2026, Woosuk Kwon and Zachary Xi of Inferact cover the Flat Model and Model Runner V2 migrations, disaggregated serving with multi-tier KV offloading, speculative decoding toward 1000+ TPS, and production-grade quantized KV cache compression, plus the infrastructure, CI, and security work needed to support a rapidly growing contributor base and the expanding ecosystem around quantization, speculation, RL frameworks, and vLLM-Omni for real-time multimodal models.\n\nYou'll leave current on vLLM across its engine, ecosystem, and open-source practices.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:07:46Z",
       "tags": []
@@ -5010,10 +5014,11 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Sara Smoot"
       ],
+      "session_page": "https://vllm.ai/events/vllm-conference/2026",
       "description": "Gemma's custom quantization work produces highly compressed quantization-aware training checkpoints while preserving model quality.\n\nAt Ray Summit 2026, Sara Smoot, Software Engineering Manager at Google DeepMind, covers how quantization methods, checkpoint design, and serving integration work together to reduce memory requirements and inference costs, along with practical considerations for deploying these compressed models with vLLM.\n\nYou'll leave knowing what it takes to serve highly compressed Gemma models in production.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:06:58Z",
       "tags": []
@@ -5425,7 +5430,7 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Krishna Toshniwal"
       ],
@@ -5558,10 +5563,11 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Chendi Xue"
       ],
+      "session_page": "https://vllm.ai/events/vllm-conference/2026",
       "description": "A technical deep dive into vLLM on Intel platforms.\n\nAt Ray Summit 2026, Chendi Xue, AI Software Engineer at Intel, introduces Intel's optimized attention, mixture-of-experts, and GEMM operators powered by Triton and SYCL, shows how Intel's next-generation GPUs support native sub-8-bit microscaling formats (MXFP8/MXFP4), demonstrates how decoupling compute-bound prefill and memory-bound decode onto dedicated nodes eliminates inter-token latency spikes, and highlights Intel's backend support for vLLM-Omni for any-to-any multimodal models spanning text, video, and audio.\n\nYou'll leave with a map of vLLM performance across Intel GPUs, CPUs, and Gaudi.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:01:51Z",
       "tags": []
@@ -6383,10 +6389,11 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Siyuan Fu"
       ],
+      "session_page": "https://vllm.ai/events/vllm-conference/2026",
       "description": "NVIDIA and the vLLM community collaborated to deliver record-setting DeepSeek and MiniMax performance in the SemiAnalysis InferenceX benchmark.\n\nAt Ray Summit 2026, Siyuan Fu, Software Engineer at NVIDIA, covers the full-stack optimization path, from kernel-level improvements powered by FlashInfer to distributed serving capabilities enabled by NVIDIA Dynamo, and shows how these contributions help vLLM users reach higher throughput, lower latency, and more efficient inference on NVIDIA GPUs.\n\nYou'll leave with a map of the optimizations and where they land in your stack.\n\nThis session was part of the first vLLM Conference at Ray Summit, hosted by Inferact.\n\nLiked this video? Check out other Ray Summit vLLM session recordings: https://www.youtube.com/playlist?list=PLXMguE8Nc9o4 \n\nSubscribe to our YouTube channel to stay up-to-date on the future of AI: https://www.youtube.com/c/anyscale\n\n🔗 Connect with us:\nLinkedIn: https://www.linkedin.com/company/joinanyscale/\nX: https://x.com/anyscalecompute\nWebsite: https://www.anyscale.com/",
       "published_at": "2026-09-17T16:06:59Z",
       "tags": []
@@ -6516,7 +6523,7 @@
       "label": "Anyscale",
       "year": 2026,
       "source_url": "https://www.anyscale.com/ray-summit/2026",
-      "details_at": "2026-12-09T00:30:32+00:00",
+      "details_at": "2026-12-09T08:17:03+00:00",
       "speakers": [
         "Andrew Dai"
       ],

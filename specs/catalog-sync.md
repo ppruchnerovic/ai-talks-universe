@@ -130,7 +130,7 @@ that is not part of this repository).
 | `convert_transcript(...)` | 104 | Re-keys a kb transcript to the YouTube id, adds `imported_from`. Never overwrites an existing transcript file. |
 | `main` | 120 | `--kb PATH`, `--conference SLUG`, `--name` (seed file), `--label`, `--year`, `--channel` (default: most common channel in the catalog), `--origin`, `--dry-run`. |
 
-### `tools/agenda.py` (821 lines)
+### `tools/agenda.py` (837 lines)
 
 Speakers from a conference's own agenda, for talks the corpus already has.
 One run reads one agenda, matches its sessions onto that conference's talks
@@ -144,13 +144,13 @@ guess a match** — `speakers` is weighted 4x in both rankers
 |---|---|
 | `normalise_title(text)` | NFKC, casefold, `&` → `and`, every run of non-alphanumerics → one space. Case, punctuation, quote style and dashes never matter; words are never dropped, so a shortened subtitle is a different title. |
 | `match_sessions(sessions, talks, year=2026, variants=None)` | Returns `{matched[{talk, session}], unmatched_sessions[{session, reason}], unmatched_talks[{talk, reason}]}`. Rules below. |
-| `seed_videos(matched, catalog_videos)` | One seed entry per match, sorted by id: `video_id`, the catalogue's own `title`, `duration_s` and `label`, the session's `speakers`, and `session_title` (the audit trail). No `description`, `tags` or `published_at`, so enrichment's values stay. |
+| `seed_videos(matched, catalog_videos, source=None)` | One seed entry per match, sorted by id: `video_id`, the catalogue's own `title`, `duration_s` and `label`, the session's `speakers`, and `session_title` (the audit trail). A session read from another page than the seed's `source` (an adapter with several pages: tessl's London event, Ray Summit's vLLM page) also gets `session_page`, that page's URL, so each speaker list traces to the page that states it; `run()` tags every parsed session with its page. No `description`, `tags` or `published_at`, so enrichment's values stay. |
 | `withheld(matched, catalog_videos)` / `withheld_report(items)` | The matches `seed_videos` leaves out, with a reason: `not-in-catalog`; `not-enriched` (no `details_at`: the seed would stamp it and `enrich.py` would skip the video for good); `would-remove-speakers` (the talk already has a speaker the agenda does not name; a seed replaces the list, so it may add names and never drops one). The report lists them under "Matched but not seeded". |
 | `carry_forward(videos, previous, result, catalog_videos)` / `kept_report(kept)` | What makes a rerun safe. Returns `(videos, kept)`: the new entries plus every entry of the previous seed whose `video_id` is not among them, unchanged, sorted by id; `kept` is `[{entry, reason}]` for those. The reason is the withheld reason when the talk matched again but is withheld (`would-remove-speakers`, `not-enriched`, `not-in-catalog`), else the talk's unmatched reason (`no-session`, `ambiguous`, `speaker-conflict`), else `not-in-corpus` (the talk is no longer among the year's talks). Without it the entry would fall out of the seed and `merge_source` would delete the talk from the catalogue. The report lists them under "Kept from the previous seed". |
 | `build_seed(conference, label, year, source, channel, videos, previous)` | The seed body in the format below; `generated_at` is kept from `previous` when nothing else changed, so a re-run is byte-identical. |
 | `unmatched_report(conference, result)` | Markdown for the PR body: the three counts, then every session without a talk and every talk without a session, with its reason. |
 | `parse_aiconference(page)` / `aiconference_variants(title)` | The first adapter, for `agenda.aiconference.com` (server-rendered HTML: `section.agenda-day#agenda-day-YYYY-MM-DD` → `button.session-card` → `strong.session-title`, `span.speaker-line` split on " · "; the placeholder "Conference session" means no speakers). The variants undo the channel's title shapes: "Speaker: Title", "Speaker \| Keynote: Title", "Title \| Panel", "Title \| The AI Conference 2026". Only the adapter's own year is stripped: a title ending "\| The AI Conference 2025" says it is another edition's recording and stays whole, so it matches nothing. |
-| `parse_sessionize(page)` / `tessl_variants(title)` | Any Sessionize event's public `/api/v2/<id>/view/All` JSON: `sessions[].speakers` are ids into `speakers[].fullName`, the date is the day of `startsAt`, service sessions are skipped. `ai-devcon-tessl` reads its London and NYC 2026 events this way and never tessl.io (D6). Its variants undo "Speaker[s] - Title - AI Native DevCon June 2026" (also "AI DevCon 2026", "DevCon26", "AI DevCon '26", no year), with the speaker prefix checked like any other; another year's suffix is not stripped. Three more shapes, each only with a checked speaker prefix (the maintainer's answer of 2026-12-09): "Speaker[s]: Title"; a title of 95 to 100 characters whose edition suffix YouTube's 100-character limit cut short ("… -", "… - AI N": the tail must start one of `TESSL_SUFFIXES`, the spellings written out) or off altogether, whose byline is then stripped; and the same title offered as a `"start"` candidate for rule 9. |
+| `parse_sessionize(page)` / `tessl_variants(title)` | Any Sessionize event's public `/api/v2/<id>/view/All` JSON: `sessions[].speakers` are ids into `speakers[].fullName`, the date is the day of `startsAt`, service sessions are skipped. `ai-devcon-tessl` reads its London and NYC 2026 events this way and never tessl.io (D6). Its variants undo "Speaker[s] - Title - AI Native DevCon June 2026" (also "AI DevCon 2026", "DevCon26", "AI DevCon '26", no year), with the speaker prefix checked like any other; another year's suffix is not stripped. Three more shapes, each only with a checked speaker prefix (the maintainer's answer of 2026-12-09): "Speaker[s]: Title"; a title of 95 to 100 characters whose edition suffix YouTube's 100-character limit cut short ("… -", "… - AI N": the tail must start one of `TESSL_SUFFIXES`, the spellings written out) or off altogether, whose byline (dash or colon) is then stripped; and, only when no cut suffix is left in it, the same title offered as a `"start"` candidate for rule 9 (a recognised cut suffix shows that the talk title ended before it, so that title matches exactly or not at all). |
 | `parse_aicouncil(page)` / `aicouncil_variants(title)` | aicouncil.com/past-events/2026: the `{"talks": [...]}` element of the page's joined `self.__next_f.push` chunks; per talk the speakers' `name` and `company` and the YouTube `videoId` (`"$undefined"` = none); the date is `conferenceStartDate`, as the page gives no day per talk. Talks of another `year` are skipped. Variant: "Title \| Company" with a company claim. |
 | `parse_vllm_conference(page)` / `parse_raysummit_speakers(page)` / `raysummit_variants(title)` | Ray Summit has no full agenda left: the vLLM track's static schedule (`<h3>Weekday, Month D</h3>` per day, one `<article>` per session, "Name (Company), …") and the summit page's `__NEXT_DATA__` speaker cards (`name`, `affiliation`, the talk as rich text; "Presenting Keynote" cards name no talk and are skipped; the first summit day stands in for the date). Variants: "Title \| Company \| Ray Summit 2026" with a company claim, and "Title \| Ray Summit 2026"; other years stay whole. |
 | `ADAPTERS` / `agenda_sources(ad)` | `slug → {year, url, cache, parse, variants}`, or `sources` of `(url, cache[, parse])` for a conference read from several pages (two editions, two partial agendas); `url` is then the seed's `source`. One `parse`/`variants` pair per platform, shared by every site on it. |
@@ -198,7 +198,8 @@ Matching rules, in order (decision D3 of the 2026 coverage plan):
    characters (`START_MIN`); it may end mid-word ("… Brownfield Codebas").
    Rules 4 and 7 reject as for an exact title. It counts only if exactly one
    session qualifies and no other talk is a candidate for that session (by
-   exact title or by its own start); otherwise the talk is `ambiguous`. Such
+   exact title or by its own start, counting a cut upload that also fits a
+   second session); otherwise the talk is `ambiguous`. Such
    a pair is never decided by rule 8's tie-breaker. A reworded title still
    never matches.
 
@@ -260,7 +261,9 @@ The registry source that reads it: `{"type": "videos", "seed":
 
 An agenda seed (`agenda.py`) names videos the conference's channel already
 lists, so its entries are narrower — `{video_id, title, duration_s, label,
-speakers, session_title}` — and its source carries no overrides:
+speakers, session_title}`, plus `session_page` (a `SEED_FIELDS` key, so it
+lands on the catalogue record) when the session came from another page than
+the seed's `source` — and its source carries no overrides:
 `{"type": "videos", "seed": "the-ai-conference-2026.json", "url":
 "https://agenda.aiconference.com/?embedded=1", "label": "The AI Conference",
 "year": 2026}`. `enumerate_seed` reads a per-video `label` before the

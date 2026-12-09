@@ -17,7 +17,10 @@ session-by-session record with numbers and provenance is
   rejects any other video with the same title. For Tessl's uploads the matcher
   also reads a "Speaker: Title" byline and titles that YouTube cut at 100
   characters: a cut edition suffix is stripped, and a cut title may match the
-  start of its own speaker's agenda title when exactly one session qualifies.
+  start of its own speaker's agenda title when exactly one session qualifies
+  and no other upload competes for it; a title whose cut suffix survives is
+  matched exactly only. Seed entries from a second agenda page (Tessl's London
+  event, Ray Summit's vLLM page) name that page as `session_page`.
   The 2026 speaker gap falls from 1,507 to 1,396.
 - Speakers from a conference's own agenda: `tools/agenda.py` matches agenda
   sessions to the corpus's talks by exact title and writes the stated speakers

@@ -4,7 +4,7 @@
   "label": "Anyscale",
   "year": 2026,
   "source": "https://www.anyscale.com/ray-summit/2026",
-  "generated_at": "2026-12-09T00:30:32+00:00",
+  "generated_at": "2026-12-09T08:17:03+00:00",
   "count": 11,
   "videos": [
     {
@@ -25,7 +25,8 @@
       "speakers": [
         "Douglas Lehr"
       ],
-      "session_title": "AMD and vLLM: What's New"
+      "session_title": "AMD and vLLM: What's New",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
     },
     {
       "video_id": "M7fbxwBSIeI",
@@ -35,7 +36,8 @@
       "speakers": [
         "Fred Wang"
       ],
-      "session_title": "TorchSpec: Speculative Decoding Training at Scale"
+      "session_title": "TorchSpec: Speculative Decoding Training at Scale",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
     },
     {
       "video_id": "RqKFVTWx_Qo",
@@ -46,7 +48,8 @@
         "Yifan Qiao",
         "Zijing Liu"
       ],
-      "session_title": "Serving vLLM on Agentic Production Workloads"
+      "session_title": "Serving vLLM on Agentic Production Workloads",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
     },
     {
       "video_id": "eu1R58lqfDc",
@@ -67,7 +70,8 @@
         "Woosuk Kwon",
         "Zachary Xi"
       ],
-      "session_title": "State of vLLM 2026"
+      "session_title": "State of vLLM 2026",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
     },
     {
       "video_id": "kOMAMEhM_Ag",
@@ -77,7 +81,8 @@
       "speakers": [
         "Sara Smoot"
       ],
-      "session_title": "Highly Compressed Gemma Models with Custom Quantization-Aware Training"
+      "session_title": "Highly Compressed Gemma Models with Custom Quantization-Aware Training",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
     },
     {
       "video_id": "oyUbrX8ZF54",
@@ -97,7 +102,8 @@
       "speakers": [
         "Chendi Xue"
       ],
-      "session_title": "Serving vLLM on Intel GPUs, CPUs, and Gaudi"
+      "session_title": "Serving vLLM on Intel GPUs, CPUs, and Gaudi",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
     },
     {
       "video_id": "yHuR4iRe73Q",
@@ -107,7 +113,8 @@
       "speakers": [
         "Siyuan Fu"
       ],
-      "session_title": "NVIDIA and vLLM Full-Stack Collaboration for DeepSeek and MiniMax Performance"
+      "session_title": "NVIDIA and vLLM Full-Stack Collaboration for DeepSeek and MiniMax Performance",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
     },
     {
       "video_id": "zPyKc7_fbW8",

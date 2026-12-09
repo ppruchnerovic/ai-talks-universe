@@ -187,9 +187,7 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
     pool = [j for j, t in enumerate(talks) if t.get("year") == year]
     pairs: set[tuple[int, int]] = set()
     conflict: set[int] = set()
-    starts: set[tuple[int, int]] = set()     # (talk, session) by the start rule
-    start_tied: set[int] = set()              # talks the start rule found twice
-    start_amb: set[int] = set()               # sessions such a talk was found for
+    starts: dict[int, set[int]] = collections.defaultdict(set)   # talk -> sessions by the start rule
     for j in pool:
         t = talks[j]
         title = t.get("title") or ""
@@ -198,12 +196,7 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
         for candidate, prefix, *rest in candidates:
             company = rest[0] if rest else None
             if len(rest) > 1 and rest[1] == "start":
-                hit = _start_hits(t, candidate, prefix, sessions, by_title)
-                if len(hit) == 1:
-                    starts.add((j, hit[0]))
-                elif hit:
-                    start_tied.add(j)
-                    start_amb.update(hit)
+                starts[j].update(_start_hits(t, candidate, prefix, sessions, by_title))
                 continue
             for i in by_title.get(normalise_title(candidate), ()):
                 s = sessions[i]
@@ -220,17 +213,24 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
                     continue
                 pairs.add((j, i))
 
-    # The start rule counts only for a session nobody else is a candidate for:
-    # not another talk by exact title, not another cut title.
-    per_session = collections.Counter(i for _, i in starts)
+    # The start rule counts only for a talk with exactly one qualifying session
+    # and a session nobody else is a candidate for: not another talk by exact
+    # title, not another cut title, counted before any of them is discarded as
+    # ambiguous (a cut upload that fits two sessions still competes for both).
+    per_session = collections.Counter(i for hits in starts.values() for i in hits)
     start_won: set[tuple[int, int]] = set()
-    for j, i in starts:
-        if j in start_tied or per_session[i] > 1 or any(i == i2 and j != j2 for j2, i2 in pairs):
-            start_tied.add(j)
-            start_amb.add(i)
-            conflict.discard(j)
-        else:
+    start_tied: set[int] = set()              # talks the start rule could not decide
+    start_amb: set[int] = set()               # sessions such a talk was found for
+    for j, hits in starts.items():
+        if not hits:
+            continue
+        i = min(hits)
+        if len(hits) == 1 and per_session[i] == 1 and not any(i == i2 and j != j2 for j2, i2 in pairs):
             start_won.add((j, i))
+        else:
+            start_tied.add(j)
+            start_amb.update(hits)
+            conflict.discard(j)
     pairs |= start_won
     start_tied -= {j for j, _ in pairs}
 
@@ -317,12 +317,15 @@ def withheld_report(items: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
-def seed_videos(matched: list[dict], catalog_videos: dict) -> list[dict]:
+def seed_videos(matched: list[dict], catalog_videos: dict, source: str | None = None) -> list[dict]:
     """Seed entries for the matches: the agenda's speakers and nothing else new.
 
     Title, duration and label are copied from the catalogue so that the fold in
     sync_catalog.py changes one thing about the talk, its speakers. It may add
     names and never drops one: see withheld() for what is left out and why.
+    A session read from another page than the seed's `source` (an adapter with
+    several pages) names that page as `session_page`, so each speaker list can
+    be traced to the page that states it.
     """
     out = []
     for m in matched:
@@ -338,6 +341,9 @@ def seed_videos(matched: list[dict], catalog_videos: dict) -> list[dict]:
             "speakers": list(m["session"]["speakers"]),
             "session_title": m["session"]["title"],
         })
+        page = m["session"].get("page")
+        if page and page != source:
+            out[-1]["session_page"] = page
     return sorted(out, key=lambda v: v["video_id"])
 
 
@@ -524,11 +530,14 @@ def tessl_variants(title: str) -> list[tuple]:
     1. "Speaker[s]: Title", the NYC uploads, with or without a suffix.
     2. A title of 95 to 100 characters, where YouTube's limit cut the
        edition suffix short ("… -", "… - AI N") or off altogether: the byline
-       is stripped from what is left. The year of a cut suffix cannot be
-       read; the matcher only pairs 2026 talks with 2026 sessions.
-    3. The same title as a `"start"` candidate (fourth element): its rest
-       may match the start of an agenda title, under the conditions
-       match_sessions() checks (the D3 exception).
+       (dash or colon) is stripped from what is left. The year of a cut
+       suffix cannot be read; the matcher only pairs 2026 talks with 2026
+       sessions.
+    3. Such a title with no cut suffix left as a `"start"` candidate (fourth
+       element), dash or colon byline: its rest may match the start of an
+       agenda title, under the conditions match_sessions() checks (the D3
+       exception). A recognised cut suffix means the talk title is whole, so
+       that title is never offered for the start rule.
     The reworded titles of the other uploads ("… Will Change Your Mind") are
     not undone: what was cut cannot be told from what was said.
     """
@@ -551,13 +560,20 @@ def tessl_variants(title: str) -> list[tuple]:
     if not m and YT_CUT_MIN <= len(title) <= YT_TITLE_MAX:
         cut = _cut_suffix(title)
         for rest in ([cut] if cut else []) + [title]:
-            b = TESSL_BYLINE_RE.match(rest)
-            if b:
+            for b in _bylines(rest):
                 add((b.group(2), b.group(1)))
-        b = TESSL_BYLINE_RE.match(cut or title)
-        if b:
-            add((b.group(2), b.group(1), None, "start"))
+        # What is left of a cut suffix (" -", " - AI N") shows that the talk
+        # title ended right before it: that title is whole, so it is matched
+        # exactly and never by its start.
+        if not cut:
+            for b in _bylines(title):
+                add((b.group(2), b.group(1), None, "start"))
     return out
+
+
+def _bylines(title: str) -> list[re.Match]:
+    """The "Speaker[s] - Title" and "Speaker[s]: Title" readings of one title."""
+    return [b for b in (TESSL_BYLINE_RE.match(title), TESSL_COLON_RE.match(title)) if b]
 
 
 AICOUNCIL_PUSH_RE = re.compile(r'self\.__next_f\.push\(\[1,(".*?")\]\)</script>', re.S)
@@ -771,14 +787,14 @@ def run(slug: str, refresh: bool = False, dry_run: bool = False) -> tuple[dict, 
     """
     ad = ADAPTERS[slug]
     conf = next(c for c in atu.load_registry()["conferences"] if c["slug"] == slug)
-    sessions = [x for url, name, parse in agenda_sources(ad)
+    sessions = [dict(x, page=url) for url, name, parse in agenda_sources(ad)
                 for x in parse(fetch(slug, url, name, refresh))]
     talks = [t for t in atu.load_talks() if t["conference"] == slug]
     result = match_sessions(sessions, talks, ad["year"], ad["variants"])
     catalog = atu.load_catalog(slug).get("videos", {})
     path = SEEDS / f"{slug}-{ad['year']}.json"
     previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
-    videos, kept = carry_forward(seed_videos(result["matched"], catalog), previous, result, catalog)
+    videos, kept = carry_forward(seed_videos(result["matched"], catalog, ad["url"]), previous, result, catalog)
 
     channels = collections.Counter(catalog.get(v["video_id"], {}).get("channel") for v in videos)
     channels.pop(None, None)

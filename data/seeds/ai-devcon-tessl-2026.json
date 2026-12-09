@@ -4,7 +4,7 @@
   "label": "Tessl",
   "year": 2026,
   "source": "https://sessionize.com/api/v2/dcbso6w5/view/All",
-  "generated_at": "2026-12-09T06:17:13+00:00",
+  "generated_at": "2026-12-09T08:17:02+00:00",
   "count": 54,
   "videos": [
     {
@@ -15,7 +15,8 @@
       "speakers": [
         "May Walter"
       ],
-      "session_title": "From Blind Spots to Merged PRs: Runtime Intelligence for Continuous Agentic Performance Optimization"
+      "session_title": "From Blind Spots to Merged PRs: Runtime Intelligence for Continuous Agentic Performance Optimization",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "-sYhcsy5OwI",
@@ -25,7 +26,8 @@
       "speakers": [
         "Edouard Maleix"
       ],
-      "session_title": "How AI-First Dev Teams Build Collective Intelligence — One Attributed Mistake at a Time"
+      "session_title": "How AI-First Dev Teams Build Collective Intelligence — One Attributed Mistake at a Time",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "0DQwjoPqolw",
@@ -49,7 +51,8 @@
         "Maurilio Cometto",
         "Simon Rohrer"
       ],
-      "session_title": "From Pipelines to Prompts: Surviving the Shift to AI"
+      "session_title": "From Pipelines to Prompts: Surviving the Shift to AI",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "3NH_i8M1Gqg",
@@ -79,7 +82,8 @@
       "speakers": [
         "James Moss"
       ],
-      "session_title": "Using skills to pay the bills: graduating from solo hacks to a team workflow"
+      "session_title": "Using skills to pay the bills: graduating from solo hacks to a team workflow",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "7Sy2gSoxu7o",
@@ -89,7 +93,8 @@
       "speakers": [
         "Steve Ruiz"
       ],
-      "session_title": "Agents on the canvas with tldraw"
+      "session_title": "Agents on the canvas with tldraw",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "AHIY1XccX_E",
@@ -100,7 +105,8 @@
         "Peter Wilson",
         "Davide Eynard"
       ],
-      "session_title": "cq - Stack Overflow for Agents"
+      "session_title": "cq - Stack Overflow for Agents",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "BV7RYioryKE",
@@ -110,7 +116,8 @@
       "speakers": [
         "Maximiliano Firtman"
       ],
-      "session_title": "WebMCP: Making Web Apps Faster and Cheaper for Coding Agents"
+      "session_title": "WebMCP: Making Web Apps Faster and Cheaper for Coding Agents",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "BtGqqd7rbAI",
@@ -140,7 +147,8 @@
       "speakers": [
         "Jack Wotherspoon"
       ],
-      "session_title": "Humans vs. Slop: Rewriting the Rules of Open-Source"
+      "session_title": "Humans vs. Slop: Rewriting the Rules of Open-Source",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "I81RrZcQaT8",
@@ -181,7 +189,8 @@
       "speakers": [
         "Dana Lawson"
       ],
-      "session_title": "Built for Humans. Now Agents Are Here."
+      "session_title": "Built for Humans. Now Agents Are Here.",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "JCUUAS0cEDc",
@@ -211,7 +220,8 @@
       "speakers": [
         "Guy Podjarny"
       ],
-      "session_title": "Skills are the new Code"
+      "session_title": "Skills are the new Code",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "KzhjnILSP0Y",
@@ -221,7 +231,8 @@
       "speakers": [
         "Tammuz Dubnov"
       ],
-      "session_title": "When Our PM Started Writing Code: What Merge Rate Taught Us About AI Adoption"
+      "session_title": "When Our PM Started Writing Code: What Merge Rate Taught Us About AI Adoption",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "M6Nhl4zR0uk",
@@ -231,7 +242,8 @@
       "speakers": [
         "Emma Burrows"
       ],
-      "session_title": "How PMs can set up a product brain and become an agent orchestrator"
+      "session_title": "How PMs can set up a product brain and become an agent orchestrator",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "NVzKtCSeoRA",
@@ -241,7 +253,8 @@
       "speakers": [
         "Ian Thomas"
       ],
-      "session_title": "AI Native Engineering"
+      "session_title": "AI Native Engineering",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "OAd8IQSBAHQ",
@@ -261,7 +274,8 @@
       "speakers": [
         "Luke Marsden"
       ],
-      "session_title": "Giving Every Agent Its Own Desktop: Lessons from Dogfooding HelixML"
+      "session_title": "Giving Every Agent Its Own Desktop: Lessons from Dogfooding HelixML",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "R3RrrMMmkRc",
@@ -291,7 +305,8 @@
       "speakers": [
         "Lars Trieloff"
       ],
-      "session_title": "Building AI agents in the browser, for the browser, of the browser"
+      "session_title": "Building AI agents in the browser, for the browser, of the browser",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "_jYe6_-k7fc",
@@ -311,7 +326,8 @@
       "speakers": [
         "Shachar Azriel"
       ],
-      "session_title": "Executable Specs: Building a Verification Layer for Agentic Coding"
+      "session_title": "Executable Specs: Building a Verification Layer for Agentic Coding",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "bEwkvEUQj_w",
@@ -331,7 +347,8 @@
       "speakers": [
         "Oleg Šelajev"
       ],
-      "session_title": "You're absolutely right, it was your home directory!"
+      "session_title": "You're absolutely right, it was your home directory!",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "c8bE0cj7vHY",
@@ -341,7 +358,8 @@
       "speakers": [
         "Ryan Lopopolo"
       ],
-      "session_title": "Harness Engineering: How to Build Software When Humans Steer and Agents Execute"
+      "session_title": "Harness Engineering: How to Build Software When Humans Steer and Agents Execute",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "eagfcdbKStg",
@@ -371,7 +389,8 @@
       "speakers": [
         "Joseph Katsioloudes"
       ],
-      "session_title": "Code Security Reinvented: Navigating the era of AI"
+      "session_title": "Code Security Reinvented: Navigating the era of AI",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "guhTp2Q8VX0",
@@ -381,7 +400,8 @@
       "speakers": [
         "Amit Kushwaha"
       ],
-      "session_title": "Benchmarking the Agent Era: Measuring Performance Beyond the LLM"
+      "session_title": "Benchmarking the Agent Era: Measuring Performance Beyond the LLM",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "hM-xZk3Wv0I",
@@ -411,7 +431,8 @@
       "speakers": [
         "Don Syme"
       ],
-      "session_title": "The Agentic Repository Automation Revolution"
+      "session_title": "The Agentic Repository Automation Revolution",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "mB74LGAmmV0",
@@ -422,7 +443,8 @@
         "Daniel Jones",
         "Tomasz Maj"
       ],
-      "session_title": "More software, faster - Odevo's AI Native transformation"
+      "session_title": "More software, faster - Odevo's AI Native transformation",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "niMX5QHChlA",
@@ -442,7 +464,8 @@
       "speakers": [
         "Brian Douglas"
       ],
-      "session_title": "The beginners guide to training AI on your own code"
+      "session_title": "The beginners guide to training AI on your own code",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "oJGX8GYLWxg",
@@ -452,7 +475,8 @@
       "speakers": [
         "Liran Tal"
       ],
-      "session_title": "Your AI Agent Installed Malware Because a SKILL.md Told It To"
+      "session_title": "Your AI Agent Installed Malware Because a SKILL.md Told It To",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "odbNXv9xXjc",
@@ -462,7 +486,8 @@
       "speakers": [
         "Simon Martinelli"
       ],
-      "session_title": "Lessons from Spec-driven Development"
+      "session_title": "Lessons from Spec-driven Development",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "pyYKOLEnsZk",
@@ -472,7 +497,8 @@
       "speakers": [
         "Hannah Foxwell"
       ],
-      "session_title": "The Reinvention of the Dev Team"
+      "session_title": "The Reinvention of the Dev Team",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "ryv0rLrrlOg",
@@ -492,7 +518,8 @@
       "speakers": [
         "Birgitta Böckeler"
       ],
-      "session_title": "State of Play: AI Coding Assistants"
+      "session_title": "State of Play: AI Coding Assistants",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "tJUAef_dBtU",
@@ -502,7 +529,8 @@
       "speakers": [
         "Christopher Batey"
       ],
-      "session_title": "Building Product Teams in the Age of AI: What We Had to Relearn Every Quarter"
+      "session_title": "Building Product Teams in the Age of AI: What We Had to Relearn Every Quarter",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "tTcxVv8HHNw",
@@ -512,7 +540,8 @@
       "speakers": [
         "Lamis Mukta"
       ],
-      "session_title": "Learning while you sleep: Beyond memory to dreaming"
+      "session_title": "Learning while you sleep: Beyond memory to dreaming",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "uw44gm-LCzU",
@@ -532,7 +561,8 @@
       "speakers": [
         "Paul Stack"
       ],
-      "session_title": "​The Humans Architect the System, the AI Writes the Code"
+      "session_title": "​The Humans Architect the System, the AI Writes the Code",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "xHxfeWtkXrM",
@@ -542,7 +572,8 @@
       "speakers": [
         "Justin Cormack"
       ],
-      "session_title": "When Tests Lie: Using Observability to Keep AI Honest"
+      "session_title": "When Tests Lie: Using Observability to Keep AI Honest",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
     },
     {
       "video_id": "yKoP9E1NL-w",

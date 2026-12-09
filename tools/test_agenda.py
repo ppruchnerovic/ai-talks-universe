@@ -778,6 +778,45 @@ c3r = A.match_sessions([ses("Agents Now and Then", ["Katherine Roberts", "Jane D
 check(f"tessl rule 3: a rest under 30 characters never matches by its start ({len(SHORTREST)} characters)",
       c3r["matched"] == [], show(c3r))
 
+# Review discussion S3, round 1.
+# F1: an upload that fits two sessions still competes for each of them.
+ROB_S2 = ROB_S.replace("Codebases", "Codebooks")
+c3x = A.match_sessions([ses(ROB_S, ["Katie Roberts"], "2026-06-02"), ses(ROB_S2, ["Katie Roberts"], "2026-06-02")],
+                       [talk("tesslstart7", ROBERTS.replace("Codebas", "Code")), talk("tesslstart1", ROBERTS)], 2026, TV)
+check("tessl rule 3: a session another cut upload also qualifies for (with a second session) is not taken",
+      c3x["matched"] == [] and ("tesslstart1", "ambiguous") in why_t(c3x)
+      and (ROB_S, "ambiguous") in why_s(c3x), show(c3x))
+# F2: a recognised cut suffix means the talk title is whole: exact only.
+for t_ in (DUBNOV, BATEY, MARSDEN):
+    check(f"tessl rule 3: a title with a cut edition suffix is never offered for the start rule ({t_[:20]}…)",
+          tv_start(t_) == [], repr(TV(t_)))
+DUB_S = "When Our PM Started Writing Code: What Merge Rate Taught Us About AI Adoption"
+c3s = A.match_sessions([ses(DUB_S + " at Scale", ["Tammuz Dubnov"], "2026-06-02")], [talk("tesslcut002", DUBNOV)], 2026, TV)
+check("tessl rule 3: a cut-suffix upload does not match a longer agenda title by its start",
+      c3s["matched"] == [], show(c3s))
+# F3: a colon byline gets both truncation rules too.
+ROB_COLON = ROBERTS.replace("Katie Roberts - ", "Katie Roberts: ")
+DUB_COLON = DUBNOV.replace("Tammuz Dubnov - ", "Tammuz Dubnov: ")
+check("tessl rule 2: a colon byline with a cut edition suffix gives the whole title",
+      tv_has(DUB_COLON, (DUB_S, "Tammuz Dubnov")) and tv_start(DUB_COLON) == [], repr(TV(DUB_COLON)))
+check(f"tessl rule 3: a {len(ROB_COLON)}-character colon byline title offers its rest for the start rule",
+      (ROB_COLON.split(": ", 1)[1], "Katie Roberts") in tv_start(ROB_COLON), repr(TV(ROB_COLON)))
+c3c = A.match_sessions([ses(ROB_S, ["Katie Roberts"], "2026-06-02"), ses(DUB_S, ["Tammuz Dubnov"], "2026-06-02")],
+                       [talk("tesslcolon4", ROB_COLON), talk("tesslcolon5", DUB_COLON)], 2026, TV)
+check("tessl rules 2-3: colon bylines match by a cut suffix and by the start rule",
+      ("tesslcolon4", ROB_S) in ids(c3c) and ("tesslcolon5", DUB_S) in ids(c3c), show(c3c))
+c3cw = A.match_sessions([ses(ROB_S, ["Somebody Else"], "2026-06-02")], [talk("tesslcolon4", ROB_COLON)], 2026, TV)
+check("tessl rule 3: a colon byline naming somebody else does not match by the start rule",
+      c3cw["matched"] == [], show(c3cw))
+# F4: a session from a second page names that page in its seed entry.
+p_cat = {"tesslpage01": {"title": "x", "duration_s": 60, "label": "L", "details_at": "2026-06-10T00:00:00Z"},
+         "tesslpage02": {"title": "y", "duration_s": 60, "label": "L", "details_at": "2026-06-10T00:00:00Z"}}
+p_m = [{"talk": {"id": "tesslpage01", "speakers": []}, "session": dict(ses("x", ["Jane Doe"]), page="https://a/1")},
+       {"talk": {"id": "tesslpage02", "speakers": []}, "session": dict(ses("y", ["Jane Doe"]), page="https://a/2")}]
+p_v = {v["video_id"]: v for v in A.seed_videos(p_m, p_cat, "https://a/2")}
+check("seed: a session from another page than the seed's source carries session_page; one from the source does not",
+      p_v["tesslpage01"].get("session_page") == "https://a/1" and "session_page" not in p_v["tesslpage02"], repr(p_v))
+
 ad = A.ADAPTERS["ai-devcon-tessl"]
 check("tessl: the adapter reads both 2026 editions from Sessionize and never tessl.io",
       [u for u, _, _ in A.agenda_sources(ad)] == ["https://sessionize.com/api/v2/24edz0ti/view/All",
