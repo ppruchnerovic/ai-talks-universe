@@ -67,7 +67,7 @@ A source entry:
 
 | Key | Meaning |
 |---|---|
-| `type` | `channel` (25), `playlist` (59), `videos` (5: seed files), `infoq` (1: infoq.com pages). |
+| `type` | `channel` (25), `playlist` (59), `videos` (11: seed files), `infoq` (1: infoq.com pages). |
 | `url` | Identity of the source. `merge_source()` deletes a cached video only when the source with the same `url` no longer lists it. For a seed it is the agenda URL, for documentation only. |
 | `label` | Becomes the talk's `edition` (and the catalog record's `label`). |
 | `year` | Set when a playlist is one edition; overrides every other year signal (`atu.year_of` reads it first). |
@@ -251,7 +251,7 @@ Rules a model gets wrong:
 - **Do not build a youtube.com link from `id` without `atu.is_youtube_id()`.** `iq-` ids can be exactly 11 URL-safe characters. Use `url`/`youtube_url` from the record, or `atu.watch_url()`.
 - **Transcript presence is a file, not a field.** Check `atu.transcript_path(id).exists()` (or the markdown's `transcript:` line, which is derived from it). Count transcripts by exact id: `_misses.json` and 48 ids beginning with `_` break any prefix filter.
 - **A derive-time rule is only measurable on the drop report.** `sync_catalog.py` prints per-conference drop reasons and the topic distribution on every run; after changing `AI_TERMS`, `TOPICS`, `NOT_A_NAME` or a threshold, read that output for a conference that suddenly moved, and run `test_topics.py` / `test_speakers.py`. The sanity threshold is the 10% shrink guard; anything smaller passes silently.
-- **`speakers` and `topics` come from the record's stated data first.** A seed's or InfoQ's `speakers` list bypasses the name filter entirely, so a bad name in a seed goes straight into a field weighted 4x in both rankers. Fix it in the seed, not with a filter. This is why `agenda.py` matches agenda sessions to talks by exact normalised title only and leaves every near miss unmatched.
+- **`speakers` and `topics` come from the record's stated data first.** A seed's or InfoQ's `speakers` list bypasses the name filter entirely, so a bad name in a seed goes straight into a field weighted 4x in both rankers. Fix it in the seed, not with a filter. This is why `agenda.py` matches agenda sessions to talks by exact normalised title and leaves every near miss unmatched; the only start-of-title matches are the two maintainer-approved exceptions in `catalog-sync.md` (rule 9, titles YouTube cut at 100 characters, ai-devcon-tessl only; rule 10, Sched "Head... Names" titles of kubecon, lf-ai-dev and mcp-dev-summit), each with checked speakers and exactly one qualifying session.
 - **`year` is the edition's year, not the upload year.** A playlist `year` in the registry beats `published_at`; adding a per-edition playlist is the way to correct a mis-dated batch, not editing records.
 - **Preserve the record order and the byte-identity.** Anything that makes `sync_catalog.py` output differ between two no-op runs (a wall clock, a set iterated unsorted) is a bug: it dirties a 15 MB tracked file and defeats `git diff` as the change log.
 

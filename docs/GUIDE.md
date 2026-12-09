@@ -632,7 +632,13 @@ punctuation aside), and writes the agenda's speakers into
 `data/seeds/<slug>-<year>.json`. It never guesses: a title the channel
 shortened, two uploads of one panel, or a recording published before the
 session took place all stay in the unmatched report it prints, which goes
-into the pull request. A seed adds names and never removes one: a match that
+into the pull request. Two kinds of shortened title are the exception, each
+approved by the maintainer for named conferences only: an AI DevCon (Tessl)
+upload that YouTube cut at 100 characters, and a Sched upload such as
+"A Deep Dive on How To Leverage the NVIDIA GB200 for Ultra-Fast... Kevin
+Klues & Jan-Philip Gehrcke" (KubeCon, LF AI & Data, MCP Dev Summit). Both
+match the start of the agenda title only when the speakers check out and
+exactly one session qualifies. A seed adds names and never removes one: a match that
 would replace a speaker the talk already has is reported and left alone. `--dry-run` shows the report without writing.
 
 ### Descriptions, dates and tags
