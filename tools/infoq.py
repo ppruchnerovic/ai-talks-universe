@@ -337,11 +337,12 @@ YOUTUBE_ALIASES = {
 }
 
 
-def match_presentation(slug: str, key: str, by_key: dict[str, str]) -> str | None:
+def match_presentation(slug: str, key: str, by_key: dict[str, str], ids) -> str | None:
     """The YouTube id of an InfoQ presentation: a hand-checked alias first,
-    then the title match."""
+    then the title match. `ids` are the catalogue's video ids; `by_key` keeps
+    one id per title, so it cannot say whether an alias target is there."""
     vid = YOUTUBE_ALIASES.get(slug)
-    if vid and vid in by_key.values():
+    if vid and vid in ids:
         return vid
     return match_existing(key, by_key)
 
@@ -460,7 +461,7 @@ def run_edition(edition: dict, args, cat: dict, by_key: dict[str, str]) -> dict:
             continue
 
         key = title_key(talk["title"])
-        vid = match_presentation(item["slug"], key, by_key)
+        vid = match_presentation(item["slug"], key, by_key, cat["videos"])
         matched = vid is not None
         if not matched:
             vid = atu.INFOQ_ID_PREFIX + item["slug"]

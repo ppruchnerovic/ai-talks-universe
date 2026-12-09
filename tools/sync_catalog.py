@@ -235,7 +235,7 @@ def claim_for_infoq(videos: dict, found: list[dict]) -> tuple[list[dict], int]:
     kept, claimed = [], 0
     for rec in found:
         slug = rec["video_id"].removeprefix(atu.INFOQ_ID_PREFIX)
-        vid = infoq.match_presentation(slug, infoq.title_key(rec["title"]), by_key)
+        vid = infoq.match_presentation(slug, infoq.title_key(rec["title"]), by_key, videos)
         if not vid:
             kept.append(rec)
             continue

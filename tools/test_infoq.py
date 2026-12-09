@@ -322,15 +322,21 @@ with tempfile.TemporaryDirectory() as tmp:
     check("titles that share nothing do not match without an alias",
           I.match_existing(I.title_key(found[0]["title"]), by_key) is None)
     check("match_presentation takes the alias when its YouTube id is in the catalogue",
-          I.match_presentation("retitled", I.title_key(found[0]["title"]), by_key) == "eeeeeeeeeee")
+          I.match_presentation("retitled", I.title_key(found[0]["title"]), by_key, vids) == "eeeeeeeeeee")
     check("an alias whose YouTube id is not in the catalogue matches nothing",
-          I.match_presentation("gone-from-channel", I.title_key(found[1]["title"]), by_key) is None)
+          I.match_presentation("gone-from-channel", I.title_key(found[1]["title"]), by_key, vids) is None)
     kept, claimed = S.claim_for_infoq(vids, found)
     check("claim_for_infoq folds an aliased iq- record onto its YouTube id",
           claimed == 1 and [r["video_id"] for r in kept] == ["iq-gone-from-channel", "iq-no-alias"], kept)
     check("which takes the edition's year and the page's speakers, and the transcript",
           vids["eeeeeeeeeee"].get("year") == 2025 and vids["eeeeeeeeeee"].get("speakers") == ["Some Speaker"]
           and atu.transcript_path("eeeeeeeeeee").exists(), vids["eeeeeeeeeee"])
+    twins = {"ggggggggggg": {"video_id": "ggggggggggg", "title": "Same Upload Title"},
+             "hhhhhhhhhhh": {"video_id": "hhhhhhhhhhh", "title": "Same Upload Title"}}
+    I.YOUTUBE_ALIASES["twin-target"] = "hhhhhhhhhhh"
+    check("an alias to the second of two uploads sharing a title still matches",
+          I.match_presentation("twin-target", I.title_key("Unrelated Page Title"),
+                               I.catalog_index({"videos": twins}), twins) == "hhhhhhhhhhh")
     check("the shipped alias table names YouTube ids only",
           all(atu.is_youtube_id(v) for v in saved_alias.values()), saved_alias)
     I.YOUTUBE_ALIASES.clear()

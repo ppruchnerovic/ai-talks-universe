@@ -11,8 +11,9 @@ session-by-session record with numbers and provenance is
 ### Added
 - 2026 transcript misses retried on the free YouTube route: six talks now
   have captions (Devoxx 2, NDC, Open Source Summit, MCP Dev Summit, USENIX
-  Enigma). The other 53 have captions turned off by the uploader, which their
-  `_misses.json` detail now says. No official site except InfoQ publishes
+  Enigma). The other 53 have captions turned off by the uploader; 52 of them
+  stay in `_misses.json` with that detail, and the 53rd is the QCon AI talk
+  below. No official site except InfoQ publishes
   transcripts an anonymous client may fetch; `ai-conferences.md` records what
   each one offers. A QCon AI talk that InfoQ retitled for YouTube is now one
   talk with InfoQ's transcript, through a hand-checked alias in `infoq.py`.

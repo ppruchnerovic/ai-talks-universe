@@ -91,7 +91,7 @@ only, default 2), `--min-delay`/`--max-delay`, `--api-key` (default
 Cost: key is free, 10,000 units/day. Corpus ≈ 190 units, `--all` over the
 whole catalog ≈ 354. The key does nothing for transcripts.
 
-### `tools/infoq.py` (567 lines)
+### `tools/infoq.py` (568 lines)
 
 | Symbol | Line | Purpose |
 |---|---|---|
@@ -100,16 +100,16 @@ whole catalog ≈ 354. The key does nothing for transcripts.
 | `enumerate_edition(slug, pace)` | 169 | Pages `/<edition>/presentations/<offset>/` 12 at a time until a page adds nothing; `has_transcript` from `data-transcript`. |
 | `parse_talk(page, rec)` | 266 | Title (`og:title`), speakers (ld+json `author`), description = `og:description` + bio, `duration_s` (ISO 8601), `published_at` (`datePublished`), `video_url`, `transcript_lines`. |
 | `parse_transcript(page)` | 244 | `div#presentationNotes`, nested-div aware (`div_inner`, 112); keeps h2/h3 headings, drops InfoQ furniture (`FURNITURE_RE`), splits paragraphs into sentences (`SENTENCE_RE`). |
-| `title_key` / `match_existing` / `catalog_index` | 296 / 314 / 349 | Match onto YouTube records by full-length slug; exact match wins; prefix match only if the shared part is ≥ `MIN_PREFIX` (30) chars and exactly one candidate. iq- records are never match targets. |
-| `YOUTUBE_ALIASES` / `match_presentation(slug, key, by_key)` | 331 / 340 | Hand-checked pairs `{infoq slug: youtube id}` for a talk InfoQ retitled on YouTube, where no title can match; an alias wins when its id is in the catalogue, else the title match. Used by `run_edition` and `sync_catalog.claim_for_infoq`. One pair (2026-12-09): `context-engineering-data` → `0kZC1o4ttAQ`. Add one only with evidence beyond the title (speaker in the upload's description, runtime within seconds); the reason goes in a comment beside it. |
-| `save_transcript(vid, talk)` | 362 | `atu.segment_plain_text` interpolates starts across `duration_s`; writes `source: "infoq"`, `timing: "estimated"`, `auto_generated: false`. |
-| `enrich_existing(rec, talk, edition, stamp)` | 391 | What a match writes onto the YouTube record: `description, speakers, label, year, page_url, infoq_url, published_at, duration_s, details_at, infoq_at`. |
-| `run_edition(...)` | 423 | Per edition: enumerate, skip cached talks (re-fetch only if flagged `has_transcript` and the transcript file is missing), fetch, match, write transcript, update cache. Catalog written after every edition. |
+| `title_key` / `match_existing` / `catalog_index` | 296 / 314 / 350 | Match onto YouTube records by full-length slug; exact match wins; prefix match only if the shared part is ≥ `MIN_PREFIX` (30) chars and exactly one candidate. iq- records are never match targets. |
+| `YOUTUBE_ALIASES` / `match_presentation(slug, key, by_key, ids)` | 331 / 340 | Hand-checked pairs `{infoq slug: youtube id}` for a talk InfoQ retitled on YouTube, where no title can match; an alias wins when its id is among the catalogue's video ids (`ids`, not `by_key`, which keeps one id per title), else the title match. Used by `run_edition` and `sync_catalog.claim_for_infoq`. One pair (2026-12-09): `context-engineering-data` → `0kZC1o4ttAQ`. Add one only with evidence beyond the title (speaker in the upload's description, runtime within seconds); the reason goes in a comment beside it. |
+| `save_transcript(vid, talk)` | 363 | `atu.segment_plain_text` interpolates starts across `duration_s`; writes `source: "infoq"`, `timing: "estimated"`, `auto_generated: false`. |
+| `enrich_existing(rec, talk, edition, stamp)` | 392 | What a match writes onto the YouTube record: `description, speakers, label, year, page_url, infoq_url, published_at, duration_s, details_at, infoq_at`. |
+| `run_edition(...)` | 424 | Per edition: enumerate, skip cached talks (re-fetch only if flagged `has_transcript` and the transcript file is missing), fetch, match, write transcript, update cache. Catalog written after every edition. |
 
 CLI: `--year YYYY` (repeatable; edition year, not publish date), `--edition SLUG`,
 `--list`, `--limit N` (per edition), `--refetch`, `--dry-run`, `--pace`.
 
-Tests: `tools/test_infoq.py` — `cd tools && python3 test_infoq.py`, 60 offline
+Tests: `tools/test_infoq.py` — `cd tools && python3 test_infoq.py`, 61 offline
 checks: the matcher (ambiguity → no match, short prefix → no match, exact beats
 prefix), page parsing on an inline fixture (nested div, furniture, headings,
 sentence split), segment interpolation, id/url helpers, edition parsing, and

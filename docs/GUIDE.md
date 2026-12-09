@@ -721,7 +721,7 @@ exists. Within a priority it takes the longest talks first.
 It selects on year too, because on AI topics a 2023 talk is rarely worth a unit
 of an allowance that refills over hours. `--year 2026` (repeatable) or
 `--min-year 2026` keeps only those years — 4,132 of the 10,725 talks are 2026,
-of which 4,058 have a transcript, 76 have no captions or are members-only and 4
+of which 4,058 have a transcript, 70 have no captions or are members-only and 4
 are held back from the index as ASR failures, so none is waiting on a fetch —
 and a talk whose year is not known yet is left out unless
 `--include-unknown-year` says otherwise. This is a selection filter and removes
