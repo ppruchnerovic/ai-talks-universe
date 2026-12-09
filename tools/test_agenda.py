@@ -665,6 +665,116 @@ check("tessl: a prefix naming a person the agenda does not list is a speaker-con
 check("tessl: an upload older than the session does not match it", ("tessl000003", "no-session") in why_t(tr), show(tr))
 check("tessl: a prefix naming a subset of the session's speakers matches",
       ("tessl000004", "From Pipelines to Prompts: Surviving the Shift to AI") in ids(tr), show(tr))
+
+# 15b. The maintainer's answer of 2026-12-09: a colon byline, a cut edition
+# suffix, and the D3 exception for titles YouTube cut at 100 characters.
+def tv_has(title, want):
+    return want in [tuple(v[:2]) for v in TV(title)]
+
+
+def tv_start(title):  # the candidates TV offers for the start-of-title rule
+    return [(v[0], v[1]) for v in TV(title) if len(v) > 3 and v[3] == "start"]
+
+
+# Rule 1: "Speaker[s]: Title".
+check("tessl rule 1: 'Speaker: Title' gives the title and the speaker claim",
+      tv_has("Guy Podjarny: Building a Software Factory You Can Trust",
+             ("Building a Software Factory You Can Trust", "Guy Podjarny")),
+      repr(TV("Guy Podjarny: Building a Software Factory You Can Trust")))
+check("tessl rule 1: every colon variant carries a speaker claim (none is a bare title)",
+      all(v[1] is not None for v in TV("Harness Engineering: The Loops That Make Agents Trustworthy")),
+      repr(TV("Harness Engineering: The Loops That Make Agents Trustworthy")))
+c1s = [ses("Building a software factory you can trust.", ["Guy Podjarny"], "2026-11-03"),
+       ses("Dark Factory Considered Harmful", ["Ray Myers"], "2026-11-04"),
+       ses("The Loops That Make Agents Trustworthy", ["Jane Doe"], "2026-11-04")]
+c1t = [talk("tesslcolon1", "Guy Podjarny: Building a Software Factory You Can Trust", pub="2026-11-08T12:00:00Z"),
+       talk("tesslcolon2", "Steve Yegge: Dark Factory Considered Harmful", pub="2026-11-08T12:00:00Z"),
+       talk("tesslcolon3", "Harness Engineering: The Loops That Make Agents Trustworthy", pub="2026-11-08T12:00:00Z")]
+c1 = A.match_sessions(c1s, c1t, 2026, TV)
+check("tessl rule 1: a colon byline naming the session's speaker matches",
+      ("tesslcolon1", "Building a software factory you can trust.") in ids(c1), show(c1))
+check("tessl rule 1: a colon byline naming somebody else is a speaker-conflict",
+      ("tesslcolon2", "speaker-conflict") in why_t(c1), show(c1))
+check("tessl rule 1: a colon prefix that is no speaker's name does not match",
+      ("tesslcolon3", "speaker-conflict") in why_t(c1) and "The Loops That Make Agents Trustworthy" not in [s for _, s in ids(c1)],
+      show(c1))
+
+# Rule 2: an edition suffix cut by YouTube's 100-character limit.
+BATEY = "Christopher Batey - Building Product Teams in the Age of AI: What We Had to Relearn Every Quarter -"
+DUBNOV = "Tammuz Dubnov - When Our PM Started Writing Code: What Merge Rate Taught Us About AI Adoption - AI N"
+MARSDEN = "Luke Marsden - Giving Every Agent Its Own Desktop: Lessons from Dogfooding HelixML - AI Native DevCo"
+LOPOPOLO = "Ryan Lopopolo - Harness Engineering: How to Build Software When Humans Steer and Agents Execute"
+for t_, want in ((BATEY, ("Building Product Teams in the Age of AI: What We Had to Relearn Every Quarter", "Christopher Batey")),
+                 (DUBNOV, ("When Our PM Started Writing Code: What Merge Rate Taught Us About AI Adoption", "Tammuz Dubnov")),
+                 (MARSDEN, ("Giving Every Agent Its Own Desktop: Lessons from Dogfooding HelixML", "Luke Marsden")),
+                 (LOPOPOLO, ("Harness Engineering: How to Build Software When Humans Steer and Agents Execute", "Ryan Lopopolo"))):
+    check(f"tessl rule 2: the cut suffix of a {len(t_)}-character title is stripped ({want[1]})",
+          tv_has(t_, want), repr(TV(t_)))
+SHORT_CUT = "Jane Doe - A Shorter Title About Agents - AI Native DevCo"
+check("tessl rule 2: a title under 95 characters keeps a cut-looking suffix",
+      not tv_has(SHORT_CUT, ("A Shorter Title About Agents", "Jane Doe")), repr(TV(SHORT_CUT)))
+NOT_SUFFIX = "Jane Doe - Building Agents That Ship Real Software in Production Every Day of the Week - Panel Q"
+check(f"tessl rule 2: a {len(NOT_SUFFIX)}-character tail that starts no edition suffix is not stripped",
+      not tv_has(NOT_SUFFIX, ("Building Agents That Ship Real Software in Production Every Day of the Week", "Jane Doe")),
+      repr(TV(NOT_SUFFIX)))
+NOBY_CUT = "When Our PM Started Writing Code: What Merge Rate Taught Us About AI Adoption at Scale Today - AI N"
+check(f"tessl rule 2: a {len(NOBY_CUT)}-character cut suffix without a speaker byline gives no bare title",
+      all(v[1] is not None for v in TV(NOBY_CUT)), repr(TV(NOBY_CUT)))
+c2s = [ses("Building Product Teams in the Age of AI: What We Had to Relearn Every Quarter", ["Christopher Batey"], "2026-06-01"),
+       ses("When Our PM Started Writing Code: What Merge Rate Taught Us About AI Adoption", ["Somebody Else"], "2026-06-02")]
+c2t = [talk("tesslcut001", BATEY), talk("tesslcut002", DUBNOV)]
+c2 = A.match_sessions(c2s, c2t, 2026, TV)
+check("tessl rule 2: a cut-suffix upload by the session's speaker matches",
+      ("tesslcut001", "Building Product Teams in the Age of AI: What We Had to Relearn Every Quarter") in ids(c2), show(c2))
+check("tessl rule 2: a cut-suffix upload by another speaker is a speaker-conflict",
+      ("tesslcut002", "speaker-conflict") in why_t(c2), show(c2))
+
+# Rule 3 (D3 exception): the cut title matches the start of the agenda title.
+ROBERTS = "Katie Roberts - Stop Maintaining, Start Evolving: Applying AI-Native Practices to Brownfield Codebas"
+WALTER = "May Walter - From Blind Spots to Merged PRs: Runtime Intelligence for Continuous Agentic Performance"
+ROB_S = "Stop Maintaining, Start Evolving: Applying AI-Native Practices to Brownfield Codebases"
+WAL_S = "From Blind Spots to Merged PRs: Runtime Intelligence for Continuous Agentic Performance Optimization"
+check("tessl rule 3: a 95-100 character byline title offers its rest for the start rule",
+      ("Stop Maintaining, Start Evolving: Applying AI-Native Practices to Brownfield Codebas", "Katie Roberts") in tv_start(ROBERTS),
+      repr(TV(ROBERTS)))
+check("tessl rule 3: a title under 95 characters offers nothing for the start rule",
+      tv_start("Katie Roberts - Stop Maintaining, Start Evolving: Applying AI-Native Practices") == [],
+      repr(TV("Katie Roberts - Stop Maintaining, Start Evolving: Applying AI-Native Practices")))
+c3 = A.match_sessions([ses(ROB_S, ["Katie Roberts"], "2026-06-02"), ses(WAL_S, ["May Walter"])],
+                      [talk("tesslstart1", ROBERTS), talk("tesslstart2", WALTER)], 2026, TV)
+check("tessl rule 3: a cut title matches the start of its speaker's agenda title (cut mid-word too)",
+      ("tesslstart1", ROB_S) in ids(c3) and ("tesslstart2", WAL_S) in ids(c3), show(c3))
+c3w = A.match_sessions([ses(ROB_S, ["Somebody Else"], "2026-06-02")], [talk("tesslstart1", ROBERTS)], 2026, TV)
+check("tessl rule 3: the start rule does not match a session by another speaker",
+      c3w["matched"] == [], show(c3w))
+c3u = A.match_sessions([ses(ROB_S + " and More", ["Katie Roberts"])],
+                       [talk("tesslstart3", "Katie Roberts - Stop Maintaining, Start Evolving: Applying AI-Native Practices")],
+                       2026, TV)
+check("tessl rule 3: a title under 95 characters never matches the start of an agenda title",
+      c3u["matched"] == [], show(c3u))
+c3t = A.match_sessions([ses(ROB_S, ["Katie Roberts"], "2026-06-02"), ses(ROB_S + " at Scale", ["Katie Roberts"], "2026-06-02")],
+                       [talk("tesslstart1", ROBERTS)], 2026, TV)
+check("tessl rule 3: two sessions of the speaker that both qualify leave the talk unmatched and ambiguous",
+      c3t["matched"] == [] and ("tesslstart1", "ambiguous") in why_t(c3t), show(c3t))
+c3o = A.match_sessions([ses(ROB_S, ["Katie Roberts"], "2026-06-02")],
+                       [talk("tesslstart1", ROBERTS), talk("tesslexact1", ROB_S)], 2026, TV)
+check("tessl rule 3: a session that has another candidate (an exact title) is not taken by the start rule",
+      ids(c3o) == [("tesslexact1", ROB_S)], show(c3o))
+c3d = A.match_sessions([ses(ROB_S, ["Katie Roberts"], "2026-06-02")],
+                       [talk("tesslstart1", ROBERTS), talk("tesslstart4", ROBERTS.replace("Codebas", "Code"))], 2026, TV)
+check("tessl rule 3: two cut uploads qualifying for one session both stay unmatched",
+      c3d["matched"] == [], show(c3d))
+NOBYLINE = "Stop Maintaining, Start Evolving: Applying AI-Native Practices to Brownfield Codebases in the Fiel"
+c3n = A.match_sessions([ses(NOBYLINE + "d of Agents", ["Katie Roberts"])], [talk("tesslstart5", NOBYLINE)], 2026, TV)
+check(f"tessl rule 3: a {len(NOBYLINE)}-character title without a speaker prefix never matches by its start",
+      c3n["matched"] == [], show(c3n))
+SHORTREST = "Katherine Roberts, Jane Doe, John Roe, Max Mustermann, Erika Musterfrau & Pini Reznik - Agents Now"
+c3r = A.match_sessions([ses("Agents Now and Then", ["Katherine Roberts", "Jane Doe", "John Roe", "Max Mustermann",
+                                                   "Erika Musterfrau", "Pini Reznik"])],
+                       [talk("tesslstart6", SHORTREST)], 2026, TV)
+check(f"tessl rule 3: a rest under 30 characters never matches by its start ({len(SHORTREST)} characters)",
+      c3r["matched"] == [], show(c3r))
+
 ad = A.ADAPTERS["ai-devcon-tessl"]
 check("tessl: the adapter reads both 2026 editions from Sessionize and never tessl.io",
       [u for u, _, _ in A.agenda_sources(ad)] == ["https://sessionize.com/api/v2/24edz0ti/view/All",
