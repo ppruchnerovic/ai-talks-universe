@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Philipp Guevorguian"]
 channel: "PyData"
 duration_min: 46
 published_at: 2026-08-23T07:00:07Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Everything That Happens to Data Before Model Input During Training
 
-**Speaker not identified**
+**Philipp Guevorguian**
 
 `PyData` · `PyData` · `2026` · `46 min`
 

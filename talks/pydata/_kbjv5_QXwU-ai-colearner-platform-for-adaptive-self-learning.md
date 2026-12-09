@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Ani Baghdasaryan", "Thomas Auger"]
 channel: "PyData"
 duration_min: 26
 published_at: 2026-08-23T07:00:16Z
@@ -21,7 +21,7 @@ transcript: true
 
 # AI Colearner Platform for Adaptive Self-Learning
 
-**Speaker not identified**
+**Ani Baghdasaryan, Thomas Auger**
 
 `PyData` · `PyData` · `2026` · `26 min`
 

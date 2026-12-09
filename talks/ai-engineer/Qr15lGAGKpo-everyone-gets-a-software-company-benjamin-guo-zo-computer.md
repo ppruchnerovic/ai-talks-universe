@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Benjamin Guo"]
+speakers: ["Benjamin Guo", "Rob Cheung"]
 channel: "AI Engineer"
 duration_min: 15
 published_at: 2026-09-03T14:00:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Everyone Gets A Software Company — Benjamin Guo, Zo Computer
 
-**Benjamin Guo**
+**Benjamin Guo, Rob Cheung**
 
 `AI Engineer` · `AI Engineer` · `2026` · `15 min`
 

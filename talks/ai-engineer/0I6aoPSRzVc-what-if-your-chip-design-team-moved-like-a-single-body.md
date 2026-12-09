@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Abduallah Mohamed"]
+speakers: ["Khaled Alashmouny", "Abduallah Mohamed"]
 channel: "AI Engineer"
 duration_min: 17
 published_at: 2026-08-22T15:00:25Z
@@ -21,7 +21,7 @@ transcript: true
 
 # What If Your Chip Design Team Moved Like a Single Body? — Abduallah Mohamed, AIDAChip
 
-**Abduallah Mohamed**
+**Khaled Alashmouny, Abduallah Mohamed**
 
 `AI Engineer` · `AI Engineer` · `2026` · `17 min`
 

@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Simonas Černiauskas"]
 channel: "PyData"
 duration_min: 32
 published_at: 2026-08-04T22:22:00Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Before You Ship Your Agent: An Agent Builder’s Primer on Jailbreaking Attacks
 
-**Speaker not identified**
+**Simonas Černiauskas**
 
 `PyData` · `PyData` · `2026` · `32 min`
 

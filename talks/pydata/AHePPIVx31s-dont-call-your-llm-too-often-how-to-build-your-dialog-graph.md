@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Evgeniya Ovchinnikova"]
+speakers: ["Evgeniya Ovchinnikova", "Andrei Beliankou"]
 channel: "PyData"
 duration_min: 31
 published_at: 2026-08-04T22:20:41Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Don’t call your LLM too often! How to build your dialog graph with confidence and sleep at night.
 
-**Evgeniya Ovchinnikova**
+**Evgeniya Ovchinnikova, Andrei Beliankou**
 
 `PyData` · `PyData` · `2026` · `31 min`
 

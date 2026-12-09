@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Zeke Miller"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 32
 published_at: 2026-08-11T13:10:08Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Deploying Multi-Agent Systems in Regulated Enterprise Workflows
 
-**Speaker not identified**
+**Zeke Miller**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `32 min`
 

@@ -9,6 +9,15 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- Three more agenda adapters in `agenda.py`, all by exact title: the TMLS 2026
+  speaker cards for MLOps World / TMLS (50 talks seeded), any pretalx event for
+  PyData's four 2026 schedules (125; the channel's " | Pydata London 26" tag,
+  "Keynote - " and a checked "Names - " prefix are stripped) and AI Engineer's
+  `sessions.json` for Europe, World's Fair and Code Summit 2026 (261; the
+  " — Name, Company" byline is checked against the session's speakers and their
+  companies from `speakers.json`). The 2026 speaker gap falls from 1,282 to
+  1,176 talks. Code with Claude, AI Dev, WeAreDevelopers, OWASP GenAI, SANS and
+  LangChain Interrupt have a written reason in `ai-conferences.md` instead.
 - A Sched adapter in `agenda.py`, shared by KubeCon EU 2026, Open Source
   Summit NA 2026 and MCP Dev Summit NA 2026. It checks an upload's
   " - Names, Company" byline against the session's speakers and the companies

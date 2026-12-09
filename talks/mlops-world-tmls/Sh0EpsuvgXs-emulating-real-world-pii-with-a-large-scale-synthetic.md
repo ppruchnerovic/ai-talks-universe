@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Anneswa Ghosh", "Sriram Selvam"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 34
 published_at: 2026-08-11T13:10:08Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Emulating Real-World PII with a Large-Scale Synthetic Dataset to Audit LLM Memorization
 
-**Speaker not identified**
+**Anneswa Ghosh, Sriram Selvam**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `34 min`
 
