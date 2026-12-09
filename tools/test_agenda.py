@@ -1076,6 +1076,13 @@ check("tmls: the 2026 phrase outside the h1 (a stale description) is not the edi
 BNLP = "Beyond NLP: Technical Challenges in Building a Foundation Model for Sequential Event Data"
 check("tmls: two cards with one title are one session with both speakers, in page order",
       TMT.get(BNLP, {}).get("speakers") == ["Alvin Li", "Jennifer Yu"], TMT.get(BNLP))
+_tm_page = (FIX / "tmls-2026-speakers.html").read_text(encoding="utf-8")
+_tm_at = _tm_page.rfind(BNLP)   # Jennifer Yu's card: the same title with other capitals
+TMC = A.parse_tmls_speakers(_tm_page[:_tm_at] + BNLP.replace("Sequential Event Data", "sequential event data") + _tm_page[_tm_at + len(BNLP):])
+check("tmls: two cards whose titles differ only in case are one session, with the first card's title (S5 discussion 2, F3)",
+      _tm_page.count(BNLP) == 2 and len(TMC) == 3
+      and [s["speakers"] for s in TMC if A.normalise_title(s["title"]) == A.normalise_title(BNLP)] == [["Alvin Li", "Jennifer Yu"]]
+      and BNLP in {s["title"] for s in TMC}, TMC)
 check("tmls: 'Databricks, Anyscale' on a card is two companies",
       TMT.get("An Open AI Stack", {}).get("companies") == ["Databricks", "Anyscale"], TMT.get("An Open AI Stack"))
 check("tmls: every session carries the first day (the cards give none)", {s["date"] for s in TM} == {"2026-06-16"})
@@ -1096,6 +1103,16 @@ check("pretalx: a talk with two persons has both speakers",
       PXT.get("AI Colearner Platform for Adaptive Self-Learning", {}).get("speakers") == ["Ani Baghdasaryan", "Thomas Auger"])
 check("pretalx: a lightning-talk block keeps no speakers (its person is the host)",
       PXT.get("Lightning Talks", {}).get("speakers") == [], PXT.get("Lightning Talks"))
+def px_one(title, persons):
+    return A.parse_pretalx(json.dumps({"schedule": {"conference": {"days": [{"rooms": {"R": [
+        {"title": title, "date": "2026-06-05T10:00:00+01:00", "persons": [{"public_name": p} for p in persons]}]}}]}}}))[0]
+
+
+for blk in ("Lightning Talks", "Lightning Talks 1", "lightning talks 2"):
+    check(f"pretalx: the block {blk!r} keeps no speakers (S5 discussion 2, F6)", px_one(blk, ["NumFOCUS"])["speakers"] == [])
+for one in ("How to Give a Lightning Talk", "Lightning Talks Considered Harmful"):
+    check(f"pretalx: a talk titled {one!r} keeps its speaker (S5 discussion 2, F6)",
+          px_one(one, ["Jane Doe"])["speakers"] == ["Jane Doe"])
 PV = A.pydata_variants
 i_, r_ = sid(PX, [talk("pd1", f"Keynote - {BTO}", pub="2026-08-23T12:00:00Z")], PV)
 check("pydata: 'Keynote - Title' pairs by the bare title", i_ == [("pd1", ("Ines Montani",))], show(r_))
@@ -1170,6 +1187,11 @@ i_, r_ = sid(PB, [talk("ai9", "Design for Agents — Paul Bakaus, Renaissance Ge
                   talk("aiC", "Ship It — Michael Richman, Ctrl", pub="2026-08-14T12:00:00Z")], A.aie_variants)
 check("aie byline: a company with a comma or a plus passes whole; another company or a fragment ('Ctrl') rejects (review F3, N1)",
       [j for j, _ in i_] == ["ai9", "aiA"], show(r_))
+i_, r_ = sid(PB, [talk("aiD", "Ship It — Michael Richman, cmd+ctrl", pub="2026-08-14T12:00:00Z"),
+                  talk("aiE", "Design for Agents — Paul Bakaus, renaissance geek, inc.", pub="2026-08-14T12:00:00Z"),
+                  talk("aiF", "Ship It — Michael Richman, ctrl", pub="2026-08-14T12:00:00Z")], A.aie_variants)
+check("aie byline: a whole company in another case passes; its fragment still rejects (S5 discussion 2, F5)",
+      sorted(j for j, _ in i_) == ["aiD", "aiE"], show(r_))
 AD = A.ADAPTERS["ai-engineer"]
 check("aie: every sessions page of the adapter has its speakers page for the companies",
       set(AD["companies"]) == {u for u, *_ in AD["sources"]} and AD["parse"] is A.parse_aie_sessions)

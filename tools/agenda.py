@@ -905,11 +905,12 @@ def _byline_names(byline: str, session: dict) -> bool:
     speakers = session["speakers"]
     companies = {_person(c) for c in session.get("companies") or []}
     # A company the agenda lists whole ("Renaissance Geek, Inc.", "Cmd+Ctrl")
-    # is taken off the byline's end whole, so its own comma or plus never
-    # splits it, and a fragment of it ("Ctrl") is no company.
+    # is taken off the byline's end whole, in any case ("cmd+ctrl"), so its
+    # own comma or plus never splits it, and a fragment of it ("Ctrl") is no
+    # company.
     tail = byline.rstrip()
     for c in sorted((c for c in session.get("companies") or [] if c), key=len, reverse=True):
-        if len(tail) > len(c) and tail.endswith(c) and tail[:-len(c)].rstrip().endswith((",", "&", ";", "+")):
+        if len(tail) > len(c) and tail.casefold().endswith(c.casefold()) and tail[:-len(c)].rstrip().endswith((",", "&", ";", "+")):
             byline = tail[:-len(c)].rstrip().rstrip(",&;+")
             break
     parts = _byline_parts(byline)
@@ -933,6 +934,8 @@ def parse_tmls_speakers(page: str) -> list[dict]:
     blocks: role, company, talk title. Cards with one title are one session;
     its speakers and companies are the cards' names and companies, in page
     order. A card without exactly three blocks is not a speaker card.
+    Cards are grouped by the normalised title (two that differ only in case
+    are one session, under the first card's title).
     The page gives no day, so every session carries the first day. The URL
     has no year: a page whose `h1` is not "Meet 2026 TMLS Speakers" is
     another edition and yields nothing.
@@ -945,7 +948,7 @@ def parse_tmls_speakers(page: str) -> list[dict]:
         texts = [_text(x) for x in TMLS_TEXT_RE.findall(card)]
         if not name or len(texts) != 3 or not texts[2]:
             continue
-        s = by_title.setdefault(texts[2], {"title": texts[2], "speakers": [], "companies": [],
+        s = by_title.setdefault(normalise_title(texts[2]), {"title": texts[2], "speakers": [], "companies": [],
                                            "date": TMLS_FIRST_DAY})
         person = _text(name.group(1))
         if person and person not in s["speakers"]:
@@ -958,7 +961,7 @@ def parse_tmls_speakers(page: str) -> list[dict]:
 
 # --- pretalx (PyData): the schedule export -------------------------------------------
 
-PRETALX_BLOCK_RE = re.compile(r"\blightning talks?\b", re.I)
+PRETALX_BLOCK_RE = re.compile(r"\s*lightning talks?(?:\s*[#:\-\u2013]?\s*\d+)?\s*", re.I)   # the whole title: "Lightning Talks", "Lightning Talks 2"
 
 
 def parse_pretalx(page: str) -> list[dict]:
@@ -967,8 +970,9 @@ def parse_pretalx(page: str) -> list[dict]:
     Any pretalx event has this shape: `schedule.conference.days[].rooms` maps
     a room to its talks, each with `title`, `date` (ISO, local time) and
     `persons[].public_name` (older exports: `name`). A lightning-talk block
-    lists its host, not the people who speak in it, so it keeps no speakers
-    (never matched).
+    (the whole title is "Lightning Talks", maybe numbered) lists its host,
+    not the people who speak in it, so it keeps no speakers (never matched);
+    a talk whose title merely contains the phrase keeps its speakers.
     """
     conf = json.loads(page)["schedule"]["conference"]
     out = []
@@ -979,7 +983,7 @@ def parse_pretalx(page: str) -> list[dict]:
                           for p in t.get("persons") or []]
                 title = " ".join((t.get("title") or "").split())
                 out.append({"title": title,
-                            "speakers": [] if PRETALX_BLOCK_RE.search(title) else [p for p in people if p],
+                            "speakers": [] if PRETALX_BLOCK_RE.fullmatch(title) else [p for p in people if p],
                             "date": (t.get("date") or "")[:10]})
     return out
 
