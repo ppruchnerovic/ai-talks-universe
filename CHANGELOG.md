@@ -21,8 +21,9 @@ session-by-session record with numbers and provenance is
   "supadata generate failed: …"; a paid request is never resent after an
   unclear failure, an accepted job is cached and resumed rather than bought
   twice, and each run's spend (the larger of Supadata's billing header and
-  the runtime estimate) is appended to the monthly credit ledger. No credits
-  were spent adding it.
+  the runtime estimate; a 206 only its header) is appended to the monthly
+  credit ledger. A generate run takes one talk at a time. No credits were
+  spent adding it.
 - 2026 transcript misses retried on the free YouTube route: six talks now
   have captions (Devoxx 2, NDC, Open Source Summit, MCP Dev Summit, USENIX
   Enigma). The other 53 have captions turned off by the uploader; 52 of them

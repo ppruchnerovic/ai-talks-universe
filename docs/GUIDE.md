@@ -791,7 +791,7 @@ only ever spends on talks `_misses.json` already lists (never a members-only
 one; one whose generate already failed only with `--retry-misses`, which pays
 again). Files say `source: "supa-gen"`;
 each run appends its spend to the monthly credit ledger
-(`specs/transcripts.md` §"The generate route"):
+(`specs/transcripts-generate.md`; it runs one talk at a time):
 
 ```bash
 python3 fetch_transcripts.py --source supadata-generate --min-year 2026 --limit 5

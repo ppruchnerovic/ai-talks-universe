@@ -461,8 +461,8 @@ def _supadata_get(url: str, key: str, pace=None) -> tuple[int, dict]:
             if e.code < 500:
                 raise LookupError(f"supadata: HTTP {e.code} {_error_body(e)}")
             last = e
-        except (urllib.error.URLError, TimeoutError, ConnectionError,
-                json.JSONDecodeError, http.client.HTTPException) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError,
+                UnicodeDecodeError, http.client.HTTPException) as e:
             # HTTPException covers IncompleteRead: the connection closed
             # before the body did. Uncaught, about_the_video() took it for a
             # verdict on the video.
@@ -616,6 +616,9 @@ _generate_charged: dict[str, int] = {}
 # Talk durations for the route, set by run_generate(): untimed text is spread
 # over the real runtime, not over its own word count.
 _gen_durations: dict[str, float] = {}
+# Videos whose answer was a 206: charged only what the header reports, never
+# the runtime price (no transcript was generated).
+_gen_header_only: set[str] = set()
 _gen_lock = threading.Lock()          # the pacer
 _gen_jobs_lock = threading.Lock()     # the job cache
 _gen_last = [0.0]
@@ -699,13 +702,15 @@ def _gen_job_set(video_id: str, job: str | None) -> None:
             raise
 
 
-def _gen_jobs_prune(misses: dict) -> None:
-    """Forget the jobs whose outcome is on disk: a transcript, or a generate miss."""
+def _gen_jobs_prune(fresh: dict) -> None:
+    """Forget the jobs whose outcome is on disk: a transcript, or a generate
+    verdict *this run* recorded. An older generate miss proves nothing about a
+    job a --retry-misses run has just paid for and could not finish."""
     with _gen_jobs_lock:
         jobs = _gen_jobs_load()
     for vid in list(jobs):
         if atu.transcript_path(vid).exists() or str(
-                (misses.get(vid) or {}).get("detail") or "").startswith(GENERATE_FAILED):
+                (fresh.get(vid) or {}).get("detail") or "").startswith(GENERATE_FAILED):
             _gen_job_try(vid, None)
 
 
@@ -753,6 +758,8 @@ def _gen_submit(video_id: str, key: str) -> tuple[int, dict]:
                 # whether or not the rest of the answer arrives.
                 prev = _generate_charged.get(video_id)
                 _generate_charged[video_id] = max(prev or 0, billed)
+                if status == 206:
+                    _gen_header_only.add(video_id)
                 body = resp.read().decode("utf-8")
         except urllib.error.HTTPError as e:
             if e.code == 429:
@@ -784,6 +791,9 @@ def _gen_submit(video_id: str, key: str) -> tuple[int, dict]:
             _generate_charged.setdefault(video_id, 0)
             raise TransientError(f"supadata generate: {type(e).__name__} after submitting, "
                                  f"not resent ({str(e)[:100]})") from None
+        except UnicodeDecodeError as e:
+            # Supadata answered and charged, but the bytes are not its JSON.
+            raise TransientError(f"supadata generate: undecodable answer ({e})") from None
         except BaseException:
             # Ctrl-C, or anything else, while the request was in flight: it may
             # have been accepted, so it is counted rather than lost.
@@ -1596,17 +1606,23 @@ def run_generate(talks, misses, fresh, pool, args, key) -> None:
           f"at {GEN_CREDITS_PER_MIN} a minute, from the catalogue's runtimes (a resumed "
           f"job costs nothing again)\n")
     _generate_charged.clear()
+    _gen_header_only.clear()
     _gen_durations.clear()
     _gen_durations.update({t["id"]: t.get("duration_s") or 0 for t in todo})
     ok = fail = 0
     try:
         if todo:
-            runner = run_parallel if args.workers > 1 else run_serial
-            ok, fail, _blocked = runner(pool, todo, fresh, args, key)
+            # One talk at a time, whatever --workers says: a paid job is
+            # minutes of waiting either way, and a serial run keeps every
+            # verdict reached before a Ctrl-C and cannot race a retired route.
+            if args.workers > 1:
+                print(f"(--source {GENERATE} runs one talk at a time; --workers ignored)")
+            ok, fail, _blocked = run_serial(pool, todo, fresh, args, key)
     finally:
         # The ledger first: the money is already spent, and a failure to write
         # the repo's _misses.json must not lose the record of it.
-        credits = sum(max(generate_credits(durations.get(v)), billed)
+        credits = sum(billed if v in _gen_header_only
+                      else max(generate_credits(durations.get(v)), billed)
                       for v, billed in _generate_charged.items())
         try:
             where = record_spend(credits)
@@ -1617,7 +1633,7 @@ def run_generate(talks, misses, fresh, pool, args, key) -> None:
             # failed generate left unrecorded would be bought again.
             save_misses(misses, fresh)
             print(f"done: {ok} fetched, {fail} missed. Misses recorded in {MISSES.name}")
-            _gen_jobs_prune(misses)
+            _gen_jobs_prune(fresh)
     if ok:
         print("Next:  python3 sync_catalog.py && python3 build_index.py")
 
