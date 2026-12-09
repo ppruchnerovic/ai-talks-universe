@@ -12,13 +12,17 @@ session-by-session record with numbers and provenance is
 - `fetch_transcripts.py --source supadata-generate`: an opt-in, paid route
   that has Supadata transcribe the audio of a talk whose uploader turned
   captions off (`mode=generate`, 2 credits a minute). Files say
-  `source: "supa-gen"`, `auto_generated: true` and `timing: "exact"` (from
-  the response's offsets). It runs only when named, only with `--limit`, never
-  under CI or `refresh_local.sh`, and only on talks `_misses.json` already
-  lists (never members-only ones, never a repeat of a failed generate); a
-  failure on the video becomes a miss "supadata generate failed: …", and each
-  run's spend is appended to the monthly credit ledger. No credits were spent
-  adding it.
+  `source: "supa-gen"`, `auto_generated: true`, and `timing: "exact"` when
+  every segment of the answer has an offset, else `"estimated"`. It runs only
+  when named, only with `--limit`, never under CI or `refresh_local.sh`, and
+  only on talks `_misses.json` already lists with a known runtime (never
+  members-only ones; a talk whose generate already failed only with
+  `--retry-misses`, which pays again). A failure on the video becomes a miss
+  "supadata generate failed: …"; a paid request is never resent after an
+  unclear failure, an accepted job is cached and resumed rather than bought
+  twice, and each run's spend (the larger of Supadata's billing header and
+  the runtime estimate) is appended to the monthly credit ledger. No credits
+  were spent adding it.
 - 2026 transcript misses retried on the free YouTube route: six talks now
   have captions (Devoxx 2, NDC, Open Source Summit, MCP Dev Summit, USENIX
   Enigma). The other 53 have captions turned off by the uploader; 52 of them

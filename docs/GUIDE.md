@@ -788,7 +788,8 @@ transcribe its audio instead (`mode=generate`), at **2 credits a minute**
 rather than one a talk, so this route is never part of `auto`/`exact`, never
 runs under CI or `refresh_local.sh`, refuses to start without `--limit`, and
 only ever spends on talks `_misses.json` already lists (never a members-only
-one, never one whose generate already failed). Files say `source: "supa-gen"`;
+one; one whose generate already failed only with `--retry-misses`, which pays
+again). Files say `source: "supa-gen"`;
 each run appends its spend to the monthly credit ledger
 (`specs/transcripts.md` §"The generate route"):
 
