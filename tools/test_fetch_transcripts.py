@@ -2029,6 +2029,90 @@ def _r3d():
 _sec("repair 3d", _r3d)
 
 
+
+# =============================================================================
+# S7 repair 4 (second gate review): 206 billing, the prune under
+# --retry-misses, generate runs one talk at a time, undecodable bodies.
+# =============================================================================
+print("\n-- generate repair 4: a 206 costs what its header says --")
+def _r4a():
+    for hdr, want in (("0", None), (None, None), ("1", "1")):
+        _fresh()
+        talks = [_GT("partialaaaa", dur=1800)]
+        def fake(req, timeout=None, hdr=hdr):
+            return HResp(206, {"error": "transcript-unavailable", "message": "Transcript Unavailable"},
+                         {"x-billable-requests": hdr} if hdr is not None else {})
+        e, out, err = _run_main(_ARGV + ["--limit", "1"], talks, {"partialaaaa": _miss()}, fake)
+        led = F.CONFIG_DIR / f"credits-{date.today():%Y-%m}.log"
+        got = led.read_text() if led.exists() else None
+        check(f"R4a: a 206 with header {hdr} → ledger {want}",
+              got == (f"{date.today():%Y-%m-%d} {want}\n" if want else None), got)
+        after = json.loads(F.MISSES.read_text())
+        check(f"R4a: the 206 (header {hdr}) is a generate miss",
+              after["partialaaaa"]["detail"].startswith(F.GENERATE_FAILED), after)
+_sec("repair 4a", _r4a)
+
+
+print("\n-- generate repair 4: --retry-misses keeps a new job that did not finish --")
+def _r4b():
+    _fresh()
+    talks = [_GT("retryjobaaa", dur=600)]
+    misses = {"retryjobaaa": _miss(F.GENERATE_FAILED + "job failed (old)")}
+    def fake(req, timeout=None):
+        if "transcript/job-rt" in req.full_url:
+            raise http(503)
+        return Resp(202, {"jobId": "job-rt"})
+    e, out, err = _run_main(_ARGV + ["--limit", "1", "--retry-misses"], talks, misses, fake)
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    check("R4b: the new job id survives the run's prune", jobs.get("retryjobaaa", {}).get("jobId") == "job-rt",
+          (jobs, err[-200:]))
+_sec("repair 4b", _r4b)
+
+
+print("\n-- generate repair 4: a generate run takes one talk at a time --")
+def _r4c():
+    _fresh()
+    talks = [_GT("serialaaaaa", dur=600), _GT("serialbbbbb", dur=700)]
+    used = []
+    real_par, real_ser = F.run_parallel, F.run_serial
+    F.run_parallel = lambda *a, **k: (used.append("parallel"), real_par(*a, **k))[1]
+    F.run_serial = lambda *a, **k: (used.append("serial"), real_ser(*a, **k))[1]
+    try:
+        e, out, err = _run_main(["--source", "supadata-generate", "--workers", "8", "--min-year", "2026",
+                                 "--limit", "2"], talks, {t["id"]: _miss() for t in talks},
+                                lambda req, timeout=None: Resp(200, {"lang": "en", "content": [
+                                    {"text": "a", "offset": 0, "duration": 1000}]}))
+    finally:
+        F.run_parallel, F.run_serial = real_par, real_ser
+    check("R4c: --workers 8 still runs serially", used == ["serial"], (used, repr(e)))
+    _fresh()
+    talks = [_GT("ctrlcaaaaaa", dur=900), _GT("ctrlcbbbbbb", dur=600)]
+    calls = [0]
+    def fake(req, timeout=None):
+        calls[0] += 1
+        if "ctrlcaaaaaa" in req.full_url:
+            return Resp(200, {"lang": "en", "content": []})       # no speech: a verdict
+        raise KeyboardInterrupt
+    e, out, err = _run_main(_ARGV + ["--limit", "2"], talks, {t["id"]: _miss() for t in talks}, fake)
+    after = json.loads(F.MISSES.read_text())
+    check("R4c: a verdict reached before Ctrl-C is saved",
+          after["ctrlcaaaaaa"]["detail"].startswith(F.GENERATE_FAILED), after)
+    check("R4c: the interrupted talk keeps its old miss", after["ctrlcbbbbbb"] == _miss(), after)
+_sec("repair 4c", _r4c)
+
+
+print("\n-- generate repair 4: an undecodable body is not a verdict --")
+def _r4d():
+    _fresh()
+    class Bad(Resp):
+        def __init__(self):
+            self.status, self._b = 200, b'{"lang":"en","content":"\xff\xfe"}'
+    urllib.request.urlopen = lambda req, timeout=None: Bad()
+    res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K"))
+    check("R4d: invalid UTF-8 is transient, not a miss",
+          isinstance(exc, F.TransientError) and not F.about_the_video(exc), repr(exc))
+_sec("repair 4d", _r4d)
+
 for _k, _v in _saved_env.items():
     if _v is None:
         os.environ.pop(_k, None)
