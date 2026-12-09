@@ -1726,6 +1726,159 @@ def _f10():
 _sec("F10", _f10)
 
 
+
+# =============================================================================
+# S7 repair 2 (round 2 of the discussion: F1, F4, F7, F8 residuals, N1-N4).
+# =============================================================================
+import socket
+
+
+class TruncAfterHeaders(HResp):
+    def read(self):
+        raise _httpc.IncompleteRead(b'{"lang":', 40)
+
+
+def _trunc_http(code):
+    e = urllib.error.HTTPError("u", code, "err", {}, io.BytesIO(b""))
+    def bad(*a, **k):
+        raise _httpc.IncompleteRead(b'{"err', 40)
+    e.read = bad
+    return e
+
+
+print("\n-- generate repair 2: billing header, offsets, truncated error bodies --")
+def _r2a():
+    _fresh()
+    seen = []
+    def fake(req, timeout=None):
+        seen.append(req.full_url)
+        return TruncAfterHeaders(200, {}, {"x-billable-requests": "90"})
+    urllib.request.urlopen = fake
+    res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K"))
+    check("F1r: a header read before a truncated body is still recorded",
+          (getattr(F, "_generate_charged", None) or {}).get("VID") == 90, getattr(F, "_generate_charged", None))
+    _fresh()
+    for name, content in (("a boolean offset", [{"text": "a", "offset": False, "duration": 900},
+                                                {"text": "b", "offset": 900, "duration": 900}]),
+                          ("a negative offset", [{"text": "a", "offset": -5, "duration": 900},
+                                                 {"text": "b", "offset": 900, "duration": 900}])):
+        res, exc, seen = _gen_fetch([("mode=generate", Resp(200, {"lang": "en", "content": content}))])
+        check(f"F4r: {name} is not a measured timing", exc is None and res and res[2] == "estimated",
+              (repr(exc), res))
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": "job-tb"}))]
+                                + [("transcript/job-tb", _trunc_http(404))])
+    check("F7r: a poll 404 whose body is cut off is transient, not a miss",
+          isinstance(exc, F.TransientError) and not F.about_the_video(exc), repr(exc))
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", _trunc_http(403))])
+    check("F7r: a submission 403 whose body is cut off is still the video's verdict",
+          isinstance(exc, LookupError) and str(exc).startswith(F.GENERATE_FAILED), repr(exc))
+_sec("repair 2a", _r2a)
+
+
+print("\n-- generate repair 2: poll retries are paced too --")
+def _r2b():
+    _fresh()
+    clock = [5000.0]
+    F.time.time = lambda: clock[0]
+    F.time.sleep = lambda s: clock.__setitem__(0, clock[0] + max(0.0, s))
+    stamps = []
+    polls = [0]
+    def fake(req, timeout=None):
+        stamps.append(clock[0])
+        if "transcript/job-r" in req.full_url:
+            polls[0] += 1
+            if polls[0] < 3:
+                raise http(503)
+            return Resp(200, {"status": "completed", "lang": "en",
+                              "content": [{"text": "a", "offset": 0, "duration": 1000}]})
+        return Resp(202, {"jobId": "job-r"})
+    urllib.request.urlopen = fake
+    # A sleep stub that never advances the clock would let retries land at the
+    # same instant; this one advances it, so only the pacing itself is tested:
+    # make the backoff sleep zero-length.
+    _real_uniform = F.random.uniform
+    F.random.uniform = lambda a, b: 0.0
+    try:
+        _call(lambda: F.fetch_supadata_generate("VID", "K"))
+    finally:
+        F.random.uniform = _real_uniform
+    gaps = [b - a for a, b in zip(stamps, stamps[1:])]
+    check("F8r: every poll attempt, retries included, goes through the pacer",
+          getattr(F, "_gen_paced", 0) >= len(stamps) and len(stamps) >= 4,
+          (getattr(F, "_gen_paced", None), stamps, gaps))
+_sec("repair 2b", _r2b)
+
+
+print("\n-- generate repair 2: the job cache is written atomically, and its failure costs nothing --")
+def _r2c():
+    _fresh()
+    replaced = []
+    real_replace = F.os.replace
+    F.os.replace = lambda a, b: (replaced.append((str(a), str(b))), real_replace(a, b))[1]
+    try:
+        F._gen_job_set("VID", "job-x")
+    finally:
+        F.os.replace = real_replace
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    check("N1: the cache is replaced whole (temp file + os.replace), never truncated in place",
+          replaced and replaced[-1][1] == str(F.GEN_JOBS) and jobs.get("VID", {}).get("jobId") == "job-x",
+          (replaced, jobs))
+    _fresh()
+    F.GEN_JOBS.parent.mkdir(parents=True, exist_ok=True)
+    F.GEN_JOBS.write_text("not json")          # a cache nobody can read
+    F.GEN_JOBS = F.GEN_JOBS.parent / "blocker" / "jobs.json"
+    (F.GEN_JOBS.parent.parent / "blocker").write_text("a file where the directory should be")
+    res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": "job-n2"})),
+                                 ("transcript/job-n2", Resp(200, {"status": "completed", "lang": "en",
+                                  "content": [{"text": "a", "offset": 0, "duration": 1000}]}))])
+    check("N2: an unwritable job cache does not stop the paid job being polled",
+          exc is None and res and res[2] == "exact", (repr(exc), seen))
+    _fresh()
+    seen = []
+    def dns(req, timeout=None):
+        seen.append(req.full_url)
+        if len(seen) == 1:
+            raise urllib.error.URLError(socket.gaierror(-3, "Temporary failure in name resolution"))
+        return Resp(200, {"lang": "en", "content": [{"text": "a", "offset": 0, "duration": 1000}]})
+    urllib.request.urlopen = dns
+    res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K"))
+    check("N3: a DNS failure never reached Supadata: retried", exc is None and len(seen) == 2, (repr(exc), seen))
+    _fresh()
+    urllib.request.urlopen = lambda req, timeout=None: (_ for _ in ()).throw(
+        urllib.error.URLError(ConnectionRefusedError(111, "refused")))
+    res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K"))
+    check("N3: a refused connection is not counted as charged",
+          isinstance(exc, F.TransientError) and "VID" not in (F._generate_charged or {}),
+          (repr(exc), F._generate_charged))
+_sec("repair 2c", _r2c)
+
+
+print("\n-- generate repair 2: a ledger failure still saves the misses --")
+def _r2d():
+    _fresh()
+    talks = [_GT("ledgerfailx", dur=600)]
+    misses = {"ledgerfailx": {"conference": "x", "reason": "LookupError", "detail": "no captions"}}
+    real = F.record_spend
+    def boom(*a, **k):
+        raise PermissionError("config dir read-only")
+    F.record_spend = boom
+    def fake(req, timeout=None):
+        if "transcript/job-l" in req.full_url:
+            return Resp(200, {"status": "failed", "error": "no speech"})
+        return Resp(202, {"jobId": "job-l"})
+    try:
+        e, out, err = _run_main(_ARGV + ["--limit", "1"], talks, misses, fake)
+    finally:
+        F.record_spend = real
+    after = json.loads(F.MISSES.read_text()) if F.MISSES.exists() else {}
+    check("N4: the failed generate is saved as a miss though the ledger failed",
+          after.get("ledgerfailx", {}).get("detail", "").startswith(F.GENERATE_FAILED), after)
+    check("N4: the ledger error still surfaces", isinstance(e, PermissionError), repr(e))
+_sec("repair 2d", _r2d)
+
+
 print("\n" + (f"{len(FAILS)} FAILED: {FAILS}" if FAILS else
               "all checks passed"))
 sys.exit(1 if FAILS else 0)
