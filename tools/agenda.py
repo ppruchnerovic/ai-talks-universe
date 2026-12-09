@@ -159,11 +159,19 @@ def _start_hits(talk: dict, rest: str, prefix: str | None, sessions: list[dict],
     return sorted(hits)
 
 
+def _cut_person(name: str) -> tuple[str, ...]:
+    """A name as its whitespace-separated words, each normalised, a hyphenated
+    word kept as one ("Jan-Philip" is one given name, not "Jan" and "Philip")."""
+    words = ("-".join(normalise_title(w).split()) for w in (name or "").split())
+    return tuple(w for w in words if w and w not in HONORIFICS)
+
+
 def _cut_name_fits(part: tuple[str, ...], speaker: tuple[str, ...], last_cut: bool) -> bool:
-    """One name after "..." against one speaker: the full name, or "First L"
-    (the first name equal, the surname starting with the initial). A name the
-    title limit cut off (`last_cut`, one word) counts only as the start of the
-    speaker's first name ("Leona" for Leonardo)."""
+    """One name after "..." against one speaker (both from _cut_person): the
+    full name, or "First L" (the first name equal, the surname starting with
+    the initial). A name the title limit cut off (`last_cut`, one word)
+    counts only as the start of the speaker's first name ("Leona" for
+    Leonardo)."""
     if not part or not speaker:
         return False
     if part == speaker:
@@ -177,9 +185,11 @@ def _cut_name_fits(part: tuple[str, ...], speaker: tuple[str, ...], last_cut: bo
 def _cut_names(names: str, speakers: list[str], title_len: int) -> bool:
     """True when every name after "..." is one of the session's speakers, each
     a different one (see _cut_name_fits). Only the last name of a title of
-    YT_CUT_MIN characters or more may be cut short."""
-    parts = _byline_parts(names)
-    known = [k for k in (_person(s) for s in speakers) if k]
+    YT_CUT_MIN characters or more may be cut short. Nothing after "..." is
+    dropped: unlike an agenda's own byline, a bracketed note is read as names
+    and so rejects the pair."""
+    parts = [p for p in (_cut_person(x) for x in SCHED_PARTS_RE.split(names or "")) if p]
+    known = [k for k in (_cut_person(s) for s in speakers) if k]
     if not parts or len(parts) > len(known):
         return False
     fits = [{n for n, k in enumerate(known)
@@ -201,22 +211,23 @@ def _cut_hits(talk: dict, head: str, names: str | None, sessions: list[dict],
     The normalised head is at least START_MIN characters and the start of the
     session's bare agenda title; every name after "..." is one of that
     session's speakers, each a different one (_cut_names); date, edition and
-    the agenda's `video_id` reject as for an exact title. The names only
+    the agenda's `video_id` reject as for an exact title, and an upload
+    without a `published_at` never qualifies. The names only
     reject, the head makes the pair. The caller counts it only when this
     returns exactly one session and no other talk is a candidate for it.
     """
     key = normalise_title(head)
-    if not names or len(key) < START_MIN:
-        return []
-    full = " ".join((talk.get("title") or "").split())
     published = (talk.get("published_at") or "")[:10]
+    if not names or len(key) < START_MIN or not published:
+        return []                             # an upload without a date proves no order
+    full = " ".join((talk.get("title") or "").split())
     hits = []
     for agenda_title, idx in by_title.items():
         if not agenda_title.startswith(key):
             continue
         for i in idx:
             s = sessions[i]
-            if published and published < s["date"][:10]:
+            if published < s["date"][:10]:
                 continue
             if s.get("edition") and talk.get("edition") != s["edition"]:
                 continue

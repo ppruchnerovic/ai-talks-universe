@@ -1040,6 +1040,17 @@ check("sched cut: an upload before the session never matches", i_ == [], show(r_
 i_, w_, r_ = cut_ids([cses("Something Else Entirely About GPUs and Training", GB_SP)],
                      [stalk("cut17", GBT.replace("...", " Clusters..."), KE)])
 check("sched cut: a head that is not the start of the agenda title never matches", i_ == [], show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut18", GBT.replace("Kevin Klues & Jan-Philip Gehrcke", "Kevin K & Jan-Philip G"), KE)])
+check("sched cut: 'First L' keeps a hyphenated first name whole ('Jan-Philip G' for Jan-Philip Gehrcke)",
+      ("cut18", GB_S) in i_, show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut19", GBT.replace("Kevin Klues & Jan-Philip Gehrcke", "Kevin Klues & Jan G"), KE)])
+check("sched cut: 'Jan G' is not Jan-Philip Gehrcke (the first name must be equal)", i_ == [], show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, ["Kevin Klues"])], [stalk("cut20", GBT.replace(" & Jan-Philip Gehrcke", " [and John Roe]"), KE)])
+check("sched cut: a bracketed tail after '...' is read as names and rejects (not dropped as a note)", i_ == [], show(r_))
+nodate = stalk("cut21", GBT, KE)
+nodate.pop("published_at")
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [nodate])
+check("sched cut: an upload without a publication date never matches by the cut rule", i_ == [], show(r_))
 check("sched cut: an upload '...Or Not - Name, Company' is read as a byline, not a cut",
       not A._cut_names("Or Not - Lahari Chowtoori, Amazon Web Services", ["Lahari Chowtoori"], 97))
 check("sched: the three Sched adapters share one parser and one variants function",
