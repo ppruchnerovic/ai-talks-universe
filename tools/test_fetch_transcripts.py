@@ -956,6 +956,7 @@ def _fresh():
     F.atu.TRANSCRIPTS = tmp / "transcripts"
     F.MISSES = tmp / "transcripts" / "_misses.json"
     F.CONFIG_DIR = tmp / "config"
+    F.GEN_JOBS = tmp / "cache" / "supadata-generate-jobs.json"
     F._supadata_off.clear()
     if hasattr(F, "_generate_charged"):
         F._generate_charged.clear()
@@ -1509,6 +1510,220 @@ finally:
             os.environ.pop(_k, None)
         else:
             os.environ[_k] = _v
+
+
+
+# =============================================================================
+# S7 repair (review discussion .lh/S7/discuss-20261209T233314, F1-F10): money
+# and labels on the generate route. Written red, before the fixes.
+# =============================================================================
+import http.client as _httpc
+
+
+class HResp(Resp):
+    """A response that carries headers (x-billable-requests)."""
+    def __init__(self, status, body, headers=None):
+        super().__init__(status, body)
+        self.headers = dict(headers or {})
+
+
+class TruncResp(Resp):
+    """The connection closed before the advertised body length."""
+    def read(self):
+        raise _httpc.IncompleteRead(b'{"status":', 40)
+
+
+def _sec(name, fn):
+    try:
+        fn()
+    except Exception as e:
+        check(f"{name} runs", False, repr(e))
+    finally:
+        urllib.request.urlopen = _REAL_URLOPEN
+        F.time.time, F.time.sleep = _REAL_TIME, (lambda s: None)
+        os.environ.pop("CI", None)
+
+
+print("\n-- generate repair F1: the supplier's billing header is the floor of the ledger --")
+def _f1():
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", HResp(200, {"lang": "en", "content": [
+        {"text": "a", "offset": 0, "duration": 1000}]}, {"x-billable-requests": "90"}))])
+    check("F1: the reported charge is kept per video",
+          dict(getattr(F, "_generate_charged", {}) or {}) == {"VID": 90}
+          if isinstance(getattr(F, "_generate_charged", None), dict) else False,
+          getattr(F, "_generate_charged", None))
+    for hdr, want in (("90", 90), ("10", 60)):
+        _fresh()
+        talks = [_GT("billaaaaaaa", dur=1800)]
+        misses = {"billaaaaaaa": {"conference": "x", "reason": "LookupError", "detail": "no captions"}}
+        def fake(req, timeout=None, hdr=hdr):
+            return HResp(200, {"lang": "en", "content": [{"text": "a", "offset": 0, "duration": 1000}]},
+                         {"x-billable-requests": hdr})
+        e, out, err = _run_main(_ARGV + ["--limit", "1"], talks, misses, fake)
+        led = F.CONFIG_DIR / f"credits-{date.today():%Y-%m}.log"
+        got = led.read_text() if led.exists() else "no ledger"
+        check(f"F1: header {hdr} on a 30-min talk → ledger {want} (the larger of the two)",
+              got == f"{date.today():%Y-%m-%d} {want}\n", got)
+    _fresh()
+    a = argparse.Namespace(only=[], priority=None, min_duration=0, year=None, min_year=2026,
+                           include_unknown_year=False, retry_misses=False)
+    talks = [dict(_GT("nodurationx"), duration_s=None, duration_min=None),
+             _GT("zerodurxxxx", dur=0), _GT("withdurxxxx", dur=600)]
+    misses = {t["id"]: {"conference": "x", "reason": "LookupError", "detail": "no captions"} for t in talks}
+    got = [t["id"] for t in F.select_generate(talks, a, misses)]
+    check("F1: a miss with an unknown duration has an unknown cost and is not selected",
+          got == ["withdurxxxx"], got)
+_sec("F1", _f1)
+
+
+print("\n-- generate repair F2/F7: a paid submission is never sent twice --")
+def _f2():
+    for name, out in (("a timeout", TimeoutError("read timed out")),
+                      ("an unreadable body", TruncResp(200, {})),
+                      ("a dropped connection", ConnectionResetError("reset"))):
+        _fresh()
+        seen = []
+        def fake(req, timeout=None, out=out):
+            seen.append(req.full_url)
+            if isinstance(out, Exception):
+                raise out
+            return out
+        urllib.request.urlopen = fake
+        res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K"))
+        check(f"F2: {name} after submitting is not resent", len(seen) == 1, seen)
+        check(f"F2: {name} after submitting is transient, not a miss",
+              isinstance(exc, F.TransientError), repr(exc))
+        check(f"F2: {name} after submitting may have been charged: it is counted",
+              "VID" in (getattr(F, "_generate_charged", None) or {}), getattr(F, "_generate_charged", None))
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", http(500)), ("mode=generate", Resp(200, {
+        "lang": "en", "content": [{"text": "a", "offset": 0, "duration": 1000}]}))])
+    check("F2: a 5xx (not charged) is still retried", exc is None and len(seen) == 2, (repr(exc), seen))
+    _fresh()
+    F._supadata_off.clear()
+    urllib.request.urlopen = lambda req, timeout=None: TruncResp(200, {})
+    res, exc = _call(lambda: F._supadata_get("https://api.supadata.ai/v1/transcript?x=1", "K"))
+    check("F7: a truncated body on the native route is transient, not a miss",
+          isinstance(exc, F.TransientError) and not F.about_the_video(exc), repr(exc))
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": "job-t"}))]
+                                + [("transcript/job-t", TruncResp(200, {}))] * 4)
+    check("F7: a truncated poll is transient, not a miss",
+          isinstance(exc, F.TransientError) and not F.about_the_video(exc), repr(exc))
+_sec("F2/F7", _f2)
+
+
+print("\n-- generate repair F3/F6: an accepted job survives the run --")
+def _f3():
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": "job-9"}))]
+                                + [("transcript/job-9", http(503))] * 4)
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    check("F3: the job id is cached before polling", jobs.get("VID", {}).get("jobId") == "job-9", jobs)
+    check("F3: a failing poll leaves the talk retryable", isinstance(exc, F.TransientError), repr(exc))
+    res, exc, seen = _gen_fetch([("transcript/job-9", Resp(200, {"status": "completed", "lang": "en",
+        "content": [{"text": "a", "offset": 0, "duration": 1000}]}))])
+    check("F3: a rerun resumes the cached job, no second submission",
+          exc is None and not any("mode=generate" in u for u in seen), (repr(exc), seen))
+    check("F3: resuming charges nothing again", "VID" not in (getattr(F, "_generate_charged", None) or {}),
+          getattr(F, "_generate_charged", None))
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    check("F3: a finished job leaves the cache", "VID" not in jobs, jobs)
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": "job-404"})),
+                                 ("transcript/job-404", http(404, b'{"error":"not-found"}'))])
+    check("F6: a poll 404 is about the job, not the video: transient",
+          isinstance(exc, F.TransientError) and not F.about_the_video(exc), repr(exc))
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    check("F6: the lost job leaves the cache, so a rerun submits again", "VID" not in jobs, jobs)
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": "job-f"})),
+                                 ("transcript/job-f", Resp(200, {"status": "failed", "error": "x"}))])
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    check("F3: a failed job leaves the cache too", "VID" not in jobs and isinstance(exc, LookupError), (jobs, repr(exc)))
+_sec("F3/F6", _f3)
+
+
+print("\n-- generate repair F4/F5: timing is exact only when every segment has one --")
+def _f4():
+    _fresh()
+    for name, content in (("no offsets", [{"text": "first"}, {"text": "second"}]),
+                          ("one offset missing", [{"text": "first", "offset": 0, "duration": 900},
+                                                  {"text": "second"}])):
+        res, exc, seen = _gen_fetch([("mode=generate", Resp(200, {"lang": "en", "content": content}))])
+        check(f"F4: {name} → estimated", exc is None and res and res[2] == "estimated", (repr(exc), res))
+        check(f"F4: {name} keeps every word",
+              exc is None and res and " ".join(x["text"] for x in res[0]).split() == ["first", "second"],
+              res and res[0])
+    _fresh()
+    F._supadata_off.clear()
+    serve([("mode=generate", Resp(200, {"lang": "en", "content": " ".join(["w"] * 4500)}))])
+    res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K", 1800))
+    last = res[0][-1] if res and res[0] else {}
+    check("F5: untimed text is spread over the known runtime",
+          exc is None and res[2] == "estimated" and last.get("start", 1e9) < 1800, (repr(exc), last))
+_sec("F4/F5", _f4)
+
+
+print("\n-- generate repair F8: at least a second between requests --")
+def _f8():
+    _fresh()
+    clock = [1000.0]
+    F.time.time = lambda: clock[0]
+    F.time.sleep = lambda s: clock.__setitem__(0, clock[0] + max(0.0, s))
+    stamps = []
+    def fake(req, timeout=None):
+        stamps.append(clock[0])
+        if "transcript/job-p" in req.full_url:
+            return Resp(200, {"status": "completed", "lang": "en",
+                              "content": [{"text": "a", "offset": 0, "duration": 1000}]})
+        if "VID2" in req.full_url:
+            return Resp(202, {"jobId": "job-p"})
+        return Resp(200, {"lang": "en", "content": [{"text": "a", "offset": 0, "duration": 1000}]})
+    urllib.request.urlopen = fake
+    for v in ("VID1", "VID2", "VID3"):
+        _call(lambda v=v: F.fetch_supadata_generate(v, "K"))
+    gaps = [b - a for a, b in zip(stamps, stamps[1:])]
+    check("F8: every request starts ≥1 s after the one before", len(stamps) >= 4 and min(gaps) >= 1.0,
+          (stamps, gaps))
+_sec("F8", _f8)
+
+
+print("\n-- generate repair F9: the ledger is written even if _misses.json is not --")
+def _f9():
+    _fresh()
+    talks = [_GT("ledgeraaaaa", dur=600)]
+    misses = {"ledgeraaaaa": {"conference": "x", "reason": "LookupError", "detail": "no captions"}}
+    def boom(*a, **k):
+        raise OSError("disk full")
+    real = F.save_misses
+    F.save_misses = boom
+    try:
+        e, out, err = _run_main(_ARGV + ["--limit", "1"], talks, misses,
+                                lambda req, timeout=None: Resp(200, {"lang": "en", "content": [
+                                    {"text": "a", "offset": 0, "duration": 1000}]}))
+    finally:
+        F.save_misses = real
+    led = F.CONFIG_DIR / f"credits-{date.today():%Y-%m}.log"
+    got = led.read_text() if led.exists() else "no ledger"
+    check("F9: the spend reaches the ledger", got == f"{date.today():%Y-%m-%d} 20\n", got)
+    check("F9: the miss-file error still surfaces", isinstance(e, OSError), repr(e))
+_sec("F9", _f9)
+
+
+print("\n-- generate repair F10: an empty CI variable still refuses --")
+def _f10():
+    _fresh()
+    reqs = []
+    os.environ["CI"] = ""
+    def fake(req, timeout=None):
+        reqs.append(req.full_url)
+        return Resp(200, {})
+    e, out, err = _run_main(_ARGV + ["--limit", "1"], [_GT("ciemptyaaaa", dur=600)],
+                            {"ciemptyaaaa": {"conference": "x", "reason": "LookupError", "detail": "x"}}, fake)
+    check("F10: CI= (empty) refuses before any request", isinstance(e, SystemExit) and not reqs, (repr(e), reqs))
+_sec("F10", _f10)
 
 
 print("\n" + (f"{len(FAILS)} FAILED: {FAILS}" if FAILS else
