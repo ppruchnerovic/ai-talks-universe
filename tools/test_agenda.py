@@ -906,7 +906,79 @@ check("ray summit: each page has its own parser",
 check("agenda_sources: a one-page adapter is its url, cache and parse",
       A.agenda_sources(A.ADAPTERS["the-ai-conference"])
       == [(A.ADAPTERS["the-ai-conference"]["url"], "agenda-app.html", A.parse_aiconference)])
-check("every adapter is for the 2026 edition", {a["year"] for a in A.ADAPTERS.values() if isinstance(a.get("year"), int)} == {2026})
+
+# ── Sched (kubecon, lf-ai-dev, mcp-dev-summit) ───────────────────────────────
+SCHED = pathlib.Path(__file__).parent / "fixtures" / "agenda" / "sched-2026.html"
+ssess = A.parse_sched(SCHED.read_text(encoding="utf-8"))
+sby = {x["title"]: x for x in ssess}
+check("sched: every block of the fixture is a session", len(ssess) == 9, repr([x["title"] for x in ssess]))
+check("sched: the byline is cut off the title, the page's own title kept",
+      "Clients? Servers? Agents? The Beautiful Asymmetry of the MCP Spec" in sby
+      and sby["Clients? Servers? Agents? The Beautiful Asymmetry of the MCP Spec"]["sched_title"].endswith(" - Rohit Ganguly, Descope"))
+check("sched: speakers come from the person blocks",
+      sby["Beyond the Sandbox: Security at the Host Layer"]["speakers"] == ["Lorenzo Verna", "Pietro Valfrè"])
+check("sched: the date is read even with a padded day ('April  1, 2026')",
+      sby["Workshop Check-In (Registered Workshop Attendees Only)"]["date"] == "2026-04-01"
+      and sby["Peeking Into the GPU Black Box: Continuous Profiling on Kubernetes With eBPF"]["date"] == "2026-03-25")
+check("sched: a break lists nobody", sby["Workshop Check-In (Registered Workshop Attendees Only)"]["speakers"] == [])
+check("sched: a ' - ' tail that names no speaker is part of the title",
+      "Sponsor Activity - Meet AWS Open Source at MCP Dev Summit" in sby)
+check("sched: a bracketed note after the byline goes with it",
+      "Workshop: Architecting Agentic Engineering Loops With MCP" in sby
+      and sby["Workshop: Architecting Agentic Engineering Loops With MCP"]["companies"] == ["pulse mcp"])
+oss = sby["From Active To Archive: Shepherding Repositories Through Their Sunset"]
+check("sched: 'A, B & C, Co1; D, Co2' gives the companies and no person as a company",
+      oss["companies"] == ["cms gov", "independent"] and len(oss["speakers"]) == 5, repr(oss))
+check("sched: two people at two companies", sby["DNS Tracing & Metrics Via eBPF in OpenTelemetry"]["companies"] == ["causely", "grafana labs"])
+SV = A.sched_variants
+check("sched: 'Title - Names, Company' gives the title with a byline claim",
+      SV("Combine Skills and MCP To Close the Context Gap - Pedro Rodrigues, Supabase")
+      == [("Combine Skills and MCP To Close the Context Gap", "Pedro Rodrigues, Supabase", None, "byline")])
+check("sched: 'Title- Names' (no space before the dash) is a byline too",
+      SV("DNS Tracing & Metrics Via eBPF in OpenTelemetry- Endre Sara, Causely & Nikola Grcevski, Grafana Labs")[0][:2]
+      == ("DNS Tracing & Metrics Via eBPF in OpenTelemetry", "Endre Sara, Causely & Nikola Grcevski, Grafana Labs"))
+check("sched: a hyphenated name is not a byline", SV("Kubernetes for Jan-Philip") == [])
+check("sched: the last ' - ' is the byline",
+      SV("Foo - Bar - Jane Doe")[0][:2] == ("Foo - Bar", "Jane Doe"))
+KE, KF = "KubeCon EU 2026", "Cloud Native AI + Kubeflow Day 2026"
+
+
+def stalk(vid, title, edition=None, pub="2026-06-03T12:00:00Z"):
+    return dict(talk(vid, title, pub=pub), edition=edition)
+
+
+s_in = [dict(x, edition=KE) if x["date"] == "2026-03-25" else x for x in ssess]
+st = [stalk("sched01", "Automating MCP Server Testing: Engineering Reliability for Agentic Systems - Neethu Elizabeth Simon"),
+      stalk("sched02", "Beyond the Sandbox: Security at the Host Layer - Lorenzo Verna & Pietro Valfrè, Denied"),
+      stalk("sched03", "Clients? Servers? Agents? The Beautiful Asymmetry of the MCP Spec - Jane Roe, Descope"),
+      stalk("sched04", "Clients? Servers? Agents? The Beautiful Asymmetry of the MCP Spec - Rohit Ganguly, Acme"),
+      stalk("sched05", "DNS Tracing & Metrics Via eBPF in OpenTelemetry- Endre Sara, Causely & Nikola Grcevski, Grafana Labs", KE),
+      stalk("sched06", "Peeking Into the GPU Black Box: Continuous Profiling on Kubernetes With eBPF - Zahari Dichev, Buoyant", KF),
+      stalk("sched07", "Peeking Into the GPU Black Box: Continuous Profiling on... Zahari Dichev", KE),
+      stalk("sched08", "Workshop: Architecting Agentic Engineering Loops With MCP", pub="2026-03-01T12:00:00Z"),
+      stalk("sched09", "From Active To Archive: Shepherding Repositories Through Their Sunset - Dawn Foster, Independent"),
+      stalk("sched10", "From Active To Archive: Shepherding Repositories Through Their Sunset - Dawn Foster, Natalia Luzuriaga, Remy DeCausemaker"),
+      stalk("sched11", "Beyond the Sandbox: Security at the Host Layer - Pietro")]
+sr = A.match_sessions(s_in, st, 2026, SV)
+check("sched: a byline without the company matches", ("sched01", "Automating MCP Server Testing: Engineering Reliability for Agentic Systems") in ids(sr), show(sr))
+check("sched: an upload of the page's own title matches", ("sched02", "Beyond the Sandbox: Security at the Host Layer") in ids(sr), show(sr))
+check("sched: somebody else in the byline is a speaker-conflict", ("sched03", "speaker-conflict") in why_t(sr), show(sr))
+check("sched: a company the agenda does not print is a speaker-conflict", ("sched04", "speaker-conflict") in why_t(sr), show(sr))
+check("sched: people at two companies match when both are the agenda's", ("sched05", "DNS Tracing & Metrics Via eBPF in OpenTelemetry") in ids(sr), show(sr))
+check("sched: another event's upload never pairs with this event's session (edition)", ("sched06", "no-session") in why_t(sr), show(sr))
+check("sched: a title cut with '...' stays unmatched (the bar is the exact title)", ("sched07", "no-session") in why_t(sr), show(sr))
+check("sched: an upload before the session is not its recording", ("sched08", "no-session") in why_t(sr), show(sr))
+check("sched: one speaker of five, with the agenda's company, matches",
+      ids(A.match_sessions(s_in, [st[8]], 2026, SV))
+      == [("sched09", "From Active To Archive: Shepherding Repositories Through Their Sunset")])
+check("sched: two uploads of one session are both ambiguous", ("sched09", "ambiguous") in why_t(sr) and ("sched10", "ambiguous") in why_t(sr), show(sr))
+check("sched: a first name alone in the byline is somebody else", ("sched11", "speaker-conflict") in why_t(sr), show(sr))
+check("sched: the three Sched adapters share one parser and one variants function",
+      {A.ADAPTERS[c]["parse"] for c in ("kubecon", "lf-ai-dev", "mcp-dev-summit")} == {A.parse_sched}
+      and {A.ADAPTERS[c]["variants"] for c in ("kubecon", "lf-ai-dev", "mcp-dev-summit")} == {A.sched_variants})
+check("sched: each adapter ties its page to its playlist label",
+      all(set(A.ADAPTERS[c]["editions"]) == {A.ADAPTERS[c]["url"]} for c in ("kubecon", "lf-ai-dev", "mcp-dev-summit")))
+check("every adapter is for the 2026 edition",{a["year"] for a in A.ADAPTERS.values() if isinstance(a.get("year"), int)} == {2026})
 
 print(f"\n{len(FAILS)} failed" if FAILS else "\nall agenda checks passed")
 sys.exit(1 if FAILS else 0)

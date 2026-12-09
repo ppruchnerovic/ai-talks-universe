@@ -9,6 +9,13 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- A Sched adapter in `agenda.py`, shared by KubeCon EU 2026, Open Source
+  Summit NA 2026 and MCP Dev Summit NA 2026. It checks an upload's
+  " - Names, Company" byline against the session's speakers and the companies
+  printed on the agenda, and keeps each event to its own playlist. Not seeded
+  yet: most uploads without speakers have titles cut with "...", which the
+  exact-title rule cannot match, so the maintainer has been asked. Black Hat
+  has no adapter; the reason is in `ai-conferences.md`.
 - Speakers from three more agendas: AI Council 2026 (76 talks), Ray Summit 2026
   (11, from the vLLM track's schedule and the featured speakers; no full agenda
   survives) and AI DevCon (Tessl) 2026 (54, from both Sessionize events,

@@ -150,6 +150,8 @@ def _start_hits(talk: dict, rest: str, prefix: str | None, sessions: list[dict],
             s = sessions[i]
             if published and published < s["date"][:10]:
                 continue
+            if s.get("edition") and talk.get("edition") != s["edition"]:
+                continue
             if s.get("video_id") and s["video_id"] != talk.get("id"):
                 continue
             if _prefix_names(prefix, s["speakers"]):
@@ -195,17 +197,24 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
         published = (t.get("published_at") or "")[:10]
         for candidate, prefix, *rest in candidates:
             company = rest[0] if rest else None
-            if len(rest) > 1 and rest[1] == "start":
+            kind = rest[1] if len(rest) > 1 else None
+            if kind == "start":
                 starts[j].update(_start_hits(t, candidate, prefix, sessions, by_title))
                 continue
             for i in by_title.get(normalise_title(candidate), ()):
                 s = sessions[i]
                 if published and published < s["date"][:10]:
                     continue                  # uploaded before the session was given
+                if s.get("edition") and t.get("edition") != s["edition"]:
+                    continue                  # another event's recording
                 if s.get("video_id") and s["video_id"] != t.get("id"):
                     conflict.add(j)           # the agenda names another recording
                     continue
-                if prefix is not None and not _prefix_names(prefix, s["speakers"]):
+                if kind == "byline":
+                    if not _byline_names(prefix, s):
+                        conflict.add(j)       # right title, a byline the agenda does not vouch for
+                        continue
+                elif prefix is not None and not _prefix_names(prefix, s["speakers"]):
                     conflict.add(j)           # right title, somebody else's name
                     continue
                 if company is not None and s.get("video_id") != t.get("id") and not _names_company(company, s):
@@ -716,9 +725,99 @@ def raysummit_variants(title: str) -> list[tuple]:
     return [(m.group(1), None)] if m else []
 
 
+SCHED_YEAR = 2026
+SCHED_BLOCK_RE = re.compile(r'<div class="sched-container">(.*?)<!-- container -->', re.S)
+SCHED_TITLE_RE = re.compile(r'<span class="session-title">(.*?)</span>', re.S)
+SCHED_DATE_RE = re.compile(r'<div class="list-single__date">\s*[A-Z][a-z]+day\s+([A-Z][a-z]+)\s+(\d{1,2}),\s+(\d{4})')
+SCHED_PERSON_RE = re.compile(r'<div class="sched-person-session">.*?<h2><a [^>]*>(.*?)</a></h2>', re.S)
+# What joins the people and companies of a Sched byline: "A & B, Co" and
+# "A, B & C, Co1; D, Co2".
+SCHED_PARTS_RE = re.compile(r"\s*(?:&|,|;|\+|\band\b)\s*", re.I)
+SCHED_BYLINE_RE = re.compile(r"^(.*\S)\s*-\s+(.+)$")     # the last " - ", or "Title- Name"
+SCHED_NOTE_RE = re.compile(r"\s*\[[^\]]*\]\s*$")          # "[Pre-Registration Required, …]"
+
+
+def _byline_parts(byline: str) -> list[tuple[str, ...]]:
+    return [p for p in (_person(x) for x in SCHED_PARTS_RE.split(SCHED_NOTE_RE.sub("", byline))) if p]
+
+
+def _split_sched_title(raw: str, speakers: list[str]) -> tuple[str, list[str]]:
+    """The bare title and the companies of a Sched title "Title - Names, Company".
+
+    Sched appends the session's speakers and their companies to the title.
+    The tail after the last " - " is that byline only when it names one of the
+    session's speakers; its other parts are the companies the agenda itself
+    prints, kept so that an upload's byline can be checked against them. A
+    title whose tail names nobody ("Sponsor Activity - Meet AWS") is whole.
+    """
+    m = SCHED_BYLINE_RE.match(raw)
+    if not m or not speakers:
+        return raw, []
+    known = {_person(s) for s in speakers}
+    parts = _byline_parts(m.group(2))
+    if not any(_prefix_names(" ".join(p), speakers) for p in parts):
+        return raw, []
+    companies = [" ".join(p) for p in parts if p not in known and not _prefix_names(" ".join(p), speakers)]
+    return m.group(1).strip(), sorted(set(companies))
+
+
+def parse_sched(page: str) -> list[dict]:
+    """Sessions of one Sched event, from its static `/list/descriptions/` page.
+
+    Any Sched site has this shape: one `div.sched-container` per session, the
+    title in `span.session-title` with the byline " - Speaker, Company"
+    appended, the full date in `div.list-single__date`, each speaker in a
+    `.sched-person-session h2 a`. Breaks, registration and sponsor slots list
+    nobody and are kept as sessions without speakers (never matched). The
+    session's `title` is the bare title; `sched_title` is the page's own.
+    """
+    out = []
+    for block in SCHED_BLOCK_RE.findall(page):
+        title = SCHED_TITLE_RE.search(block)
+        if not title:
+            continue
+        raw = _text(title.group(1))
+        names = [n for n in (_text(x) for x in SCHED_PERSON_RE.findall(block)) if n]
+        d = SCHED_DATE_RE.search(block)
+        date = f"{d.group(3)}-{MONTHS[d.group(1)]:02d}-{int(d.group(2)):02d}" if d and d.group(1) in MONTHS else ""
+        bare, companies = _split_sched_title(raw, names)
+        out.append({"title": bare, "sched_title": raw, "speakers": names,
+                    "companies": companies, "date": date})
+    return out
+
+
+def sched_variants(title: str) -> list[tuple]:
+    """"Title - Names[, Company]": the Linux Foundation channels upload a Sched
+    session under the page's own title, often without the company.
+
+    The byline is a `"byline"` claim (fourth element): every person or company
+    it names must be one of the session's speakers or one of the companies
+    the agenda prints in its own title, and at least one must be a speaker
+    (see _byline_names). A title cut short with "..." before the names is not
+    undone: what was cut cannot be read, and the bar stays the exact title.
+    """
+    m = SCHED_BYLINE_RE.match(" ".join((title or "").split()))
+    return [(m.group(1), m.group(2), None, "byline")] if m else []
+
+
+def _byline_names(byline: str, session: dict) -> bool:
+    """True when every part of an upload's byline is one of the session's
+    speakers or one of the companies its agenda title names, and at least one
+    part is a speaker. A part that is neither (another person, another
+    company) rejects the pair."""
+    speakers = session["speakers"]
+    companies = {_person(c) for c in session.get("companies") or []}
+    parts = _byline_parts(byline)
+    is_speaker = [_prefix_names(" ".join(p), speakers) for p in parts]
+    return any(is_speaker) and all(s or p in companies for p, s in zip(parts, is_speaker))
+
+
 # One entry per conference; `parse` and `variants` are per platform, so two
 # sites on the same platform share them (parse_sessionize reads any Sessionize
-# event). `sources` lists several pages of one conference, e.g. two editions.
+# event, parse_sched any Sched event). `sources` lists several pages of one
+# conference, e.g. two editions; `editions` ties a page to the playlist label
+# (`edition`) of its recordings, so one event's sessions never pair with
+# another event's uploads.
 ADAPTERS = {
     "the-ai-conference": {
         "year": AICONF_YEAR,
@@ -751,6 +850,31 @@ ADAPTERS = {
         "sources": [("https://vllm.ai/events/vllm-conference/2026", "vllm-conference-2026.html", parse_vllm_conference),
                     ("https://www.anyscale.com/ray-summit/2026", "ray-summit-2026.html", parse_raysummit_speakers)],
         "variants": raysummit_variants,
+    },
+    # Sched, the 2026 events whose recordings the corpus holds (ai-conferences.md).
+    "kubecon": {
+        "year": SCHED_YEAR,
+        "url": "https://kccnceu2026.sched.com/list/descriptions/",
+        "cache": "sched-kccnceu2026.html",
+        "editions": {"https://kccnceu2026.sched.com/list/descriptions/": "KubeCon EU 2026"},
+        "parse": parse_sched,
+        "variants": sched_variants,
+    },
+    "lf-ai-dev": {
+        "year": SCHED_YEAR,
+        "url": "https://osselcna2026.sched.com/list/descriptions/",
+        "cache": "sched-osselcna2026.html",
+        "editions": {"https://osselcna2026.sched.com/list/descriptions/": "Open Source Summit + ELC NA 2026"},
+        "parse": parse_sched,
+        "variants": sched_variants,
+    },
+    "mcp-dev-summit": {
+        "year": SCHED_YEAR,
+        "url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+        "cache": "sched-mcpdevsummitna26.html",
+        "editions": {"https://mcpdevsummitna26.sched.com/list/descriptions/": "MCP Dev Summit NA 2026"},
+        "parse": parse_sched,
+        "variants": sched_variants,
     },
 }
 
@@ -787,7 +911,9 @@ def run(slug: str, refresh: bool = False, dry_run: bool = False) -> tuple[dict, 
     """
     ad = ADAPTERS[slug]
     conf = next(c for c in atu.load_registry()["conferences"] if c["slug"] == slug)
-    sessions = [dict(x, page=url) for url, name, parse in agenda_sources(ad)
+    editions = ad.get("editions") or {}
+    sessions = [dict(x, page=url, **({"edition": editions[url]} if url in editions else {}))
+                for url, name, parse in agenda_sources(ad)
                 for x in parse(fetch(slug, url, name, refresh))]
     talks = [t for t in atu.load_talks() if t["conference"] == slug]
     result = match_sessions(sessions, talks, ad["year"], ad["variants"])
