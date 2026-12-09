@@ -1071,6 +1071,8 @@ TMT = {s["title"]: s for s in TM}
 check("tmls: three speaker cards with a title are three sessions; a link without a card is none", len(TM) == 3, TM)
 check("tmls: a page without the 'Meet 2026 TMLS Speakers' heading is another edition and yields nothing (review F6)",
       A.parse_tmls_speakers((FIX / "tmls-2026-speakers.html").read_text(encoding="utf-8").replace("2026 TMLS", "2027 TMLS")) == [])
+check("tmls: the 2026 phrase outside the h1 (a stale description) is not the edition (review F6, round 2)",
+      A.parse_tmls_speakers((FIX / "tmls-2026-speakers.html").read_text(encoding="utf-8").replace("<h1>Meet 2026 TMLS Speakers</h1>", '<h1>Meet 2027 TMLS Speakers</h1><meta content="Meet 2026 TMLS Speakers">')) == [])
 BNLP = "Beyond NLP: Technical Challenges in Building a Foundation Model for Sequential Event Data"
 check("tmls: two cards with one title are one session with both speakers, in page order",
       TMT.get(BNLP, {}).get("speakers") == ["Alvin Li", "Jennifer Yu"], TMT.get(BNLP))
@@ -1117,6 +1119,9 @@ TWO = [dict(ses(BTO, ["Ines Montani"], "2026-06-06"), event=A.PYDATA_LONDON),
        dict(ses(BTO, ["Ines Montani"], "2026-04-15"), event=A.PYDATA_PYCONDE)]
 i_, r_ = sid(TWO, [talk("pdA", f"{BTO} | Pydata London 26", pub="2026-08-23T12:00:00Z"),
                    talk("pdB", f"{BTO} [PyCon DE & PyData 2026]", pub="2026-08-23T12:00:00Z")], PV)
+i2, r2 = sid([dict(ses(f"{BTO} | Pydata London 26", ["Ines Montani"], "2026-07-24"), event="Yerevan")],
+             [talk("pdC", f"{BTO} | Pydata London 26", pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: the tag binds the raw title too: another event's session with the tagged title rejects (review F2, round 2)", i2 == [], show(r2))
 check("pydata: two tagged recordings of one title each pair with their own event",
       [m["session"]["date"] for m in sorted(r_["matched"], key=lambda m: m["talk"]["id"])] == ["2026-06-06", "2026-04-15"], show(r_))
 check("pydata: the adapter names the London and PyCon DE pages' events",
@@ -1161,8 +1166,9 @@ PB = A.with_companies([ses("Design for Agents", ["Paul Bakaus"], "2026-06-30"), 
                       {"Paul Bakaus": "Renaissance Geek, Inc.", "Michael Richman": "Cmd+Ctrl"})
 i_, r_ = sid(PB, [talk("ai9", "Design for Agents — Paul Bakaus, Renaissance Geek, Inc.", pub="2026-08-14T12:00:00Z"),
                   talk("aiA", "Ship It — Michael Richman, Cmd+Ctrl", pub="2026-08-14T12:00:00Z"),
-                  talk("aiB", "Ship It — Michael Richman, Cmd+Alt", pub="2026-08-14T12:00:00Z")], A.aie_variants)
-check("aie byline: a company with a comma or a plus passes whole; another company still rejects (review F3)",
+                  talk("aiB", "Ship It — Michael Richman, Cmd+Alt", pub="2026-08-14T12:00:00Z"),
+                  talk("aiC", "Ship It — Michael Richman, Ctrl", pub="2026-08-14T12:00:00Z")], A.aie_variants)
+check("aie byline: a company with a comma or a plus passes whole; another company or a fragment ('Ctrl') rejects (review F3, N1)",
       [j for j, _ in i_] == ["ai9", "aiA"], show(r_))
 AD = A.ADAPTERS["ai-engineer"]
 check("aie: every sessions page of the adapter has its speakers page for the companies",

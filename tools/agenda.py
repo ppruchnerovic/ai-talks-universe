@@ -273,11 +273,13 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
         t = talks[j]
         title = t.get("title") or ""
         candidates = [(title, None)] + list(variants(title) if variants else [])
+        # An event a variant read from the title binds every candidate, the raw title included.
+        tagged = next((c[4] for c in candidates if len(c) > 4 and c[4]), None)
         published = (t.get("published_at") or "")[:10]
         for candidate, prefix, *rest in candidates:
             company = rest[0] if rest else None
             kind = rest[1] if len(rest) > 1 else None
-            event = rest[2] if len(rest) > 2 else None   # the upload names its event: only that page's sessions
+            event = (rest[2] if len(rest) > 2 else None) or tagged   # the upload names its event: only that page's sessions
             if kind == "start":
                 starts[j].update(_start_hits(t, candidate, prefix, sessions, by_title))
                 continue
@@ -902,6 +904,14 @@ def _byline_names(byline: str, session: dict) -> bool:
     company) rejects the pair."""
     speakers = session["speakers"]
     companies = {_person(c) for c in session.get("companies") or []}
+    # A company the agenda lists whole ("Renaissance Geek, Inc.", "Cmd+Ctrl")
+    # is taken off the byline's end whole, so its own comma or plus never
+    # splits it, and a fragment of it ("Ctrl") is no company.
+    tail = byline.rstrip()
+    for c in sorted((c for c in session.get("companies") or [] if c), key=len, reverse=True):
+        if len(tail) > len(c) and tail.endswith(c) and tail[:-len(c)].rstrip().endswith((",", "&", ";", "+")):
+            byline = tail[:-len(c)].rstrip().rstrip(",&;+")
+            break
     parts = _byline_parts(byline)
     is_speaker = [_prefix_names(" ".join(p), speakers) for p in parts]
     return any(is_speaker) and all(s or p in companies for p, s in zip(parts, is_speaker))
@@ -910,7 +920,7 @@ def _byline_names(byline: str, session: dict) -> bool:
 # --- TMLS / MLOps World: the speakers page ------------------------------------------
 
 TMLS_FIRST_DAY = "2026-06-16"              # TMLS 2026, 16-18 June; the cards carry no day
-TMLS_EDITION_RE = re.compile(r"Meet\s+2026\s+TMLS\s+Speakers", re.I)   # the yearless URL's heading
+TMLS_EDITION_RE = re.compile(r"<h1[^>]*>\s*Meet\s+2026\s+TMLS\s+Speakers\s*</h1>", re.I)   # the yearless URL's heading
 TMLS_CARD_RE = re.compile(r'<a [^>]*href="#elementor-action[^"]*"[^>]*>(.*?)</a>', re.S)
 TMLS_NAME_RE = re.compile(r"<h5[^>]*>(.*?)</h5>", re.S)
 TMLS_TEXT_RE = re.compile(r'data-widget_type="text-editor\.default">\s*<div[^>]*>(.*?)</div>', re.S)
@@ -924,7 +934,7 @@ def parse_tmls_speakers(page: str) -> list[dict]:
     its speakers and companies are the cards' names and companies, in page
     order. A card without exactly three blocks is not a speaker card.
     The page gives no day, so every session carries the first day. The URL
-    has no year: a page whose heading is not "Meet 2026 TMLS Speakers" is
+    has no year: a page whose `h1` is not "Meet 2026 TMLS Speakers" is
     another edition and yields nothing.
     """
     if not TMLS_EDITION_RE.search(page):
@@ -1062,11 +1072,8 @@ def parse_aie_companies(page: str) -> dict[str, str]:
 
 def with_companies(sessions: list[dict], companies: dict[str, str]) -> list[dict]:
     """The sessions with `companies` set from a name -> company map (a page
-    that lists them apart from the sessions). A speaker the map lacks adds none. A company the byline
-    check would split ("Renaissance Geek, Inc.", "Cmd+Ctrl") also adds its parts."""
-    def names(company: str) -> set[str]:   # "Renaissance Geek, Inc." / "Cmd+Ctrl": the byline check splits them
-        return {company} | {" ".join(p) for p in _byline_parts(company)}
-    return [dict(s, companies=sorted({c for n in s["speakers"] if companies.get(n) for c in names(companies[n])}))
+    that lists them apart from the sessions). A speaker the map lacks adds none."""
+    return [dict(s, companies=sorted({companies[n] for n in s["speakers"] if companies.get(n)}))
             for s in sessions]
 
 
