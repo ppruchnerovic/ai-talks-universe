@@ -1,0 +1,1343 @@
+{
+  "conference": "kubecon",
+  "channel": "CNCF [Cloud Native Computing Foundation]",
+  "label": "KubeCon EU 2026",
+  "year": 2026,
+  "source": "https://kccnceu2026.sched.com/list/descriptions/",
+  "generated_at": "2026-12-09T08:52:53+00:00",
+  "count": 120,
+  "videos": [
+    {
+      "video_id": "-TlFdB7E-Bw",
+      "title": "The Future of Kubernetes Node Lifecycle - Lucy Sweet, Uber & Dawn Chen, Google",
+      "duration_s": 1929,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Dawn Chen",
+        "Lucy Sweet"
+      ],
+      "session_title": "The Future of Kubernetes Node Lifecycle"
+    },
+    {
+      "video_id": "-rwTJebNC10",
+      "title": "Is the Agent in the Room with Us Right Now? - Nick Rutigliano & Andrew Halaney, Netflix",
+      "duration_s": 1981,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Nick Rutigliano",
+        "Andrew Halaney"
+      ],
+      "session_title": "Is the Agent in the Room with Us Right Now?"
+    },
+    {
+      "video_id": "24E4LDWThAE",
+      "title": "Three Shades of Isolation: A Multi-tenancy Fortress - Braulio Dumba & Paolo Dettori, IBM",
+      "duration_s": 2061,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Paolo Dettori",
+        "Braulio Dumba"
+      ],
+      "session_title": "Three Shades of Isolation: A Multi-tenancy Fortress"
+    },
+    {
+      "video_id": "2MU1de2B_C0",
+      "title": "The Shell Awakens: Cloud Native Workflows for Particle Ph... Raulian-Ionut Chiorescu & Hannes Hansen",
+      "duration_s": 1813,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Raulian-Ionut Chiorescu",
+        "Hannes Hansen"
+      ],
+      "session_title": "The Shell Awakens: Cloud Native Workflows for Particle Physicists"
+    },
+    {
+      "video_id": "465RlwgsNHg",
+      "title": "When OTTL Goes Off the Rails: Debugging Transformations wit... Edmo Vamerlatti Costa & Tyler Helmuth",
+      "duration_s": 1690,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Edmo Vamerlatti Costa",
+        "Tyler Helmuth"
+      ],
+      "session_title": "When OTTL Goes Off the Rails: Debugging Transformations with Confidence"
+    },
+    {
+      "video_id": "4K6s5y8HoBc",
+      "title": "Evolution or Revolution: Istio as the Network Platform for Cloud Nat... Mitch Connors & Daniel Grimm",
+      "duration_s": 1625,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Daniel Grimm",
+        "Mitch Connors"
+      ],
+      "session_title": "Evolution or Revolution: Istio as the Network Platform for Cloud Native"
+    },
+    {
+      "video_id": "4XciSKk-Rek",
+      "title": "Cloud Native Theater | EnvoyCon: External Processing, Internal Leverage: MCP Tool Calls... Jens Kat",
+      "duration_s": 1228,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Jens Kat"
+      ],
+      "session_title": "Cloud Native Theater | EnvoyCon: External Processing, Internal Leverage: MCP Tool Calls to REST with Envoy"
+    },
+    {
+      "video_id": "5ZmWuwnv2l4",
+      "title": "Securing the AI/ML Lifecycle With MLSecOps: Open Source Best... Bahaulddin Shammary & Andrey Shorov",
+      "duration_s": 1731,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Andrey Shorov",
+        "Bahaulddin Shammary"
+      ],
+      "session_title": "Securing the AI/ML Lifecycle With MLSecOps: Open Source Best Practices"
+    },
+    {
+      "video_id": "65TRuI5hvn4",
+      "title": "Fusing FinOps, Forecasting, and Kubernetes at Scale - Ankur Singh & Satyam Bhardwaj",
+      "duration_s": 1687,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Satyam Bhardwaj",
+        "Ankur Singh"
+      ],
+      "session_title": "Fusing FinOps, Forecasting, and Kubernetes at Scale"
+    },
+    {
+      "video_id": "6DkdGa2G7W0",
+      "title": "From Laptop to Cluster: Running AI Workloads Seamlessly from Podman... Ashley Cui & Urvashi Mohnani",
+      "duration_s": 1410,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Urvashi Mohnani",
+        "Ashley Cui"
+      ],
+      "session_title": "From Laptop to Cluster: Running AI Workloads Seamlessly from Podman to Kubernetes"
+    },
+    {
+      "video_id": "8P2y_gyHQA8",
+      "title": "From Idle to Savings: Building a Global Scheduler for Cost‑Efficient Data P... Rainie Li & Ang Zhang",
+      "duration_s": 1390,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Rainie Li",
+        "Ang Zhang"
+      ],
+      "session_title": "From Idle to Savings: Building a Global Scheduler for Cost‑Efficient Data Processing on K8s"
+    },
+    {
+      "video_id": "9ebYq4cbjIY",
+      "title": "OpenFeature Update From the Ma... Lukas Reining, André Silva, Thomas Poignant & Alexandra Oberaigner",
+      "duration_s": 1797,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Thomas Poignant",
+        "Lukas Reining",
+        "Alexandra Oberaigner",
+        "André Silva"
+      ],
+      "session_title": "OpenFeature Update From the Maintainers"
+    },
+    {
+      "video_id": "9gejXxl5JzE",
+      "title": "Dapr in the AI Era: Orchestrating Complex Multi-agent Workflows With Automatic... Yaron Schneider",
+      "duration_s": 1680,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Yaron Schneider"
+      ],
+      "session_title": "Dapr in the AI Era: Orchestrating Complex Multi-agent Workflows With Automatic Recovery"
+    },
+    {
+      "video_id": "AYmD3LNlNYs",
+      "title": "Kubeflow in Cloud Native AI: Orchestrati... Johnu G, Valentina S, Antonin S, Alexander P & Michael Z",
+      "duration_s": 1791,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Johnu George",
+        "Antonin Stefanutti",
+        "Valentina Rodriguez Sosa",
+        "Michael Zazula",
+        "Alexander Perlman"
+      ],
+      "session_title": "Kubeflow in Cloud Native AI: Orchestrating the Next Wave of Agentic AI and LLMOps"
+    },
+    {
+      "video_id": "AsPCWEBiR6g",
+      "title": "Collisions in the Dark: Illuminating the 95% of Kubeflow You Can't... Amine Lahouel & Laura Llinares",
+      "duration_s": 1484,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Amine Lahouel",
+        "Laura Llinares"
+      ],
+      "session_title": "Collisions in the Dark: Illuminating the 95% of Kubeflow You Can't See"
+    },
+    {
+      "video_id": "BM4L74qL8zE",
+      "title": "Redefining SLIs for LLM Inference: Managing Hybrid Cloud wit... Christopher Nuland & Hilliary Lipsig",
+      "duration_s": 1749,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Hilliary Lipsig",
+        "Christopher Nuland"
+      ],
+      "session_title": "Redefining SLIs for LLM Inference: Managing Hybrid Cloud with vLLM & LLM-D"
+    },
+    {
+      "video_id": "BTSvZ3E82_w",
+      "title": "Tutorial: DRA-matically Simple: On-Demand GPUs for MLOps - Doug Smith & Miguel Duarte Barroso",
+      "duration_s": 4502,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Doug Smith",
+        "Miguel Duarte Barroso"
+      ],
+      "session_title": "📚 Tutorial: DRA-matically Simple: On-Demand GPUs for MLOps"
+    },
+    {
+      "video_id": "Cb5gGTFS5M0",
+      "title": "Lima Project Updates: Expanding the Focus To Hardening AI - Akihiro Suda, NTT & Anshuman Sahoo",
+      "duration_s": 1612,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Akihiro Suda",
+        "Ansuman Sahoo"
+      ],
+      "session_title": "Lima Project Updates: Expanding the Focus To Hardening AI"
+    },
+    {
+      "video_id": "DO1PVnly9cU",
+      "title": "SIG Network: The State of Networking for AI on Ku... David M, Haiyan M, Bowei D & Kellen S & Nadia P",
+      "duration_s": 1848,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Bowei Du",
+        "David Martin",
+        "Nadia Pinaeva",
+        "Kellen Swain",
+        "Haiyan Meng"
+      ],
+      "session_title": "SIG Network: The State of Networking for AI on Kubernetes"
+    },
+    {
+      "video_id": "DxWAsFl9EAA",
+      "title": "Route, Serve, Adapt, Repeat: Adaptive Routing for AI Inference Workl... Nir Rozenbaum & Kellen Swain",
+      "duration_s": 1198,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Kellen Swain",
+        "Nir Rozenbaum"
+      ],
+      "session_title": "Route, Serve, Adapt, Repeat: Adaptive Routing for AI Inference Workloads in Kubernetes"
+    },
+    {
+      "video_id": "E7HIwOHbeN8",
+      "title": "No Pain No Drain: Lessons From Node Drains at Scale - Ryan Hallisey & Natalie Bandel, NVIDIA",
+      "duration_s": 2011,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Ryan Hallisey",
+        "Natalie Bandel"
+      ],
+      "session_title": "No Pain No Drain: Lessons From Node Drains at Scale"
+    },
+    {
+      "video_id": "EdgyyJpauKU",
+      "title": "Advancing Kubernetes AI Conformance: Current State and Road... Yuan Tang, Mario Fahlandt & Janet Kuo",
+      "duration_s": 1159,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Janet Kuo",
+        "Yuan Tang",
+        "Mario Fahlandt"
+      ],
+      "session_title": "Advancing Kubernetes AI Conformance: Current State and Roadmap"
+    },
+    {
+      "video_id": "FLTKUAcuFyc",
+      "title": "Locking Down Ray Serve: How to Secure Ur ML Models? - Kateryna Hrytsaienko, Valtech",
+      "duration_s": 1515,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Kateryna Hrytsaienko"
+      ],
+      "session_title": "Locking Down Ray Serve: How to Secure Ur ML Models?"
+    },
+    {
+      "video_id": "FURcBVNuK0U",
+      "title": "BoF | Beyond Nginx Ingress: Higress as the K8s Gateway for the AI Era",
+      "duration_s": 1559,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Huxing Zhang"
+      ],
+      "session_title": "BoF | Beyond Nginx Ingress: Higress as the K8s Gateway for the AI Era"
+    },
+    {
+      "video_id": "FdBkGi08SI4",
+      "title": "Cloud Native Theater | Cloud Native University: AI + Kubernetes: What Beginners... Michael Forrester",
+      "duration_s": 968,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Michael Forrester"
+      ],
+      "session_title": "Cloud Native Theater | Cloud Native University: AI + Kubernetes: What Beginners Need to Know in 2026"
+    },
+    {
+      "video_id": "GGdc0vihJOI",
+      "title": "Automating and Scaling of Threat Modelling for Cloud Native Archit... Hanna Papirna & Emma Yuan Fang",
+      "duration_s": 1911,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Emma Yuan Fang",
+        "Hanna Papirna"
+      ],
+      "session_title": "Automating and Scaling of Threat Modelling for Cloud Native Architecture"
+    },
+    {
+      "video_id": "Gc4NZlv7F5A",
+      "title": "Buildpacks: Towards 1.0, AI and Other Things - Aidan Delaney, Bloomberg",
+      "duration_s": 1741,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Aidan Delaney"
+      ],
+      "session_title": "Buildpacks: Towards 1.0, AI and Other Things"
+    },
+    {
+      "video_id": "Go3JMhvAhlc",
+      "title": "To Swap or Not To Swap: Memory Management Design Patterns for AI Workloads in Kuber... Nic Vermande",
+      "duration_s": 2085,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Nic Vermande"
+      ],
+      "session_title": "To Swap or Not To Swap: Memory Management Design Patterns for AI Workloads in Kubernetes 1.34+"
+    },
+    {
+      "video_id": "Gy2_BwETo3M",
+      "title": "Slinky Expanded: Slurm, Kubernetes, and DRA - Praveen Krishna, Google & Marlow Warnicke, SchedMD LLC",
+      "duration_s": 1582,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Marlow Warnicke",
+        "Praveen Krishna"
+      ],
+      "session_title": "Slinky Expanded: Slurm, Kubernetes, and DRA"
+    },
+    {
+      "video_id": "HWaaRLDmI8k",
+      "title": "Cloud Native Theater | KubeVirt Summit: Breaking the Performance Barrier... Jian Li & Yves Weisser",
+      "duration_s": 1568,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Jian Li",
+        "Yves Weisser"
+      ],
+      "session_title": "Cloud Native Theater | KubeVirt Summit: Breaking the Performance Barrier: High-Performance AI Storage Virtualization with KubeVirt"
+    },
+    {
+      "video_id": "H_dfPaDpHHQ",
+      "title": "WG-Batch Updates: What’s New and What Is Next? - Yuki Iwai, CyberAgent, Inc. & Kevin Hannon, Red Hat",
+      "duration_s": 1900,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Kevin Hannon",
+        "Yuki Iwai"
+      ],
+      "session_title": "WG-Batch Updates: What’s New and What Is Next?"
+    },
+    {
+      "video_id": "HvX4nGkhfZw",
+      "title": "Envoy in the Era of Agentic Workloads - Yan Avlasov, Google & Erica Hughberg, Tetrate",
+      "duration_s": 1907,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Yan Avlasov",
+        "Erica Hughberg"
+      ],
+      "session_title": "Envoy in the Era of Agentic Workloads"
+    },
+    {
+      "video_id": "J61kV92bSt0",
+      "title": "Peeking Into the GPU Black Box: Continuous Profiling on Kubernetes With eBPF - Zahari Dichev",
+      "duration_s": 1734,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Zahari Dichev"
+      ],
+      "session_title": "Peeking Into the GPU Black Box: Continuous Profiling on Kubernetes With eBPF"
+    },
+    {
+      "video_id": "JA1rrdMLmew",
+      "title": "Tutorial: AI on Kubernetes Without the Chaos: Building Reproducible ML Environmen... Nourhan Mohamed",
+      "duration_s": 4449,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Nourhan Mohamed"
+      ],
+      "session_title": "📚 Tutorial: AI on Kubernetes Without the Chaos: Building Reproducible ML Environments with Argo and Kubeflow"
+    },
+    {
+      "video_id": "JiQJcXvvajg",
+      "title": "AI'm at the Gate! Introducing the AI Gateway Working G... Morgan Foster, Nir Rozenbaum & Shachar Tal",
+      "duration_s": 1956,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Shachar Tal",
+        "Nir Rozenbaum",
+        "Morgan Foster"
+      ],
+      "session_title": "AI'm at the Gate! Introducing the AI Gateway Working Group in Kubernetes"
+    },
+    {
+      "video_id": "Jj8DNLA5hYc",
+      "title": "Making Topology-Aware Scheduling Practical for AI Workloads: From Discovery to Simula... Weizhou Lan",
+      "duration_s": 1453,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Weizhou Lan"
+      ],
+      "session_title": "Making Topology-Aware Scheduling Practical for AI Workloads: From Discovery to Simulation at Scale"
+    },
+    {
+      "video_id": "JzvG0eWxHnQ",
+      "title": "Keynote: From Inference to Agents: Where Op... Jonathan Bryce, Brian Stevens, Mark Collier & Lin Sun",
+      "duration_s": 602,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Brian Stevens",
+        "Lin Sun",
+        "Jonathan Bryce",
+        "Mark Collier"
+      ],
+      "session_title": "Keynote: From Inference to Agents: Where Open Source AI Is Headed"
+    },
+    {
+      "video_id": "KOM-PQNpcjk",
+      "title": "Observing Chaos: Real-Time Monitoring of AI-Driven Kubernetes Destr... Josh Halley & Ricardo Aravena",
+      "duration_s": 1876,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Ricardo Aravena",
+        "Josh Halley"
+      ],
+      "session_title": "Observing Chaos: Real-Time Monitoring of AI-Driven Kubernetes Destruction"
+    },
+    {
+      "video_id": "KXmPxmNN0fc",
+      "title": "Agentic Networking: Securing AI Agents on Kubernetes - Haiyan Meng, Google & Evaline Ju, IBM",
+      "duration_s": 1539,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Evaline Ju",
+        "Haiyan Meng"
+      ],
+      "session_title": "Agentic Networking: Securing AI Agents on Kubernetes"
+    },
+    {
+      "video_id": "KtnD-wILqb0",
+      "title": "LLM Inference at Scale: Orchestrating Prefill-Decode Disaggregation - Zhonghu Xu",
+      "duration_s": 1943,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Zhonghu Xu"
+      ],
+      "session_title": "LLM Inference at Scale: Orchestrating Prefill-Decode Disaggregation"
+    },
+    {
+      "video_id": "MAwL8A1WCjw",
+      "title": "The Latest in GPU, TPU, NIC and Other Device Support - WG Device Ma... John Belamaric & Patrick Ohly",
+      "duration_s": 1922,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Patrick Ohly",
+        "John Belamaric"
+      ],
+      "session_title": "The Latest in GPU, TPU, NIC and Other Device Support - WG Device Management"
+    },
+    {
+      "video_id": "MNAcbHUBERU",
+      "title": "No Shame, Just Pain: How We Migrated Away From Kubernete... Jannis Relakis & Michael Seiwald-McCarty",
+      "duration_s": 2096,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Jannis Relakis",
+        "Michael Seiwald-McCarty"
+      ],
+      "session_title": "No Shame, Just Pain: How We Migrated Away From Kubernetes 1.16 in 2025"
+    },
+    {
+      "video_id": "MTFkMRngf3M",
+      "title": "Leveling up with Radius: Custom Resources and Headlamp Integration for R... Nuno Guedes & Will Tsai",
+      "duration_s": 1840,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Nuno Guedes",
+        "Will Tsai"
+      ],
+      "session_title": "Leveling up with Radius: Custom Resources and Headlamp Integration for Real-World Workloads"
+    },
+    {
+      "video_id": "OE6t8_V7ZU4",
+      "title": "Your Models Are Vulnerable: How KitOps Turns KServe Into a Zero-Tru... Brad Micklea & Gavrish Prabhu",
+      "duration_s": 3133,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Brad Micklea",
+        "Gavrish Prabhu"
+      ],
+      "session_title": "Your Models Are Vulnerable: How KitOps Turns KServe Into a Zero-Trust Inference Platform"
+    },
+    {
+      "video_id": "Ocu4JRFrraQ",
+      "title": "Cloud Native Theater | Cloud Native University... Cansu Kavili Örnek and Anneli Sara Banderby",
+      "duration_s": 916,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Cansu Kavili Örnek",
+        "Anneli Sara Banderby"
+      ],
+      "session_title": "Cloud Native Theater | Cloud Native University: The AI-Hiker’s Guide to Cloud Native AI"
+    },
+    {
+      "video_id": "Or19H4ExOPE",
+      "title": "SIG API Machinery: SIG Updates and Deep Dive in the AI/ML Era - Stefan Schimanski, NVIDIA",
+      "duration_s": 1796,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Stefan Schimanski"
+      ],
+      "session_title": "SIG API Machinery: SIG Updates and Deep Dive in the AI/ML Era"
+    },
+    {
+      "video_id": "P-rIeI6ynuM",
+      "title": "Keynote: Riding the Waves: Around the World in an Electric Glider... Ricardo Rocha & Klaus Ohlmann",
+      "duration_s": 825,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Ricardo Rocha",
+        "Klaus Ohlmann"
+      ],
+      "session_title": "Keynote: Riding the Waves: Around the World in an Electric Glider - Powered by Nature, Data, and Open Science"
+    },
+    {
+      "video_id": "P1phxZHJGrA",
+      "title": "Keynote: From Orbit to the Grid: Automating a Green... Faseela K, Chris Holmes & Michael Reichenbach",
+      "duration_s": 1059,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Faseela K",
+        "Michael Reichenbach",
+        "Chris Holmes"
+      ],
+      "session_title": "Keynote: From Orbit to the Grid: Automating a Greener Future"
+    },
+    {
+      "video_id": "PEU4uDzurvc",
+      "title": "How To Break Multi-Tenancy Again and Again ...and What We Can Learn F... Lorin Lehawany & Sven Nobis",
+      "duration_s": 1714,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Sven Nobis",
+        "Lorin Lehawany"
+      ],
+      "session_title": "How To Break Multi-Tenancy Again and Again ...and What We Can Learn From It"
+    },
+    {
+      "video_id": "PHLfqvgaYq4",
+      "title": "Let Your Network Speak! - Nadia Pinaeva, NVIDIA & Joel Takvorian, Red Hat",
+      "duration_s": 1920,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Joel Takvorian",
+        "Nadia Pinaeva"
+      ],
+      "session_title": "Let Your Network Speak!"
+    },
+    {
+      "video_id": "Q4E9GDAslIk",
+      "title": "GenAI Observability: Keeping GenAI Honest Without Oversharing - Liudmila Molkova, Grafana Labs",
+      "duration_s": 1863,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Liudmila Molkova"
+      ],
+      "session_title": "GenAI Observability: Keeping GenAI Honest Without Oversharing"
+    },
+    {
+      "video_id": "QL3bpkNJRec",
+      "title": "OpenCost - Cost and Resource Management Deep Dive - Rajith Attapattu, Randoli",
+      "duration_s": 1719,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Rajith Attapattu"
+      ],
+      "session_title": "OpenCost - Cost and Resource Management Deep Dive"
+    },
+    {
+      "video_id": "QbEpoZuWT9I",
+      "title": "Bringing Cloud Native PaaS To Space: Onboard Edge Computing f... Adele Karam Hankache & Sergiu Weisz",
+      "duration_s": 1868,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Adele Karam Hankache",
+        "Sergiu Weisz"
+      ],
+      "session_title": "Bringing Cloud Native PaaS To Space: Onboard Edge Computing for Satellites"
+    },
+    {
+      "video_id": "QqApwTinlUk",
+      "title": "Serverless GPUs in Production: How Cerebrium Built a Globally... Dave Protasowski & Elijah Roussos",
+      "duration_s": 1953,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Dave Protasowski",
+        "Elijah Roussos"
+      ],
+      "session_title": "Serverless GPUs in Production: How Cerebrium Built a Globally Efficient Low-Latency AI Platform with Knative"
+    },
+    {
+      "video_id": "RWOtYFMAnHI",
+      "title": "Tutorial: KV-Cache Wins You Can Feel: Building AI-Aware... Tyler S, Kay Y, Vita B, Nili G & Maroon A",
+      "duration_s": 4882,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Vita Bortnikov",
+        "Kay Yan",
+        "Maroon Ayoub",
+        "Nili Guy",
+        "Tyler Michael Smith"
+      ],
+      "session_title": "📚 Tutorial: KV-Cache Wins You Can Feel: Building AI-Aware LLM Routing on Kubernetes"
+    },
+    {
+      "video_id": "SEBoBbyUdz0",
+      "title": "Achieving Resilient Multi-Cluster AI Inference on Kubernetes With Kar... Wei-Cheng Lai & Han-Ju Chen",
+      "duration_s": 1736,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Wei-Cheng Lai",
+        "Han-Ju Chen"
+      ],
+      "session_title": "Achieving Resilient Multi-Cluster AI Inference on Kubernetes With Karmada and KubeRay"
+    },
+    {
+      "video_id": "SdovZWMJsgs",
+      "title": "How Telemetry Data Moves: Lessons From Building a High-Performance Open Source Agent - Eduardo Silva",
+      "duration_s": 1624,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Eduardo Silva"
+      ],
+      "session_title": "How Telemetry Data Moves: Lessons From Building a High-Performance Open Source Agent"
+    },
+    {
+      "video_id": "TENlj4r6IXk",
+      "title": "Open Policy Agent. (OPA) Intro & Deep Dive - Charlie Egan & Anders Eknert, Apple",
+      "duration_s": 1595,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Charlie Egan",
+        "Anders Eknert"
+      ],
+      "session_title": "Open Policy Agent. (OPA) Intro & Deep Dive"
+    },
+    {
+      "video_id": "TKp2snmgvtQ",
+      "title": "The Fourth Pillar Arrives: OpenTelemetry Profiling Alpha in A... Felix Geisendörfer & Florian Lehner",
+      "duration_s": 2012,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Felix Geisendörfer",
+        "Florian Lehner"
+      ],
+      "session_title": "The Fourth Pillar Arrives: OpenTelemetry Profiling Alpha in Action"
+    },
+    {
+      "video_id": "VA-ne25QX9g",
+      "title": "Tutorial: Attack Defense: Leverage eBPF To Reveal Attack Flows... Constanze R, Markus G & Teodor P",
+      "duration_s": 4987,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Constanze Roedig",
+        "Markus Gierlinger",
+        "Teodor Janez Podobnik"
+      ],
+      "session_title": "📚 Tutorial: Attack Defense: Leverage eBPF To Reveal Attack Flows With Rich Context"
+    },
+    {
+      "video_id": "W-_kJEX-_RY",
+      "title": "Moving Spotify’s Infrastructure Management Up the Stack from Kubebu... Alexander Buck & Tomas Aschan",
+      "duration_s": 2136,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Alexander Buck",
+        "Tomas Aschan"
+      ],
+      "session_title": "Moving Spotify’s Infrastructure Management Up the Stack from Kubebuilder to Kro and K-poperator"
+    },
+    {
+      "video_id": "WdcIOOyJaDI",
+      "title": "Towards Building an Open Source AI Reference Stack for EU Sov... Madhav Bhargava & Sanjay Chatterjee",
+      "duration_s": 1907,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Sanjay Chatterjee",
+        "Madhav Bhargava"
+      ],
+      "session_title": "Towards Building an Open Source AI Reference Stack for EU Sovereign Cloud"
+    },
+    {
+      "video_id": "WksAqIZ9PFA",
+      "title": "Platform Engineering 2.0: Just-Enough Kubernetes and AI-Native DevOps - Shweta Vohra, Booking.com",
+      "duration_s": 1685,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Shweta Vohra"
+      ],
+      "session_title": "Platform Engineering 2.0: Just-Enough Kubernetes and AI-Native DevOps"
+    },
+    {
+      "video_id": "XiNsfhUxO2Y",
+      "title": "From Logs to Decisions: Autonomous AI Agents for Real-Time Kubernetes Threat R... Willem Berroubache",
+      "duration_s": 1070,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Willem Berroubache"
+      ],
+      "session_title": "From Logs to Decisions: Autonomous AI Agents for Real-Time Kubernetes Threat Response"
+    },
+    {
+      "video_id": "Y0C8dIfIYAs",
+      "title": "AI Agents & Platform Engineering: Efficiency Boost... Hasith K, Vincent C, Sara Q, Idit L & Carlos S",
+      "duration_s": 2083,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Idit Levine",
+        "Vincent Caldeira",
+        "Sara Qasmi",
+        "Carlos Santana",
+        "Hasith Kalpage"
+      ],
+      "session_title": "AI Agents & Platform Engineering: Efficiency Boost or New Source of Trouble?"
+    },
+    {
+      "video_id": "Y7FDWmLbLa4",
+      "title": "The Future of Kubernetes Scalability: Challenges of the GigaWatt... Maciek Różacki & Artur Rodrigues",
+      "duration_s": 1793,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Maciek Różacki",
+        "Artur Rodrigues"
+      ],
+      "session_title": "The Future of Kubernetes Scalability: Challenges of the GigaWatt Computing Power of the AI Era"
+    },
+    {
+      "video_id": "YMqSK6uBhxU",
+      "title": "DNS Tracing & Metrics Via eBPF in OpenTelemetry- Endre Sara, Causely & Nikola Grcevski, Grafana Labs",
+      "duration_s": 1975,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Endre Sara",
+        "Nikola Grcevski"
+      ],
+      "session_title": "DNS Tracing & Metrics Via eBPF in OpenTelemetry"
+    },
+    {
+      "video_id": "ZRXl6d7Q59g",
+      "title": "Pay Less for More: A Practitioner's Playbook for Kubern... Malgorzata Widelicka & Lukasz Ogrodowczyk",
+      "duration_s": 1549,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Lukasz Ogrodowczyk",
+        "Malgorzata Widelicka"
+      ],
+      "session_title": "Pay Less for More: A Practitioner's Playbook for Kubernetes Autoscaling"
+    },
+    {
+      "video_id": "Zo9suQMXN7U",
+      "title": "Cloud Native Theater | EnvoyCon: The End of a De... Erica H, Kateryna N, Yan A, Rohit A & Leonardo M",
+      "duration_s": 1982,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Rohit Agrawal",
+        "Yan Avlasov",
+        "Leonardo da Mata",
+        "Erica Hughberg",
+        "Kateryna Nezdolii"
+      ],
+      "session_title": "Cloud Native Theater | EnvoyCon: The End of a Decade, the Start of an Age: Reflecting on the Past, Present, and Future of Envoy"
+    },
+    {
+      "video_id": "_j0u0tm9_dg",
+      "title": "The Next Chapter of Developer Experience: TAG De... Julien S, Graziano C, Mona B, Kevin D & Daniel O",
+      "duration_s": 1834,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Daniel Oh",
+        "Kevin Dubois",
+        "Graziano Casto",
+        "Mona Borham",
+        "Julien Semaan"
+      ],
+      "session_title": "The Next Chapter of Developer Experience: TAG DevEx in Action"
+    },
+    {
+      "video_id": "cqDVeqLvh00",
+      "title": "From GitOps to AIOps: Evolving RBI's Kubernetes Platform with Cross... Gabor Horvath & Ewald Überall",
+      "duration_s": 2077,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Gabor Horvath",
+        "Ewald Überall"
+      ],
+      "session_title": "From GitOps to AIOps: Evolving RBI's Kubernetes Platform with Crossplane and Sharded Kargo"
+    },
+    {
+      "video_id": "dr03NZmau5g",
+      "title": "Cloud Native Theater | Istio Day: Running State of the Art Inference... Jackie Maertens and Nili Guy",
+      "duration_s": 1580,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Jackie Maertens",
+        "Nili Guy"
+      ],
+      "session_title": "Cloud Native Theater | Istio Day: Running State of the Art Inference with Istio and LLM-D"
+    },
+    {
+      "video_id": "en2oz2BWHW8",
+      "title": "CRI-O: Faster Pulls, Better Metrics, and a Future Beyond Images - Sohan Kunkerkar & Ayato Tokubi",
+      "duration_s": 1901,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Sohan Kunkerkar",
+        "Ayato Tokubi"
+      ],
+      "session_title": "CRI-O: Faster Pulls, Better Metrics, and a Future Beyond Images"
+    },
+    {
+      "video_id": "fBEG2kag4Aw",
+      "title": "Kubernetes Security at Shopify Scale: Automating Security Across an Infrastr... Jie Wu & Pulkit Garg",
+      "duration_s": 1562,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Pulkit Garg",
+        "Jie Wu"
+      ],
+      "session_title": "Kubernetes Security at Shopify Scale: Automating Security Across an Infrastructure Monorepo"
+    },
+    {
+      "video_id": "goCjV2xJDnk",
+      "title": "KubeVirt's Evolution: Governance, Features, and Community Growth - Sreeja Varnam & Luboslav Pivarc",
+      "duration_s": 1836,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Luboslav Pivarc",
+        "Sreeja Varnam"
+      ],
+      "session_title": "KubeVirt's Evolution: Governance, Features, and Community Growth"
+    },
+    {
+      "video_id": "hcwsA31ie3I",
+      "title": "Continuous AI Conformance: The kOp... Arnaud Meukam, Janet Kuo, Justin Santa Barbara, Ciprian Hacman",
+      "duration_s": 1306,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Arnaud Meukam",
+        "Janet Kuo",
+        "Justin Santa Barbara",
+        "Ciprian Hacman"
+      ],
+      "session_title": "Continuous AI Conformance: The kOps Approach"
+    },
+    {
+      "video_id": "hpFqElHNLaY",
+      "title": "The Hyperscale Uncertainty Principle: Debugging Tail Latency in a Trillion-Object... Yashraj Kakkad",
+      "duration_s": 1746,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Yashraj Kakkad"
+      ],
+      "session_title": "The Hyperscale Uncertainty Principle: Debugging Tail Latency in a Trillion-Object System"
+    },
+    {
+      "video_id": "iC15zeOLZQA",
+      "title": "The 10x DevOps Engineer’s Toolkit: Argo CD + AI-Dr... Alexander Matyushentsev & Leonardo Luz Almeida",
+      "duration_s": 1802,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Alexander Matyushentsev",
+        "Leonardo Luz Almeida"
+      ],
+      "session_title": "The 10x DevOps Engineer’s Toolkit: Argo CD + AI-Driven MCP Automation"
+    },
+    {
+      "video_id": "ipKgoKSkBnc",
+      "title": "Enterprise Challenges with MCP Adoption - Christian Posta, Solo.io",
+      "duration_s": 1804,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Christian Posta"
+      ],
+      "session_title": "Enterprise Challenges with MCP Adoption"
+    },
+    {
+      "video_id": "jPWsMZFpihA",
+      "title": "Linkerd: Reliable Production in an AI/MCP World - William Morgan, Buoyant",
+      "duration_s": 1718,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "William Morgan"
+      ],
+      "session_title": "Linkerd: Reliable Production in an AI/MCP World"
+    },
+    {
+      "video_id": "jgx4J1z7POM",
+      "title": "What LLMs Do, and Don't, Know About Securing Kubernetes - Rory McCune, Datadog",
+      "duration_s": 1695,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Rory McCune"
+      ],
+      "session_title": "What LLMs Do, and Don't, Know About Securing Kubernetes"
+    },
+    {
+      "video_id": "jtnRFgu4tdI",
+      "title": "Cloud Native Theater | KubeVirt Summit: KubeVirt on GB200: Vi... Fan Zhang, Kevin Klues & Alay Patel",
+      "duration_s": 1987,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Kevin Klues",
+        "Fan Zhang",
+        "Alay Patel"
+      ],
+      "session_title": "Cloud Native Theater | KubeVirt Summit: KubeVirt on GB200: Virtualizing a Rack-Scale Supercomputer"
+    },
+    {
+      "video_id": "k7ct4sW-97E",
+      "title": "Choose Your Own Adventure: AI Meets Internal Developer Platform - Whitney Lee & Viktor Farcic",
+      "duration_s": 2220,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Viktor Farcic",
+        "Whitney Lee"
+      ],
+      "session_title": "Choose Your Own Adventure: AI Meets Internal Developer Platform"
+    },
+    {
+      "video_id": "kc2NuTUt5Os",
+      "title": "When an Agent Acts on Your Behalf, Who Holds the Keys? - Mariusz Sabath & Maia Iyer, IBM Research",
+      "duration_s": 2233,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Mariusz Sabath",
+        "Maia Iyer"
+      ],
+      "session_title": "When an Agent Acts on Your Behalf, Who Holds the Keys?"
+    },
+    {
+      "video_id": "kd7R-LhPLak",
+      "title": "Evolving Policy Management with Agentic AI: Kyverno MCP and Kagent for... Shuting Zhao & Dahu Kuang",
+      "duration_s": 1808,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Shuting Zhao",
+        "Dahu Kuang"
+      ],
+      "session_title": "Evolving Policy Management with Agentic AI: Kyverno MCP and Kagent for Multi-Cluster Governance"
+    },
+    {
+      "video_id": "lLxrtmpIlMk",
+      "title": "Ctrl-X, Ctrl-V Your Pods: WG Checkpoint Restore in Kub... Peter H, Adrian R, Radostin S & Viktória S",
+      "duration_s": 2060,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Adrian Reber",
+        "Peter Hunt",
+        "Viktória Spišaková",
+        "Radostin Stoyanov"
+      ],
+      "session_title": "Ctrl-X, Ctrl-V Your Pods: WG Checkpoint Restore in Kubernetes"
+    },
+    {
+      "video_id": "m1buNUEmXTg",
+      "title": "Virtualizing Large Scale GPU Cluster for Sovereign AI: Petasus AI Cloud Journey with Kube... Jian Li",
+      "duration_s": 1810,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Jian Li"
+      ],
+      "session_title": "Virtualizing Large Scale GPU Cluster for Sovereign AI: Petasus AI Cloud Journey with Kubernetes"
+    },
+    {
+      "video_id": "m6jAXyS9_Ek",
+      "title": "Enterprise-Scale Migrations Using Agentic Workflows with Human-in... Alvaro Saurin & Jose M Navarro",
+      "duration_s": 1550,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Alvaro Saurin",
+        "Jose M Navarro"
+      ],
+      "session_title": "Enterprise-Scale Migrations Using Agentic Workflows with Human-in-the-loop"
+    },
+    {
+      "video_id": "mkAaguXm1ag",
+      "title": "Privacy as Infrastructure: Declarative Data Protection fo... Joaquin Rodriguez & Krishnendu Dasgupta",
+      "duration_s": 2033,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Krishnendu Dasgupta",
+        "Joaquin Rodriguez"
+      ],
+      "session_title": "Privacy as Infrastructure: Declarative Data Protection for AI on Kubernetes"
+    },
+    {
+      "video_id": "mkH38O3wLog",
+      "title": "Hacking GPU Observability: eBPF & Ephemeral Containers in Action on Kubernetes - Brandon Kang",
+      "duration_s": 1869,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Brandon Kang"
+      ],
+      "session_title": "Hacking GPU Observability: eBPF & Ephemeral Containers in Action on Kubernetes"
+    },
+    {
+      "video_id": "mxjiSCnrb3c",
+      "title": "Invisible Guardrails: Enabling Developer Velocity W... James Elías Sigurðarson & Vignir Hafsteinsson",
+      "duration_s": 1818,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Vignir Hafsteinsson",
+        "James Elías Sigurðarson"
+      ],
+      "session_title": "Invisible Guardrails: Enabling Developer Velocity With a Secure Platform"
+    },
+    {
+      "video_id": "mzA0yuZ4QuY",
+      "title": "Volcano: Orchestrating the Full AI Lifecycle – From Training To Inferen... Chen Zicong & Hajnal Máté",
+      "duration_s": 1883,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Chen Zicong",
+        "Hajnal Máté"
+      ],
+      "session_title": "Volcano: Orchestrating the Full AI Lifecycle – From Training To Inference and Agents"
+    },
+    {
+      "video_id": "nABVTFBmV2M",
+      "title": "Lessons Learned Orchestrating Multi-Tenant GPUs on OpenShift AI with NVIDIA KAI (G/H2... Luca Berton",
+      "duration_s": 1357,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Luca Berton"
+      ],
+      "session_title": "Lessons Learned Orchestrating Multi-Tenant GPUs on OpenShift AI with NVIDIA KAI (G/H200)"
+    },
+    {
+      "video_id": "ni6hMzibnko",
+      "title": "Driving Adoption and Automation With MCP in Production at Liftoff - Tommy Nguyen, Liftoff Mobile",
+      "duration_s": 1860,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Tommy Nguyen"
+      ],
+      "session_title": "Driving Adoption and Automation With MCP in Production at Liftoff"
+    },
+    {
+      "video_id": "nu6bLhuvlWM",
+      "title": "GPUs on Kubernetes: What Actually Happens When You Request Nvidia... Gulcan Topcu & Daniele Polencic",
+      "duration_s": 1565,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Daniele Polencic",
+        "Gulcan Topcu"
+      ],
+      "session_title": "GPUs on Kubernetes: What Actually Happens When You Request Nvidia.com/gpu: 1"
+    },
+    {
+      "video_id": "oGk8jVz3qZ4",
+      "title": "From Alert Fatigue To Self-Healing: Building AI-Enabled Control Planes... Nuno Guedes & Yury Tsarev",
+      "duration_s": 1777,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Yury Tsarev",
+        "Nuno Guedes"
+      ],
+      "session_title": "From Alert Fatigue To Self-Healing: Building AI-Enabled Control Planes in Banking"
+    },
+    {
+      "video_id": "oPHayi9ouRI",
+      "title": "Addressing Non-Deterministic Scheduling: Introducing... Ajay K, Sreeram V, Karthik N & Priyanka S",
+      "duration_s": 1927,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Priyanka Saggu",
+        "Karthik K N",
+        "Sreeram Venkitesh",
+        "Ajay Sundar Karuppasamy"
+      ],
+      "session_title": "Addressing Non-Deterministic Scheduling: Introducing the Node Readiness Controller"
+    },
+    {
+      "video_id": "oRbdcHgHPbo",
+      "title": "Building the Next Generation of Multi-Cluster with Gateway API - Mike Morris & Alan Grosskurth",
+      "duration_s": 1565,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Mike Morris",
+        "Alan Grosskurth"
+      ],
+      "session_title": "Building the Next Generation of Multi-Cluster with Gateway API"
+    },
+    {
+      "video_id": "q34LpvogwfM",
+      "title": "Panel: How Platforms Can Save Junior Engineers (and Thus... Jennifer R, Leena M, Molly C & Paula K",
+      "duration_s": 1738,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Jennifer Riggins",
+        "Paula Kennedy",
+        "Leena Mooneeram",
+        "Molly Clarke"
+      ],
+      "session_title": "Panel: How Platforms Can Save Junior Engineers (and Thus the Tech Industry)"
+    },
+    {
+      "video_id": "qCyDeCGavB8",
+      "title": "Cloud Native at the Far(m) Edge: Running Kubernetes and AI... Mauro Morales & Jordan Karapanagiotis",
+      "duration_s": 1620,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Mauro Morales",
+        "Jordan Karapanagiotis"
+      ],
+      "session_title": "Cloud Native at the Far(m) Edge: Running Kubernetes and AI on Tractors"
+    },
+    {
+      "video_id": "rcrl8-CudVw",
+      "title": "Instrumenting Kueue Scheduling for ML Training - Amy Chen, CoreWeave & Gabriel Saba, Google",
+      "duration_s": 1896,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Amy Chen",
+        "Gabe Saba"
+      ],
+      "session_title": "Instrumenting Kueue Scheduling for ML Training"
+    },
+    {
+      "video_id": "tAxTJoA5HW4",
+      "title": "Introduction To Tag Infrastructure - Kashif Khan, Ericsson & Dylan Page, Lambda.ai",
+      "duration_s": 1758,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Kashif Khan",
+        "Dylan Page"
+      ],
+      "session_title": "Introduction To Tag Infrastructure"
+    },
+    {
+      "video_id": "tCeWbdekqJE",
+      "title": "Breaking the Monolith: Decomposing and Governing Giant LLM Jobs Across Clusters - Kevin Wang, Huawei",
+      "duration_s": 1452,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Kevin Wang"
+      ],
+      "session_title": "Breaking the Monolith: Decomposing and Governing Giant LLM Jobs Across Clusters"
+    },
+    {
+      "video_id": "tEAkoZpdhSc",
+      "title": "Least-Privilege for AI: Authorizing Agents and MCP Tools with A... Luc Chmielowski & Nina Polshakova",
+      "duration_s": 1591,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Nina Polshakova",
+        "Luc Chmielowski"
+      ],
+      "session_title": "Least-Privilege for AI: Authorizing Agents and MCP Tools with Agentgateway and Kyverno"
+    },
+    {
+      "video_id": "tFsp5bpKwdk",
+      "title": "The State of Backstage in 2026 - Ben Lambert & Patrik Oldsberg, Spotify",
+      "duration_s": 1832,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Patrik Oldsberg",
+        "Ben Lambert"
+      ],
+      "session_title": "The State of Backstage in 2026"
+    },
+    {
+      "video_id": "tLK5jyhQOgA",
+      "title": "Make GenAI Production-Ready With Kubernetes Patterns - Roland Huss, Red Hat & Bilgin Ibryam, Diagrid",
+      "duration_s": 1715,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Bilgin Ibryam",
+        "Roland Huss"
+      ],
+      "session_title": "Make GenAI Production-Ready With Kubernetes Patterns"
+    },
+    {
+      "video_id": "ttGYcUFCok0",
+      "title": "Keynote: The Future of Cloud Native Is… Agentic - Lin Sun, Head of Open Source, Solo.io",
+      "duration_s": 940,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Lin Sun"
+      ],
+      "session_title": "Keynote: The Future of Cloud Native Is… Agentic"
+    },
+    {
+      "video_id": "uGhHeYZ4zGg",
+      "title": "Pull Request Wars: The Flux Awakens - Ephemeral Kubernetes Environ... Matteo Bianchi & Stefan Prodan",
+      "duration_s": 1721,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Stefan Prodan",
+        "Matteo Bianchi"
+      ],
+      "session_title": "Pull Request Wars: The Flux Awakens - Ephemeral Kubernetes Environments Strike Back"
+    },
+    {
+      "video_id": "uYxY04HJI0w",
+      "title": "Solving Industrial Challenges With KubeEdge: A Post-Graduation... Yue Bao, Hongbing Zhang & Yin Ding",
+      "duration_s": 1555,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Yin Ding",
+        "Yue Bao",
+        "Hongbing Zhang"
+      ],
+      "session_title": "Solving Industrial Challenges With KubeEdge: A Post-Graduation Report"
+    },
+    {
+      "video_id": "vGjiXGdax98",
+      "title": "Disaster Resilient Trino on Kubernetes: Multi-Cluster Setup With Karma... Sung Yun & Antoine Marthey",
+      "duration_s": 1884,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Sung Yun",
+        "Antoine Marthey"
+      ],
+      "session_title": "Disaster Resilient Trino on Kubernetes: Multi-Cluster Setup With Karmada and Trino Gateway"
+    },
+    {
+      "video_id": "vINwfpvvpKI",
+      "title": "Multi-Network Step-by-Step: Enabling SR-IOV Support From Kubernetes... Masaharu Kanda & Lionel Jouin",
+      "duration_s": 2154,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Lionel Jouin",
+        "Masaharu Kanda"
+      ],
+      "session_title": "Multi-Network Step-by-Step: Enabling SR-IOV Support From Kubernetes Network (DRA) Drivers"
+    },
+    {
+      "video_id": "vSW29xvdq1A",
+      "title": "Schema Inference and Automation: A New Era for Telemetry Mana... Nicolas Takashi & Arthur Silva Sens",
+      "duration_s": 1996,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Arthur Silva Sens",
+        "Nicolas Takashi"
+      ],
+      "session_title": "Schema Inference and Automation: A New Era for Telemetry Management"
+    },
+    {
+      "video_id": "vi_VhZLWs9k",
+      "title": "Sandbox Operator: Enabling Session-Aware, Efficient MCP Tool Execution... Mingshan Zhao & Zhen Zhang",
+      "duration_s": 1926,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Zhen Zhang",
+        "Mingshan Zhao"
+      ],
+      "session_title": "Sandbox Operator: Enabling Session-Aware, Efficient MCP Tool Execution in Kubernetes"
+    },
+    {
+      "video_id": "x3tS2SzpA1c",
+      "title": "Tutorial: Building Intelligent Apps with RAG on Kube... Cedric C, Natale V, Christopher N & Legare K",
+      "duration_s": 4036,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Natale Vinto",
+        "Christopher Nuland",
+        "Cedric Clyburn",
+        "Legare Kerrison"
+      ],
+      "session_title": "📚 Tutorial: Building Intelligent Apps with RAG on Kubernetes: From Raw Data to Real-Time Insights"
+    },
+    {
+      "video_id": "xLum3amp6h0",
+      "title": "Optimizing LLM Inference for the Rest of Us - Abdel Sghiouar, Google",
+      "duration_s": 1956,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Abdel Sghiouar"
+      ],
+      "session_title": "Optimizing LLM Inference for the Rest of Us"
+    },
+    {
+      "video_id": "ycnDgULCHTA",
+      "title": "Cutting Metrics Traffic, Cutting Costs: The AZ-Aware Observ... Iris Dyrmishi & Rodrigo Fior Kuntzer",
+      "duration_s": 1851,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Rodrigo Fior Kuntzer",
+        "Iris Dyrmishi"
+      ],
+      "session_title": "Cutting Metrics Traffic, Cutting Costs: The AZ-Aware Observability Blueprint"
+    },
+    {
+      "video_id": "yeGhei0-bDA",
+      "title": "Intelligent Routing for Optimized Inference - Antonio Berben, Solo.io & Felipe Vicens, Telefonica",
+      "duration_s": 2017,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Felipe Vicens",
+        "Antonio Berben"
+      ],
+      "session_title": "Intelligent Routing for Optimized Inference"
+    },
+    {
+      "video_id": "zFH3II2vdUo",
+      "title": "Hack Me If You Can: Learning Kubernetes Security Through a Role-P... Aoi Takahashi & Keita Mochizuki",
+      "duration_s": 1734,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Aoi Takahashi",
+        "Keita Mochizuki"
+      ],
+      "session_title": "Hack Me If You Can: Learning Kubernetes Security Through a Role-Play Battle"
+    },
+    {
+      "video_id": "zjCFSEVvaX4",
+      "title": "Dragonfly V2.4.0 - Intro, Updates, Data Distribution in AI Infrastructure - Wenbo Qi & Chenyu Zhang",
+      "duration_s": 1687,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Wenbo Qi",
+        "Chenyu Zhang"
+      ],
+      "session_title": "Dragonfly V2.4.0 - Intro, Updates, Data Distribution in AI Infrastructure"
+    },
+    {
+      "video_id": "ztOeqNGaL3g",
+      "title": "AI-Powered Cloud Native Modernization: From Real Challe... Savitha R, Daniel O, Kenneth K & Duncan D",
+      "duration_s": 1818,
+      "label": "KubeCon EU 2026",
+      "speakers": [
+        "Daniel Oh",
+        "Savitha Raghunathan",
+        "Duncan Doyle",
+        "Kenneth Kilty"
+      ],
+      "session_title": "AI-Powered Cloud Native Modernization: From Real Challenges to Concrete Solutions"
+    }
+  ]
+}

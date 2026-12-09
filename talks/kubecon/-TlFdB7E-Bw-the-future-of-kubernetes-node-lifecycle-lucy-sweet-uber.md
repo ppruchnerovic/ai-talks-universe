@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Lucy Sweet"]
+speakers: ["Dawn Chen", "Lucy Sweet"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 32
 published_at: 2026-04-09T05:21:40Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Future of Kubernetes Node Lifecycle - Lucy Sweet, Uber & Dawn Chen, Google
 
-**Lucy Sweet**
+**Dawn Chen, Lucy Sweet**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `32 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Manfred Moser"]
 channel: "The Linux Foundation"
 duration_min: 32
 published_at: 2026-06-03T18:19:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Sponsored Session: Driftless: An Open Source Agentic Reconciliation Framework Prove... Manfred Moser
 
-**Speaker not identified**
+**Manfred Moser**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `32 min`
 

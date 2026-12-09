@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Amy Chen"]
+speakers: ["Amy Chen", "Gabe Saba"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 32
 published_at: 2026-04-09T05:27:21Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Instrumenting Kueue Scheduling for ML Training - Amy Chen, CoreWeave & Gabriel Saba, Google
 
-**Amy Chen**
+**Amy Chen, Gabe Saba**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `32 min`
 

@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Mauro Morales", "Jordan Karapanagiotis"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 27
 published_at: 2026-04-09T05:20:37Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Cloud Native at the Far(m) Edge: Running Kubernetes and AI... Mauro Morales & Jordan Karapanagiotis
 
-**Speaker not identified**
+**Mauro Morales, Jordan Karapanagiotis**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `27 min`
 

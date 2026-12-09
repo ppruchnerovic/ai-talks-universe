@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Sanjay Chatterjee", "Madhav Bhargava"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 32
 published_at: 2026-04-09T05:28:39Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Towards Building an Open Source AI Reference Stack for EU Sov... Madhav Bhargava & Sanjay Chatterjee
 
-**Speaker not identified**
+**Sanjay Chatterjee, Madhav Bhargava**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `32 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Ezequiel Lanza"]
 channel: "The Linux Foundation"
 duration_min: 32
 published_at: 2026-06-03T18:23:09Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Image To Itinerary: Multimodal Agentic Travel Planning With MCP, A2A, and Bee... Ezequiel Lanza
 
-**Speaker not identified**
+**Ezequiel Lanza**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `32 min`
 

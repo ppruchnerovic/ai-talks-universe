@@ -966,13 +966,82 @@ check("sched: somebody else in the byline is a speaker-conflict", ("sched03", "s
 check("sched: a company the agenda does not print is a speaker-conflict", ("sched04", "speaker-conflict") in why_t(sr), show(sr))
 check("sched: people at two companies match when both are the agenda's", ("sched05", "DNS Tracing & Metrics Via eBPF in OpenTelemetry") in ids(sr), show(sr))
 check("sched: another event's upload never pairs with this event's session (edition)", ("sched06", "no-session") in why_t(sr), show(sr))
-check("sched: a title cut with '...' stays unmatched (the bar is the exact title)", ("sched07", "no-session") in why_t(sr), show(sr))
+check("sched: a title cut with '...' before its speaker matches the start of the agenda title (D3 exception)",
+      ("sched07", "Peeking Into the GPU Black Box: Continuous Profiling on Kubernetes With eBPF") in ids(sr), show(sr))
 check("sched: an upload before the session is not its recording", ("sched08", "no-session") in why_t(sr), show(sr))
 check("sched: one speaker of five, with the agenda's company, matches",
       ids(A.match_sessions(s_in, [st[8]], 2026, SV))
       == [("sched09", "From Active To Archive: Shepherding Repositories Through Their Sunset")])
 check("sched: two uploads of one session are both ambiguous", ("sched09", "ambiguous") in why_t(sr) and ("sched10", "ambiguous") in why_t(sr), show(sr))
 check("sched: a first name alone in the byline is somebody else", ("sched11", "speaker-conflict") in why_t(sr), show(sr))
+
+# The "..." rule (second D3 exception, maintainer's answer of 2026-12-09):
+# "Head... Names" may match the start of the bare agenda title.
+CUT_S = "Addressing Non-Deterministic Scheduling: Introducing a Simulator for Batch Workloads"
+CUT_SP = ["Ajay Sundar Karuppasamy", "Sreeram Venkitesh", "Karthik Narayanan", "Priyanka Saggu"]
+GB_S = "A Deep Dive on How To Leverage the NVIDIA GB200 for Ultra-Fast Training"
+GB_SP = ["Kevin Klues", "Jan-Philip Gehrcke"]
+KUT = "Addressing Non-Deterministic Scheduling: Introducing... Ajay K, Sreeram V, Karthik N & Priyanka S"
+GBT = "A Deep Dive on How To Leverage the NVIDIA GB200 for Ultra-Fast... Kevin Klues & Jan-Philip Gehrcke"
+
+
+def cses(title, speakers, edition=KE, date="2026-03-24"):
+    return dict(ses(title, speakers, date), edition=edition)
+
+
+def cut_ids(sessions, talks):
+    r = A.match_sessions(sessions, talks, 2026, SV)
+    return ids(r), why_t(r), r
+
+
+check("sched cut: the variant offers the head and the names after the last '...'",
+      ("Addressing Non-Deterministic Scheduling: Introducing", "Ajay K, Sreeram V, Karthik N & Priyanka S", None, "cut") in SV(KUT), repr(SV(KUT)))
+check("sched cut: a title without '...' offers no cut claim",
+      [v for v in SV("Peeking Into the GPU Black Box - Zahari Dichev") if v[3] == "cut"] == [])
+check("sched cut: '...' with nothing after it offers no cut claim",
+      [v for v in SV("Installed an MCP Server... ") if v[3] == "cut"] == [])
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut01", GBT, KE)])
+check("sched cut: full names after '...' match", ("cut01", GB_S) in i_, show(r_))
+i_, w_, r_ = cut_ids([cses(CUT_S, CUT_SP)], [stalk("cut02", KUT, KE)])
+check("sched cut: short 'First L' names ('Ajay K' for Ajay Sundar Karuppasamy) match", ("cut02", CUT_S) in i_, show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut03", GBT.replace("Kevin Klues", "Kevin Smith"), KE)])
+check("sched cut: a name that is not a speaker rejects the pair", i_ == [] and ("cut03", "no-session") in w_, show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut04", GBT.replace("Kevin Klues", "Kevin X"), KE)])
+check("sched cut: a short name whose initial is not the speaker's surname rejects", i_ == [], show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut05", GBT.replace("Jan-Philip Gehrcke", "Kevin K"), KE)])
+check("sched cut: two names for one speaker reject (each a different speaker)", i_ == [], show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut06", GBT.replace("Kevin Klues & Jan-Philip Gehrcke", "Kevin"), KE)])
+check("sched cut: a first name alone in a short title is not a cut-off name", i_ == [], show(r_))
+LEONA = "Cloud Native Theater | EnvoyCon: The End of a Deprecated Era... Erica H, Kateryna N, Yan A, Rohit A & Leona"
+LEONA_S = "Cloud Native Theater | EnvoyCon: The End of a Deprecated Era and the Start of the Next"
+LEONA_SP = ["Erica Hughberg", "Kateryna Nezdolii", "Yan Avlasov", "Rohit Agrawal", "Leonardo Mazzocchi"]
+i_, w_, r_ = cut_ids([cses(LEONA_S, LEONA_SP)], [stalk("cut07", LEONA, KE)])
+check(f"sched cut: the last name of a {len(LEONA)}-character title may be cut to the start of a first name",
+      ("cut07", LEONA_S) in i_, show(r_))
+i_, w_, r_ = cut_ids([cses(LEONA_S, LEONA_SP)], [stalk("cut08", LEONA.replace("Leona", "Mazzo"), KE)])
+check("sched cut: a cut-off name must start the first name, not the surname", i_ == [], show(r_))
+SHORTH = "Kubeflow in Cloud Native AI... Johnu G"
+i_, w_, r_ = cut_ids([cses("Kubeflow in Cloud Native AI: Orchestrating Pipelines", ["Johnu George"])], [stalk("cut09", SHORTH, KE)])
+check(f"sched cut: a head under 30 characters never matches ({len(A.normalise_title(SHORTH.split('...')[0]))})",
+      i_ == [], show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP), cses(GB_S + " at Scale", GB_SP, date="2026-03-25")], [stalk("cut10", GBT, KE)])
+check("sched cut: two sessions qualify, nothing is matched (ambiguous)",
+      i_ == [] and ("cut10", "ambiguous") in w_, show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut11", GBT, KE), stalk("cut12", GBT.replace("Kevin Klues & ", ""), KE)])
+check("sched cut: two uploads for one session, neither is matched",
+      i_ == [] and ("cut11", "ambiguous") in w_ and ("cut12", "ambiguous") in w_, show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut13", GBT, KE), stalk("cut14", GB_S + " - Kevin Klues", KE)])
+check("sched cut: a session another upload has by its exact title is not taken by the cut rule",
+      i_ == [("cut14", GB_S)], show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut15", GBT, KF)])
+check("sched cut: another edition's upload never matches", i_ == [] and ("cut15", "no-session") in w_, show(r_))
+i_, w_, r_ = cut_ids([cses(GB_S, GB_SP)], [stalk("cut16", GBT, KE, pub="2026-03-01T12:00:00Z")])
+check("sched cut: an upload before the session never matches", i_ == [], show(r_))
+i_, w_, r_ = cut_ids([cses("Something Else Entirely About GPUs and Training", GB_SP)],
+                     [stalk("cut17", GBT.replace("...", " Clusters..."), KE)])
+check("sched cut: a head that is not the start of the agenda title never matches", i_ == [], show(r_))
+check("sched cut: an upload '...Or Not - Name, Company' is read as a byline, not a cut",
+      not A._cut_names("Or Not - Lahari Chowtoori, Amazon Web Services", ["Lahari Chowtoori"], 97))
 check("sched: the three Sched adapters share one parser and one variants function",
       {A.ADAPTERS[c]["parse"] for c in ("kubecon", "lf-ai-dev", "mcp-dev-summit")} == {A.parse_sched}
       and {A.ADAPTERS[c]["variants"] for c in ("kubecon", "lf-ai-dev", "mcp-dev-summit")} == {A.sched_variants})

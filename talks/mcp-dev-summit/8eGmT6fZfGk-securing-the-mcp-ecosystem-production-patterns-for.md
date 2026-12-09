@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Lisa Tagliaferri", "Trevor Dunlap"]
 channel: "Agentic AI Foundation"
 duration_min: 20
 published_at: 2026-04-13T23:16:13Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Securing the MCP Ecosystem: Production Patterns for Transparency... Lisa Tagliaferri & Trevor Dunlap
 
-**Speaker not identified**
+**Lisa Tagliaferri, Trevor Dunlap**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `20 min`
 

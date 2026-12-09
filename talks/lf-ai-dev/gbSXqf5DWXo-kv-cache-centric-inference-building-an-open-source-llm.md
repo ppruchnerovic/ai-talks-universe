@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Martin Hickey"]
 channel: "The Linux Foundation"
 duration_min: 50
 published_at: 2026-06-03T18:15:12Z
@@ -21,7 +21,7 @@ transcript: true
 
 # KV-Cache Centric Inference: Building an Open Source LLM Serving Platform Around Sta... Martin Hickey
 
-**Speaker not identified**
+**Martin Hickey**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `50 min`
 

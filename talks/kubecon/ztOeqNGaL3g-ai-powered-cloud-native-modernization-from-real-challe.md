@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Daniel Oh", "Savitha Raghunathan", "Duncan Doyle", "Kenneth Kilty"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 30
 published_at: 2026-04-09T05:21:44Z
@@ -21,7 +21,7 @@ transcript: true
 
 # AI-Powered Cloud Native Modernization: From Real Challe... Savitha R, Daniel O, Kenneth K & Duncan D
 
-**Speaker not identified**
+**Daniel Oh, Savitha Raghunathan, Duncan Doyle, Kenneth Kilty**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `30 min`
 

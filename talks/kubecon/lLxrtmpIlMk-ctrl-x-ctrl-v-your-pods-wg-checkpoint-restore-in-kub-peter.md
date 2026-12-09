@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Adrian Reber", "Peter Hunt", "Viktória Spišaková", "Radostin Stoyanov"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 34
 published_at: 2026-04-09T05:17:23Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Ctrl-X, Ctrl-V Your Pods: WG Checkpoint Restore in Kub... Peter H, Adrian R, Radostin S & Viktória S
 
-**Speaker not identified**
+**Adrian Reber, Peter Hunt, Viktória Spišaková, Radostin Stoyanov**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `34 min`
 

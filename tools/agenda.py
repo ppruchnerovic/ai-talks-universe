@@ -159,6 +159,74 @@ def _start_hits(talk: dict, rest: str, prefix: str | None, sessions: list[dict],
     return sorted(hits)
 
 
+def _cut_name_fits(part: tuple[str, ...], speaker: tuple[str, ...], last_cut: bool) -> bool:
+    """One name after "..." against one speaker: the full name, or "First L"
+    (the first name equal, the surname starting with the initial). A name the
+    title limit cut off (`last_cut`, one word) counts only as the start of the
+    speaker's first name ("Leona" for Leonardo)."""
+    if not part or not speaker:
+        return False
+    if part == speaker:
+        return True
+    if (len(part) == 2 and len(part[1]) == 1 and len(speaker) >= 2
+            and part[0] == speaker[0] and speaker[-1].startswith(part[1])):
+        return True
+    return last_cut and len(part) == 1 and speaker[0].startswith(part[0])
+
+
+def _cut_names(names: str, speakers: list[str], title_len: int) -> bool:
+    """True when every name after "..." is one of the session's speakers, each
+    a different one (see _cut_name_fits). Only the last name of a title of
+    YT_CUT_MIN characters or more may be cut short."""
+    parts = _byline_parts(names)
+    known = [k for k in (_person(s) for s in speakers) if k]
+    if not parts or len(parts) > len(known):
+        return False
+    fits = [{n for n, k in enumerate(known)
+             if _cut_name_fits(p, k, i == len(parts) - 1 and title_len >= YT_CUT_MIN)}
+            for i, p in enumerate(parts)]
+
+    def assign(i: int, used: frozenset) -> bool:
+        return i == len(fits) or any(assign(i + 1, used | {n}) for n in fits[i] - used)
+
+    return assign(0, frozenset())
+
+
+def _cut_hits(talk: dict, head: str, names: str | None, sessions: list[dict],
+              by_title: dict[str, list[int]]) -> list[int]:
+    """Sessions whose bare agenda title starts with the head of an upload
+    "Head... Names" (the second D3 exception, the maintainer's answer of
+    2026-12-09 for the Sched conferences).
+
+    The normalised head is at least START_MIN characters and the start of the
+    session's bare agenda title; every name after "..." is one of that
+    session's speakers, each a different one (_cut_names); date, edition and
+    the agenda's `video_id` reject as for an exact title. The names only
+    reject, the head makes the pair. The caller counts it only when this
+    returns exactly one session and no other talk is a candidate for it.
+    """
+    key = normalise_title(head)
+    if not names or len(key) < START_MIN:
+        return []
+    full = " ".join((talk.get("title") or "").split())
+    published = (talk.get("published_at") or "")[:10]
+    hits = []
+    for agenda_title, idx in by_title.items():
+        if not agenda_title.startswith(key):
+            continue
+        for i in idx:
+            s = sessions[i]
+            if published and published < s["date"][:10]:
+                continue
+            if s.get("edition") and talk.get("edition") != s["edition"]:
+                continue
+            if s.get("video_id") and s["video_id"] != talk.get("id"):
+                continue
+            if _cut_names(names, s["speakers"], len(full)):
+                hits.append(i)
+    return sorted(hits)
+
+
 def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
                    variants=None) -> dict:
     """Match agenda sessions onto talks of one year by exact normalised title.
@@ -200,6 +268,9 @@ def match_sessions(sessions: list[dict], talks: list[dict], year: int = 2026,
             kind = rest[1] if len(rest) > 1 else None
             if kind == "start":
                 starts[j].update(_start_hits(t, candidate, prefix, sessions, by_title))
+                continue
+            if kind == "cut":
+                starts[j].update(_cut_hits(t, candidate, prefix, sessions, by_title))
                 continue
             for i in by_title.get(normalise_title(candidate), ()):
                 s = sessions[i]
@@ -735,6 +806,7 @@ SCHED_PERSON_RE = re.compile(r'<div class="sched-person-session">.*?<h2><a [^>]*
 SCHED_PARTS_RE = re.compile(r"\s*(?:&|,|;|\+|\band\b)\s*", re.I)
 SCHED_BYLINE_RE = re.compile(r"^(.*\S)\s*-\s+(.+)$")     # the last " - ", or "Title- Name"
 SCHED_NOTE_RE = re.compile(r"\s*\[[^\]]*\]\s*$")          # "[Pre-Registration Required, …]"
+SCHED_CUT_RE = re.compile(r"^(.*\S)\s*(?:\.\.\.|…)\s*(\S.*)$")   # "Head... Names", the last "..."
 
 
 def _byline_parts(byline: str) -> list[tuple[str, ...]]:
@@ -793,11 +865,20 @@ def sched_variants(title: str) -> list[tuple]:
     The byline is a `"byline"` claim (fourth element): every person or company
     it names must be one of the session's speakers or one of the companies
     the agenda prints in its own title, and at least one must be a speaker
-    (see _byline_names). A title cut short with "..." before the names is not
-    undone: what was cut cannot be read, and the bar stays the exact title.
+    (see _byline_names). A title cut short with "..." before the names
+    ("Head... Names", the last "...") offers its head as a `"cut"` claim: it
+    may match the start of the agenda title only under _cut_hits (the second
+    D3 exception). No "..." or no names after it offers nothing.
     """
-    m = SCHED_BYLINE_RE.match(" ".join((title or "").split()))
-    return [(m.group(1), m.group(2), None, "byline")] if m else []
+    t = " ".join((title or "").split())
+    out = []
+    m = SCHED_BYLINE_RE.match(t)
+    if m:
+        out.append((m.group(1), m.group(2), None, "byline"))
+    c = SCHED_CUT_RE.match(t)
+    if c:
+        out.append((c.group(1), c.group(2), None, "cut"))
+    return out
 
 
 def _byline_names(byline: str, session: dict) -> bool:

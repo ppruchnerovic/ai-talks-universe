@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Ben Lambert", "Patrik Oldsberg"]
+speakers: ["Patrik Oldsberg", "Ben Lambert"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 31
 published_at: 2026-04-09T05:23:12Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The State of Backstage in 2026 - Ben Lambert & Patrik Oldsberg, Spotify
 
-**Ben Lambert, Patrik Oldsberg**
+**Patrik Oldsberg, Ben Lambert**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `31 min`
 

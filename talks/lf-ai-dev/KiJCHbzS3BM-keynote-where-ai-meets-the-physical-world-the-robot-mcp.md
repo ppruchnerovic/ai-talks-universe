@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Rohit John Varghese"]
 channel: "The Linux Foundation"
 duration_min: 15
 published_at: 2026-06-03T18:22:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Keynote: Where AI Meets the Physical World: The Robot MCP Ecosystem as an Ope... Rohit John Varghese
 
-**Speaker not identified**
+**Rohit John Varghese**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `15 min`
 

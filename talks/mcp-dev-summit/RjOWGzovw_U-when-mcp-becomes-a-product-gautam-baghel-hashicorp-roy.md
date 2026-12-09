@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: ["Gautam Baghel"]
+speakers: ["Roy Derks", "Gautam Baghel"]
 channel: "Agentic AI Foundation"
 duration_min: 23
 published_at: 2026-04-13T23:18:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # When MCP Becomes a Product - Gautam Baghel, HashiCorp & Roy Derks, IBM
 
-**Gautam Baghel**
+**Roy Derks, Gautam Baghel**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `23 min`
 

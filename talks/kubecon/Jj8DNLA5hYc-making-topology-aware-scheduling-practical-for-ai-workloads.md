@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Weizhou Lan"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 24
 published_at: 2026-04-09T05:19:53Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Making Topology-Aware Scheduling Practical for AI Workloads: From Discovery to Simula... Weizhou Lan
 
-**Speaker not identified**
+**Weizhou Lan**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `24 min`
 

@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Kevin Klues", "Fan Zhang", "Alay Patel"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 33
 published_at: 2026-04-09T05:20:35Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Cloud Native Theater | KubeVirt Summit: KubeVirt on GB200: Vi... Fan Zhang, Kevin Klues & Alay Patel
 
-**Speaker not identified**
+**Kevin Klues, Fan Zhang, Alay Patel**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `33 min`
 

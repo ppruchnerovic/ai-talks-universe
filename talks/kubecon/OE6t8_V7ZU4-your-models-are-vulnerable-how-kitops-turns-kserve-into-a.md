@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Brad Micklea", "Gavrish Prabhu"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 52
 published_at: 2026-04-09T05:25:42Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Your Models Are Vulnerable: How KitOps Turns KServe Into a Zero-Tru... Brad Micklea & Gavrish Prabhu
 
-**Speaker not identified**
+**Brad Micklea, Gavrish Prabhu**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `52 min`
 

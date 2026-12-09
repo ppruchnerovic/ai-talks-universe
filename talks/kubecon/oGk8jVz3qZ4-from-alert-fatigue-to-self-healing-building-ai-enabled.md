@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Yury Tsarev", "Nuno Guedes"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 30
 published_at: 2026-04-09T05:28:43Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Alert Fatigue To Self-Healing: Building AI-Enabled Control Planes... Nuno Guedes & Yury Tsarev
 
-**Speaker not identified**
+**Yury Tsarev, Nuno Guedes**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `30 min`
 

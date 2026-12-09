@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Constanze Roedig", "Markus Gierlinger", "Teodor Janez Podobnik"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 83
 published_at: 2026-04-09T05:29:38Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Tutorial: Attack Defense: Leverage eBPF To Reveal Attack Flows... Constanze R, Markus G & Teodor P
 
-**Speaker not identified**
+**Constanze Roedig, Markus Gierlinger, Teodor Janez Podobnik**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `83 min`
 

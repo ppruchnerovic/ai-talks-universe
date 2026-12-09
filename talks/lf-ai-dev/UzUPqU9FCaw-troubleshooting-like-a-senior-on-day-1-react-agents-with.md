@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Bohyun Choi", "Woobin Hwang", "TaeJi Kim"]
 channel: "The Linux Foundation"
 duration_min: 41
 published_at: 2026-06-03T18:23:58Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Troubleshooting Like a Senior on Day 1: ReAct Agents With... Bohyun Choi, Woobin Hwang & TaeJi Kim
 
-**Speaker not identified**
+**Bohyun Choi, Woobin Hwang, TaeJi Kim**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `41 min`
 
