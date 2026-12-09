@@ -782,6 +782,20 @@ credits a minute to transcribe audio. Talks over 20 minutes come back as a job
 the fetcher polls — which here is most of them, since it takes the longest
 talks first.
 
+**Captions turned off by the uploader: `--source supadata-generate`.** A video
+with no caption track at all is a miss on every route above. Supadata can
+transcribe its audio instead (`mode=generate`), at **2 credits a minute**
+rather than one a talk, so this route is never part of `auto`/`exact`, never
+runs under CI or `refresh_local.sh`, refuses to start without `--limit`, and
+only ever spends on talks `_misses.json` already lists (never a members-only
+one, never one whose generate already failed). Files say `source: "supa-gen"`;
+each run appends its spend to the monthly credit ledger
+(`specs/transcripts.md` §"The generate route"):
+
+```bash
+python3 fetch_transcripts.py --source supadata-generate --min-year 2026 --limit 5
+```
+
 **Once `--probe` says the IP is spent, ask for `--source supadata` by name.**
 `--source exact` will still get there, but it pays a refused
 `youtube-transcript-api` call and a yt-dlp subprocess on every talk before it

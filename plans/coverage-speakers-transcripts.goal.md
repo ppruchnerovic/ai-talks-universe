@@ -33,7 +33,11 @@ Turn backstop: 60 per session, 40 per milestone.
   one 1-video smoke run (pre-approved 2026-11-09). S8: 5-video pilot, then
   batches up to 300 credits a day; the spend is pre-approved (2026-11-09) up to
   that cap, so no session waits for an OK. The "Stop and ask" lines of S7 and
-  S8 still apply.
+  S8 still apply. **S7's price check fired (2026-12-09):** generate costs 2
+  credits a minute, and the 52 non-members-only 2026 misses are 1,292 minutes
+  (~2,584 credits, not ≤300). S7 built the route without spending; **S8 must
+  not spend until the maintainer has answered** which misses to transcribe
+  (options A-D in the S7 progress row) and written the answer here.
 - **D5 Coverage report:** extend `tools/refresh_report.py` (no new tool).
 - **D6 Restricted sites:** S2's research flags robots.txt or terms problems;
   stop and ask before fetching any flagged site. Answered by the maintainer on

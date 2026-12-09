@@ -287,7 +287,7 @@ erDiagram
         string video_id
         string language "the track's real language, never a lie"
         string timing "exact | estimated"
-        string source "yt | ytdlp | supa | kome | infoq | import"
+        string source "yt | ytdlp | supa | supa-gen | kome | infoq | import"
         int word_count
         list segments "start, duration, text"
     }
