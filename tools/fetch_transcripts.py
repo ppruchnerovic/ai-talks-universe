@@ -699,6 +699,16 @@ def _gen_job_set(video_id: str, job: str | None) -> None:
             raise
 
 
+def _gen_jobs_prune(misses: dict) -> None:
+    """Forget the jobs whose outcome is on disk: a transcript, or a generate miss."""
+    with _gen_jobs_lock:
+        jobs = _gen_jobs_load()
+    for vid in list(jobs):
+        if atu.transcript_path(vid).exists() or str(
+                (misses.get(vid) or {}).get("detail") or "").startswith(GENERATE_FAILED):
+            _gen_job_try(vid, None)
+
+
 def _gen_job_try(video_id: str, job: str | None) -> None:
     """_gen_job_set, but a cache that cannot be written costs nothing.
 
@@ -741,7 +751,8 @@ def _gen_submit(video_id: str, key: str) -> tuple[int, dict]:
                 billed = _billed(resp)
                 # Recorded before the body is read: the header is the charge,
                 # whether or not the rest of the answer arrives.
-                _generate_charged[video_id] = max(_generate_charged.get(video_id, 0), billed)
+                prev = _generate_charged.get(video_id)
+                _generate_charged[video_id] = max(prev or 0, billed)
                 body = resp.read().decode("utf-8")
         except urllib.error.HTTPError as e:
             if e.code == 429:
@@ -763,20 +774,28 @@ def _gen_submit(video_id: str, key: str) -> tuple[int, dict]:
             last = e
             continue
         except (urllib.error.URLError, ConnectionRefusedError, socket.gaierror) as e:
-            reason = getattr(e, "reason", e)
-            if isinstance(reason, (socket.gaierror, ConnectionRefusedError)):
-                # The request never left: no name, or nobody listening. Not
-                # charged, so retried like a 5xx.
-                last = e
-                continue
-            _generate_charged.setdefault(video_id, 0)
-            raise TransientError(f"supadata generate: {type(e).__name__} after submitting, "
-                                 f"not resent ({str(e)[:100]})") from None
+            # urllib wraps in URLError only what fails while connecting, in the
+            # TLS handshake or while sending (AbstractHTTPHandler.do_open);
+            # waiting for the answer fails bare, below. So the request never
+            # reached Supadata: not charged, retried like a 5xx.
+            last = e
+            continue
         except (TimeoutError, ConnectionError, http.client.HTTPException) as e:
             _generate_charged.setdefault(video_id, 0)
             raise TransientError(f"supadata generate: {type(e).__name__} after submitting, "
                                  f"not resent ({str(e)[:100]})") from None
+        except BaseException:
+            # Ctrl-C, or anything else, while the request was in flight: it may
+            # have been accepted, so it is counted rather than lost.
+            _generate_charged.setdefault(video_id, 0)
+            raise
         if body.lstrip()[:9].lower().startswith(("<!doctype", "<html")):
+            # A proxy between here and there answered instead (the Zscaler
+            # interstitial): the request never reached Supadata.
+            if prev is None:
+                _generate_charged.pop(video_id, None)
+            else:
+                _generate_charged[video_id] = prev
             raise TransientError("supadata: an intercepting proxy returned HTML, not the "
                                  "API's JSON — see the UA note at the top of this file")
         try:
@@ -839,7 +858,9 @@ def fetch_supadata_generate(video_id: str, key: str,
             if "is gone" in str(e):
                 _gen_job_try(video_id, None)
             raise
-        _gen_job_try(video_id, None)
+        # The id stays cached until the outcome is on disk (run_generate's
+        # _gen_jobs_prune): a save that fails or a run interrupted now must
+        # be able to fetch this result again rather than buy it twice.
         if data.get("status") == "failed":
             err = data.get("error")
             if isinstance(err, dict):
@@ -847,6 +868,8 @@ def fetch_supadata_generate(video_id: str, key: str,
             raise LookupError(f"{GENERATE_FAILED}job failed ({str(err)[:120]})")
 
     content = data.get("content")
+    if isinstance(content, list):
+        content = [c for c in content if isinstance(c, dict)]    # a null item is no text
     first = content[0] if isinstance(content, list) and content and isinstance(content[0], dict) else {}
     lang = named_lang(data.get("lang") or first.get("lang"))
     total = float(duration_s if duration_s is not None else _gen_durations.get(video_id) or 0)
@@ -1170,6 +1193,15 @@ def save_misses(misses: dict, fresh: dict) -> None:
     is on disk (a retried miss that now has captions), never because this run
     did not look at it. Both dicts are updated in place.
     """
+    for vid, new in fresh.items():
+        # A caption route's verdict on a retried talk replaces the entry, but
+        # must not wipe the record that a paid generate already failed on it:
+        # without it select_generate() would buy the same verdict again.
+        old = misses.get(vid) or {}
+        mark = old.get("generate_failed") or (
+            old.get("detail") if str(old.get("detail") or "").startswith(GENERATE_FAILED) else None)
+        if mark and not str(new.get("detail") or "").startswith(GENERATE_FAILED):
+            new["generate_failed"] = mark
     misses.update(fresh)
     for vid in [v for v in misses if atu.transcript_path(v).exists()]:
         del misses[vid]
@@ -1259,7 +1291,8 @@ def select_generate(talks: list[dict], args, misses: dict) -> list[dict]:
         detail = str(miss.get("detail") or "")
         if MEMBERS_ONLY in detail:
             continue
-        if detail.startswith(GENERATE_FAILED) and not getattr(args, "retry_misses", False):
+        if ((detail.startswith(GENERATE_FAILED) or miss.get("generate_failed"))
+                and not getattr(args, "retry_misses", False)):
             continue
         if args.only and t["conference"] not in args.only:
             continue
@@ -1339,7 +1372,14 @@ def attempt(pool: Pool, t: dict, args, key: str | None, tries: int | None = None
                 raise
             if eg is not None and source in ("yt", "ytdlp"):
                 eg.fetched += 1
-            return save(t, segments, lang, generated, timing, source), timing, source
+            try:
+                words = save(t, segments, lang, generated, timing, source)
+            except OSError as e:
+                # This machine failed to write, which says nothing about the
+                # video: the talk stays retryable (a paid generate job is
+                # still cached and is fetched again, not bought again).
+                raise TransientError(f"could not save the transcript: {e}") from e
+            return words, timing, source
         finally:
             if eg is not None:
                 pool.release(eg)
@@ -1577,6 +1617,7 @@ def run_generate(talks, misses, fresh, pool, args, key) -> None:
             # failed generate left unrecorded would be bought again.
             save_misses(misses, fresh)
             print(f"done: {ok} fetched, {fail} missed. Misses recorded in {MISSES.name}")
+            _gen_jobs_prune(misses)
     if ok:
         print("Next:  python3 sync_catalog.py && python3 build_index.py")
 
