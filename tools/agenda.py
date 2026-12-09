@@ -897,6 +897,17 @@ def sched_variants(title: str) -> list[tuple]:
     return out
 
 
+def _company_cut(tail: str, company: str) -> int | None:
+    """Where `company` starts at the end of `tail`, compared case-folded, when
+    a separator ("," "&" ";" "+") precedes it; else None. The cut is found in
+    `tail` itself, since folding may change a length ("Maß" -> "mass")."""
+    want = company.casefold()
+    for i in range(1, len(tail)):
+        if tail[i:].casefold() == want:
+            return i if tail[:i].rstrip().endswith((",", "&", ";", "+")) else None
+    return None
+
+
 def _byline_names(byline: str, session: dict) -> bool:
     """True when every part of an upload's byline is one of the session's
     speakers or one of the companies its agenda title names, and at least one
@@ -910,8 +921,9 @@ def _byline_names(byline: str, session: dict) -> bool:
     # company.
     tail = byline.rstrip()
     for c in sorted((c for c in session.get("companies") or [] if c), key=len, reverse=True):
-        if len(tail) > len(c) and tail.casefold().endswith(c.casefold()) and tail[:-len(c)].rstrip().endswith((",", "&", ";", "+")):
-            byline = tail[:-len(c)].rstrip().rstrip(",&;+")
+        cut = _company_cut(tail, c)
+        if cut is not None:
+            byline = tail[:cut].rstrip().rstrip(",&;+")
             break
     parts = _byline_parts(byline)
     is_speaker = [_prefix_names(" ".join(p), speakers) for p in parts]

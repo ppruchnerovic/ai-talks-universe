@@ -1192,6 +1192,11 @@ i_, r_ = sid(PB, [talk("aiD", "Ship It — Michael Richman, cmd+ctrl", pub="2026
                   talk("aiF", "Ship It — Michael Richman, ctrl", pub="2026-08-14T12:00:00Z")], A.aie_variants)
 check("aie byline: a whole company in another case passes; its fragment still rejects (S5 discussion 2, F5)",
       sorted(j for j, _ in i_) == ["aiD", "aiE"], show(r_))
+MW = A.with_companies([ses("Ship It", ["Alex Roe"], "2026-06-30")], {"Alex Roe": "Maß+Werk"})
+i_, r_ = sid(MW, [talk("aiG", "Ship It — Alex Roe, MASS+WERK", pub="2026-08-14T12:00:00Z"),
+                  talk("aiH", "Ship It — Alex Roe, Werk", pub="2026-08-14T12:00:00Z")], A.aie_variants)
+check("aie byline: a whole company whose case folding changes its length ('Maß' / 'MASS') passes; a fragment rejects (S5 discussion 2, F5 round 2)",
+      [j for j, _ in i_] == ["aiG"], show(r_))
 AD = A.ADAPTERS["ai-engineer"]
 check("aie: every sessions page of the adapter has its speakers page for the companies",
       set(AD["companies"]) == {u for u, *_ in AD["sources"]} and AD["parse"] is A.parse_aie_sessions)
