@@ -977,6 +977,11 @@ def _gen_fetch(script):
     F._supadata_off.clear()
     if hasattr(F, "_generate_charged"):
         F._generate_charged.clear()
+    # A script that expects a submission is a new video: no job of an earlier
+    # call may be resumed. A script that starts with a poll keeps the cache.
+    if script and "mode=generate" in script[0][0] and hasattr(F, "GEN_JOBS"):
+        with contextlib.suppress(OSError):
+            pathlib.Path(F.GEN_JOBS).unlink()
     seen = serve(list(script))
     res, exc = _call(lambda: F.fetch_supadata_generate("VID", "K"))
     return res, exc, seen
