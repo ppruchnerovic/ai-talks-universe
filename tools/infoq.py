@@ -323,6 +323,29 @@ def match_existing(key: str, by_key: dict[str, str]) -> str | None:
     return hits.pop() if len(hits) == 1 else None
 
 
+# InfoQ sometimes gives a talk a new title for its YouTube channel, so no title
+# match can pair the two and the talk stays in the corpus twice: once under its
+# YouTube id with no captions, once as an iq- record with InfoQ's transcript.
+# Each pair here was checked by hand and maps an InfoQ presentation slug to its
+# YouTube id. It counts only while that id is in the catalogue.
+YOUTUBE_ALIASES = {
+    # QCon AI New York 2025, Adi Polak, 3,155 s on InfoQ and 3,156 s on YouTube.
+    # The upload ("Why Prompting Isn't Enough: Building Stateful AI
+    # Architecture") names the speaker in its description, and its captions are
+    # disabled.
+    "context-engineering-data": "0kZC1o4ttAQ",
+}
+
+
+def match_presentation(slug: str, key: str, by_key: dict[str, str]) -> str | None:
+    """The YouTube id of an InfoQ presentation: a hand-checked alias first,
+    then the title match."""
+    vid = YOUTUBE_ALIASES.get(slug)
+    if vid and vid in by_key.values():
+        return vid
+    return match_existing(key, by_key)
+
+
 def catalog_index(cat: dict) -> dict[str, str]:
     out: dict[str, str] = {}
     for vid, v in cat.get("videos", {}).items():
@@ -437,7 +460,7 @@ def run_edition(edition: dict, args, cat: dict, by_key: dict[str, str]) -> dict:
             continue
 
         key = title_key(talk["title"])
-        vid = match_existing(key, by_key)
+        vid = match_presentation(item["slug"], key, by_key)
         matched = vid is not None
         if not matched:
             vid = atu.INFOQ_ID_PREFIX + item["slug"]

@@ -1,28 +1,28 @@
 {
   "GMIWm5y90xA": {
     "conference": "code-with-claude",
-    "reason": "LookupError",
-    "detail": "yt-dlp: [info] There are no subtitles for the requested languages"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=GMIWm5y90xA! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "tuY2ChJIx48": {
     "conference": "code-with-claude",
-    "reason": "LookupError",
-    "detail": "yt-dlp: [info] There are no subtitles for the requested languages"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=tuY2ChJIx48! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "wI0ptqCSL0I": {
     "conference": "code-with-claude",
-    "reason": "LookupError",
-    "detail": "yt-dlp: [info] There are no subtitles for the requested languages"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=wI0ptqCSL0I! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "7xco5Qd2Oo8": {
     "conference": "code-with-claude",
-    "reason": "LookupError",
-    "detail": "yt-dlp: [info] There are no subtitles for the requested languages"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=7xco5Qd2Oo8! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "OFDm3T7pVlc": {
     "conference": "code-with-claude",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=OFDm3T7pVlc! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "izk2gYKpSSs": {
     "conference": "goto",
@@ -33,11 +33,6 @@
     "conference": "goto",
     "reason": "LookupError",
     "detail": "supadata: HTTP 403 {\"error\":\"forbidden\",\"message\":\"Forbidden\",\"details\":\"This video requires channel membership to access.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/for"
-  },
-  "0kZC1o4ttAQ": {
-    "conference": "qcon-infoq",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
   },
   "N9D_Z1n13DU": {
     "conference": "goto",
@@ -76,73 +71,63 @@
   },
   "fR-wgFYY9-Q": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=fR-wgFYY9-Q! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "t4mdfemRgp0": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=t4mdfemRgp0! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "YOxsU2HBjaI": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=YOxsU2HBjaI! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "vvGtdY8VQz4": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=vvGtdY8VQz4! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "Rcfhh-V7x2U": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Rcfhh-V7x2U! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "PGJp2nsEl_I": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=PGJp2nsEl_I! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "5yzQ6wjv-Xo": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=5yzQ6wjv-Xo! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "4yeO-165LRc": {
     "conference": "rsac",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=4yeO-165LRc! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "GezX9a_9bwI": {
     "conference": "databricks-dais",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=GezX9a_9bwI! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "Wmn7uPLFXm8": {
     "conference": "amld",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Wmn7uPLFXm8! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "P-rIeI6ynuM": {
     "conference": "kubecon",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=P-rIeI6ynuM! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "8v-EVF8u4OQ": {
     "conference": "nvidia-gtc",
     "reason": "LookupError",
     "detail": "supadata: HTTP 403 {\"error\":\"forbidden\",\"message\":\"Forbidden\",\"details\":\"Video is restricted (age-restricted or members-only)\",\"documentationUrl\":\"https://docs.supadata.ai/errors/"
-  },
-  "8eGmT6fZfGk": {
-    "conference": "mcp-dev-summit",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
-  },
-  "wfcGVGZKNoE": {
-    "conference": "lf-ai-dev",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
   },
   "km_DCKgXvws": {
     "conference": "goto",
@@ -181,23 +166,18 @@
   },
   "h0Eiu314rHI": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=h0Eiu314rHI! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "zG1dOzYRLiQ": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=zG1dOzYRLiQ! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "-drke88NhrQ": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
-  },
-  "T1DtBdls18o": {
-    "conference": "usenix-security",
-    "reason": "LookupError",
-    "detail": "supadata: HTTP 403 {\"error\":\"forbidden\",\"message\":\"Forbidden\",\"details\":\"This video is age-restricted and requires authentication\",\"documentationUrl\":\"https://docs.supadata.ai/err"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=-drke88NhrQ! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "JJ0taiCnPGA": {
     "conference": "goto",
@@ -206,183 +186,168 @@
   },
   "oXAyn-ajfak": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
-  },
-  "EtqGqx7nAU8": {
-    "conference": "ndc",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=oXAyn-ajfak! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "L0ONcTxWybQ": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=L0ONcTxWybQ! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "bwcDajorABo": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=bwcDajorABo! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "2DnVMXcOkY4": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
-  },
-  "5AaJ3H9fG6M": {
-    "conference": "devoxx",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=2DnVMXcOkY4! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "8H50pjTMWWE": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
-  },
-  "6N6qFqn1_Uo": {
-    "conference": "devoxx",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=8H50pjTMWWE! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "84DHDo5M79Q": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=84DHDo5M79Q! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "Vy8c9rtWtFw": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Vy8c9rtWtFw! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "V8aUUy_Adus": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=V8aUUy_Adus! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "WfxMx1WgerM": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=WfxMx1WgerM! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "tLdhxj8yU-8": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=tLdhxj8yU-8! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "X9vJSiWSzVY": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=X9vJSiWSzVY! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "Bw9ekivwLhU": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Bw9ekivwLhU! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "Q7-oKuXxx5w": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Q7-oKuXxx5w! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "GU9msk_eH7w": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=GU9msk_eH7w! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "g1tDyIWQPJw": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=g1tDyIWQPJw! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "CHwC-HMHqKI": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=CHwC-HMHqKI! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "NwtkubfDp5g": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=NwtkubfDp5g! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "romJJGlLjHA": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=romJJGlLjHA! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "G3Df5mMMi7Q": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=G3Df5mMMi7Q! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "_yFHApABwtE": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=_yFHApABwtE! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "q0XhyEqWQ_0": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=q0XhyEqWQ_0! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "J6eJbzBUk9w": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=J6eJbzBUk9w! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "GsI39jK6dN0": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=GsI39jK6dN0! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "Wiy2TLAij4s": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Wiy2TLAij4s! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "eC0gKKFa-1M": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=eC0gKKFa-1M! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "7wl_iDaDnBI": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=7wl_iDaDnBI! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "lqozZHdOXj8": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=lqozZHdOXj8! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "sc-11LipM-Q": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=sc-11LipM-Q! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "kCOkmtL7K5E": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=kCOkmtL7K5E! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "7FUyuc-AM5Q": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=7FUyuc-AM5Q! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "bepYIlwatgk": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=bepYIlwatgk! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "LKfD599xtmo": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=LKfD599xtmo! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "Wh2nMuEb83o": {
     "conference": "the-ai-conference",
-    "reason": "LookupError",
-    "detail": "supadata: no timed transcript for this video"
+    "reason": "TranscriptsDisabled",
+    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Wh2nMuEb83o! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
   },
   "fYCKMxa59w8": {
     "conference": "goto",

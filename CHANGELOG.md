@@ -9,6 +9,13 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- 2026 transcript misses retried on the free YouTube route: six talks now
+  have captions (Devoxx 2, NDC, Open Source Summit, MCP Dev Summit, USENIX
+  Enigma). The other 53 have captions turned off by the uploader, which their
+  `_misses.json` detail now says. No official site except InfoQ publishes
+  transcripts an anonymous client may fetch; `ai-conferences.md` records what
+  each one offers. A QCon AI talk that InfoQ retitled for YouTube is now one
+  talk with InfoQ's transcript, through a hand-checked alias in `infoq.py`.
 - Three more agenda adapters in `agenda.py`, all by exact title: the TMLS 2026
   speaker cards for MLOps World / TMLS (50 talks seeded), any pretalx event for
   PyData's 2026 schedules (the channel's " | Pydata London 26" tag, which keeps
