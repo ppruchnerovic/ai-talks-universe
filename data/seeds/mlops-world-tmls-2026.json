@@ -1,0 +1,522 @@
+{
+  "conference": "mlops-world-tmls",
+  "channel": "Toronto Machine Learning Society (TMLS)",
+  "label": "MLOps World / TMLS",
+  "year": 2026,
+  "source": "https://www.torontomachinelearning.com/speakers/",
+  "generated_at": "2026-12-09T09:43:09+00:00",
+  "count": 50,
+  "videos": [
+    {
+      "video_id": "1bbuo_q-U88",
+      "title": "From Inventory to Accelerator: What Happens When a Large AI Org Builds Data Products No One Can Find",
+      "duration_s": 1793,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Mendelsohn Chan"
+      ],
+      "session_title": "From Inventory to Accelerator: What Happens When a Large AI Org Builds Data Products No One Can Find"
+    },
+    {
+      "video_id": "1ec_kSiAuwc",
+      "title": "Squeezing More Juice Out of Your LLM API: Performance Optimizations and How to Leverage Them",
+      "duration_s": 1813,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Hagay Lupesko"
+      ],
+      "session_title": "Squeezing More Juice Out of Your LLM API: Performance Optimizations and How to Leverage Them"
+    },
+    {
+      "video_id": "2qTep2JJ_5Y",
+      "title": "Is Your Eval Lying to You? Catching Hidden Failures in Agent Evaluation",
+      "duration_s": 1662,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Abhimanyu Anand"
+      ],
+      "session_title": "Is Your Eval Lying to You? Catching Hidden Failures in Agent Evaluation"
+    },
+    {
+      "video_id": "85G_rQqU-Po",
+      "title": "Long Context Training and Inference on AMD GPUs",
+      "duration_s": 1550,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Mehdi Rezagholizadeh"
+      ],
+      "session_title": "Long Context Training and Inference on AMD GPUs"
+    },
+    {
+      "video_id": "95f19uLpEFo",
+      "title": "Encrypted inferences over decision trees",
+      "duration_s": 1291,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Alex Shpurov",
+        "Daniel Johnson"
+      ],
+      "session_title": "Encrypted Inferences Over Decision Trees"
+    },
+    {
+      "video_id": "9McPE_ujpTc",
+      "title": "Agentic Financial Reasoning with Knowledge Graphs and LLMs",
+      "duration_s": 1917,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Abhinav Arun"
+      ],
+      "session_title": "Agentic Financial Reasoning with Knowledge Graphs and LLMs"
+    },
+    {
+      "video_id": "9O4IgMY1ZGY",
+      "title": "From Gut to Graph: How Boardy Makes Executive Networking Decisions at Scale",
+      "duration_s": 1900,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Andrew D’Souza"
+      ],
+      "session_title": "From Gut to Graph: How Boardy Makes Executive Networking Decisions at Scale"
+    },
+    {
+      "video_id": "BG_nB5dolKs",
+      "title": "Scaling Production-Grade LLMs: Diagnosing Hidden Bottlenecks in Training and Inference Systems",
+      "duration_s": 1492,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Deepkamal Gill",
+        "Mehul Soni"
+      ],
+      "session_title": "Scaling Production-Grade LLMs: Diagnosing Hidden Bottlenecks in Training and Inference Systems"
+    },
+    {
+      "video_id": "BPjglwv2wMA",
+      "title": "From Single Agent Evolution to Multi-Agent Synergy",
+      "duration_s": 1858,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Bang Liu"
+      ],
+      "session_title": "From Single Agent Evolution to Multi-Agent Synergy"
+    },
+    {
+      "video_id": "E7aSQRA1yuQ",
+      "title": "Panel: Agents in Production: What It Actually Takes in Regulated Environments",
+      "duration_s": 1927,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Armando Benitez",
+        "Ozge Yeloglu"
+      ],
+      "session_title": "Panel: Agents in Production: What It Actually Takes in Regulated Environments"
+    },
+    {
+      "video_id": "Fibve42XyRE",
+      "title": "One Does Not Simply Build a Quantum Computer Without AI",
+      "duration_s": 1928,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Zy Niu"
+      ],
+      "session_title": "One Does Not Simply Build a Quantum Computer Without AI"
+    },
+    {
+      "video_id": "Hd4eh5ja1Jg",
+      "title": "The Vicious Loop:Why Stateless Agents Fail in Production and How We Built Episodic Memory to Fix It",
+      "duration_s": 1943,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Dippu Kumar Singh"
+      ],
+      "session_title": "The Vicious Loop: Why Stateless Agents Fail in Production and How We Built Episodic Memory to Fix It"
+    },
+    {
+      "video_id": "JO-Vie7Vvlk",
+      "title": "Leading AI Change — The Human Side of Responsible Deployment",
+      "duration_s": 1784,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Thena Sasitharan"
+      ],
+      "session_title": "Leading AI Change — The Human Side of Responsible Deployment"
+    },
+    {
+      "video_id": "K8TXLXfJo6M",
+      "title": "INSPIRE: Intent-aware Neural Sponsored Product Retrieval for E-commerce",
+      "duration_s": 1810,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Shasvat Desai"
+      ],
+      "session_title": "INSPIRE: Intent-aware Neural Sponsored Product Retrieval for E-commerce"
+    },
+    {
+      "video_id": "KM_IHpku_LA",
+      "title": "From Day 2 to Day 10: Operationalizing Evals for Real-World LLM Systems",
+      "duration_s": 1155,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Korede Adegboye",
+        "Mefta Sadat"
+      ],
+      "session_title": "From Day 2 to Day 10: Operationalizing Evals for Real-World LLM Systems"
+    },
+    {
+      "video_id": "Nplxymqoack",
+      "title": "Modeling and Inferencing Customer Intent from Event Sequences: From Glass-box to Transformers",
+      "duration_s": 1757,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Karthik Guruswamy"
+      ],
+      "session_title": "Modeling and Inferencing Customer Intent from Event Sequences: From Glass-box to Transformers"
+    },
+    {
+      "video_id": "P5Lo9rYOS1U",
+      "title": "Enhancing Training Data Pipelines with Lance and the Multimodal Lakehouse",
+      "duration_s": 9247,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Sarwar Bhuiyan",
+        "Prashanth Rao"
+      ],
+      "session_title": "Enhancing Training Data Pipelines with Lance and the Multimodal Lakehouse"
+    },
+    {
+      "video_id": "PPkdrDJKpFE",
+      "title": "Humans + AI: Collaborative Intelligence for Complex Decision-Making",
+      "duration_s": 4903,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Naman Goyal"
+      ],
+      "session_title": "Humans + AI: Collaborative Intelligence for Complex Decision-Making"
+    },
+    {
+      "video_id": "PWM4YIrtzN8",
+      "title": "Why Agentic AI Evaluation Break in Production",
+      "duration_s": 2047,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Olivier Blais"
+      ],
+      "session_title": "Why Agentic AI Evaluation Break in Production"
+    },
+    {
+      "video_id": "R78NYFkWH10",
+      "title": "Fine-Tuning LLMs for Real-World Tool Calling: Lessons from tau2-bench",
+      "duration_s": 1708,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Kai Wei Tan"
+      ],
+      "session_title": "Fine-Tuning LLMs for Real-World Tool Calling: Lessons from Tau2-Bench"
+    },
+    {
+      "video_id": "Rvz7XGWvORQ",
+      "title": "Reasoning Robots: Open World Navigation and Memory for Agentic Robots",
+      "duration_s": 2493,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Steven Waslander"
+      ],
+      "session_title": "Reasoning Robots: Open World Navigation and Memory for Agentic Robots"
+    },
+    {
+      "video_id": "SU-0QeoEBAA",
+      "title": "Reinforcement Learning for Large Language Models: A Modern View",
+      "duration_s": 10606,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "David Rosenberg"
+      ],
+      "session_title": "Reinforcement Learning for Large Language Models: A Modern View"
+    },
+    {
+      "video_id": "Sh0EpsuvgXs",
+      "title": "Emulating Real-World PII with a Large-Scale Synthetic Dataset to Audit LLM Memorization",
+      "duration_s": 2042,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Anneswa Ghosh",
+        "Sriram Selvam"
+      ],
+      "session_title": "Emulating Real-World PII with a Large-Scale Synthetic Dataset to Audit LLM Memorization"
+    },
+    {
+      "video_id": "Ss465YlyWGY",
+      "title": "A Unified Approach to Building, Running, and Governing AI Agents at Scale",
+      "duration_s": 1980,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Amna Jamal"
+      ],
+      "session_title": "A Unified Approach to Building, Running, and Governing AI Agents at Scale"
+    },
+    {
+      "video_id": "Tw_hxJqHYh4",
+      "title": "dLLMs: Rethinking Generation Beyond Autoregressive Models",
+      "duration_s": 1917,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Lily Ren",
+        "Suhas Pai"
+      ],
+      "session_title": "dLLMs: Rethinking Generation Beyond Autoregressive Models"
+    },
+    {
+      "video_id": "U8WOyKLmw48",
+      "title": "Don't Fine-Tune Yet: When Prompt Optimization Wins (and When It Doesn't)",
+      "duration_s": 1583,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Travis DePuy"
+      ],
+      "session_title": "Don’t Fine-Tune Yet: When Prompt Optimization Wins (and When It Doesn’t)"
+    },
+    {
+      "video_id": "VVgDCn91qAw",
+      "title": "Why Your RAG Agent Is Confidently Wrong: Retrieval Choices That Actually Matter",
+      "duration_s": 2112,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "David vonThenen"
+      ],
+      "session_title": "Why Your RAG Agent Is Confidently Wrong: Retrieval Choices That Actually Matter"
+    },
+    {
+      "video_id": "YYTYixm6f4w",
+      "title": "LLM-Guided Calibration of Causal Discovery Models for Macroeconomic Analysis",
+      "duration_s": 1494,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Nima Safei"
+      ],
+      "session_title": "LLM-Guided Calibration of Causal Discovery Models for Macroeconomic Analysis"
+    },
+    {
+      "video_id": "_0NVyyt_nUg",
+      "title": "Deploying with Purpose: Embedding Economic Evaluation Across the AI Lifecycle",
+      "duration_s": 1058,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Dhari Gandhi"
+      ],
+      "session_title": "Deploying with Purpose: Embedding Economic Evaluation Across the AI Lifecycle"
+    },
+    {
+      "video_id": "a-YwPOicbaU",
+      "title": "From SaaS to Agentic Platforms: Where the Next Software Advantage Lies",
+      "duration_s": 1811,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Afsaneh Fazly"
+      ],
+      "session_title": "From SaaS to Agentic Platforms: Where the Next Software Advantage Lies"
+    },
+    {
+      "video_id": "bg48_k8Q9Jc",
+      "title": "Putting Resilient, Self-Recovering Agents in Production",
+      "duration_s": 2140,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Niels Bantilan"
+      ],
+      "session_title": "Putting Resilient, Self-Recovering Agents in Production"
+    },
+    {
+      "video_id": "cd782AupxTc",
+      "title": "Agentic vs. Vector Search: An Eval-Driven Approach to Coding Agent Performance",
+      "duration_s": 1748,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Jessica Wang"
+      ],
+      "session_title": "Agentic vs. Vector Search: An Eval-Driven Approach to Coding Agent Performance"
+    },
+    {
+      "video_id": "e2E1dFYdGBE",
+      "title": "Artificial Intelligence in Healthcare: From Promise to Practice",
+      "duration_s": 1684,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Muhammad Mamdani"
+      ],
+      "session_title": "Artificial Intelligence in Healthcare: From Promise to Practice"
+    },
+    {
+      "video_id": "eG_LUezTpJQ",
+      "title": "Meta-Governance Architectures for Multi-Agent System Safety, Alignment, Governance, and Security",
+      "duration_s": 3636,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Himanshu Joshi",
+        "Sunita Kumari"
+      ],
+      "session_title": "Meta-Governance Architectures for Multi-Agent System Safety, Alignment, Governance, and Security"
+    },
+    {
+      "video_id": "fRLywpeSRl8",
+      "title": "SONIC-O1: A Real-World Benchmark for Evaluating Multimodal LLMs on Audio-Video Understanding",
+      "duration_s": 1728,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Ahmed Radwan"
+      ],
+      "session_title": "SONIC-O1: A Real-World Benchmark for Evaluating Multimodal LLMs on Audio-Video Understanding"
+    },
+    {
+      "video_id": "hIpqo3TVat4",
+      "title": "Automated and Scalable RAG: Vector Stores, MCP, Clustering",
+      "duration_s": 1659,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Matthew Mazzarell"
+      ],
+      "session_title": "Automated and Scalable RAG: Vector Stores, MCP, Clustering"
+    },
+    {
+      "video_id": "klFR-KFR_EY",
+      "title": "Beyond “System Complete”: Shipping Globally with Agentic Commerce Orchestration",
+      "duration_s": 650,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Amit Kumar Padhy"
+      ],
+      "session_title": "Beyond “System Complete”: Shipping Globally with Agentic Commerce Orchestration"
+    },
+    {
+      "video_id": "lmmJ9oe3OiE",
+      "title": "Deploying Multi-Agent Systems in Regulated Enterprise Workflows",
+      "duration_s": 1918,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Zeke Miller"
+      ],
+      "session_title": "Deploying Multi-Agent Systems in Regulated Enterprise Workflows"
+    },
+    {
+      "video_id": "mX9HzIRdBpw",
+      "title": "Evaluating Netflix Show Synopses with LLM-as-a-Judge",
+      "duration_s": 1841,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Cameron Wolfe"
+      ],
+      "session_title": "Evaluating Netflix Show Synopses with LLM-as-a-Judge"
+    },
+    {
+      "video_id": "n_YAgcGzFIw",
+      "title": "Sovereign AI Is Not a GPU Problem",
+      "duration_s": 1770,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Graham Toppin"
+      ],
+      "session_title": "Sovereign AI is Not a GPU Problem"
+    },
+    {
+      "video_id": "nf3KXfwMtwo",
+      "title": "The Meaning Gap: Your Agent Is Correct. Your Deployment Is Not.",
+      "duration_s": 1552,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Mario Lazo"
+      ],
+      "session_title": "The Meaning Gap: Your Agent Is Correct. Your Deployment Is Not."
+    },
+    {
+      "video_id": "oTuh7KGz18Q",
+      "title": "Expanding the Capabilities of Tabular Foundation Models",
+      "duration_s": 1785,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Anthony Caterini"
+      ],
+      "session_title": "Expanding the Capabilities of Tabular Foundation Models"
+    },
+    {
+      "video_id": "qOIBMqwTw_U",
+      "title": "Model-Agnostic Feature Importance with Dependent Features: A Conditional Subgroup Approach",
+      "duration_s": 1612,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Vathy Kamulete",
+        "Javeria Ahmed"
+      ],
+      "session_title": "Model-Agnostic Feature Importance with Dependent Features: A Conditional Subgroup Approach"
+    },
+    {
+      "video_id": "qlgqzvq_0ww",
+      "title": "Towards building safe and secure AI: Lessons and Open Challenges",
+      "duration_s": 1793,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Dawn Song"
+      ],
+      "session_title": "Towards Building Safe and Secure AI: Lessons and Open Challenges"
+    },
+    {
+      "video_id": "rj4sYvxWODk",
+      "title": "Fireside Chat: Quantum as part of the AI Stack. A Conversation with CEO of Xanadu",
+      "duration_s": 1802,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Dr. Christian Weedbrook",
+        "April Fong"
+      ],
+      "session_title": "Fireside Chat: Quantum as part of the AI Stack. A conversation with CEO of Xanadu"
+    },
+    {
+      "video_id": "s-wf__BYxeg",
+      "title": "How Software Companies Become AI Companies",
+      "duration_s": 1685,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Alet Blanken"
+      ],
+      "session_title": "How Software Companies Become AI Companies"
+    },
+    {
+      "video_id": "uL-D0Hfrd0M",
+      "title": "Voice Agents Aren't Chatbots With a Microphone",
+      "duration_s": 1603,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Rod Rivera"
+      ],
+      "session_title": "Voice Agents Aren’t Chatbots With a Microphone"
+    },
+    {
+      "video_id": "uYPJiguM1is",
+      "title": "The Orchestration Stack for Observable, Debuggable, and Durable Agents",
+      "duration_s": 1722,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Ketan Umare"
+      ],
+      "session_title": "The Orchestration Stack for Observable, Debuggable, and Durable Agents"
+    },
+    {
+      "video_id": "whbR8gBI138",
+      "title": "An Open AI Stack",
+      "duration_s": 2581,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Ion Stoica"
+      ],
+      "session_title": "An Open AI Stack"
+    },
+    {
+      "video_id": "yvPISl4NQaA",
+      "title": "Reasoning Over Complex Documents",
+      "duration_s": 1358,
+      "label": "MLOps World / TMLS",
+      "speakers": [
+        "Denys Linkov",
+        "Afseen Syeda"
+      ],
+      "session_title": "Reasoning Over Complex Documents"
+    }
+  ]
+}

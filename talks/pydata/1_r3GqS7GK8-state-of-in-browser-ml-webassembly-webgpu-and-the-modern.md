@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Oleh Kostromin"]
+speakers: ["Oleh Kostromin", "Iryna Kondrashchenko"]
 channel: "PyData"
 duration_min: 28
 published_at: 2026-08-04T22:20:34Z
@@ -21,7 +21,7 @@ transcript: true
 
 # State of In-Browser ML: WebAssembly, WebGPU, and the Modern Stack [PyCon DE & PyData 2026]
 
-**Oleh Kostromin**
+**Oleh Kostromin, Iryna Kondrashchenko**
 
 `PyData` · `PyData` · `2026` · `28 min`
 

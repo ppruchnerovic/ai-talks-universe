@@ -1058,6 +1058,148 @@ check("sched: the three Sched adapters share one parser and one variants functio
       and {A.ADAPTERS[c]["variants"] for c in ("kubecon", "lf-ai-dev", "mcp-dev-summit")} == {A.sched_variants})
 check("sched: each adapter ties its page to its playlist label",
       all(set(A.ADAPTERS[c]["editions"]) == {A.ADAPTERS[c]["url"]} for c in ("kubecon", "lf-ai-dev", "mcp-dev-summit")))
+
+# --- S5: TMLS speaker cards, pretalx (PyData), AI Engineer sessions.json ----------
+
+def sid(sessions, talks, variants=None):
+    r = A.match_sessions(sessions, talks, 2026, variants)
+    return sorted((m["talk"]["id"], tuple(m["session"]["speakers"])) for m in r["matched"]), r
+
+
+TM = A.parse_tmls_speakers((FIX / "tmls-2026-speakers.html").read_text(encoding="utf-8"))
+TMT = {s["title"]: s for s in TM}
+check("tmls: three speaker cards with a title are three sessions; a link without a card is none", len(TM) == 3, TM)
+check("tmls: a page without the 'Meet 2026 TMLS Speakers' heading is another edition and yields nothing (review F6)",
+      A.parse_tmls_speakers((FIX / "tmls-2026-speakers.html").read_text(encoding="utf-8").replace("2026 TMLS", "2027 TMLS")) == [])
+check("tmls: the 2026 phrase outside the h1 (a stale description) is not the edition (review F6, round 2)",
+      A.parse_tmls_speakers((FIX / "tmls-2026-speakers.html").read_text(encoding="utf-8").replace("<h1>Meet 2026 TMLS Speakers</h1>", '<h1>Meet 2027 TMLS Speakers</h1><meta content="Meet 2026 TMLS Speakers">')) == [])
+BNLP = "Beyond NLP: Technical Challenges in Building a Foundation Model for Sequential Event Data"
+check("tmls: two cards with one title are one session with both speakers, in page order",
+      TMT.get(BNLP, {}).get("speakers") == ["Alvin Li", "Jennifer Yu"], TMT.get(BNLP))
+_tm_page = (FIX / "tmls-2026-speakers.html").read_text(encoding="utf-8")
+_tm_at = _tm_page.rfind(BNLP)   # Jennifer Yu's card: the same title with other capitals
+TMC = A.parse_tmls_speakers(_tm_page[:_tm_at] + BNLP.replace("Sequential Event Data", "sequential event data") + _tm_page[_tm_at + len(BNLP):])
+check("tmls: two cards whose titles differ only in case are one session, with the first card's title (S5 discussion 2, F3)",
+      _tm_page.count(BNLP) == 2 and len(TMC) == 3
+      and [s["speakers"] for s in TMC if A.normalise_title(s["title"]) == A.normalise_title(BNLP)] == [["Alvin Li", "Jennifer Yu"]]
+      and BNLP in {s["title"] for s in TMC}, TMC)
+check("tmls: 'Databricks, Anyscale' on a card is two companies",
+      TMT.get("An Open AI Stack", {}).get("companies") == ["Databricks", "Anyscale"], TMT.get("An Open AI Stack"))
+check("tmls: every session carries the first day (the cards give none)", {s["date"] for s in TM} == {"2026-06-16"})
+i_, r_ = sid(TM, [talk("tm1", "An Open AI Stack", pub="2026-08-11T12:00:00Z"),
+                  talk("tm2", "Agentic Financial Reasoning with Knowledge Graphs and LLMs", pub="2026-06-01T12:00:00Z"),
+                  talk("tm3", "Beyond NLP: Technical Challenges", pub="2026-08-11T12:00:00Z")])
+check("tmls: an exact title pairs; an upload before the summit or a shortened title does not",
+      i_ == [("tm1", ("Ion Stoica",))], show(r_))
+check("tmls: the adapter reads the speaker cards with no variants (exact title only)",
+      A.ADAPTERS["mlops-world-tmls"]["parse"] is A.parse_tmls_speakers and A.ADAPTERS["mlops-world-tmls"]["variants"] is None)
+
+PX = A.parse_pretalx((FIX / "pretalx-2026.json").read_text(encoding="utf-8"))
+PXT = {s["title"]: s for s in PX}
+BTO = "Build-to-own AI: Agentic Development for Humans"
+check("pretalx: title, public names and the local date of each talk",
+      PXT.get(BTO, {}).get("speakers") == ["Ines Montani"] and PXT[BTO]["date"] == "2026-07-24", PXT.get(BTO))
+check("pretalx: a talk with two persons has both speakers",
+      PXT.get("AI Colearner Platform for Adaptive Self-Learning", {}).get("speakers") == ["Ani Baghdasaryan", "Thomas Auger"])
+check("pretalx: a lightning-talk block keeps no speakers (its person is the host)",
+      PXT.get("Lightning Talks", {}).get("speakers") == [], PXT.get("Lightning Talks"))
+def px_one(title, persons):
+    return A.parse_pretalx(json.dumps({"schedule": {"conference": {"days": [{"rooms": {"R": [
+        {"title": title, "date": "2026-06-05T10:00:00+01:00", "persons": [{"public_name": p} for p in persons]}]}}]}}}))[0]
+
+
+for blk in ("Lightning Talks", "Lightning Talks 1", "lightning talks 2"):
+    check(f"pretalx: the block {blk!r} keeps no speakers (S5 discussion 2, F6)", px_one(blk, ["NumFOCUS"])["speakers"] == [])
+for one in ("How to Give a Lightning Talk", "Lightning Talks Considered Harmful"):
+    check(f"pretalx: a talk titled {one!r} keeps its speaker (S5 discussion 2, F6)",
+          px_one(one, ["Jane Doe"])["speakers"] == ["Jane Doe"])
+PV = A.pydata_variants
+i_, r_ = sid(PX, [talk("pd1", f"Keynote - {BTO}", pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: 'Keynote - Title' pairs by the bare title", i_ == [("pd1", ("Ines Montani",))], show(r_))
+LON = [dict(s, event=A.PYDATA_LONDON) for s in PX]
+i_, r_ = sid(LON, [talk("pd2", f"Ines Montani - {BTO} | Pydata London 26", pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: 'Name - Title | Pydata London 26' pairs when the name is a speaker", i_ == [("pd2", ("Ines Montani",))], show(r_))
+i_, r_ = sid(LON, [talk("pd3", f"Montani-{BTO} | PyData London 26", pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: 'Surname-Title' (no spaces) pairs by the surname", i_ == [("pd3", ("Ines Montani",))], show(r_))
+i_, r_ = sid(LON, [talk("pd4", f"John Roe - {BTO} | Pydata London 26", pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: somebody else's name before the title rejects the pair", i_ == [] and dict(why_t(r_)).get("pd4") == "speaker-conflict", show(r_))
+i_, r_ = sid(PX, [talk("pd5", f"{BTO} | Pydata London 25", pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: another year's edition tag is not dropped", i_ == [], show(r_))
+i_, r_ = sid(PX, [talk("pd6", "Lightning Talks | Pydata London 26", pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: a lightning-talk upload never pairs with the block", i_ == [], show(r_))
+i_, r_ = sid([dict(ses("Model criticism with ArviZ", ["Oriol Abril Pla"], "2026-06-06"), event=A.PYDATA_PYCONDE)],
+             [talk("pd7", "Oriol Abril-Pla - Model criticism with ArviZ [PyCon DE & PyData 2026]", pub="2026-08-04T12:00:00Z")], PV)
+check("pydata: a hyphen inside the name ('Abril-Pla - ') splits at the spaced dash", i_ == [("pd7", ("Oriol Abril Pla",))], show(r_))
+i_, r_ = sid(PX, [talk("pd9", f"Ines Montani - {BTO} | Pydata London 26", pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: a London-tagged upload never pairs with another event's session (review F2)", i_ == [], show(r_))
+TWO = [dict(ses(BTO, ["Ines Montani"], "2026-06-06"), event=A.PYDATA_LONDON),
+       dict(ses(BTO, ["Ines Montani"], "2026-04-15"), event=A.PYDATA_PYCONDE)]
+i_, r_ = sid(TWO, [talk("pdA", f"{BTO} | Pydata London 26", pub="2026-08-23T12:00:00Z"),
+                   talk("pdB", f"{BTO} [PyCon DE & PyData 2026]", pub="2026-08-23T12:00:00Z")], PV)
+i2, r2 = sid([dict(ses(f"{BTO} | Pydata London 26", ["Ines Montani"], "2026-07-24"), event="Yerevan")],
+             [talk("pdC", f"{BTO} | Pydata London 26", pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: the tag binds the raw title too: another event's session with the tagged title rejects (review F2, round 2)", i2 == [], show(r2))
+check("pydata: two tagged recordings of one title each pair with their own event",
+      [m["session"]["date"] for m in sorted(r_["matched"], key=lambda m: m["talk"]["id"])] == ["2026-06-06", "2026-04-15"], show(r_))
+check("pydata: the adapter names the London and PyCon DE pages' events",
+      set(A.ADAPTERS["pydata"]["events"].values()) == {A.PYDATA_LONDON, A.PYDATA_PYCONDE}
+      and set(A.ADAPTERS["pydata"]["events"]) <= {u for u, *_ in A.ADAPTERS["pydata"]["sources"]})
+i_, r_ = sid([ses(BTO, ["Ines Montani"], "2026-07-24"), ses(BTO, ["Ines Montani"], "2026-06-06")],
+             [talk("pd8", BTO, pub="2026-08-23T12:00:00Z")], PV)
+check("pydata: one title in two editions' agendas stays ambiguous (never guessed)", i_ == [] and dict(why_t(r_)).get("pd8") == "ambiguous", show(r_))
+
+AIS = A.parse_aie_sessions((FIX / "aie-2026-sessions.json").read_text(encoding="utf-8"))
+AIC = A.parse_aie_companies((FIX / "aie-2026-speakers.json").read_text(encoding="utf-8"))
+AI_ = A.with_companies(AIS, AIC)
+AIT = {s["title"]: s for s in AI_}
+check("aie: 'Day 1 —' is the first day of 'June 29 - July 2, 2026', 'Day 4 —' the fourth",
+      AIT.get("The Highest Loop", {}).get("date") == "2026-06-30"
+      and AIT.get("Computer Use at the Edge of the Statistical Precipice", {}).get("date") == "2026-07-01",
+      [(s["title"], s["date"]) for s in AI_])
+EU = json.dumps({"dates": "April 8-10, 2026", "sessions": [{"title": "A", "day": "April 9", "speakers": ["X Y"]},
+                                                           {"title": "B", "day": "Nov 10", "speakers": ["X Y"]},
+                                                           {"title": "C", "date": "2026-11-11", "day": "Nov 11", "speakers": ["X Y"]},
+                                                           {"title": "D", "day": "TBA", "speakers": ["X Y"]}]})
+check("aie: 'April 9' and 'Nov 10' take the event's year, an ISO `date` wins, an unreadable day stays empty",
+      [s["date"] for s in A.parse_aie_sessions(EU)] == ["2026-04-09", "2026-11-10", "2026-11-11", ""],
+      A.parse_aie_sessions(EU))
+check("aie: speakers.json gives each session its speakers' companies",
+      "Programma Labs" in AIT.get("Computer Use at the Edge of the Statistical Precipice", {}).get("companies", []))
+CU = "Computer Use at the Edge of the Statistical Precipice"
+cases = [("ai1", f"{CU} — Pierluca D'Oro, Programma Labs", [("ai1", ("Pierluca D'Oro",))], "name and company of the session"),
+         ("ai2", "The Highest Loop — swyx", [("ai2", ("swyx",))], "the speaker alone"),
+         ("ai3", "Where RL Will Take Search – Maximilian-David Rumpf, SID.ai", [("ai3", ("Maximilian-David Rumpf", "Lotte Seifert"))],
+          "one of two speakers, en dash"),
+         ("ai4", f"{CU} — Pierluca D'Oro, Acme", [], "another company rejects"),
+         ("ai5", f"{CU} — John Roe", [], "another person rejects"),
+         ("ai6", f"{CU} — Programma Labs", [], "a company alone (no speaker) rejects"),
+         ("ai8", f"{CU} — Pierluca D'Oro [Acme]", [], "a bracketed part rejects, never dropped (review F4)")]
+for vid, title, want, what in cases:
+    i_, r_ = sid(AI_, [talk(vid, title, pub="2026-08-14T12:00:00Z")], A.aie_variants)
+    check(f"aie byline: {what}", i_ == want, show(r_))
+i_, r_ = sid(AIS, [talk("ai7", f"{CU} — Pierluca D'Oro, Programma Labs", pub="2026-08-14T12:00:00Z")], A.aie_variants)
+check("aie byline: without speakers.json the company is not vouched for", i_ == [], show(r_))
+PB = A.with_companies([ses("Design for Agents", ["Paul Bakaus"], "2026-06-30"), ses("Ship It", ["Michael Richman"], "2026-06-30")],
+                      {"Paul Bakaus": "Renaissance Geek, Inc.", "Michael Richman": "Cmd+Ctrl"})
+i_, r_ = sid(PB, [talk("ai9", "Design for Agents — Paul Bakaus, Renaissance Geek, Inc.", pub="2026-08-14T12:00:00Z"),
+                  talk("aiA", "Ship It — Michael Richman, Cmd+Ctrl", pub="2026-08-14T12:00:00Z"),
+                  talk("aiB", "Ship It — Michael Richman, Cmd+Alt", pub="2026-08-14T12:00:00Z"),
+                  talk("aiC", "Ship It — Michael Richman, Ctrl", pub="2026-08-14T12:00:00Z")], A.aie_variants)
+check("aie byline: a company with a comma or a plus passes whole; another company or a fragment ('Ctrl') rejects (review F3, N1)",
+      [j for j, _ in i_] == ["ai9", "aiA"], show(r_))
+i_, r_ = sid(PB, [talk("aiD", "Ship It — Michael Richman, cmd+ctrl", pub="2026-08-14T12:00:00Z"),
+                  talk("aiE", "Design for Agents — Paul Bakaus, renaissance geek, inc.", pub="2026-08-14T12:00:00Z"),
+                  talk("aiF", "Ship It — Michael Richman, ctrl", pub="2026-08-14T12:00:00Z")], A.aie_variants)
+check("aie byline: a whole company in another case passes; its fragment still rejects (S5 discussion 2, F5)",
+      sorted(j for j, _ in i_) == ["aiD", "aiE"], show(r_))
+MW = A.with_companies([ses("Ship It", ["Alex Roe"], "2026-06-30")], {"Alex Roe": "Maß+Werk"})
+i_, r_ = sid(MW, [talk("aiG", "Ship It — Alex Roe, MASS+WERK", pub="2026-08-14T12:00:00Z"),
+                  talk("aiH", "Ship It — Alex Roe, Werk", pub="2026-08-14T12:00:00Z")], A.aie_variants)
+check("aie byline: a whole company whose case folding changes its length ('Maß' / 'MASS') passes; a fragment rejects (S5 discussion 2, F5 round 2)",
+      [j for j, _ in i_] == ["aiG"], show(r_))
+AD = A.ADAPTERS["ai-engineer"]
+check("aie: every sessions page of the adapter has its speakers page for the companies",
+      set(AD["companies"]) == {u for u, *_ in AD["sources"]} and AD["parse"] is A.parse_aie_sessions)
 check("every adapter is for the 2026 edition",{a["year"] for a in A.ADAPTERS.values() if isinstance(a.get("year"), int)} == {2026})
 
 print(f"\n{len(FAILS)} failed" if FAILS else "\nall agenda checks passed")

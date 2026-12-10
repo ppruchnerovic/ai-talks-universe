@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Olivier Blais"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 34
 published_at: 2026-08-11T13:09:30Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Why Agentic AI Evaluation Break in Production
 
-**Speaker not identified**
+**Olivier Blais**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `34 min`
 

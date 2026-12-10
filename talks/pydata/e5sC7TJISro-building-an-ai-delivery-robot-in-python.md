@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Manvel Avetisian"]
 channel: "PyData"
 duration_min: 45
 published_at: 2026-08-23T07:00:18Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Building an AI Delivery Robot in Python
 
-**Speaker not identified**
+**Manvel Avetisian**
 
 `PyData` · `PyData` · `2026` · `45 min`
 

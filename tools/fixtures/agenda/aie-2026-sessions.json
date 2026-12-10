@@ -1,0 +1,73 @@
+{
+ "conference": "AI Engineer World's Fair 2026",
+ "dates": "June 29 - July 2, 2026",
+ "location": "San Francisco, CA",
+ "website": "https://ai.engineer/worldsfair/2026",
+ "totalSessions": 5,
+ "sessions": [
+  {
+   "title": "From Vibes to Production: Evaluating and Shipping AI Agents That Work 101",
+   "description": "Building an AI demo is easy. Knowing whether it actually works — and keeping it ",
+   "day": "Day 1 — Workshop Day",
+   "time": "9:00am-11:00am",
+   "room": "Track 1",
+   "type": "sponsor",
+   "track": "Track 1",
+   "status": "confirmed",
+   "speakers": [
+    "Laurie Voss"
+   ]
+  },
+  {
+   "title": "The Highest Loop",
+   "description": "We celebrate the third birthday of the AI Engineer post.",
+   "day": "Day 2 — Session Day 1",
+   "time": "9:00am-9:05am",
+   "room": "Main Stage",
+   "type": "keynote",
+   "track": "Software Factories",
+   "status": "confirmed",
+   "speakers": [
+    "swyx"
+   ]
+  },
+  {
+   "title": "Where RL Will Take Search",
+   "description": "Search is having its Bitter Lesson moment. By turning search into an RL problem,",
+   "day": "Day 2 — Session Day 1",
+   "time": "2:50pm-3:10pm",
+   "room": "Track 3",
+   "type": "session",
+   "track": "Search & Retrieval",
+   "status": "confirmed",
+   "speakers": [
+    "Maximilian-David Rumpf",
+    "Lotte Seifert"
+   ]
+  },
+  {
+   "title": "Computer Use at the Edge of the Statistical Precipice",
+   "description": "Evaluating Computer Use Agents (CUAs) on interactive environments is fraught wit",
+   "day": "Day 3 — Session Day 2",
+   "time": "11:10am-11:30am",
+   "room": "Track 7",
+   "type": "session",
+   "track": "Computer Use",
+   "status": "confirmed",
+   "speakers": [
+    "Pierluca D'Oro"
+   ]
+  },
+  {
+   "title": "Runway AI Film Festival",
+   "description": "Runway's annual AI Festival — a celebration of creatives experimenting at the fo",
+   "day": "Day 1 — Workshop Day",
+   "time": "6:15pm-7:15pm",
+   "room": "Expo Stage 3 SW",
+   "type": "session",
+   "track": "Expo Stage 3",
+   "status": "confirmed",
+   "speakers": []
+  }
+ ]
+}

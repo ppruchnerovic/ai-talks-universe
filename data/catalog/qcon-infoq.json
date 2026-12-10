@@ -13,11 +13,11 @@
       "url": "https://www.infoq.com/presentations/",
       "label": "InfoQ presentations",
       "year": null,
-      "count": 224,
+      "count": 223,
       "type": "infoq"
     }
   ],
-  "count": 751,
+  "count": 750,
   "videos": {
     "-1_KvpNDC6k": {
       "video_id": "-1_KvpNDC6k",
@@ -240,13 +240,13 @@
     "0kZC1o4ttAQ": {
       "video_id": "0kZC1o4ttAQ",
       "title": "Why Prompting Isn’t Enough: Building Stateful AI Architecture",
-      "duration_s": 3156,
+      "duration_s": 3155,
       "channel": "InfoQ",
-      "label": "InfoQ",
-      "year": null,
+      "label": "QCon AI New York 2025",
+      "year": 2025,
       "source_url": "https://www.youtube.com/@infoq/videos",
-      "description": "Most developers treat LLMs as stateless applications - sending a prompt, getting a response, and forgetting the rest. But building truly resilient, production-ready AI agents requires moving past prompt engineering and into the realm of Context Engineering and distributed state management.\n\nIn this InfoQ talk, Adi Polak breaks down how to leverage proven real-time streaming architectures like Apache Kafka and Apache Flink to build state-aware, low-latency AI agent systems. \n\nLearn how to overcome the critical limitations of modern LLMs - such as token caps, cost spikes, and \"lost in the middle\" context degradation - by treating AI infrastructure as a stateful distributed system. \n\nDiscover how to implement multi-tiered memory structures (from ultra-fast SSD caching to long-term object storage) and see real-world implementations, including invoking LLMs via Model Context Protocol (MCP) using standard SQL and real-time anomaly detection workflows.\n\n\n⏱️ Video Timestamps (For Navigation)\n00:00 — The \"Men in Black\" Lesson: Why LLMs Need Real Context\n01:45 — Prompt Engineering vs. Context Engineering\n03:10 — The Paradigm Shift: Moving from Stateless to Stateful AI\n04:55 — Core Architecture Bottlenecks: Latency, Tokens, & Cost Spikes\n06:40 — Deep Dive: Scaling Streaming Agents with Apache Flink & Kafka\n08:50 — Designing Memory Tiers: Short-Term SSD Caching to Long-Term Storage\n10:35 — Code Walkthrough: Integrating LLMs & MCP inside SQL Queries\n12:15 — Real-World Case Study: E*TRADE Volume Anomaly Detection\n13:50 — Audience Q&A: Open-Source Availability & Managing Context Lengths\n\n\n🔗 Transcript available on InfoQ:  https://bit.ly/4gXCEZW   \n                            \n#SoftwareArchitecture #StatefulAI #ApacheFlink #ApacheKafka #DistributedSystems #AIAgents",
-      "published_at": "2026-07-06T09:44:57Z",
+      "description": "Adi Polak discusses the architecture required to transition from stateless prompts to state-aware, context-rich AI agents. Drawing on 15 years in distributed systems, she shares how engineering leaders can leverage Apache Kafka and Flink for real-time stream processing, dynamic memory tiering, and tool orchestration via MCP to solve token limits, cost spikes, and latency bottlenecks.\n\nAdi Polak is an experienced Software Engineer and people manager. She has worked with data and machine learning for operations and analytics for over a decade. As a manager, Adi builds high-performance teams focused on trust, excellence, and ownership.",
+      "published_at": "2026-06-10T12:03:00+0000",
       "tags": [
         "QCon AI",
         "InfoQ",
@@ -260,7 +260,13 @@
         "Distributed Systems",
         "AI Agents"
       ],
-      "details_at": "2026-08-31T15:35:31+00:00"
+      "details_at": "2026-09-01T21:26:01+00:00",
+      "speakers": [
+        "Adi Polak"
+      ],
+      "page_url": "https://www.infoq.com/presentations/context-engineering-data/",
+      "infoq_url": "https://www.infoq.com/presentations/context-engineering-data/",
+      "infoq_at": "2026-09-01T21:26:01+00:00"
     },
     "0lKSZs38Jq8": {
       "video_id": "0lKSZs38Jq8",
@@ -8115,23 +8121,6 @@
       "published_at": "2025-10-31T14:31:00+0000",
       "page_url": "https://www.infoq.com/presentations/compliance-devops-management/",
       "video_url": "https://videog.infoq.com/presentations/25-apr-devopsprinciples.mp4"
-    },
-    "iq-context-engineering-data": {
-      "video_id": "iq-context-engineering-data",
-      "title": "Beyond Prompting: Context Engineering and Memory Management for AI Systems at Scale",
-      "duration_s": 3155,
-      "channel": "InfoQ",
-      "label": "QCon AI New York 2025",
-      "year": 2025,
-      "source_url": "https://www.infoq.com/presentations/",
-      "details_at": "2026-09-01T21:26:01+00:00",
-      "description": "Adi Polak discusses the architecture required to transition from stateless prompts to state-aware, context-rich AI agents. Drawing on 15 years in distributed systems, she shares how engineering leaders can leverage Apache Kafka and Flink for real-time stream processing, dynamic memory tiering, and tool orchestration via MCP to solve token limits, cost spikes, and latency bottlenecks.\n\nAdi Polak is an experienced Software Engineer and people manager. She has worked with data and machine learning for operations and analytics for over a decade. As a manager, Adi builds high-performance teams focused on trust, excellence, and ownership.",
-      "speakers": [
-        "Adi Polak"
-      ],
-      "published_at": "2026-06-10T12:03:00+0000",
-      "page_url": "https://www.infoq.com/presentations/context-engineering-data/",
-      "video_url": "https://videog.infoq.com/presentations/25-dec-beyondprompting.mp4"
     },
     "iq-context-engineering-redis-llm-architecture": {
       "video_id": "iq-context-engineering-redis-llm-architecture",

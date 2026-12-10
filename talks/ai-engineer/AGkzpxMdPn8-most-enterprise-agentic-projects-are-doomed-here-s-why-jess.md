@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: []
+speakers: ["Jess Grogan-Avignon", "Jack Wang"]
 channel: "AI Engineer"
 duration_min: 21
 published_at: 2026-05-28T21:00:02Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Most Enterprise Agentic Projects Are Doomed, Here's Why — Jess Grogan-Avignon & Jack Wang, Accenture
 
-**Speaker not identified**
+**Jess Grogan-Avignon, Jack Wang**
 
 `AI Engineer` · `AI Engineer` · `2026` · `21 min`
 

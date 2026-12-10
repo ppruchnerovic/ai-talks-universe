@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Jessica Wang"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 29
 published_at: 2026-08-11T13:10:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Agentic vs. Vector Search: An Eval-Driven Approach to Coding Agent Performance
 
-**Speaker not identified**
+**Jessica Wang**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `29 min`
 

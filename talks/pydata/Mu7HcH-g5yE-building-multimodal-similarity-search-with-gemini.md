@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Marton Kodok"]
 channel: "PyData"
 duration_min: 29
 published_at: 2026-08-23T07:00:14Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Building Multimodal Similarity Search with Gemini
 
-**Speaker not identified**
+**Marton Kodok**
 
 `PyData` · `PyData` · `2026` · `29 min`
 

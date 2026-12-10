@@ -20,12 +20,23 @@ Responsible for:
   `data/transcripts/_misses.json`. The other three leave the talk retryable.
 - Rationing the **per-IP quota** with an egress pool (direct IP plus optional
   proxies), benching a blocked identity and carrying on down the rest.
+- One **opt-in paid route outside the ladder**, `--source supadata-generate`:
+  AI transcription from the audio for known misses, by name only, capped by
+  `--limit`, with its spend written to the credit ledger (see
+  [transcripts-generate.md](transcripts-generate.md)).
 
 Not responsible for:
 
 - InfoQ transcripts (`source: "infoq"`, 228 files): produced by `tools/infoq.py`
   — see `catalog-sync.md`. The 356 files carrying `imported_from` came in via
   `import_kb.py`, same spec.
+- Transcripts from other official conference sites. Checked 2026-12-09
+  (plan S6) for every conference with a 2026 miss: apart from InfoQ, none
+  publishes one that an anonymous client may fetch (slides, AI summaries or
+  a signed-in app at most; RSAC's and Databricks' terms forbid automated
+  access, though Databricks' session pages show a timestamped Kaltura
+  transcript to anyone). So `infoq.py` stays the only site route; the per-conference
+  findings are in `ai-conferences.md`.
 - Folding transcripts into markdown or the indexes: `sync_catalog.py` then
   `build_index.py` (`catalog-sync.md`, `search-cli.md`, `search-browser.md`).
   A transcript on disk is invisible to every reader until both have run.
@@ -41,12 +52,12 @@ Languages: 3,143 `en`, 12 `hi` (see How), a handful of `de/es/ja/no/lt/...`.
 
 | Path | What |
 |---|---|
-| `tools/fetch_transcripts.py` | The fetcher. 1,233 lines; module docstring is an accurate short manual. |
+| `tools/fetch_transcripts.py` | The fetcher. 1,743 lines; module docstring is an accurate short manual. |
 | `tools/test_fetch_transcripts.py` | Offline suite (fake HTTP, fake allowances, ~1 s). `cd tools && python3 test_fetch_transcripts.py`. |
 | `tools/atu.py` | Shared helpers the fetcher leans on (below). |
 | `tools/requirements.txt` | `youtube-transcript-api>=1.0`, `yt-dlp>=2025.1.1` — the only third-party deps in the repo; installed in `tools/.venv` (gitignored). |
 | `data/transcripts/<id>.json` | One file per YouTube id, compact JSON. |
-| `data/transcripts/_misses.json` | `{video_id: {conference, reason, detail}}` — "this video has no captions". Permanent until `--retry-misses`. |
+| `data/transcripts/_misses.json` | `{video_id: {conference, reason, detail[, generate_failed]}}` — "this video has no captions". Permanent until `--retry-misses`. `generate_failed` keeps an earlier "supadata generate failed: …" detail after a caption route's later verdict replaced it. |
 | `logs/` | Gitignored scratch (`.gitignore`: "run logs from local collection runs"). Nothing reads it. |
 | `docs/STATE.md` §"Handoff — running a transcript extraction", §"The quota" | Operational prose this spec distils. |
 | [Diagrams](#diagrams) | Route ladder, failure classification and egress pool. |
@@ -55,51 +66,57 @@ Languages: 3,143 `en`, 12 `hi` (see How), a handful of `de/es/ja/no/lt/...`.
 
 ### `tools/fetch_transcripts.py` — map
 
-Constants (`:82-103`): `KOME_API`, `SUPADATA_API`, `OFF_IP_WORKERS = 8`,
+Constants (`:94-115`): `KOME_API`, `SUPADATA_API`, `OFF_IP_WORKERS = 8`,
 `UA` (an honest client string; a Chrome UA makes Zscaler return an HTML
 interstitial at HTTP 200), `MISSES`, `LANGUAGES` (preference order, `en` first,
 then `de es fr pt it nl ja pl uk`), `YTDLP_SUB_LANGS`.
 
 | Symbol | Line | Purpose |
 |---|---|---|
-| `base_lang`, `named_lang`, `lang_ok`, `LANG_RANK`, `UNNAMED_LANGS` | 106-146 | Language tag folding (`en-US`/`en-orig` → `en`); `"none"/""` → `"und"`. `lang_ok` decides which track to *ask for*, never whether to keep a talk. |
-| `BlockedError`, `AccountError`, `TransientError`, `RateLimited(TransientError)` | 149-182 | The three non-video failure classes. |
-| `is_block(e)` | 185 | `BlockedError` or a youtube-transcript-api exception named `IpBlocked`/`TooManyRequests`/`RequestBlocked`. |
-| `about_the_video(e)` | 193 | The gate before writing a miss: not a block, not Account, not Transient. Anything else (incl. `LookupError` and any unknown exception) is a miss. |
-| `redact`, `normalise_proxy` | 206-226 | Strip creds from printed URLs; accept `host:port:user:pass` vendor lines. |
-| `class Egress` | 229 | One identity: `url` (None = direct), `label`, `strikes`, `fetched`, `blocked_until`, lazy `.api`. |
-| `class Pool` | 258 | `acquire()` leases the least-used free identity exclusively (returns None when all benched), `release`, `bench(e)` (cooldown, strikes reset), `all_benched`, `recovers_in`. |
-| `fetch_kome` | 317 | Route 4. POST, 4 attempts; `<500 && !=429` → `LookupError`; exhausted → `TransientError`; `hasMore` (truncated) → `LookupError`. Returns text segmented by `atu.segment_plain_text`. **Language is `"en"` by assumption**: the response carries only `transcript`, `length`, `hasMore` — no track name — and the request asks for none. The module docstring (route 4) and a comment at the return say so; no per-record marker, so the file schema is unchanged. |
-| `supadata_key` | 375 | Reads `SUPADATA_API_KEY` from the environment. |
-| `_supadata_get` | 391 | GET with retries. 429 → backoff (honours `Retry-After`, capped `MAX_RETRY_AFTER=60`), then `RateLimited`; 401/402 → `AccountError` and sets module global `_supadata_off` (route retired for the process); other 4xx → `LookupError`; HTML at 200 → `TransientError`; 5xx/URLError/timeout ×4 → `TransientError`. |
-| `_supadata_once` | 461 | One credit. `mode=native`, `lang=<want>`. 202 → poll `/{jobId}` every 6 s, 15-min deadline → `TransientError`; `status: failed` → `LookupError`. String `content` or 206 → `LookupError` ("no timed transcript"). ms → s. Returns `(segments, lang, availableLangs)`. |
-| `fetch_supadata` | 512 | Asks for `en`; if the answer is off `LANGUAGES` **and** `availableLangs` offers an on-list one, re-requests once (second credit). Off-list-only → returned as is, never raised. |
-| `ytdlp_binary` | 551 | `yt-dlp` beside the running interpreter (venv) else `PATH`. |
-| `parse_json3` | 556 | YouTube json3 → segments; drops `aAppend` rollup events (otherwise text is duplicated). |
-| `YTDLP_NETWORK_RE`, `fetch_ytdlp` | 580-635 | Route 2. `--sub-langs YTDLP_SUB_LANGS --sub-format json3`, 300 s timeout → `TransientError`. No file: stderr with `429`/`Too Many Requests`/`not a bot` → `BlockedError`; network-looking → `TransientError`; else `LookupError`. Best file by `LANGUAGES` rank. |
-| `build_api`, `pick_and_fetch` | 638-694 | Route 1. Manual track on `LANGUAGES` > generated on `LANGUAGES` > any translatable track translated to `en` (falls back untranslated on failure) > first track. Reports the language of the text actually fetched. No tracks → `LookupError`. |
-| `_route_yta/_route_ytdlp/_route_supadata/_route_kome` | 697-722 | Uniform `(segments, lang, generated, timing)`; kome is the only `"estimated"`. |
-| `uses_our_ip(source)` | 725 | True for `auto/exact/youtube/ytdlp`. |
-| `off_ip_sources(source, key)` | 734 | Is any route left that does not spend our IP (kome under auto/kome; supadata if key and not retired). |
-| `fetch_one(eg, vid, source, key)` | 741 | **The ladder.** See below. |
-| `load_misses`, `save_misses`, `save` | 801-860 | `save_misses(misses, fresh)` folds the run's misses into the file's map, drops any id whose transcript is now on disk, and writes the **whole** map — never a subset. `save` writes the transcript, filed under its real language; prints a note when off-list. |
-| `select(talks, args, misses)` | 863 | What a run works on. See below. |
-| `BLOCK_ADVICE`, `ACCOUNT_ADVICE`, `stop_advice` | 886-906 | Printed once when a round has nothing left to fetch with. |
-| `attempt(pool, t, args, key)` | 909 | One talk: lease → pace (`--min-delay`..`--max-delay`) → `fetch_one` → on block, bench and retry on the next identity (budget `min(len(pool)+1, 8)`; 1 and no lease for off-IP-only sources) → `save`. `eg.fetched` counts only `yt`/`ytdlp` successes. |
-| `probe` | 953 | One talk per identity through the *exact* routes only (never kome, so a spent IP cannot read as usable), plus one Supadata call if a key is present (1 credit). Exit 1 if nothing works. |
-| `build_pool` | 994 | `--proxy` + `--proxy-file` lines, deduped. Direct IP is included only when there are no proxies or `--with-direct`. |
-| `main` | 1015 | CLI, round loop, `--retry-after` parking. |
-| `spent(pool, args, key)` | 1131 | "Nothing left to fetch with": all identities benched and no off-IP route; for off-IP-only sources, just "no off-IP route". |
-| `run_parallel`, `run_serial` | 1143-1229 | Thread pool / serial round. Write misses only via `about_the_video`. |
+| `base_lang`, `named_lang`, `lang_ok`, `LANG_RANK`, `UNNAMED_LANGS` | 118-158 | Language tag folding (`en-US`/`en-orig` → `en`); `"none"/""` → `"und"`. `lang_ok` decides which track to *ask for*, never whether to keep a talk. |
+| `BlockedError`, `AccountError`, `TransientError`, `RateLimited(TransientError)` | 161-194 | The three non-video failure classes. |
+| `is_block(e)` | 197 | `BlockedError` or a youtube-transcript-api exception named `IpBlocked`/`TooManyRequests`/`RequestBlocked`. |
+| `about_the_video(e)` | 205 | The gate before writing a miss: not a block, not Account, not Transient. Anything else (incl. `LookupError` and any unknown exception) is a miss. |
+| `redact`, `normalise_proxy` | 218-238 | Strip creds from printed URLs; accept `host:port:user:pass` vendor lines. |
+| `class Egress` | 241 | One identity: `url` (None = direct), `label`, `strikes`, `fetched`, `blocked_until`, lazy `.api`. |
+| `class Pool` | 270 | `acquire()` leases the least-used free identity exclusively (returns None when all benched), `release`, `bench(e)` (cooldown, strikes reset), `all_benched`, `recovers_in`. |
+| `fetch_kome` | 329 | Route 4. POST, 4 attempts; `<500 && !=429` → `LookupError`; exhausted → `TransientError`; `hasMore` (truncated) → `LookupError`. Returns text segmented by `atu.segment_plain_text`. **Language is `"en"` by assumption**: the response carries only `transcript`, `length`, `hasMore` — no track name — and the request asks for none. The module docstring (route 4) and a comment at the return say so; no per-record marker, so the file schema is unchanged. |
+| `supadata_key` | 387 | Reads `SUPADATA_API_KEY` from the environment. |
+| `_supadata_get` | 411 | GET with retries. 429 → backoff (honours `Retry-After`, capped `MAX_RETRY_AFTER=60`), then `RateLimited`; 401/402 → `AccountError` and sets module global `_supadata_off` (route retired for the process); other 4xx → `LookupError` (its body read by `_error_body`, "" if cut off); HTML at 200 → `TransientError`; 5xx/URLError/timeout/truncated or undecodable body (`http.client.HTTPException`, `UnicodeDecodeError`) ×4 → `TransientError`. Optional `pace` is called before every attempt (the generate route's polls). |
+| `_supadata_once` | 488 | One credit. `mode=native`, `lang=<want>`. 202 → poll `/{jobId}` every 6 s, 15-min deadline → `TransientError`; `status: failed` → `LookupError`. String `content` or 206 → `LookupError` ("no timed transcript"). ms → s. Returns `(segments, lang, availableLangs)`. |
+| `fetch_supadata` | 539 | Asks for `en`; if the answer is off `LANGUAGES` **and** `availableLangs` offers an on-list one, re-requests once (second credit). Off-list-only → returned as is, never raised. |
+| `GENERATE`, `GEN_ROUTE`, `GENERATE_FAILED`, `MEMBERS_ONLY`, `GEN_CREDITS_PER_MIN = 2`, `GEN_JOB_DEADLINE = 3600`, `GEN_MIN_INTERVAL = 1.0`, `CONFIG_DIR`, `GEN_JOBS`, `_generate_charged`, `_gen_durations`, `_gen_header_only`, the locks, `_gen_paced` | 584-633 | The opt-in generate route's constants: the `--source` value, the file's `source` (`supa-gen`), the miss-detail prefix, the members-only marker (as in `refresh_report.py`), the price, the job deadline, the pacing, the ledger directory (`$ATU_ENV_FILE`'s, else `~/.config/ai-talks-universe`), the job cache, the credits reported per video this run, the runtimes of the selection, the 206 answers (charged only their header). |
+| `generate_credits`, `ledger_path`, `record_spend` | 636-661 | `ceil(duration_s/60) × 2` (≥ 1 minute); `credits-YYYY-MM.log`; append `YYYY-MM-DD N`, nothing when N ≤ 0. |
+| `_gen_pace`, `_gen_jobs_load`, `_gen_job_get`, `_gen_job_set`, `_gen_job_try`, `_gen_jobs_prune`, `_billed`, `_gen_submit`, `_gen_poll`, `fetch_supadata_generate` | 664-950 | `mode=generate`, no `lang`. `_gen_submit`: the paid request, retried only on 5xx, 429 or a `URLError` (never left); never resent after a timeout, dropped connection, truncated body or interrupt while waiting (counted as charged, `TransientError`); records `x-billable-requests` per video in `_generate_charged` before reading the body; an HTML page is not a charge. A 202 job id goes to `GEN_JOBS` before `_gen_poll` (every 6 s, up to `GEN_JOB_DEADLINE`; a poll 4xx = job gone → `TransientError`, id dropped) and stays until `_gen_jobs_prune` sees the outcome on disk; a cached job is resumed instead of resubmitted. `failed`, a submission 4xx, 206, empty → `LookupError("supadata generate failed: …")`. A list (null items dropped) with an offset ≥ 0 on every segment → ms → s, `"exact"`; otherwise the words in 25-word pieces through `atu.segment_plain_text` over the runtime (`_gen_durations`), `"estimated"`. `_gen_pace`: ≥ `GEN_MIN_INTERVAL` between requests. Returns `(segments, lang, timing)`. |
+| `ytdlp_binary` | 955 | `yt-dlp` beside the running interpreter (venv) else `PATH`. |
+| `parse_json3` | 960 | YouTube json3 → segments; drops `aAppend` rollup events (otherwise text is duplicated). |
+| `YTDLP_NETWORK_RE`, `fetch_ytdlp` | 984-1037 | Route 2. `--sub-langs YTDLP_SUB_LANGS --sub-format json3`, 300 s timeout → `TransientError`. No file: stderr with `429`/`Too Many Requests`/`not a bot` → `BlockedError`; network-looking → `TransientError`; else `LookupError`. Best file by `LANGUAGES` rank. |
+| `build_api`, `pick_and_fetch` | 1042-1098 | Route 1. Manual track on `LANGUAGES` > generated on `LANGUAGES` > any translatable track translated to `en` (falls back untranslated on failure) > first track. Reports the language of the text actually fetched. No tracks → `LookupError`. |
+| `_route_yta/_route_ytdlp/_route_supadata/_route_kome/_route_supadata_generate` | 1101-1131 | Uniform `(segments, lang, generated, timing)`; kome is the only ladder route that is `"estimated"` (generate only for an untimed answer). |
+| `uses_our_ip(source)` | 1134 | True for `auto/exact/youtube/ytdlp` (so false for `supadata-generate`). |
+| `off_ip_sources(source, key)` | 1144 | Is any route left that does not spend our IP (kome under auto/kome; supadata, or generate under `supadata-generate`, if key and not retired). |
+| `fetch_one(eg, vid, source, key)`, `_run_plan(plan, eg)` | 1151, 1186 | **The ladder.** See below. Under `supadata-generate` the plan is the generate route alone (`AccountError` without a key or once retired); no other source ever plans it. |
+| `load_misses`, `save_misses`, `save` | 1223-1291 | `save_misses(misses, fresh)` folds the run's misses into the file's map, drops any id whose transcript is now on disk, keeps an earlier generate failure as `generate_failed` when a caption verdict replaces it, and writes the **whole** map — never a subset. `save` writes the transcript, filed under its real language; prints a note when off-list. |
+| `video_wanted(vid, args)` | 1294 | `--video`: with ids given, only those; it narrows the other filters and never widens them. Used by `select` and `select_generate`. |
+| `select(talks, args, misses)` | 1304 | What a run works on. See below. |
+| `select_generate(talks, args, misses)` | 1329 | What a generate run may spend on: known misses only, minus members-only, earlier generate failures (detail or `generate_failed`; unless `--retry-misses`) and unknown runtimes, same filters and sort as `select()`. |
+| `BLOCK_ADVICE`, `ACCOUNT_ADVICE`, `stop_advice` | 1369-1389 | Printed once when a round has nothing left to fetch with. |
+| `attempt(pool, t, args, key)` | 1392 | One talk: lease → pace (`--min-delay`..`--max-delay`) → `fetch_one` → on block, bench and retry on the next identity (budget `min(len(pool)+1, 8)`; 1 and no lease for off-IP-only sources) → `save` (an `OSError` there is a `TransientError`: a local disk says nothing about the video). `eg.fetched` counts only `yt`/`ytdlp` successes. |
+| `probe` | 1443 | One talk per identity through the *exact* routes only (never kome, so a spent IP cannot read as usable), plus one Supadata call if a key is present (1 credit). Exit 1 if nothing works. |
+| `build_pool` | 1484 | `--proxy` + `--proxy-file` lines, deduped. Direct IP is included only when there are no proxies or `--with-direct`. |
+| `main` | 1505 | CLI, round loop, `--retry-after` parking. Exits before any request when a `--video` id is not in the catalogue. Refuses `supadata-generate` without key or `--limit`, with `--probe` or under `CI`, before any request. |
+| `run_generate` | 1647 | One capped generate round, always through `run_serial`; prints the selection and the estimated credits, sets `_gen_durations`, and in a `finally` writes the ledger line first, then `_misses.json`, then prunes the job cache of this run's outcomes (`_gen_jobs_prune(fresh)`). |
+| `spent(pool, args, key)` | 1694 | "Nothing left to fetch with": all identities benched and no off-IP route; for off-IP-only sources, just "no off-IP route". |
+| `run_parallel`, `run_serial` | 1706-1796 | Thread pool / serial round. Write misses only via `about_the_video`. |
 
 ### `tools/atu.py` — what the fetcher borrows
 
 `TRANSCRIPTS` (`:20`), `WATCH` (`:29`), `is_youtube_id` (`:120`, filters out
 InfoQ ids), `segment_plain_text` (`:138`, untimed prose → 25-word estimated
 segments; shared with `infoq.py`), `add_year_args`/`year_wanted` (`:723-748`),
-`load_talks` (`:751`), `transcript_path` (`:770`), `write_json` (`:782`).
+`load_talks` (`:735`), `transcript_path` (`:754`), `write_json` (`:766`).
 
-### The route ladder (`fetch_one`, `:741-798`)
+### The route ladder (`fetch_one` `:1120`, `_run_plan` `:1155-1187`)
 
 | # | Name in log | Supplier | Egress | Timing | Cost | Allowed under `--source` |
 |---|---|---|---|---|---|---|
@@ -107,6 +124,7 @@ segments; shared with `infoq.py`), `add_year_args`/`year_wanted` (`:723-748`),
 | 2 | `ytdlp` | `yt-dlp` subprocess, different Innertube client | ours (same lease, `--proxy` passed through) | exact | free | `auto exact ytdlp` |
 | 3 | `supa` | supadata.ai `mode=native` | theirs | exact | 1 credit (2 on a language re-request) | `auto exact supadata`, needs key, not retired |
 | 4 | `kome` | kome.ai (names no caption track; `language` assumed `en`) | theirs | **estimated** | free | `auto kome` only — never `exact` |
+| — | `supa-gen` | supadata.ai `mode=generate` (AI transcription of the audio) | theirs | exact (ms offsets); estimated if the text comes back untimed | **2 credits a minute** | `supadata-generate` only, alone; **not a rung of the ladder** |
 
 Rules the code enforces:
 
@@ -127,14 +145,21 @@ Rules the code enforces:
   Under `exact` it propagates and ends the round. The module docstring's
   route 3 entry states this; check #11 in the route-planning tests pins it.
 
-### Four kinds of failure (`about_the_video`, `:193`)
+### The generate route (`--source supadata-generate`)
+
+Not a rung of the ladder: paid AI transcription of the audio (`supa-gen`, 2
+credits a minute) for known misses, by name only, one talk at a time, capped
+by `--limit`, never under CI or `--probe`, with its spend in the credit
+ledger. Specified in [transcripts-generate.md](transcripts-generate.md).
+
+### Four kinds of failure (`about_the_video`, `:205`)
 
 | Class | Means | Benches an identity? | Ends the round? | Written to `_misses.json`? |
 |---|---|---|---|---|
 | `BlockedError` / `IpBlocked` / `TooManyRequests` / `RequestBlocked` — YouTube 429 or "Sign in to confirm you're not a bot", incl. yt-dlp stderr | Verdict on **our IP** | yes, `--proxy-cooldown` min (default 45) | only when `spent()` | **never** |
 | `AccountError` — Supadata 401 (bad key) / 402 (no credits) | Verdict on **our account** | no | retires the route; ends round if nothing else off-IP | **never** |
 | `TransientError` (incl. `RateLimited`) — 5xx ×4, timeouts, DNS/proxy death, HTML-at-200, stalled job (15 min), Supadata 429 that outlasts backoff | No verdict | no | no; printed as `LEFT`, picked up by a rerun | **never** |
-| `LookupError` and anything else — no tracks, empty track, 206, 404, members-only 403, `job failed`, kome `hasMore`, yt-dlp "no subtitles for the requested languages" | Verdict on **the video** | no | no | **yes** (`MISS` in log) |
+| `LookupError` and anything else — no tracks, empty track, 206, 404, members-only 403, `job failed`, kome `hasMore`, yt-dlp "no subtitles for the requested languages", every "supadata generate failed: …" | Verdict on **the video** | no | no | **yes** (`MISS` in log) |
 
 Log line vocabulary: `ok`, `MISS`, `LEFT` (transient/account in parallel),
 `BLOCKED`/`REFUSED`/`LEFT` (serial), plus the once-per-round `BLOCK_ADVICE` or
@@ -159,7 +184,7 @@ Log line vocabulary: `ok`, `MISS`, `LEFT` (transient/account in parallel),
 - No proxy pool has ever been bought for this corpus; Supadata is the lever
   in use (`docs/STATE.md` §"The quota").
 
-### What a run selects (`select`, `:863-883`)
+### What a run selects (`select`, `:1304-1326`)
 
 All talks with a YouTube id (InfoQ-only skipped), narrowed by `-c/--conference`
 (repeatable), `--priority N` (registry priority ≤ N), `--min-duration MIN`,
@@ -169,12 +194,13 @@ exists or whose id is in `_misses.json`. Sorted by `(priority, -duration_s)`:
 priority-1 conferences first, longest talks first. `--limit N` truncates
 after sorting and caps the run at one round. Nothing is stored between runs.
 
-### CLI flags (`main`, `:1015-1085`)
+### CLI flags (`main`, `:1505-1644`)
 
 | Flag | Default | Note |
 |---|---|---|
-| `--source {auto,exact,youtube,ytdlp,supadata,kome}` | `auto` | `exact` never estimates; `supadata` requires `SUPADATA_API_KEY`. |
+| `--source {auto,exact,youtube,ytdlp,supadata,supadata-generate,kome}` | `auto` | `exact` never estimates; `supadata` requires `SUPADATA_API_KEY`; `supadata-generate` also requires `--limit`, refuses `--probe` and `CI`, and works only on known misses, one talk at a time ([transcripts-generate.md](transcripts-generate.md)). |
 | `-c/--conference`, `--priority`, `--min-duration`, `--year`, `--min-year`, `--include-unknown-year`, `--limit` | — | Selection. |
+| `--video ID` (repeatable) | — | Only these videos are candidates (`video_wanted`); every other filter and rule still applies, so it narrows and never widens. An id not in `talks.json` exits before any request. Added in S8 so a paid `supadata-generate` run buys exactly the talks it was approved for (`--limit` alone takes the first N in sort order). |
 | `--workers N` | `max(2, min(pool, 8))` on our-IP sources; `OFF_IP_WORKERS = 8` under `--source supadata`/`kome` | The `--help` text states both defaults. |
 | `--retry-misses` | off | `select()` ignores `_misses.json`, so every miss in the selection is re-attempted (once per run: a miss recorded this run is skipped by later rounds). The file is still loaded whole and rewritten whole: entries outside the selection are kept, a retried id that now has a transcript is dropped, one that misses again gets the new `detail`. |
 | `--probe` | off | One fetch per identity (+1 Supadata credit); exit 1 if nothing works. |
@@ -190,16 +216,16 @@ round and at exit. On success the script prints the follow-up:
 
 ### Transcript file format — `data/transcripts/<video_id>.json`
 
-Written compact by `save()` (`:822`):
+Written compact by `save()` (`:1253`):
 
 | Field | Type | Meaning |
 |---|---|---|
 | `video_id` | str | YouTube id, also the filename. 48 ids begin with `_`; count by exact id, never by prefix. |
 | `title`, `conference` | str | Copied from the talk record at fetch time (may drift from `talks.json` later). |
 | `language` | str | The language of the text actually saved, as the route named it (`en`, `en-US`, `hi`, ... or `"und"`). Never guessed — with one exception: a `source: "kome"` record says `en` because kome names no track, not because one was read (module docstring, route 4). No such file exists in the corpus today. |
-| `auto_generated` | bool | False only for a manual track via route 1; every other route reports True. |
-| `source` | `yt` / `ytdlp` / `supa` / `kome` / `infoq` | Route provenance. |
-| `timing` | `exact` / `estimated` | `estimated` = starts interpolated from word position (kome, infoq). Downstream deep links trust this field. |
+| `auto_generated` | bool | False only for a manual track via route 1; every other route reports True (`supa-gen` included). |
+| `source` | `yt` / `ytdlp` / `supa` / `supa-gen` / `kome` / `infoq` | Route provenance. `supa-gen` = AI transcription of the audio (`--source supadata-generate`), not a caption track. |
+| `timing` | `exact` / `estimated` | `estimated` = starts interpolated from word position (kome, infoq, an untimed `supa-gen` answer). Downstream deep links trust this field. |
 | `word_count` | int | Sum of whitespace-split words over segments. |
 | `segments` | list of `{start: float s, duration: float s, text: str}` | Rounded to 2 dp; duration floored at 0.5 s on the yt-dlp and Supadata paths; whitespace squashed. |
 | `imported_from` | str, optional | Present only on files brought in by `import_kb.py`. |
@@ -228,6 +254,12 @@ allowances, with `time.sleep` stubbed. It also imports `enrich.py` to check
 - Language handling: tag folding, `und`, Supadata asks-then-checks and
   re-requests at most once, `pick_and_fetch` reports the fetched language,
   `save()` keeps a foreign-only track and says so.
+- `supadata-generate`: never planned under the other sources (whatever fails
+  first), refused without `--limit`/key, with `--probe` or under `CI` before
+  any request; `select_generate` (misses only, no members-only, no repeat of
+  a generate failure); request shape, job polling, string content; each
+  failure class; the ledger line and `generate_credits`; a whole run through
+  `main()` (labels on disk, the miss detail, the ledger sum).
 - `--retry-misses` through `main()`: a narrow `-c` retry keeps every other
   conference's entry in `_misses.json`, drops a retried id that now has a
   transcript, and keeps one that missed again with the new verdict.
@@ -286,7 +318,9 @@ Rules a model gets wrong without being told:
   default to "miss" via `about_the_video()`, so a new failure path must raise
   (or subclass) `BlockedError`/`AccountError`/`TransientError` explicitly and
   get a test. After a big run read every `detail` — each should be "no
-  captions" or a members-only 403.
+  captions" (route 1 says "Subtitles are disabled for this video" when the
+  uploader turned them off; Supadata says "no timed transcript") or a
+  members-only 403.
 - **Do not refetch the twelve `hi` talks.** Their only track is YouTube ASR
   misreading English as Hindi (`availableLangs: ['hi']`); every route returns
   the same bytes. Likewise, a rerun never upgrades `estimated` → `exact`;
@@ -307,7 +341,8 @@ Rules a model gets wrong without being told:
   languages") — violating the "foreign-only captions are never a miss"
   invariant that routes 1 and 3 honour. `--retry-misses` with
   `--source supadata` is the way back for such entries.
-- **Credits ≈ talks.** Supadata charges nothing for a captionless video
+- **Credits ≈ talks** on `mode=native` only; `supadata-generate` costs 2 a
+  minute, so a 30-minute talk is 60 credits. Supadata charges nothing for a captionless video
   (206), so a budget needs no headroom beyond the selection count. Pro plan is
   3,000 credits/month; `docs/STATE.md` tracks the month's spend.
 
