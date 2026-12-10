@@ -76,8 +76,7 @@ then `de es fr pt it nl ja pl uk`), `YTDLP_SUB_LANGS`.
 | `base_lang`, `named_lang`, `lang_ok`, `LANG_RANK`, `UNNAMED_LANGS` | 118-158 | Language tag folding (`en-US`/`en-orig` → `en`); `"none"/""` → `"und"`. `lang_ok` decides which track to *ask for*, never whether to keep a talk. |
 | `BlockedError`, `AccountError`, `TransientError`, `RateLimited(TransientError)` | 161-194 | The three non-video failure classes. |
 | `is_block(e)` | 197 | `BlockedError` or a youtube-transcript-api exception named `IpBlocked`/`TooManyRequests`/`RequestBlocked`. |
-| `about_the_video(e)` | 205 | The gate before writing a miss: nothing in the exception's chain (`__cause__`/`__context__`) is a block, Account, Transient, or an HTTP 401/402/407/408/429/5xx. Anything else (incl. `LookupError` and any unknown exception) is a miss. |
-| `Miss`, `Miss.of(t, e)`, `NotAMiss` | — | The only value `save_misses` takes for this run's misses; `Miss.of` raises `NotAMiss` for a failure `about_the_video` rejects. |
+| `about_the_video(e)`, `Miss.of(t, e)` | 205 | The gate before writing a miss, and the only way to build one; what counts is in their docstrings and the S26 checks of `test_fetch_transcripts.py`. |
 | `redact`, `normalise_proxy` | 218-238 | Strip creds from printed URLs; accept `host:port:user:pass` vendor lines. |
 | `class Egress` | 241 | One identity: `url` (None = direct), `label`, `strikes`, `fetched`, `blocked_until`, lazy `.api`. |
 | `class Pool` | 270 | `acquire()` leases the least-used free identity exclusively (returns None when all benched), `release`, `bench(e)` (cooldown, strikes reset), `all_benched`, `recovers_in`. |
@@ -105,10 +104,10 @@ then `de es fr pt it nl ja pl uk`), `YTDLP_SUB_LANGS`.
 | `attempt(pool, t, args, key)` | 1392 | One talk: lease → pace (`--min-delay`..`--max-delay`) → `fetch_one` → on block, bench and retry on the next identity (budget `min(len(pool)+1, 8)`; 1 and no lease for off-IP-only sources) → `save` (an `OSError` there is a `TransientError`: a local disk says nothing about the video). `eg.fetched` counts only `yt`/`ytdlp` successes. |
 | `probe` | 1443 | One talk per identity through the *exact* routes only (never kome, so a spent IP cannot read as usable), plus one Supadata call if a key is present (1 credit). Exit 1 if nothing works. |
 | `build_pool` | 1484 | `--proxy` + `--proxy-file` lines, deduped. Direct IP is included only when there are no proxies or `--with-direct`. |
-| `main` | 1505 | CLI, round loop, `--retry-after` parking. Exits before any work when `CI` or `GITHUB_ACTIONS` is set (`refuse_ci`, every route and `--probe`); re-execs into `tools/.venv/bin/python` when `yt_dlp` is not importable (`reexec_into_venv`, once: `ATU_FETCH_REEXECED`). Exits before any request when a `--video` id is not in the catalogue. Refuses `supadata-generate` without key or `--limit`, or with `--probe`, before any request. Prints the follow-up line in a `finally` when `save()` wrote a transcript. |
+| `main` | 1505 | CLI, round loop, `--retry-after` parking. Calls `refuse_ci` and `reexec_into_venv` first and prints `follow_up()` after a run that wrote a transcript. Exits before any request when a `--video` id is not in the catalogue. Refuses `supadata-generate` without key or `--limit`, or with `--probe`, before any request. |
 | `run_generate` | 1647 | One capped generate round, always through `run_serial`; prints the selection and the estimated credits, sets `_gen_durations`, and in a `finally` writes the ledger line first, then `_misses.json`, then prunes the job cache of this run's outcomes (`_gen_jobs_prune(fresh)`). |
 | `spent(pool, args, key)` | 1694 | "Nothing left to fetch with": all identities benched and no off-IP route; for off-IP-only sources, just "no off-IP route". |
-| `run_parallel`, `run_serial` | 1706-1796 | Thread pool / serial round. Write misses only as `Miss.of(t, e)`, after `about_the_video`. |
+| `run_parallel`, `run_serial` | 1706-1796 | Thread pool / serial round. Write misses only through `Miss.of`. |
 
 ### `tools/atu.py` — what the fetcher borrows
 
@@ -212,9 +211,7 @@ after sorting and caps the run at one round. Nothing is stored between runs.
 
 Each round re-runs `select()` from disk, so an interrupted or blocked run is
 resumed by repeating the command. `_misses.json` is rewritten after every
-round and at exit. When the run wrote a transcript, the script prints the
-follow-up, also when it was interrupted or failed:
-`python3 sync_catalog.py && python3 build_index.py`.
+round and at exit; `follow_up()` names the next command.
 
 ### Transcript file format — `data/transcripts/<video_id>.json`
 

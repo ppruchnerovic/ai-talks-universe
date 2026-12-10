@@ -121,7 +121,17 @@ VENV_PYTHON = Path(__file__).resolve().parent / ".venv" / "bin" / "python"
 REEXEC_MARK = "ATU_FETCH_REEXECED"
 # Either one means a CI runner. Present at all counts, empty included.
 CI_VARS = ("CI", "GITHUB_ACTIONS")
-FOLLOW_UP = "Next:  python3 sync_catalog.py && python3 build_index.py"
+FOLLOW_UP = "python3 sync_catalog.py && python3 build_index.py"
+
+
+def follow_up() -> str:
+    """The line to run next, from wherever this was started."""
+    tools = Path(__file__).resolve().parent
+    try:
+        where = os.path.relpath(tools)
+    except ValueError:
+        where = str(tools)
+    return "Next:  " + ("" if where == "." else f"cd {where} && ") + FOLLOW_UP
 
 # Preference order. `en` variants first, then the majors these conferences use.
 LANGUAGES = ["en", "en-US", "en-GB", "de", "es", "fr", "pt", "it", "nl", "ja", "pl", "uk"]
@@ -232,12 +242,24 @@ def _http_status(e: BaseException) -> int | None:
 
 
 def _chain(e: BaseException):
-    """e, then what caused it, then what it was raised while handling."""
+    """e, then what caused it, then what it was raised while handling.
+
+    `raise X from None` is a deliberate cut, so the chain stops there.
+    """
     seen = set()
     while e is not None and id(e) not in seen:
         seen.add(id(e))
         yield e
-        e = e.__cause__ or e.__context__
+        e = e.__cause__ if e.__cause__ is not None else (
+            None if e.__suppress_context__ else e.__context__)
+
+
+# The path to the far end failed, or the answer was cut off or garbled: a dead
+# proxy, DNS, a reset, an IncompleteRead, a body that is not JSON. None of them
+# is the far end saying something about the video. (An HTTP error with a status
+# is judged by its status above, not here, though it is an OSError too.)
+TRANSPORT_ERRORS = (OSError, http.client.HTTPException, json.JSONDecodeError,
+                    UnicodeDecodeError)
 
 
 def about_the_video(e: Exception) -> bool:
@@ -248,13 +270,18 @@ def about_the_video(e: Exception) -> bool:
     passes --retry-misses. A refusal aimed at our IP, at our account, or at
     nobody in particular says nothing about the video and must stay retryable.
     That holds anywhere in the exception's chain: a route that wraps a raw
-    HTTP 402 in a LookupError has still been refused for money, not captions.
+    HTTP 402 in a LookupError has still been refused for money, not captions,
+    and one that wraps a truncated read was never answered at all.
     """
     for x in _chain(e):
         if is_block(x) or isinstance(x, (AccountError, TransientError)):
             return False
         code = _http_status(x)
-        if code is not None and (code in NOT_ABOUT_THE_VIDEO_HTTP or code >= 500):
+        if code is not None:
+            if code in NOT_ABOUT_THE_VIDEO_HTTP or code >= 500:
+                return False
+            continue
+        if isinstance(x, TRANSPORT_ERRORS):
             return False
     return True
 
@@ -263,15 +290,31 @@ class NotAMiss(TypeError):
     """Something tried to record a failure that says nothing about the video."""
 
 
+_MISS_TOKEN = object()
+
+
 class Miss(dict):
     """One _misses.json entry: a fact about the video, and the only value
     save_misses() accepts for this run's misses.
 
-    Build it with Miss.of(talk, exc). A blocked, account or transient error, or
-    an HTTP 402 anywhere in the chain, raises NotAMiss instead, so a new failure
-    path that forgets to classify itself crashes loudly rather than filing a
-    talk as captionless for good.
+    Built only by Miss.of(talk, exc): calling Miss(...) directly raises, and a
+    Miss is read-only, so nothing can relabel a checked verdict. A blocked,
+    account or transient error, a transport failure, or an HTTP 402 anywhere in
+    the chain makes Miss.of raise NotAMiss, so a failure path nobody classified
+    crashes loudly rather than filing a talk as captionless for good. It stays
+    a dict so callers read it like the records loaded from the file.
     """
+
+    def __init__(self, *a, _token=None, **k):
+        if _token is not _MISS_TOKEN:
+            raise NotAMiss("build a Miss with Miss.of(talk, exc)")
+        super().__init__(*a, **k)
+
+    def _read_only(self, *a, **k):
+        raise TypeError("a Miss is read-only; save_misses() copies it into the file's map")
+
+    __setitem__ = __delitem__ = __ior__ = _read_only
+    clear = pop = popitem = setdefault = update = _read_only
 
     @classmethod
     def of(cls, t: dict, e: Exception) -> "Miss":
@@ -279,7 +322,7 @@ class Miss(dict):
             raise NotAMiss(f"{type(e).__name__} is not a fact about video {t['id']}: "
                            f"{str(e)[:120]}") from e
         return cls(conference=t["conference"], reason=type(e).__name__,
-                   detail=str(e)[:200])
+                   detail=str(e)[:200], _token=_MISS_TOKEN)
 
 
 # --- egress identities -------------------------------------------------------
@@ -424,7 +467,8 @@ def fetch_kome(video_id: str) -> tuple[list[dict], str, float]:
                 # kome, or the path to it, not answering at all.
                 raise LookupError(f"kome: HTTP {e.code}")
             last = e
-        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError,
+                http.client.HTTPException) as e:
             last = e
     else:
         # Raised bare, a URLError is neither a block nor an account refusal,
@@ -1061,7 +1105,8 @@ YTDLP_NETWORK_RE = re.compile(
 def fetch_ytdlp(video_id: str, proxy: str | None = None) -> tuple[list[dict], str]:
     exe = ytdlp_binary()
     if not exe:
-        raise LookupError("yt-dlp is not installed")
+        # This machine lacks a tool, which says nothing about the video.
+        raise TransientError("yt-dlp is not installed (tools/.venv has it)")
     with tempfile.TemporaryDirectory() as tmp:
         cmd = [exe, "--skip-download", "--write-auto-subs", "--write-subs",
                "--sub-langs", YTDLP_SUB_LANGS, "--sub-format", "json3",
@@ -1316,9 +1361,10 @@ def save_misses(misses: dict, fresh: dict) -> None:
         old = misses.get(vid) or {}
         mark = old.get("generate_failed") or (
             old.get("detail") if str(old.get("detail") or "").startswith(GENERATE_FAILED) else None)
+        rec = dict(new)
         if mark and not str(new.get("detail") or "").startswith(GENERATE_FAILED):
-            new["generate_failed"] = mark
-    misses.update(fresh)
+            rec["generate_failed"] = mark
+        misses[vid] = rec
     for vid in [v for v in misses if atu.transcript_path(v).exists()]:
         del misses[vid]
         fresh.pop(vid, None)
@@ -1625,7 +1671,7 @@ def main() -> None:
         _main()
     finally:
         if _written:
-            print(FOLLOW_UP)
+            print(follow_up())
 
 
 _written: list[str] = []
