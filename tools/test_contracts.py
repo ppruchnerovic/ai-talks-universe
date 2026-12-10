@@ -98,8 +98,22 @@ def help_text(tool: str) -> str:
     return r.stdout if r.returncode == 0 else ""
 
 
+def options(help_out: str) -> set[str]:
+    """The option strings argparse lists, from the invocation column only.
+
+    Not every `--x` in the text: a flag another flag's help mentions
+    ("--brief is a preset of these") would otherwise survive its own rename.
+    """
+    out = set()
+    for line in help_out.splitlines():
+        m = re.match(r"\s{2}(-\S.*?)(?:\s{2,}|$)", line)
+        if m:
+            out |= {w for w in FLAG.findall(m.group(1)) if not w.isupper()}
+    return out
+
+
 HELP = {t: help_text(t) for t in CLI}
-FLAGS = {t: set(FLAG.findall(h)) for t, h in HELP.items()}
+FLAGS = {t: options(h) for t, h in HELP.items()}
 for t in CLI:
     check(f"{t} --help runs", bool(HELP[t]), "no help text: every flag check below is void")
 
