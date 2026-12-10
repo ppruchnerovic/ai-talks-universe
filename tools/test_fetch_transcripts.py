@@ -15,6 +15,7 @@ import argparse
 import contextlib
 import io
 import json
+import os
 import sys
 import threading
 import time
@@ -24,6 +25,13 @@ import urllib.request
 
 sys.path.insert(0, ".")
 import fetch_transcripts as F
+
+# GitHub Actions exports CI and GITHUB_ACTIONS, and main() refuses to start
+# under either. Every check here fakes its requests, so main() runs without
+# them; the S26 section sets them on purpose. The marker main() leaves when it
+# re-execs into tools/.venv keeps it from doing so in the middle of this file.
+_CI_ENV = {k: os.environ.pop(k, None) for k in ("CI", "GITHUB_ACTIONS")}
+os.environ["ATU_FETCH_REEXECED"] = "1"
 
 # F.time is the time module itself, so this fakes sleeping everywhere — which
 # is what we want for backoff and job polling, and not what we want for the
@@ -2261,10 +2269,232 @@ def _s8n1():
 _sec("S8 discussion N1", _s8n1)
 
 
+
+# =============================================================================
+# S26: fetcher guards (red first). The rules specs/transcripts.md used to state
+# in prose, now enforced by fetch_transcripts.py itself. Every request is faked.
+# =============================================================================
+_S26_SOURCES = ["auto", "exact", "youtube", "ytdlp", "supadata", "kome"]
+
+
+def _s26_fetch_recorder(result=None, exc=None):
+    calls = []
+
+    def fake(eg, vid, source, key=None):
+        calls.append((vid, source))
+        if exc is not None:
+            raise exc
+        return result
+    return calls, fake
+
+
+print("\n-- S26 guard 1: CI or GITHUB_ACTIONS ends every route before any request --")
+def _s26_ci():
+    routes = ([["--source", s, "--workers", "1"] for s in _S26_SOURCES]
+              + [["--probe"], ["--source", "supadata", "--probe"],
+                 ["--source", GEN, "--limit", "1", "--workers", "1"],
+                 ["--retry-misses", "--workers", "1"], ["--video", "ciaaaaaaaaa"]])
+    for var in ("CI", "GITHUB_ACTIONS"):
+        for argv in routes:
+            _fresh()
+            calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("fake: no captions"))
+            reqs, fake_open = _recording_urlopen()
+            os.environ.pop("CI", None)
+            os.environ.pop("GITHUB_ACTIONS", None)
+            os.environ[var] = "true"
+            try:
+                e, out, err = _run_main(argv, [_GT("ciaaaaaaaaa")], {}, fake_open)
+            finally:
+                os.environ.pop(var, None)
+            msg = str(getattr(e, "code", "") or "")
+            name = f"{var} set, {' '.join(argv)}"
+            check(f"S26-1: {name}: exits", isinstance(e, SystemExit) and e.code not in (0, None),
+                  (repr(e), out[-160:]))
+            check(f"S26-1: {name}: the exit message names {var}", var in msg, msg)
+            check(f"S26-1: {name}: no fetch and no HTTP request", calls == [] and reqs == [],
+                  (calls, reqs))
+            check(f"S26-1: {name}: _misses.json untouched",
+                  json.loads(F.MISSES.read_text()) == {}, F.MISSES.read_text())
+    # An empty value still counts: GitHub sets these to "true", but a runner
+    # that exports CI= is still a runner.
+    _fresh()
+    calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("fake"))
+    os.environ["GITHUB_ACTIONS"] = ""
+    try:
+        e, out, err = _run_main(["--workers", "1"], [_GT("ciaaaaaaaaa")], {}, _recording_urlopen()[1])
+    finally:
+        os.environ.pop("GITHUB_ACTIONS", None)
+    check("S26-1: GITHUB_ACTIONS= (empty) still exits before any fetch",
+          isinstance(e, SystemExit) and calls == [], (repr(e), calls))
+_sec("S26 guard 1", _s26_ci)
+
+
+print("\n-- S26 guard 2: without an importable yt-dlp, re-exec into tools/.venv --")
+def _s26_venv():
+    real_execv = os.execv
+    saved_mod = sys.modules.get("yt_dlp", "absent")
+    tmp = _fresh()
+    venv_py = tmp / ".venv" / "bin" / "python"
+    venv_py.parent.mkdir(parents=True)
+    venv_py.write_text("#!/bin/sh\n")
+    execs = []
+
+    class Execd(BaseException):
+        pass
+
+    def fake_execv(exe, argv):
+        execs.append((str(exe), [str(a) for a in argv], os.environ.get("ATU_FETCH_REEXECED")))
+        raise Execd()
+
+    def run(argv, importable, venv, marker):
+        _fresh()
+        F.VENV_PYTHON = venv
+        calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("fake: no captions"))
+        execs.clear()
+        if importable:
+            if saved_mod in ("absent", None):
+                sys.modules["yt_dlp"] = types.ModuleType("yt_dlp")
+            else:
+                sys.modules["yt_dlp"] = saved_mod
+        else:
+            sys.modules["yt_dlp"] = None      # `import yt_dlp` raises ImportError
+        if marker:
+            os.environ["ATU_FETCH_REEXECED"] = "1"
+        else:
+            os.environ.pop("ATU_FETCH_REEXECED", None)
+        os.execv = fake_execv
+        try:
+            e, out, err = _run_main(argv, [_GT("venvaaaaaaa")], {}, _recording_urlopen()[1])
+        finally:
+            os.execv = real_execv
+            os.environ["ATU_FETCH_REEXECED"] = "1"
+        return e, calls, err
+
+    try:
+        argv = ["--source", "kome", "--limit", "3", "--workers", "1"]
+        e, calls, err = run(argv, importable=False, venv=venv_py, marker=False)
+        check("S26-2: yt-dlp missing and tools/.venv/bin/python present: execs once",
+              len(execs) == 1, execs)
+        if execs:
+            exe, args, mark = execs[0]
+            check("S26-2: execs the venv interpreter", exe == str(venv_py), exe)
+            check("S26-2: argv is the venv interpreter, this script, then the same arguments",
+                  args[0] == str(venv_py) and args[1].endswith("fetch_transcripts.py")
+                  and args[2:] == argv, args)
+            check("S26-2: the script path it re-runs exists",
+                  pathlib.Path(args[1]).is_file(), args[1])
+            check("S26-2: the re-exec'd process inherits the loop marker", mark, mark)
+        check("S26-2: no fetch before the re-exec", calls == [], calls)
+        e, calls, err = run(argv, importable=False, venv=venv_py, marker=True)
+        check("S26-2: already re-exec'd once (marker set): no second exec", execs == [], execs)
+        e, calls, err = run(argv, importable=False, venv=tmp / "no-venv" / "python", marker=False)
+        check("S26-2: no tools/.venv/bin/python: no exec, the run goes on", execs == [], execs)
+        e, calls, err = run(argv, importable=True, venv=venv_py, marker=False)
+        check("S26-2: yt-dlp importable: no exec", execs == [], execs)
+        os.environ["CI"] = "true"
+        try:
+            e, calls, err = run(argv, importable=False, venv=venv_py, marker=False)
+        finally:
+            os.environ.pop("CI", None)
+        check("S26-2: under CI the refusal comes first, nothing is exec'd",
+              execs == [] and isinstance(e, SystemExit), (execs, repr(e)))
+    finally:
+        os.execv = real_execv
+        if saved_mod == "absent":
+            sys.modules.pop("yt_dlp", None)
+        else:
+            sys.modules["yt_dlp"] = saved_mod
+        os.environ["ATU_FETCH_REEXECED"] = "1"
+_sec("S26 guard 2", _s26_venv)
+
+
+print("\n-- S26 guard 3: only a fact about the video can be written to _misses.json --")
+def _http_error(code):
+    return urllib.error.HTTPError("https://api.example/x", code, "refused", {}, None)
+
+
+def _s26_miss():
+    _fresh()
+    Miss = getattr(F, "Miss", None)
+    check("S26-3: fetch_transcripts.Miss exists", Miss is not None)
+    if Miss is None:
+        return
+    t = {"id": "missaaaaaaa", "conference": "x", "title": "t"}
+    m = Miss.of(t, LookupError("Subtitles are disabled for this video"))
+    check("S26-3: a LookupError is a miss with conference, reason and detail",
+          isinstance(m, dict) and m == {"conference": "x", "reason": "LookupError",
+                                        "detail": "Subtitles are disabled for this video"}, m)
+    chained = LookupError("wrapped")
+    chained.__cause__ = _http_error(402)
+    not_facts = [
+        ("BlockedError", F.BlockedError("ip")),
+        ("AccountError", F.AccountError("no credits")),
+        ("TransientError", F.TransientError("timeout")),
+        ("RateLimited", F.RateLimited("429")),
+        ("HTTP 402", _http_error(402)),
+        ("HTTP 402 as the cause of a LookupError", chained),
+    ]
+    for name, exc in not_facts:
+        r, err = _call(Miss.of, t, exc)
+        check(f"S26-3: {name} cannot become a miss: Miss.of raises",
+              r is None and isinstance(err, Exception), (r, repr(err)))
+        check(f"S26-3: {name} is not about the video", not F.about_the_video(exc), repr(exc))
+    # The writer takes only Miss values: a hand-built dict is refused, and the
+    # file is not touched.
+    F.atu.write_json(F.MISSES, {"keepaaaaaaa": {"conference": "x", "reason": "LookupError",
+                                                "detail": "no captions"}})
+    before = F.MISSES.read_text()
+    r, err = _call(F.save_misses, F.load_misses(),
+                   {"missaaaaaaa": {"conference": "x", "reason": "AccountError", "detail": "402"}})
+    check("S26-3: save_misses refuses a value that is not a Miss",
+          isinstance(err, Exception), repr(err))
+    check("S26-3: a refused save leaves _misses.json as it was", F.MISSES.read_text() == before,
+          F.MISSES.read_text())
+    # End to end, both runners: an HTTP 402 that escapes a route raw is left
+    # retryable, not recorded as "no captions".
+    for workers in ("1", "4"):
+        _fresh()
+        calls, F.fetch_one = _s26_fetch_recorder(exc=_http_error(402))
+        e, out, err = _run_main(["--source", "kome", "--workers", workers],
+                                [_GT("pay4aaaaaaa"), _GT("pay4bbbbbbb")], {}, _recording_urlopen()[1])
+        misses = json.loads(F.MISSES.read_text())
+        check(f"S26-3: --workers {workers}: a raw HTTP 402 is never written to _misses.json",
+              misses == {} and len(calls) >= 1, (misses, calls, repr(e)))
+        _fresh()
+        calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("no captions"))
+        e, out, err = _run_main(["--source", "kome", "--workers", workers],
+                                [_GT("nocapaaaaaa")], {}, _recording_urlopen()[1])
+        misses = json.loads(F.MISSES.read_text())
+        check(f"S26-3: --workers {workers}: a real no-captions verdict is still recorded",
+              misses.get("nocapaaaaaa", {}).get("detail") == "no captions", (misses, repr(e)))
+_sec("S26 guard 3", _s26_miss)
+
+
+print("\n-- S26 guard 4: a run that wrote files names the follow-up --")
+FOLLOW_UP = "python3 sync_catalog.py && python3 build_index.py"
+def _s26_next():
+    seg = [{"start": 0.0, "duration": 1.0, "text": "hello world"}]
+    _fresh()
+    calls, F.fetch_one = _s26_fetch_recorder(result=(seg, "en", True, "exact", "kome"))
+    e, out, err = _run_main(["--source", "kome", "--workers", "1"], [_GT("nextaaaaaaa")], {},
+                            _recording_urlopen()[1])
+    check("S26-4: a run that wrote a transcript prints the follow-up", FOLLOW_UP in out, out[-300:])
+    _fresh()
+    calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("no captions"))
+    e, out, err = _run_main(["--source", "kome", "--workers", "1"], [_GT("nextbbbbbbb")], {},
+                            _recording_urlopen()[1])
+    check("S26-4: a run that wrote nothing does not", FOLLOW_UP not in out, out[-300:])
+_sec("S26 guard 4", _s26_next)
+
+
 for _k, _v in _saved_env.items():
     if _v is None:
         os.environ.pop(_k, None)
     else:
+        os.environ[_k] = _v
+
+for _k, _v in _CI_ENV.items():
+    if _v is not None:
         os.environ[_k] = _v
 
 print("\n" + (f"{len(FAILS)} FAILED: {FAILS}" if FAILS else
