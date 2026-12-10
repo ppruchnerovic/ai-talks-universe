@@ -1,0 +1,34 @@
+# Progress: retire specs/
+
+Goal file: `plans/retire-specs.goal.md`. One row per unit; the loop
+(`atu-bd-loop`, `EPIC=atu-wsq`) reads the Status cell. Status is `todo`,
+`done` or `blocked: <reason>`.
+
+| Unit | Bead | Scope | Status | Est | Peak | Commit | Gate tree | Proof | Review | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| S21 | atu-wsq.1 | fix wrong statements: secrets, commit style, weekly bot | todo | 15k | | | | | | |
+| S22 | atu-wsq.2 | refresh_local.sh: suites, gh host, chore(refresh) | todo | 10k | | | | | | |
+| S23 | atu-wsq.3 | short AGENTS.md, delete CLAUDE.md | todo | 15k | | | | | | |
+| S24 | atu-wsq.5 | build_index.py --no-sqlite (red first) | todo | 20k | | | | | | |
+| S25 | atu-wsq.6 | tools/verify.py in CI and refresh | todo | 40k | | | | | | |
+| S26 | atu-wsq.7 | fetcher guards (red first) | todo | 40k | | | | | | |
+| S27 | atu-wsq.8 | tools/test_contracts.py | todo | 35k | | | | | | |
+| M21 | atu-wsq.22 | review S21-S27 | todo | 60k | | | | | | |
+| S28 | atu-wsq.10 | uniform headers + check_docs.py | todo | 45k | | | | | | |
+| S29 | atu-wsq.11 | docs/DECISIONS.md, recipes to CONTRIBUTING | todo | 30k | | | | | | |
+| S30 | atu-wsq.12 | retire data-model.md | todo | 35k | | | | | | |
+| S31 | atu-wsq.13 | retire catalog-sync.md | todo | 45k | | | | | | |
+| S32 | atu-wsq.14 | retire transcripts.md + transcripts-generate.md | todo | 45k | | | | | | |
+| S33 | atu-wsq.15 | retire search-cli.md + skill.md | todo | 35k | | | | | | |
+| S34 | atu-wsq.16 | retire search-browser.md | todo | 30k | | | | | | |
+| S35 | atu-wsq.17 | retire semantic.md | todo | 25k | | | | | | |
+| S36 | atu-wsq.18 | retire publishing.md | todo | 35k | | | | | | |
+| S37 | atu-wsq.9 | index.html filter table | todo | 40k | | | | | | |
+| S38 | atu-wsq.4 | search-meta.json under 6 MiB | todo | 40k | | | | | | |
+| S39 | atu-wsq.19 | delete specs/README + ARCHITECTURE, check_docs only, final AGENTS.md | todo | 30k | | | | | | |
+| M22 | atu-wsq.23 | the whole plan vs Done when | todo | 60k | | | | | | |
+
+## Lessons
+
+(Add a line when a unit learns something the next one needs. Keep it short, and
+remove lessons that a check now enforces.)
