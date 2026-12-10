@@ -1,7 +1,7 @@
 {
   "slug": "ndc",
   "name": "NDC Conferences",
-  "enumerated_at": "2026-11-09T19:16:25+00:00",
+  "enumerated_at": "2026-12-10T13:29:04+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@NDC/videos",
@@ -10,7 +10,7 @@
       "count": 800
     }
   ],
-  "count": 861,
+  "count": 876,
   "videos": {
     "-9KiLFr8_hI": {
       "video_id": "-9KiLFr8_hI",
@@ -660,7 +660,7 @@
     },
     "1LQx_dWobDE": {
       "video_id": "1LQx_dWobDE",
-      "title": "Cobots, Dark Modules and Architecting For AI -",
+      "title": "Cobots, Dark Modules and Architecting For AI - Sam Newman - NDC Oslo 2026",
       "duration_s": 2401,
       "channel": "NDC Conferences",
       "label": "NDC",
@@ -2781,6 +2781,15 @@
       ],
       "details_at": "2026-09-06T13:23:59+00:00"
     },
+    "6hlAjW_5N6k": {
+      "video_id": "6hlAjW_5N6k",
+      "title": "Aspire Beyond the Introduction - Chris Klug - NDC Oslo 2026",
+      "duration_s": 3744,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
+    },
     "6yyMKvprds4": {
       "video_id": "6yyMKvprds4",
       "title": "Get a Grip on your Telemetry using the OpenTelemetry Collector - Adam Gardner - NDC Sydney 2026",
@@ -3374,6 +3383,15 @@
       ],
       "details_at": "2026-09-06T13:23:59+00:00"
     },
+    "9O6FWyBcxUU": {
+      "video_id": "9O6FWyBcxUU",
+      "title": "The 1 trillion pixel maze my decade long obsession with C# optimization - Davy Davidse",
+      "duration_s": 2936,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
+    },
     "9QaidOZ4zUM": {
       "video_id": "9QaidOZ4zUM",
       "title": "How Worms Exposed the Real Attack Surface of Open Source - Charlie Eriksen - NDC Oslo 2026",
@@ -3846,6 +3864,15 @@
         "Filip W."
       ],
       "details_at": "2026-09-06T13:23:59+00:00"
+    },
+    "Ay4WNgAd50Q": {
+      "video_id": "Ay4WNgAd50Q",
+      "title": "Refactoring an ASP NET Core WebAPI Controller based API to a minimal API - Johan Smarius",
+      "duration_s": 3438,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
     },
     "B-A_3LMVYbA": {
       "video_id": "B-A_3LMVYbA",
@@ -4321,6 +4348,15 @@
       ],
       "details_at": "2026-09-06T13:23:59+00:00"
     },
+    "C9sS5CFoWx8": {
+      "video_id": "C9sS5CFoWx8",
+      "title": "Going Passwordless: A practical guide to passkey in ASP.NET Core - Maarten Balliauw - NDC Oslo 2026",
+      "duration_s": 3480,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
+    },
     "CAEoAig-QM4": {
       "video_id": "CAEoAig-QM4",
       "title": "WebAssembly & .NET: The Future of Cross-Platform Apps - Dominik Titl - NDC Copenhagen 2025",
@@ -4719,6 +4755,15 @@
         "Michaël Hompus"
       ],
       "details_at": "2026-09-06T13:23:59+00:00"
+    },
+    "DO1o__LZf-8": {
+      "video_id": "DO1o__LZf-8",
+      "title": "The 3D Engine Nobody Asked For (But I Had to Make) - Jarle Adolfsen - NDC Oslo 2026",
+      "duration_s": 3720,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
     },
     "DOKeX7lubEg": {
       "video_id": "DOKeX7lubEg",
@@ -5234,7 +5279,7 @@
     "Epyiqh19rH4": {
       "video_id": "Epyiqh19rH4",
       "title": "From Copilot to the Garden of Eden - Adam Cogan - NDC Oslo 2026",
-      "duration_s": 3740,
+      "duration_s": 3741,
       "channel": "NDC Conferences",
       "label": "NDC",
       "year": null,
@@ -6287,6 +6332,15 @@
         "Security"
       ],
       "details_at": "2026-08-31T15:35:26+00:00"
+    },
+    "HC8C7UEBzcA": {
+      "video_id": "HC8C7UEBzcA",
+      "title": "Back to Basics: Efficient Async and Await - Filip Ekberg - NDC Oslo 2026",
+      "duration_s": 3551,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
     },
     "HEhTUJBXYbk": {
       "video_id": "HEhTUJBXYbk",
@@ -8077,6 +8131,15 @@
       ],
       "details_at": "2026-08-31T15:35:27+00:00"
     },
+    "NWpw9i9fXgA": {
+      "video_id": "NWpw9i9fXgA",
+      "title": "Building well-documented versioned HTTP APIs in ASP.NET Core - Dennis Doomen",
+      "duration_s": 3388,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
+    },
     "NYPyI3IAO24": {
       "video_id": "NYPyI3IAO24",
       "title": "Thinking Functionally with C# - Simon Painter - NDC Oslo 2025",
@@ -8637,6 +8700,15 @@
       "video_id": "OkKmP9oATjk",
       "title": "The Patterns We Don't Name - Christian Johansen - NDC Oslo 2026",
       "duration_s": 2772,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
+    },
+    "OrbVx_oZYhs": {
+      "video_id": "OrbVx_oZYhs",
+      "title": ".NET Telemetry in the real world - Stephen Cleary - NDC Oslo 2026",
+      "duration_s": 3600,
       "channel": "NDC Conferences",
       "label": "NDC",
       "year": null,
@@ -11411,6 +11483,15 @@
       ],
       "details_at": "2026-09-06T13:24:00+00:00"
     },
+    "WcDcanQxNQQ": {
+      "video_id": "WcDcanQxNQQ",
+      "title": "What's coming next in C# - Fred Silberberg - NDC Oslo 2026",
+      "duration_s": 3971,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
+    },
     "WfUQHpcLKF4": {
       "video_id": "WfUQHpcLKF4",
       "title": "How Simple Is \"As Simple As Possible\"? - Rendle . - NDC Porto 2024",
@@ -11484,6 +11565,15 @@
         "Adam Furmanek"
       ],
       "details_at": "2026-09-06T13:24:00+00:00"
+    },
+    "WnadwLMG2o8": {
+      "video_id": "WnadwLMG2o8",
+      "title": "Using Microsoft Kiota to go from OpenAPI to first class NET client SDKs - Alex Thissen",
+      "duration_s": 3714,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
     },
     "WnrgjVQtJag": {
       "video_id": "WnrgjVQtJag",
@@ -13988,6 +14078,15 @@
         "Developer"
       ],
       "details_at": "2026-09-06T13:24:00+00:00"
+    },
+    "eJ_lv8mAZ1U": {
+      "video_id": "eJ_lv8mAZ1U",
+      "title": "From stateless to stateful: adopting actor model for ... - Mikhail Aksenov & Maxim Tkachenko",
+      "duration_s": 2815,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
     },
     "eP4gXyekgt0": {
       "video_id": "eP4gXyekgt0",
@@ -19455,6 +19554,15 @@
       ],
       "details_at": "2026-08-31T15:35:28+00:00"
     },
+    "uCLjQfkzntg": {
+      "video_id": "uCLjQfkzntg",
+      "title": "Where thinking stops - Yngve Bakken Nilsen - NDC Oslo 2026",
+      "duration_s": 3041,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
+    },
     "uPtJfiiO-uk": {
       "video_id": "uPtJfiiO-uk",
       "title": "I built an app that gives me bad advice - and it's in Jira - Lars Klint - NDC Copenhagen 2025",
@@ -20196,6 +20304,15 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:01+00:00"
     },
+    "wRljxGxN1GM": {
+      "video_id": "wRljxGxN1GM",
+      "title": "The road to faster ReShaper - Kevin Gosse - NDC Oslo 2026",
+      "duration_s": 3220,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
+    },
     "wSoxaXeuZ1Y": {
       "video_id": "wSoxaXeuZ1Y",
       "title": "Performance improvements: exposing hidden security fixes in Open Source - Mackenzie Jackson",
@@ -20538,6 +20655,35 @@
       ],
       "details_at": "2026-09-06T13:24:01+00:00"
     },
+    "x1yHrI-wvAU": {
+      "video_id": "x1yHrI-wvAU",
+      "title": "Old API, New Tricks: Add MCP to Existing .NET REST Endpoints - Jonathan \"J.\" Tower - NDC Oslo 2026",
+      "duration_s": 3621,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos",
+      "description": "This talk was recorded at NDC Oslo in Oslo, Norway. #ndcoslo #ndcconferences #developer #softwaredeveloper    \n\nAttend the next NDC conference near you: \nhttps://ndcconferences.com\nhttps://ndcoslo.com/\n\nSubscribe to our YouTube channel and learn every day:   \n/      @NDC \n\nFollow our Social Media!\n\nhttps://www.facebook.com/ndcconferences\nhttps://twitter.com/NDC_Conferences\nhttps://www.instagram.com/ndc_conferences/\n\n#dotnet #web #api #aspdotnet #csharp #llm #azure \n\nYour existing .NET Web APIs have served you well—but what if they could do more with them in the era of AI? In this session, we’ll explore how to breathe new life into your existing ASP.NET Web API endpoints built with ASP.NET CORE by adding Model Creation Protocol (MCP) capabilities to them.\n\nWe'll look at how the MCP C# SDK makes it simple to annotate your existing controllers, instantly transforming your REST endpoints into AI-powered services that can empower LLMs and agents. We’ll also compare this approach to a no-code approaches using Azure API Management.\n\nFinally we'll look at where both of these approaches fall short and are only a starting point for a good long-term MCP design. You can use then to jump start the process and then follow the path we outline together to evolve your APIs from technical plumbing to intelligent, task-focused tools that solve real problems using AI—all without starting from scratch.",
+      "published_at": "2026-11-24T14:52:14Z",
+      "tags": [
+        ".NET",
+        "Web",
+        "API",
+        "ASP.NEt",
+        "C#",
+        "LLM",
+        "Azure",
+        "NDC",
+        "Conferences",
+        "2026",
+        "Live",
+        "Fun",
+        "Oslo",
+        "Norway",
+        "Jonathan \"J.\" Tower"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "x5s_gsu9Hgs": {
       "video_id": "x5s_gsu9Hgs",
       "title": "Keynote: AI is having its moment ... again - Jodie Burchell - NDC Copenhagen 2025",
@@ -20809,6 +20955,15 @@
         "Disability"
       ],
       "details_at": "2026-09-06T13:24:01+00:00"
+    },
+    "yDLnn9OAHbE": {
+      "video_id": "yDLnn9OAHbE",
+      "title": "Build your own self evolving dev tools an make yourself unique - Steve Sanderson - NDC Oslo 2026",
+      "duration_s": 3381,
+      "channel": "NDC Conferences",
+      "label": "NDC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@NDC/videos"
     },
     "yMU6wbXtFso": {
       "video_id": "yMU6wbXtFso",

@@ -1,7 +1,7 @@
 {
   "slug": "fully-connected-wandb",
   "name": "Fully Connected (Weights & Biases)",
-  "enumerated_at": "2026-12-10T08:14:25+00:00",
+  "enumerated_at": "2026-12-10T13:28:38+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@CoreWeave/videos",
@@ -35,7 +35,7 @@
       "video_id": "-AlMmbtrS30",
       "title": "From World Models to Working Machines: Physical AI in the Real World",
       "duration_s": 1782,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -61,7 +61,7 @@
       "video_id": "-GtTPgnbg7k",
       "title": "An Interview With D. Sculley For Gradient Dissent",
       "duration_s": 27,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -96,7 +96,7 @@
       "video_id": "-XwTab4ArCs",
       "title": "Track Your HuggingFace Machine Learning Experiments with Weights & Biases",
       "duration_s": 61,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -222,7 +222,7 @@
       "video_id": "0WxBQgJ2hL8",
       "title": "How to get started with managed inference in CoreWeave ARENA",
       "duration_s": 196,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -257,7 +257,7 @@
       "video_id": "16stFW1DAR8",
       "title": "CoreWeave AI data centers: Closed-loop cooling at scale",
       "duration_s": 89,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -266,7 +266,7 @@
       "video_id": "187QjWfps8s",
       "title": "CoreWeave AI Training: Built for Training at Scale with Confidence",
       "duration_s": 412,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -275,7 +275,7 @@
       "video_id": "1AxK6dCZLr4",
       "title": "Diego Casabuenaさんは、SpotifyでのAI活用について話しています。",
       "duration_s": 773,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -310,7 +310,7 @@
       "video_id": "1T-tGDuFM8g",
       "title": "Unlocking the Power of AI with No-Code: Revolutionizing Enterprise Applications",
       "duration_s": 972,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -332,7 +332,7 @@
       "video_id": "1aajTQvZJ94",
       "title": "D. Sculley — Technical Debt, Trade-offs, and Kaggle",
       "duration_s": 3626,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -354,7 +354,7 @@
       "video_id": "1hZwxy0ZVhA",
       "title": "High-Performance Engineering: Forward deployed at Aston Martin F1",
       "duration_s": 1474,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -441,7 +441,7 @@
       "video_id": "2QRlvKSzyVw",
       "title": "Training & Fine-Tuning LLMs: Introduction",
       "duration_s": 4220,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -450,7 +450,7 @@
       "video_id": "2QcPx7rZ4ug",
       "title": "I Tracked Every Mistake My AI Race Engineer Made (Agent Lens) | Part 2",
       "duration_s": 304,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -459,7 +459,7 @@
       "video_id": "2XdarmFGTFY",
       "title": "Keep It Secret, Keep It Safe: How IBM Deploys Sensitive Data and Workloads on CoreWeave",
       "duration_s": 2105,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -526,7 +526,7 @@
       "video_id": "2wprKvXnErE",
       "title": "Exploring PyTorch and Open-Source Communities: Interview with Soumith Chintala of Meta & PyTorch",
       "duration_s": 3918,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -535,7 +535,7 @@
       "video_id": "34w2NQsh974",
       "title": "CoreWeave ARENA: Serverless inference and serverless RL",
       "duration_s": 350,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -544,7 +544,7 @@
       "video_id": "3A5UzMQY1OU",
       "title": "Train Task-Specific Models with CoreWeave Model Distillation",
       "duration_s": 464,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -553,7 +553,7 @@
       "video_id": "3DqBJeG2l9Y",
       "title": "An Interview With Jerome Pesenti For Gradient Dissent",
       "duration_s": 58,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -601,7 +601,7 @@
       "video_id": "3fge-zqZezw",
       "title": "Memory in LLM Applications",
       "duration_s": 976,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -610,7 +610,7 @@
       "video_id": "3gQsDRmTXdY",
       "title": "Fully Connected 2023 San Francisco Conference",
       "duration_s": 33,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -645,7 +645,7 @@
       "video_id": "47x06r_PElg",
       "title": "CoreWeave ARENA: ARIA – AI research and iteration agent",
       "duration_s": 355,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -667,7 +667,7 @@
       "video_id": "4Mw5vWs8RB8",
       "title": "Error Analysis with Hamel Husain: Using W&B Tables for Model Evaluation",
       "duration_s": 478,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -702,7 +702,7 @@
       "video_id": "4lMSHFnPENM",
       "title": "How Standard Kernel uses compound AI systems to optimize code and extract maximum GPU performance",
       "duration_s": 1141,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -724,7 +724,7 @@
       "video_id": "565mEnLKZuU",
       "title": "Introducing CoreWeave Agent Lens",
       "duration_s": 100,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -759,7 +759,7 @@
       "video_id": "5wnbSJIhmFE",
       "title": "Data pipeline at Petabyte scale: Production video curation with Ray on CoreWeave",
       "duration_s": 2095,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -768,7 +768,7 @@
       "video_id": "61zp4V5Br4s",
       "title": "Unlocking Conversational Safety: Nvidia's Nemo Guardrails for Trustworthy LLM Interactions",
       "duration_s": 825,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -790,7 +790,7 @@
       "video_id": "68ooxSVEnLw",
       "title": "Data Architecture for AI: From Training Pipelines to Agent Memory",
       "duration_s": 2326,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -799,7 +799,7 @@
       "video_id": "6EA-RLxS4u8",
       "title": "W&B's LLMOps London event on April 20, 2023",
       "duration_s": 4465,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -808,7 +808,7 @@
       "video_id": "6G7akdS99KY",
       "title": "Expanding AI: Near and Far",
       "duration_s": 1039,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -830,7 +830,7 @@
       "video_id": "6KNkQ1JhaAg",
       "title": "Introduction to Mission Control agent",
       "duration_s": 155,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -861,7 +861,7 @@
       "video_id": "6sP4zoqaTn8",
       "title": "Customer Spotlight: Leveraging AI for Visual FX at MARZ",
       "duration_s": 1472,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -896,7 +896,7 @@
       "video_id": "7CJuiStcrLA",
       "title": "CoreWeave Forge: One Connected Environment for the AI Loop",
       "duration_s": 76,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -905,7 +905,7 @@
       "video_id": "7N_o2EkTGyQ",
       "title": "Training GPT-4, And How OpenAI Uses W&B To Train All Their Models",
       "duration_s": 79,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -914,7 +914,7 @@
       "video_id": "7Rd1DtG1fNg",
       "title": "Free Course: Training & Finetuning LLMs",
       "duration_s": 53,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -962,7 +962,7 @@
       "video_id": "7j-Mtbo-E74",
       "title": "Enterprise Model CI/CD: Webhook Automations for Model Evaluation",
       "duration_s": 251,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -971,7 +971,7 @@
       "video_id": "8F0P6OuI5rY",
       "title": "WandBデモ \"LLM開発・LLMベースのアプリケーション開発支えるW&B\"",
       "duration_s": 660,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -980,7 +980,7 @@
       "video_id": "8PFCrDSeHzw",
       "title": "ML Model Registry Part 2: Consuming & Automating with Weights & Biases",
       "duration_s": 526,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -989,7 +989,7 @@
       "video_id": "8av-P18HH4w",
       "title": "CoreWeave ARENA: AI Founders Who Chose the Hardest Problems",
       "duration_s": 89,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -998,7 +998,7 @@
       "video_id": "8rjgj2ekwSE",
       "title": "Revolutionizing NLP: The Untold Story of You.com and the Future of AI",
       "duration_s": 964,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1007,7 +1007,7 @@
       "video_id": "96IZdtX0N2s",
       "title": "Securing AI at Scale: CoreWeave and CrowdStrike on What Comes Next",
       "duration_s": 2235,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1016,7 +1016,7 @@
       "video_id": "98O-QxW2Xoo",
       "title": "Autonomous Mobile Robot Deployment: Interview with Jean Marc Alkazzi at idealworks",
       "duration_s": 3863,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1064,7 +1064,7 @@
       "video_id": "9gSMEGm64-4",
       "title": "BattleBots: Metal Mayhem Takes Center Stage at Fully Connected 2026",
       "duration_s": 41,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1138,7 +1138,7 @@
       "video_id": "AVvVXL0acIg",
       "title": "Interview With Jeremy Howard On Our Extremely Primitive Approach To ML",
       "duration_s": 60,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1147,7 +1147,7 @@
       "video_id": "AWcs9lktYqU",
       "title": "An Interview With D. Sculley, CEO Of Kaggle",
       "duration_s": 105,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1262,7 +1262,7 @@
       "video_id": "CJGWzZWjifU",
       "title": "CI/CD Course Intro with Hamel Husain",
       "duration_s": 45,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1336,7 +1336,7 @@
       "video_id": "DKzYy7exGko",
       "title": "Productionize Your ML Workflows with MLOps Tools",
       "duration_s": 1950,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1345,7 +1345,7 @@
       "video_id": "DMiXrRrc6wM",
       "title": "Building The Next Large Model: trlX: A Framework for Open-Source RLHF",
       "duration_s": 1102,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1380,7 +1380,7 @@
       "video_id": "DnT7onptD2Y",
       "title": "Riding with Wayve’s AI Driver through London | Wayve x CoreWeave",
       "duration_s": 170,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1415,7 +1415,7 @@
       "video_id": "EBJBgyzLGvI",
       "title": "Understanding and Avoiding Data Leakage with Hamel Husain",
       "duration_s": 485,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1450,7 +1450,7 @@
       "video_id": "EXvQKG5C78k",
       "title": "An Interview With Jeremy Howard For Gradient Dissent",
       "duration_s": 60,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1472,7 +1472,7 @@
       "video_id": "EpMdavOdUEw",
       "title": "Caoimhe Murphy founder story, Anam",
       "duration_s": 62,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1481,7 +1481,7 @@
       "video_id": "EtsIMQrqFgE",
       "title": "Empowering Intelligence: democratizing data access and driving smarter decisions at Nasdaq",
       "duration_s": 1338,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1490,7 +1490,7 @@
       "video_id": "Ev9ttz0DyME",
       "title": "AI Innovators in Action: Mistral AI x CoreWeave",
       "duration_s": 181,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1499,7 +1499,7 @@
       "video_id": "EyramGUJ-mA",
       "title": "Comprehensive overview of Vector Databases",
       "duration_s": 308,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1560,7 +1560,7 @@
       "video_id": "FIOXn-oPvpA",
       "title": "Building Reliable AI Infrastructure at Scale with Extreme Co-design",
       "duration_s": 2438,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1582,7 +1582,7 @@
       "video_id": "GBYlTufqUm0",
       "title": "Soumith Chintala of Meta: Why I Keep Choosing W&B",
       "duration_s": 136,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1591,16 +1591,20 @@
       "video_id": "GXJHIqlEHyc",
       "title": "Fully Connected 2026: East Coast Recap | CoreWeave",
       "duration_s": 2464,
-      "channel": null,
+      "channel": "CoreWeave",
       "label": "Weights & Biases",
       "year": null,
-      "source_url": "https://www.youtube.com/@CoreWeave/videos"
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "description": "Fully Connected 2026 came to the East Coast. CoreWeave product and engineering leaders recapped the biggest launches from our flagship AI cloud conference in San Francisco, previewed what’s next on the roadmap, and went deep on building and scaling full-stack AI infrastructure with the builders in the room.\n\nWhat’s covered:\n\nNew launches: the latest CoreWeave platform features and hardware acceleration tools\nRoadmap preview: what’s coming next, so you can plan your AI workloads ahead of it\nScaling AI infrastructure: practical strategies for full-stack infrastructure that holds up under massive compute demand\nExpert conversations: technical discussion with engineers and experts from CoreWeave and NVIDIA\n\nWho it’s for: developers, systems engineers, cloud architects, technical founders, and AI/ML leaders scaling their infrastructure.\n\nMissed the main stage in San Francisco? Watch every Fully Connected 2026 session on demand:\nhttps://www.coreweave.com/fully-connected-2026/on-demand\n\nTimestamps:\n0:00 Welcome and introductions\n2:43 The problem: agent failures you can't see\n6:42 The AI loop: run, observe, curate, improve, evaluate\n8:36 CoreWeave Forge and the Fully Connected launches\n12:21 Demo: Agent Lens, ARIA, and RL rollouts\n18:49 ARIA and Mission Control\n22:10 Partnership, open ecosystem, and getting started free\n26:10 NVIDIA Vera CPU: built for the agentic era\n32:53 Vera architecture: Olympus cores, memory, and fabric\n36:53 Vera performance results and form factors",
+      "published_at": "2026-11-18T23:07:34Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "GgZnWDcDxvE": {
       "video_id": "GgZnWDcDxvE",
       "title": "Training Cognition SWE-1.7: Asynchronous RL at Global Scale",
       "duration_s": 1338,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1670,7 +1674,7 @@
       "video_id": "HTUVov9UY10",
       "title": "I Built My Own F1 Race Engineer With Local AI (Vegas Grand Prix)",
       "duration_s": 273,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1692,7 +1696,7 @@
       "video_id": "Heh03F9qYhs",
       "title": "Beyond the Harness: How LiquidAI Is solving the real frontier problems in on-device Agents",
       "duration_s": 1844,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1701,7 +1705,7 @@
       "video_id": "HhGOGuJY1Wk",
       "title": "Jeremy Howard of fast.ai— The Simple but Profound Insight Behind Diffusion",
       "duration_s": 4378,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1710,7 +1714,7 @@
       "video_id": "HkV9tWXstCo",
       "title": "Lukas x Amjad: Exciting Future LLM Use Cases",
       "duration_s": 148,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1758,7 +1762,7 @@
       "video_id": "IRXNLEUM6X0",
       "title": "An Interview With Cristóbal Valenzuela of Runway.ML on Gradient Dissent with Lukas Biewald",
       "duration_s": 60,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1767,7 +1771,7 @@
       "video_id": "IYtGw1btOsM",
       "title": "Reproducing Machine Learning Experiments with W&B",
       "duration_s": 247,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1776,7 +1780,7 @@
       "video_id": "IgvJT88Oj8o",
       "title": "Fully Connected 2023: Welcome and Opening Remarks",
       "duration_s": 1469,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1832,7 +1836,7 @@
       "video_id": "Ioz3h8L4yVo",
       "title": "GPT-3 in Python Tutorial using the OpenAI API and Weights & Biases (Model Behind ChatGPT)",
       "duration_s": 1180,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1854,7 +1858,7 @@
       "video_id": "J4_mO-MN5gI",
       "title": "Dave Rogenmoser & Saad Ansari on Growing & Maintaining Jasper AI",
       "duration_s": 4156,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1876,7 +1880,7 @@
       "video_id": "JY4dgvc0hfA",
       "title": "Automating document work with Long-Horizon AI Agents at LlamaIndex",
       "duration_s": 2213,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1941,7 +1945,7 @@
       "video_id": "JhImME2UgXQ",
       "title": "Course: Machine Learning for Business Decision Optimization",
       "duration_s": 127,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1963,7 +1967,7 @@
       "video_id": "Jn1jDM15nCQ",
       "title": "The future of Generative AI",
       "duration_s": 1058,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -1998,7 +2002,7 @@
       "video_id": "KESSYZExK44",
       "title": "Track Your PyTorch Machine Learning Experiments with Weights & Biases",
       "duration_s": 64,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2072,7 +2076,7 @@
       "video_id": "L5h9kbMMzZs",
       "title": "GTC 2023 Talk - Diffusion on the Clouds: Short-Term Solar Energy Forecasting with Diffusion Models",
       "duration_s": 1348,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2081,7 +2085,7 @@
       "video_id": "LO696oX3EEE",
       "title": "Fully Connected 2023 Recap",
       "duration_s": 64,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2142,7 +2146,7 @@
       "video_id": "LdMydLBDgEQ",
       "title": "Operationalizing Machine Learning: Interview with Shreya Shankar",
       "duration_s": 3279,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2151,7 +2155,7 @@
       "video_id": "M4eonrK4Cqw",
       "title": "Weights & Biases thanks you for reaching 40K subscribers!",
       "duration_s": 42,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2160,7 +2164,7 @@
       "video_id": "M8MK4mxHGuI",
       "title": "CoreWeave Sandboxes demo: RL, agent tool use, and model evaluation",
       "duration_s": 151,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2210,7 +2214,7 @@
       "video_id": "Mva-kQayVck",
       "title": "Fueling Innovation at Scale: Inside Pinterest’s Machine Learning Platform",
       "duration_s": 1048,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2280,7 +2284,7 @@
       "video_id": "NmzmJIGKOfs",
       "title": "Lukas x Amjad: Will Prompt Engineer Become a Job Title?",
       "duration_s": 235,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2302,7 +2306,7 @@
       "video_id": "O4qjKneTwss",
       "title": "The State of ML",
       "duration_s": 787,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2324,7 +2328,7 @@
       "video_id": "OG9eva01RuI",
       "title": "Watch an AI agent get found, fixed, and shipped in 2 minutes with CoreWeave Forge",
       "duration_s": 145,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2333,7 +2337,7 @@
       "video_id": "ObzZcszkdSs",
       "title": "Post-Training at the Frontier: How You.com, NVIDIA, and CoreWeave Improved Nemotron’s Agentic Search",
       "duration_s": 1456,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2381,7 +2385,7 @@
       "video_id": "PNmRLd4DhqM",
       "title": "Customer Spotlight: Pushing Boundaries with Spotify",
       "duration_s": 766,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2472,16 +2476,20 @@
       "video_id": "Q7UwZjEVFWA",
       "title": "CoreWeave Forge: Demo from Fully Connected 2026, with Corey Sanders",
       "duration_s": 684,
-      "channel": null,
+      "channel": "CoreWeave",
       "label": "Weights & Biases",
       "year": null,
-      "source_url": "https://www.youtube.com/@CoreWeave/videos"
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "description": "The complete CoreWeave Forge demo from Fully Connected 2026: Corey Sanders takes a help desk agent through the whole AI loop, uncut.\n\nStart building on CoreWeave Forge: https://www.coreweave.com/forge\n\nWhat you're watching: Corey's IT help desk agent files tickets, sets a priority, and routes them, and sometimes it gets the priority or the routing wrong. Over eleven minutes he fixes it without leaving Forge: he instruments the app, finds the failing pattern in production, picks a fix with ARIA, trains with serverless reinforcement learning, proves the new version wins, and ships it with its history attached.\n\nChapters\n0:00 The help desk app, and the problem\n0:53 Signing in to Forge; ARIA prepares the Agent Lens diff\n2:30 Observe: Agent Lens traces, costs, tools, and spans\n3:38 Curate: tags and an LLM judge\n4:46 Insights finds the pattern: 1.6% of conversations misprioritized\n5:26 Improve: ARIA's performance summary\n6:32 Would serverless RL work here?\n7:14 RL runs in Weights & Biases Models\n8:08 Scaling the runs in CoreWeave Sandboxes\n8:29 ARIA's report picks the best run\n9:01 Evaluate: new model against old, on his own traces\n10:14 Lineage: where the new model came from\n10:37 Run, observe, curate, improve, evaluate, and run again\n11:04 Sign up for CoreWeave Forge\n\nThe tools in the demo:\nCoreWeave Agent Lens records every step the agent takes in production and groups the conversations that fail the same way, so you start with the cases that matter.\nARIA, our AI Research & Iteration Agent, reads your runs and traces and answers with a plan, from the code change that adds observability to what to try next.\nServerless RL trains the agent against a score with no training cluster to set up and no reward function to hand-write.\nCoreWeave Sandboxes give every run an isolated environment, so the RL jobs scale out in parallel.\nWeights & Biases Models tracks the runs, and the evaluations compare the new version with the one you run today, on your own traces, before anything ships.\nLineage shows where every model came from, so you can see what changed, why it changed, and whether it actually improved results.\n\nCoreWeave Forge is the development layer where teams run the entire AI loop for models and agents, open to any model, framework, or cloud. It launched at Fully Connected 2026 and it's live today: Forge Free to start, and every new account gets a 30-day Pro trial. https://www.coreweave.com/forge\n\nWhy we built it, from Chen Goldberg, EVP of Product and Engineering: https://www.coreweave.com/blog/coreweave-forge-turn-ai-iteration-into-compounding-improvement\n\nYour data. Your stack. Your AI.\n#FullyConnected26",
+      "published_at": "2026-10-06T00:24:58Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "QHbmi-1heQw": {
       "video_id": "QHbmi-1heQw",
       "title": "Building the Voice OS at Willow",
       "duration_s": 1994,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2529,7 +2537,7 @@
       "video_id": "QQV_3kSLsaQ",
       "title": "How to Get Started with Managed Inference in CoreWeave ARENA",
       "duration_s": 186,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2538,7 +2546,7 @@
       "video_id": "QTlTpAvPDmY",
       "title": "Real World Applications of Large Models",
       "duration_s": 1957,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2547,7 +2555,7 @@
       "video_id": "QbOFmZD_8X0",
       "title": "Quota Isn't Enough: Topology aware scheduling on modern GPU Clusters",
       "duration_s": 1903,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2556,7 +2564,7 @@
       "video_id": "Qc7GrH_Tq8o",
       "title": "Understanding LLM performance with Weights & Biases and Snowflake's Snowpark Container Services",
       "duration_s": 372,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2565,7 +2573,7 @@
       "video_id": "QkjvBwasFrI",
       "title": "Rapidly Deploying Useful General-Purpose Robots at Walden Robotics",
       "duration_s": 2408,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2600,7 +2608,7 @@
       "video_id": "QzG7-2-b24g",
       "title": "Scaling in the Agentic Era with NVIDIA Vera Rubin NVL72",
       "duration_s": 1478,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2648,7 +2656,7 @@
       "video_id": "RGLh4IdaOT4",
       "title": "Model CI/CD for Enterprise-Grade Production ML",
       "duration_s": 3037,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2683,7 +2691,7 @@
       "video_id": "RUxYuhlAqsQ",
       "title": "Trends in Machine Learning Startups & Investing",
       "duration_s": 2971,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2692,7 +2700,7 @@
       "video_id": "Rf-GjFXDv5o",
       "title": "トヨタ・リサーチ・インスティチュートでのWeights Biasesの活用",
       "duration_s": 87,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2798,7 +2806,7 @@
       "video_id": "SnYybXqyu9E",
       "title": "Controlling LLM outputs for practical applications",
       "duration_s": 700,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2846,7 +2854,7 @@
       "video_id": "T3K5H77ad18",
       "title": "NVIDIA Vera CPU: The Foundation for Agentic AI",
       "duration_s": 1382,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2855,7 +2863,7 @@
       "video_id": "T3QiKNtUhKA",
       "title": "Why Reflection AI Is Making the Open Intelligence Bet - and What It Means for Deploying Models",
       "duration_s": 2736,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2864,7 +2872,7 @@
       "video_id": "T8coA5h7F9s",
       "title": "Track Your Keras Machine Learning Experiments with Weights & Biases",
       "duration_s": 61,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2886,7 +2894,7 @@
       "video_id": "TMXkbHuiFh4",
       "title": "Lily Clifford’s founder story, Rime",
       "duration_s": 61,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2947,7 +2955,7 @@
       "video_id": "UHYU2OZKGJI",
       "title": "Introducing W&B",
       "duration_s": 143,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2956,7 +2964,7 @@
       "video_id": "USOEqIh033A",
       "title": "Ray and Weights & Biases for Peak Performance in Autonomous Tech",
       "duration_s": 1312,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2965,7 +2973,7 @@
       "video_id": "UZbzqWuPnpc",
       "title": "W&B for Model CI/CD",
       "duration_s": 666,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -2987,7 +2995,7 @@
       "video_id": "UkjwWybwh8g",
       "title": "Track Your PyTorch Geometric Machine Learning Experiments with Weights & Biases",
       "duration_s": 63,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3009,7 +3017,7 @@
       "video_id": "Uw_EOuSoGYQ",
       "title": "Using W&B Model Registry to Manage Models in Your Organization",
       "duration_s": 553,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3057,7 +3065,7 @@
       "video_id": "VlLd3PsQ7fc",
       "title": "AI Tokenomics Explained",
       "duration_s": 2056,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3066,7 +3074,7 @@
       "video_id": "VlfmxOd_Lps",
       "title": "Lukas x Amjad: AI in 2023",
       "duration_s": 3486,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3114,7 +3122,7 @@
       "video_id": "W9o0VXe9aoc",
       "title": "Building The Future of ML on W&B",
       "duration_s": 1018,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3149,7 +3157,7 @@
       "video_id": "WE4JND6hC6M",
       "title": "SUNK: production-ready AI training at massive scale",
       "duration_s": 89,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3158,7 +3166,7 @@
       "video_id": "WIeUsZncpto",
       "title": "How Cline Embraces an Open-Weights Model Ecosystem for AI Agents",
       "duration_s": 2438,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3193,7 +3201,7 @@
       "video_id": "WZvG6hwxUEw",
       "title": "Hyperparameter Tuning with W&B Sweeps",
       "duration_s": 461,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3215,7 +3223,7 @@
       "video_id": "WvLcI6x-rs8",
       "title": "Enabling LLM-Powered Applications with Harrison Chase of LangChain",
       "duration_s": 3808,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3250,7 +3258,7 @@
       "video_id": "X5QR8Njnd04",
       "title": "Meta’s AI Ecosystem: How Partnerships Progress at the Bleeding Edge of AI",
       "duration_s": 1487,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3259,7 +3267,7 @@
       "video_id": "X5RM1Bi9fXU",
       "title": "Operationalizing Machine Learning",
       "duration_s": 1741,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3307,7 +3315,7 @@
       "video_id": "XhgkSk5DSJE",
       "title": "Beyond Faster Simulation: Hitting NASA's 2030 CFD Benchmark and the Infrastructure for Physics AI",
       "duration_s": 1270,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3381,7 +3389,7 @@
       "video_id": "YS1aIx-CYqs",
       "title": "CoreWeave Agent Lens: Intelligent Agent Observability at Enterprise Scale",
       "duration_s": 271,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3403,7 +3411,7 @@
       "video_id": "Y__cz06FeXI",
       "title": "CoreWeave Dedicated Inference: Built for predictable inference at scale",
       "duration_s": 198,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3412,7 +3420,7 @@
       "video_id": "YmhPkT8CyRQ",
       "title": "Inference Optimization with CoreWeave Mission Control Agent",
       "duration_s": 573,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3477,7 +3485,7 @@
       "video_id": "ZB0XRiWjdgc",
       "title": "Using W&B Tables and Reports for Enhanced EDA in MLOps",
       "duration_s": 312,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3486,7 +3494,7 @@
       "video_id": "ZJtkOX5WcBM",
       "title": "MLOps Course from Weights & Biases",
       "duration_s": 33,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3508,7 +3516,7 @@
       "video_id": "ZWMRIkAhcRw",
       "title": "Beyond Experiments: The End to End Model Lifecycle",
       "duration_s": 1232,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3517,7 +3525,7 @@
       "video_id": "ZYipBwBeSKE",
       "title": "ML Model Registry Part 1: Logging and Registering in Weights & Biases",
       "duration_s": 504,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3526,10 +3534,14 @@
       "video_id": "ZdDNT6zOv8w",
       "title": "CoreWeave Fully Connected 2026: Everything Announced in 10 Minutes",
       "duration_s": 575,
-      "channel": null,
+      "channel": "CoreWeave",
       "label": "Weights & Biases",
       "year": null,
-      "source_url": "https://www.youtube.com/@CoreWeave/videos"
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "description": "Here's everything CoreWeave announced at the Fully Connected 2026 Day 1 keynote, in under 10 minutes.\nCoreWeave Forge, free to start, brings every step of the AI loop into one connected environment, and Corey Sanders runs the whole loop live on stage.\n\nStart building on CoreWeave Forge, free: https://id.coreweave.com/signup\n\nWhat happened on Day 1:\n\nCo-founder Brian Venturo opens the day. Chen Goldberg, our EVP of Product and Engineering, launches CoreWeave Forge, which stays open to the models, frameworks, and clouds you choose. She demos CoreWeave Mission Control Agent, in preview since September 24, and announces NVIDIA Vera Rubin NVL72 is ready for production with Cognition as the first customer. Ian Buck of NVIDIA joins her to show the NVIDIA Vera CPU, coming soon to CoreWeave.\n\nCorey Sanders, our SVP of Product, introduces CoreWeave Agent Lens in public preview, CoreWeave Model Distillation in early preview, and RL Rollouts, a new Dedicated Inference capability in preview. His live demo takes an IT support app around the loop (run, observe, curate, improve, evaluate) with CoreWeave ARIA and CoreWeave Sandboxes, both now generally available. Every new Forge account starts with a 30-day Pro trial, and the new CoreWeave Builder Resource Center has the demos and docs.\n\nCognition's Silas Alberti shares the team's first results on Vera Rubin. Chen notes that SemiAnalysis has rated CoreWeave Platinum in ClusterMAX for a third consecutive time, and opens applications for the ARENA Pass. She explains Direct-to-Expert, then launches the CoreWeave Partner Network and welcomes Exa, Parallel Web Systems, and You.com. She closes the announcements with \"AI does not decide where the loop should go. You do.\" CEO Mike Intrator and Brian wrap up the day.\n\nChapters\n0:00 Day 1 opens, Built for Adoption\n0:30 CoreWeave Forge\n1:44 Mission Control Agent demo\n2:29 NVIDIA Vera Rubin NVL72\n3:01 NVIDIA Vera CPU, coming soon\n3:50 CoreWeave Agent Lens\n4:24 Model Distillation and RL Rollouts\n5:11 CoreWeave Forge live demo with ARIA and Sandboxes\n6:46 Cognition, first customer on Vera Rubin\n7:20 ClusterMAX and the ARENA Pass\n8:06 Direct-to-Expert\n8:31 CoreWeave Partner Network\n9:07 Closing Day 1\n\nLinks from the video\nCoreWeave Forge: https://www.coreweave.com/forge\nMission Control Agent, in preview: https://www.coreweave.com/mission-control\nNVIDIA Vera Rubin NVL72, ready for production: https://www.coreweave.com/news/coreweave-delivers-nvidia-vera-rubin-nvl72-performance-at-production-scale-starting-with-cognition\nNVIDIA Vera CPU, coming to CoreWeave: https://www.coreweave.com/news/coreweave-to-offer-nvidia-vera-the-first-cpu-built-for-ai-agents\nCoreWeave Agent Lens, in public preview: https://www.coreweave.com/products/coreweave-forge/agent-lens\nCoreWeave Model Distillation, in early preview: https://www.coreweave.com/products/coreweave-forge/model-distillation\nRL Rollouts, explained: https://www.coreweave.com/blog/closing-the-loop-between-inference-and-post-training\nCoreWeave ARIA: https://www.coreweave.com/products/coreweave-forge/aria\nCoreWeave Sandboxes: https://www.coreweave.com/products/coreweave-forge/coreweave-sandboxes\nCoreWeave Builder Resource Center: https://www.coreweave.com/builder\nApply for the ARENA Pass: https://www.coreweave.com/coreweave-arena#apply-arena-pass\nHow Direct-to-Expert works: https://www.coreweave.com/direct-to-expert-support\nCoreWeave Partner Network: https://www.coreweave.com/news/coreweave-partner-network-accelerates-the-path-to-ai-innovation\n\nWatch more\nThe full Day 1 keynote: https://youtu.be/HZ01shwmhQ4\nFully Connected 2026 recap: https://youtu.be/y-uL6YdgrZg\nCorey's full Forge demo: https://youtu.be/Q7UwZjEVFWA\nOn-demand sessions, announcements and more: https://crwv.co/utNUV\n\nThank you to NVIDIA and Cognition for joining us on stage.\n\nFollow CoreWeave on X: https://x.com/CoreWeave\nFollow CoreWeave on LinkedIn: https://www.linkedin.com/company/coreweave\n\n#FullyConnected26 #CoreWeaveForge #CoreWeave",
+      "published_at": "2026-10-13T20:36:36Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "Ze0OwPedJjg": {
       "video_id": "Ze0OwPedJjg",
@@ -3561,7 +3573,7 @@
       "video_id": "_2DNYGv3jiM",
       "title": "Using W&B beyond experiment tracking",
       "duration_s": 260,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3583,7 +3595,7 @@
       "video_id": "_Ma1SqXbj04",
       "title": "Track Your Keras Machine Learning Experiments with Weights & Biases",
       "duration_s": 61,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3592,7 +3604,7 @@
       "video_id": "_SOfWm_BHvw",
       "title": "The true price of Intelligence: an economic study by Signal65",
       "duration_s": 1920,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3601,7 +3613,7 @@
       "video_id": "_SS42M8Raz0",
       "title": "Accelerating AI innovation",
       "duration_s": 520,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3649,7 +3661,7 @@
       "video_id": "_u-Ep6rAKM4",
       "title": "ARENA founder film: Carina Hong’s story, Axiom Math",
       "duration_s": 59,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3658,7 +3670,7 @@
       "video_id": "_xpAcWIlxak",
       "title": "Open Access of LLMs with Brandon Duderstadt, Co-Founder and CEO of Nomic AI (GPT4ALL and Atlas)",
       "duration_s": 3395,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3667,7 +3679,7 @@
       "video_id": "aH1IRef9qAY",
       "title": "How EleutherAI Trains and Releases LLMs: Interview with Stella Biderman",
       "duration_s": 3944,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3689,7 +3701,7 @@
       "video_id": "aj-Yene1dyM",
       "title": "CoreWeave Registry: The System of Record for Enterprise AI Assets",
       "duration_s": 402,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3737,7 +3749,7 @@
       "video_id": "bG5hTokyh5Q",
       "title": "Emad Mostaque — Stable Diffusion, Stability AI, and What’s Next",
       "duration_s": 4229,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3772,7 +3784,7 @@
       "video_id": "bfXSs65Dvos",
       "title": "Aston Martin Aramco F1™ Team Joins us at Fully Connected in San Francisco",
       "duration_s": 53,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3859,7 +3871,7 @@
       "video_id": "cgiAo_6kmk0",
       "title": "Lukas Biewald がOpenAIの Peter Welinder をインタビュー",
       "duration_s": 79,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3868,7 +3880,7 @@
       "video_id": "cmxERrIEsfQ",
       "title": "Track Your PyTorch Geometric Machine Learning Experiments with Weights & Biases",
       "duration_s": 61,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3901,7 +3913,7 @@
       "video_id": "dW1OuuXpQqk",
       "title": "LLMOpsのためのCI/CD環境構築ウェビナー",
       "duration_s": 2765,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3949,7 +3961,7 @@
       "video_id": "dl-0cDBdCtg",
       "title": "SUNK self-service: deploy Slurm on Kubernetes in minutes",
       "duration_s": 124,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3958,7 +3970,7 @@
       "video_id": "dmpmORvkI5g",
       "title": "How MasterClass builds multi-agent AI that learners can trust",
       "duration_s": 1471,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3967,7 +3979,7 @@
       "video_id": "dpCqZZbvjmA",
       "title": "Using Large Chips for AI Work",
       "duration_s": 61,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3976,7 +3988,7 @@
       "video_id": "dqV2iaKFv80",
       "title": "Founders Talk: Chris Van Pelt On W&B, MLOps & Bringing LLMs To Production",
       "duration_s": 3148,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -3998,7 +4010,7 @@
       "video_id": "e5jFGxaSO5E",
       "title": "Instrumenting Weights & Biases in Your Training Script with fastai",
       "duration_s": 244,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4007,7 +4019,7 @@
       "video_id": "eElggIrSYiQ",
       "title": "解釈可能性研究を通じた偏見や差別の少ないモデルの構築",
       "duration_s": 741,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4016,7 +4028,7 @@
       "video_id": "eMZpTzFyOWY",
       "title": "How OpenAI Trained GPT-4 using Weights & Biases",
       "duration_s": 879,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4038,7 +4050,7 @@
       "video_id": "edwrBHd3uXk",
       "title": "Lukas x Amjad: The Issues of Deploying LLMs in Production",
       "duration_s": 170,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4099,7 +4111,7 @@
       "video_id": "fAvQknFnemg",
       "title": "Interview with Jeremy Howard, Founder of fast.ai",
       "duration_s": 3348,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4121,7 +4133,7 @@
       "video_id": "fF3mQiy1yjA",
       "title": "Optimize capacity, control cost, and scale economically",
       "duration_s": 2453,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4130,7 +4142,7 @@
       "video_id": "fLcBZPiSFcY",
       "title": "Data that keeps up with reasoning",
       "duration_s": 1071,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4139,7 +4151,7 @@
       "video_id": "fRxCjVCC5MA",
       "title": "CoreWeave ARIA: AI Research and Iteration Agent for Continuous Improvement",
       "duration_s": 173,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4161,7 +4173,7 @@
       "video_id": "g5UiAFjM2nA",
       "title": "Enterprise Model CI/CD: Webhook Automations for Model Deployment",
       "duration_s": 226,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4183,7 +4195,7 @@
       "video_id": "glnDi3JZ_0Q",
       "title": "Track Your PyTorch Machine Learning Experiments with Weights & Biases",
       "duration_s": 61,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4205,7 +4217,7 @@
       "video_id": "guxXcUbKCac",
       "title": "How Grammarly Scales Real-Time Inference with vLLM on CoreWeave",
       "duration_s": 1391,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4305,7 +4317,7 @@
       "video_id": "hLu10AbgHbA",
       "title": "Tracking 🤗 HuggingFace Machine Learning Experiments with Weights & Biases",
       "duration_s": 63,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4340,7 +4352,7 @@
       "video_id": "hR2uxYwMaJ4",
       "title": "Lukas x Amjad: The Hype Around LLMs",
       "duration_s": 172,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4375,7 +4387,7 @@
       "video_id": "hmewPDNUNJs",
       "title": "Log Your First Run With W&B",
       "duration_s": 173,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4384,7 +4396,7 @@
       "video_id": "hskkSot9Be8",
       "title": "Accelerating Multi-Cloud Workloads with Google Cloud and CoreWeave",
       "duration_s": 1893,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4419,7 +4431,7 @@
       "video_id": "iZwPo9dlDVE",
       "title": "Weights & Biases Webinar: Accelerating Diffusion with Hugging Face",
       "duration_s": 2777,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4493,7 +4505,7 @@
       "video_id": "jSA4PkGVtXw",
       "title": "Training & Fine-Tuning LLMs: Techniques",
       "duration_s": 3470,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4515,7 +4527,7 @@
       "video_id": "jrO8jcEHeIY",
       "title": "An Interview With Emad Mostaque For Gradient Dissent",
       "duration_s": 59,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4524,7 +4536,7 @@
       "video_id": "jsAzgQgA8VE",
       "title": "Lukas x Amjad: Cool Projects for the Replit x Weights & Biases ML Hackathon",
       "duration_s": 104,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4533,7 +4545,7 @@
       "video_id": "jzVIb-9WvdY",
       "title": "CoreWeave Serverless Inference: Start building in CoreWeave Forge",
       "duration_s": 84,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4750,7 +4762,7 @@
       "video_id": "mWy2oILkpbw",
       "title": "Evaluating and Debugging Generative AI course collaboration with DeepLearning.AI",
       "duration_s": 116,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4785,7 +4797,7 @@
       "video_id": "nsRbSIc4X38",
       "title": "Using CoreWeave Mission Control to Diagnose and Fix Slow Inference",
       "duration_s": 335,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4794,7 +4806,7 @@
       "video_id": "nuWb9JB1Eyk",
       "title": "Built Together: Inside the Dell + CoreWeave Engineering Partnership Powering Next-Gen AI",
       "duration_s": 1679,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4812,7 +4824,7 @@
       "video_id": "o3xjbqg5l98",
       "title": "LLM Safety and LLM Prompt Injection",
       "duration_s": 689,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4821,7 +4833,7 @@
       "video_id": "o4fG8HblUFQ",
       "title": "SUNK Anywhere: Unified AI training across Kubernetes (GKE, EKS, multi-cloud)",
       "duration_s": 115,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4830,7 +4842,7 @@
       "video_id": "o4gekl0DxbM",
       "title": "Powering the ML Community with Weights & Biases",
       "duration_s": 2116,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4839,7 +4851,7 @@
       "video_id": "oAriAaOu00c",
       "title": "Advanced AI Accelerators and Processors with Andrew Feldman of Cerebras Systems",
       "duration_s": 4062,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4926,7 +4938,7 @@
       "video_id": "p7yXYwEsEK8",
       "title": "Building Blazing Fast AI-Native Apps: A Developer's Guide to the Database Underneath",
       "duration_s": 1758,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4935,7 +4947,7 @@
       "video_id": "pYSWecUV1dI",
       "title": "How Interpretability Research Helps Build Better Models",
       "duration_s": 733,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4957,7 +4969,7 @@
       "video_id": "pefgeLX83bw",
       "title": "CoreWeave Federal: Built for the Mission",
       "duration_s": 91,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -4975,7 +4987,7 @@
       "video_id": "psEdQ5QbRws",
       "title": "The Index is never done",
       "duration_s": 1466,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5010,7 +5022,7 @@
       "video_id": "qCvTEzQ86Gc",
       "title": "Introducing CoreWeave Physical AI Launchables",
       "duration_s": 33,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5019,7 +5031,7 @@
       "video_id": "qJnTnzuQeko",
       "title": "CoreWeave Capacity Finder: Find Spot Capacity Before You Provision",
       "duration_s": 167,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5041,7 +5053,7 @@
       "video_id": "qfVr6YOT39w",
       "title": "オープンソースRLHFのためのフレームワーク、trlXで、次世代の巨大モデルを構築",
       "duration_s": 1114,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5102,7 +5114,7 @@
       "video_id": "rMNgd1AERm4",
       "title": "Beyond the Benchmark: How Parallel Web Systems Builds Reliable Web Agents",
       "duration_s": 2022,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5111,7 +5123,7 @@
       "video_id": "rWO-b4YKSb4",
       "title": "Instrumenting W&B in your code",
       "duration_s": 118,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5133,7 +5145,7 @@
       "video_id": "ro6WNojQSeQ",
       "title": "Revolutionizing App Development: Streamlit, LLMs, and Snowflake | Future of AI-driven Chatbots!",
       "duration_s": 1196,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5142,7 +5154,7 @@
       "video_id": "rxtpVfNQkgs",
       "title": "Comparing & analyzing experiments",
       "duration_s": 185,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5164,7 +5176,7 @@
       "video_id": "sD24pZh7pmQ",
       "title": "Scaling LLMs and Accelerating Adoption: Interview with Aidan Gomez",
       "duration_s": 4073,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5186,7 +5198,7 @@
       "video_id": "sQSy0G7sPsQ",
       "title": "Sarah Catanzaro And Lukas Biewald Interview",
       "duration_s": 60,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5234,7 +5246,7 @@
       "video_id": "tEYA-M30u0E",
       "title": "AI Can Now Predict 85%+ of What You’ll Do Next | Simile Co-founder & CEO, Joon Sung Park",
       "duration_s": 2938,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5256,7 +5268,7 @@
       "video_id": "tHAFujRhZLA",
       "title": "Weights & Biases End-to-End Demo",
       "duration_s": 896,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5265,7 +5277,7 @@
       "video_id": "tISA-IAo6OQ",
       "title": "Introducing CoreWeave Sandboxes",
       "duration_s": 47,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5287,7 +5299,7 @@
       "video_id": "toHVTDOLTwY",
       "title": "Multi-framework modeling with KerasCV and KerasNLP",
       "duration_s": 3620,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5296,7 +5308,7 @@
       "video_id": "tvd715tZrtQ",
       "title": "Exploring W&B workspace",
       "duration_s": 133,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5331,16 +5343,20 @@
       "video_id": "uHf-gKuyp_w",
       "title": "Fully Connected 2026 Day 2: Mike Intrator on Hot Ones, Parag Agrawal, Dylan Patel, and Jenson Button",
       "duration_s": 6491,
-      "channel": null,
+      "channel": "CoreWeave",
       "label": "Weights & Biases",
       "year": null,
-      "source_url": "https://www.youtube.com/@CoreWeave/videos"
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "description": "CoreWeave Fully Connected 2026 Day 2: CoreWeave CEO Mike Intrator takes the Hot Ones hot seat with Sean Evans, plus keynotes from Parag Agrawal, Dylan Patel, and Formula One World Champion and Aston Martin Aramco F1™ Team ambassador Jenson Button.\n\nDay 2 was about what happens after the launch: scaling infrastructure, cutting operational friction, and keeping teams sharp when the stakes are high.\n\nParag Agrawal, founder and CEO of Parallel Web Systems, explains how agents are reshaping the web. Dylan Patel, founder of SemiAnalysis, breaks down cloud security across the full stack. Formula One World Champion Jenson Button talks about building team culture under pressure. Then Mike Intrator works through the wings while Sean Evans asks the questions.\n\n*What CoreWeave Forge is and what's in it:* https://www.coreweave.com/forge \n*Forge docs, quickstarts, and API references:* https://docs.coreweave.com/forge \n*Builder Resource Center, with demos, notebooks, and reference code:* https://www.coreweave.com/builder \n\nThank you to Parag Agrawal, Dylan Patel, Jenson Button, and Sean Evans for joining us on stage. \n\n*Follow CoreWeave*\nX: https://x.com/CoreWeave \nLinkedIn: https://www.linkedin.com/company/coreweave \n\nChapters \n0:00 Brian Venturo: Built for Ambition \n7:28 Jon Jones with Parag Agrawal, Parallel Web Systems \n27:32 Chen Goldberg with Dylan Patel, SemiAnalysis \n51:24 Jean English with Jenson Button: Realizing Ambition in Formula One \n1:10:43 Mike Intrator on the Hot Seat with Sean Evans\n1:46:37 Jean English closes Day 2 \n\n\nBuilt for AI. Fully Connected. Check out the full conference on-demand here: https://crwv.co/utNUV\n#FullyConnected26",
+      "published_at": "2026-10-15T14:00:17Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "uMulgC4bJY4": {
       "video_id": "uMulgC4bJY4",
       "title": "Generative AI Strategy with Chip Huyen of Claypot AI",
       "duration_s": 1426,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5362,7 +5378,7 @@
       "video_id": "ulnkfr6E5z4",
       "title": "The Quiet $1B+ Company Shaping AI’s Behavior | Nick Heiner, Surge AI",
       "duration_s": 3600,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5397,7 +5413,7 @@
       "video_id": "v3LOzZHPcFc",
       "title": "Dedicated Inference",
       "duration_s": 821,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5406,7 +5422,7 @@
       "video_id": "v3O20NMdOuA",
       "title": "Expert Insights on the Last AI Renaissance: Interview with Sarah Catanzaro of Amplify Partners",
       "duration_s": 4584,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5441,16 +5457,20 @@
       "video_id": "vRh3PtkQOOo",
       "title": "CoreWeave Fully Connected 2026 Keynote: Introducing CoreWeave Forge | Built for Adoption",
       "duration_s": 6693,
-      "channel": null,
+      "channel": "CoreWeave",
       "label": "Weights & Biases",
       "year": null,
-      "source_url": "https://www.youtube.com/@CoreWeave/videos"
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "description": "CoreWeave Fully Connected 2026 Day 1 keynote: the launch of CoreWeave Forge, live demos of agentic AI in production, and the NVIDIA Vera Rubin NVL72.\n\nGetting to production is the starting line, not the finish. Deploying an AI agent is step one. Keeping it performing takes a tight, continuous loop between inference, data curation, and model evaluation. In our Day 1 Keynote, Built for Adoption, we show what sets CoreWeave Cloud apart for teams running AI in production.\n\nWatch live demos of evaluating, distilling, and rolling out models in one environment, plus a CoreWeave Mission Control agent finding and fixing a live inference failure on stage. NVIDIA debuts the Vera CPU and Vera Rubin NVL72, and engineering leaders from Cognition, Caterpillar, and Capital One share what they’re seeing in production.\n\n*Learn more about CoreWeave Forge:* https://docs.coreweave.com/forge\n*Corey's full Forge demo, on its own:* https://www.youtube.com/watch?v=Q7UwZjEVFWA\n*Forge docs, quickstarts, and API references:* https://docs.coreweave.com/forge\n*Builder Resource Center, with demos, notebooks, and reference code:* https://www.coreweave.com/builder\n*Fully Connected 2026, all sessions:* https://www.coreweave.com/fully-connected\n*On-demand version of the conference: https://crwv.co/utNUV\n\nChapters:\n0:00 Opening Video\n0:49 Brian Venturo: Welcome to Fully Connected\n7:30 Chen Goldberg: There's Never Been a Better Time to Be an Engineer\n13:26 Brandon Hutman: Caterpillar on Physical AI & Autonomy\n18:59 The Complexity of Agents & the AI Loop\n23:29 Announcing CoreWeave Forge\n34:26 Ian Buck: NVIDIA Vera Rubin & Six GPU Generations\n48:04 Corey Sanders: Observe, Curate & Improve: Agent Lens, Distillation, RL Rollout\n53:33 Maulin Patel: Capital One on Evaluating AI Agents \n1:04:07 Live Demo: The Full AI Loop in Forge\n1:16:28 Silas Alberti: Cognition on Vera Rubin\n1:28:35 CoreWeave Origin Story – Corey Sanders & Mike Intrator\n1:49:19 Brian Venturo: Closing Remarks",
+      "published_at": "2026-10-14T21:05:13Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "vlxnDNVkWFo": {
       "video_id": "vlxnDNVkWFo",
       "title": "Building The Next Large Model: DeepFloyd LLM + Text-to-Image = IF (Stability AI)",
       "duration_s": 1907,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5485,7 +5505,7 @@
       "video_id": "wbonGgk-_Gk",
       "title": "The Future of Content Creation and AI: Insights from Cristóbal Valenzuela\"",
       "duration_s": 2427,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5572,7 +5592,7 @@
       "video_id": "xxnVZo4Brp4",
       "title": "Brian Venturo’s founder story, CoreWeave",
       "duration_s": 72,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5581,7 +5601,7 @@
       "video_id": "y-uL6YdgrZg",
       "title": "Fully Connected 2026 Recap",
       "duration_s": 105,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5590,7 +5610,7 @@
       "video_id": "y7k50Qux9Hc",
       "title": "Jonathan Frankle of MosiacML— Neural Network Pruning and Training",
       "duration_s": 3955,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5664,7 +5684,7 @@
       "video_id": "z8lBbtEqbL0",
       "title": "CoreWeave Agent Lens: Intelligent agent observability at enterprise scale",
       "duration_s": 476,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5686,7 +5706,7 @@
       "video_id": "z9vzmpnQCc4",
       "title": "Navigating Vision Systems with Weights & Biases and SmartCow",
       "duration_s": 3898,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
@@ -5811,7 +5831,7 @@
       "video_id": "zvwkVeSbiRo",
       "title": "Jerome Pesenti — Large Language Models, PyTorch, and Meta",
       "duration_s": 3155,
-      "channel": null,
+      "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"

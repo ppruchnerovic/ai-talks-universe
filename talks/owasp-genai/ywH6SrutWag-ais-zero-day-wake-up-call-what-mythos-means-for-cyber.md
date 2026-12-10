@@ -1,6 +1,6 @@
 ---
 id: ywH6SrutWag
-title: "AI’s Zero-Day Wake-Up Call: What Mythos Means for Cyber Defense"
+title: "AI’s Zero-Day Wake-Up Call: What Mythos Means for Cyber Defence | Ep 2"
 slug: ais-zero-day-wake-up-call-what-mythos-means-for-cyber
 conference: owasp-genai
 conference_name: "OWASP GenAI Security Project"
@@ -19,7 +19,7 @@ topics: ["Science, healthcare & applied ML", "Security, safety & red teaming", "
 transcript: true
 ---
 
-# AI’s Zero-Day Wake-Up Call: What Mythos Means for Cyber Defense
+# AI’s Zero-Day Wake-Up Call: What Mythos Means for Cyber Defence | Ep 2
 
 **Speaker not identified**
 

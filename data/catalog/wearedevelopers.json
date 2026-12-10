@@ -1,7 +1,7 @@
 {
   "slug": "wearedevelopers",
   "name": "WeAreDevelopers World Congress",
-  "enumerated_at": "2026-11-09T19:14:26+00:00",
+  "enumerated_at": "2026-12-10T13:27:05+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@_wearedevs/videos",
@@ -17,7 +17,7 @@
       "type": "videos"
     }
   ],
-  "count": 1091,
+  "count": 1118,
   "videos": {
     "-9vwGZ02aio": {
       "video_id": "-9vwGZ02aio",
@@ -1775,6 +1775,15 @@
       ],
       "details_at": "2026-08-31T15:35:36+00:00"
     },
+    "2HB290yHKt0": {
+      "video_id": "2HB290yHKt0",
+      "title": "Bringing Our Platform to Life - Daniel Cranney",
+      "duration_s": 2153,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
+    },
     "2LEuGZZB1bw": {
       "video_id": "2LEuGZZB1bw",
       "title": "The AI-Native Engineering Org: What’s Real, What’s Hype, What’s Next",
@@ -2035,6 +2044,15 @@
       ],
       "published_at": "2026-07-10T13:40:00+00:00",
       "session_page": "https://app.wearedevelopers.com/events/16/session/995"
+    },
+    "34Tq-0MrVQ4": {
+      "video_id": "34Tq-0MrVQ4",
+      "title": "The Little iFrame That Wanted to Become the Biggest Payment Platform - Eduardo Aparicio Cardenes",
+      "duration_s": 1689,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "35jX_a89Fx4": {
       "video_id": "35jX_a89Fx4",
@@ -2551,6 +2569,15 @@
         "career growth"
       ],
       "details_at": "2026-08-31T15:35:36+00:00"
+    },
+    "462zZ44JC4U": {
+      "video_id": "462zZ44JC4U",
+      "title": "Building a 100K DevOps Community - Neel Shah",
+      "duration_s": 3535,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "46uC9n3DfQU": {
       "video_id": "46uC9n3DfQU",
@@ -3088,6 +3115,42 @@
         "tech talks"
       ],
       "details_at": "2026-08-31T15:35:36+00:00"
+    },
+    "4rv6zuJM1mQ": {
+      "video_id": "4rv6zuJM1mQ",
+      "title": "Transforming Tech Hiring with AI - Philipp Richter",
+      "duration_s": 2849,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "On this week's Coffee with Developers we sit down with Philipp Richter, Chief People Officer at Personio, to talk about how they're building a platform to automate HR and hiring processes while keeping humans in the loop. Have deepfakes made hiring more difficult? Does a CV matter in 2026, or is a .md file for agents the way forward? Are tech teams measuring tokens spent? We dive deep on how human resources looks moving forward, and how software is driving change in the sector.\n\n----\n\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-11-11T00:00:24Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "4sKdEmaU5j0": {
       "video_id": "4sKdEmaU5j0",
@@ -4239,6 +4302,42 @@
       "published_at": "2026-07-10T14:20:00+00:00",
       "session_page": "https://app.wearedevelopers.com/events/16/session/1007"
     },
+    "6dbEVmMk0lw": {
+      "video_id": "6dbEVmMk0lw",
+      "title": "Acquired Live: Justin Boitano (VP, Enterprise AI Products, NVIDIA) with Ben & David from Acquired",
+      "duration_s": 1679,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "In this interview with Justin Boitano (VP, Enterprise AI Products at NVIDIA) - hosted by David Rosenthal and Ben Gilbert of the wildly-popular Acquired podcast - Justin tells us about the AI products that really work at the enterprise-level, and how organisations can mitigate costs and deal with uncertainty and doubt; as well as looking forward to what NVIDIA is focusing on now and in the future.\n\n---\n\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-11-20T12:00:15Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "6eYCoqtsBYs": {
       "video_id": "6eYCoqtsBYs",
       "title": "Beyond LLM Agents: A World Model for Visual Software Testing",
@@ -4855,7 +4954,7 @@
     "7i8_noo9XwA": {
       "video_id": "7i8_noo9XwA",
       "title": "Tool Showcase - Snapzy (Open Source Screen Capture Tool)",
-      "duration_s": 74,
+      "duration_s": 75,
       "channel": "WeAreDevelopers",
       "label": "WeAreDevelopers",
       "year": null,
@@ -4896,6 +4995,15 @@
       ],
       "published_at": "2026-07-09T09:30:00+00:00",
       "session_page": "https://app.wearedevelopers.com/events/16/session/650"
+    },
+    "80eFU5Y8bUk": {
+      "video_id": "80eFU5Y8bUk",
+      "title": "We Deserve Better Software - Paul Campbell",
+      "duration_s": 2556,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "84b86a_onJA": {
       "video_id": "84b86a_onJA",
@@ -6079,6 +6187,42 @@
       ],
       "details_at": "2026-08-31T15:35:37+00:00"
     },
+    "Aiy-c-tx9zI": {
+      "video_id": "Aiy-c-tx9zI",
+      "title": "The State of Agentic AI - Adel Zaalouk",
+      "duration_s": 2664,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "On this episode of Coffee with Developers we welcome Adel Zaalouk, Senior Principal Product Manager at Red Hat, to discuss the state of agentic AI.\n\nWhat exactly is it? How did it come to be? What kinds of new and novel threats do agents pose, and what developers do to safeguard against them? We answer these and lots more questions, so enjoy the episode and let us know your thoughts on socials.\n\n----\n\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-11-10T16:25:17Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "AnjbgtY4dGw": {
       "video_id": "AnjbgtY4dGw",
       "title": "I need data (for research)! | Dr. Johanna Ullrich",
@@ -6992,6 +7136,42 @@
         "software developer"
       ],
       "details_at": "2026-08-31T15:35:37+00:00"
+    },
+    "CHhkR0xrB9c": {
+      "video_id": "CHhkR0xrB9c",
+      "title": "AI Vector Search at Scale - Ewa Szyszka",
+      "duration_s": 678,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "On this episode of Coffee with Developers, recorded in the sunshine live at AgentCon in Berlin, we speak to Ewa Szyszka, DevRel Engineer at Qdrant, about how developers can build for production-grade AI search with their vector search engine and database, and what she's looking forward to seeing next in the realm of vector DBs.\n\n---\n\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-11-12T10:45:19Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "CJa6YRq-tjU": {
       "video_id": "CJa6YRq-tjU",
@@ -8054,6 +8234,42 @@
       ],
       "details_at": "2026-08-31T15:35:37+00:00"
     },
+    "F37tHAzpU2M": {
+      "video_id": "F37tHAzpU2M",
+      "title": "Building a Browser FPS with AI Agents - Ruben Marcus Luz Paschoarelli",
+      "duration_s": 1847,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "This talk - delivered by Ruben Marcus Luz Paschoarelli - was recorded live at HalfStack Vienna on November 15th 2026. Ruben Marcus is a AI Fullstack Engineer at  Big Shot Pictures, and has worked in the tech space for over a decade, pivoting in recent years to game development, embarking on an ambitious task creating an FPS game in the browser, all in collaboration with a fleet of coding agents.\n---\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-11-20T11:31:38Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "FCCCHX9nHvE": {
       "video_id": "FCCCHX9nHvE",
       "title": "Innovating during the crisis",
@@ -8225,6 +8441,15 @@
         "tech talks"
       ],
       "details_at": "2026-08-31T15:35:37+00:00"
+    },
+    "FOCJQ_Fkcfc": {
+      "video_id": "FOCJQ_Fkcfc",
+      "title": "How to Avoid Tech Hype Traps - Josip Stuhli",
+      "duration_s": 1318,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "FP_6JiBHrHE": {
       "video_id": "FP_6JiBHrHE",
@@ -10419,6 +10644,15 @@
       ],
       "details_at": "2026-08-31T15:35:37+00:00"
     },
+    "JwBhFzlPnAA": {
+      "video_id": "JwBhFzlPnAA",
+      "title": "The Feature That Didn’t Need to Be Smart - Carmen Huidobro",
+      "duration_s": 2173,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
+    },
     "JwCBh9wuEWs": {
       "video_id": "JwCBh9wuEWs",
       "title": "What If We Designed Employee Experience Like a Customer Journey?",
@@ -10822,6 +11056,15 @@
       ],
       "details_at": "2026-08-31T15:35:37+00:00"
     },
+    "L0ffmHus3Uw": {
+      "video_id": "L0ffmHus3Uw",
+      "title": "When Writing Code is No Longer the Bottleneck - Faris Aziz",
+      "duration_s": 1883,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
+    },
     "L1ca_fONfjI": {
       "video_id": "L1ca_fONfjI",
       "title": "Tech Recruiting Academy - Harnessing African Talent to Drive European Tech Success",
@@ -10992,6 +11235,15 @@
         "tech talks"
       ],
       "details_at": "2026-08-31T15:35:37+00:00"
+    },
+    "LV24mpPc9hk": {
+      "video_id": "LV24mpPc9hk",
+      "title": "Drawing Your Way Into Your Security - Ramona Schwering",
+      "duration_s": 2004,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "LWDsAlMNLac": {
       "video_id": "LWDsAlMNLac",
@@ -11736,6 +11988,42 @@
       ],
       "details_at": "2026-08-31T15:35:37+00:00"
     },
+    "NAeDEwISfcE": {
+      "video_id": "NAeDEwISfcE",
+      "title": "WeAreDevelopers LIVE - Connecting Voice and Text Agents with Marius Obert",
+      "duration_s": 4413,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "This week we're joined by Marius Obert, Developer Evangelist at Twilio, to take a look at the news from the world of tech, play a round of Fake or News and show us how easy it is to get your agents in sync across speech and text.\n\n---\n\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-12-04T14:17:08Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "NBgqwL-1qnU": {
       "video_id": "NBgqwL-1qnU",
       "title": "YOLO Developer Workflows with a Coding Agent in a Box",
@@ -12455,6 +12743,15 @@
         "skills"
       ],
       "details_at": "2026-08-31T15:35:38+00:00"
+    },
+    "On0mia7HP1c": {
+      "video_id": "On0mia7HP1c",
+      "title": "WeAreDevelopers LIVE - Why Your Side Projects Are Worth Sharing",
+      "duration_s": 3934,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "OtZnGP14b0Q": {
       "video_id": "OtZnGP14b0Q",
@@ -13517,6 +13814,15 @@
       "published_at": "2026-07-09T12:50:00+00:00",
       "session_page": "https://app.wearedevelopers.com/events/16/session/736"
     },
+    "Qcw_4e2jtH0": {
+      "video_id": "Qcw_4e2jtH0",
+      "title": "Engineering a Global Delivery Platform - Steinunn Arnardottir",
+      "duration_s": 2801,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
+    },
     "QdzBCfdqlLg": {
       "video_id": "QdzBCfdqlLg",
       "title": "The Private AI Platform: Why Agentic Apps Need a Private Application Platform",
@@ -13877,6 +14183,15 @@
         "WeAreDevelopers"
       ],
       "details_at": "2026-08-31T15:35:38+00:00"
+    },
+    "RM2mglBn-Uk": {
+      "video_id": "RM2mglBn-Uk",
+      "title": "CSS is DOOMed - Niels Leenheer",
+      "duration_s": 2196,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "RS4DmYTvHIo": {
       "video_id": "RS4DmYTvHIo",
@@ -14957,6 +15272,15 @@
       "published_at": "2026-07-09T08:50:00+00:00",
       "session_page": "https://app.wearedevelopers.com/events/16/session/632"
     },
+    "TG8_X5qNX5k": {
+      "video_id": "TG8_X5qNX5k",
+      "title": "Acquired Live: Sri Shivananda (CIO, JPMorganChase) with Ben & David from Acquired",
+      "duration_s": 1707,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
+    },
     "TJ8D6MS094E": {
       "video_id": "TJ8D6MS094E",
       "title": "The CHRO Agenda: Navigating AI Regulation and Organizational Change",
@@ -15321,6 +15645,15 @@
       ],
       "published_at": "2026-07-09T14:50:00+00:00",
       "session_page": "https://app.wearedevelopers.com/events/16/session/787"
+    },
+    "To5XrR_hqlQ": {
+      "video_id": "To5XrR_hqlQ",
+      "title": "When the Screen Reader is the Main Character - Adrian Bolonio",
+      "duration_s": 1610,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "Tr7JIvoEEDY": {
       "video_id": "Tr7JIvoEEDY",
@@ -16097,6 +16430,15 @@
       "published_at": "2026-07-09T11:30:00+00:00",
       "session_page": "https://app.wearedevelopers.com/events/16/session/690"
     },
+    "UmAVl6wW1HY": {
+      "video_id": "UmAVl6wW1HY",
+      "title": "Acquired Live: Amjad Masad (Co-Founder & CEO, Replit) with Ben & David from Acquired",
+      "duration_s": 1801,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
+    },
     "UnjadBlHC5c": {
       "video_id": "UnjadBlHC5c",
       "title": "Security by Obscurity",
@@ -16672,6 +17014,15 @@
       ],
       "details_at": "2026-08-31T15:35:38+00:00"
     },
+    "VrceWxpnII4": {
+      "video_id": "VrceWxpnII4",
+      "title": "Fake or News: Agents Form a Union, Hackers Target Plasma & Safari Blocks AI - Haimantika Mitra",
+      "duration_s": 271,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
+    },
     "VzqnkgS-PDo": {
       "video_id": "VzqnkgS-PDo",
       "title": "WeAreDevelopers Tech Leaders: Sophie Seiwald, Managing Director at Mercedes-Benz.io",
@@ -17188,6 +17539,15 @@
       "published_at": "2018-07-02T06:16:25Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:38+00:00"
+    },
+    "X15vqlGlywo": {
+      "video_id": "X15vqlGlywo",
+      "title": "Fake or News: ChatGPT on SNES, Bluetooth Car Hack and Doorbell Blurs at Last",
+      "duration_s": 209,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "X1BRFTbq6Xk": {
       "video_id": "X1BRFTbq6Xk",
@@ -17960,6 +18320,42 @@
         "Artificial intelligence"
       ],
       "details_at": "2026-08-31T15:35:39+00:00"
+    },
+    "Y_OqI6Exw3c": {
+      "video_id": "Y_OqI6Exw3c",
+      "title": "Staying Curious in an AI World - Werner Vogels (Amazon)",
+      "duration_s": 2218,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "On this special episode of Coffee with Developers we sit down with Werner Vogels, Chief Technology Officer at Amazon, to discuss the state of the tech industry, why AI should encourage us to develop higher-level tech skills, what we can do as developers to stay relevant and the importance of curiosity.\n\n---\n\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-11-13T09:00:37Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "YaI0Fxr6QT8": {
       "video_id": "YaI0Fxr6QT8",
@@ -25980,6 +26376,15 @@
       ],
       "details_at": "2026-08-31T15:35:39+00:00"
     },
+    "mv7T9atA_O4": {
+      "video_id": "mv7T9atA_O4",
+      "title": "WeAreDevelopers LIVE - AWS re:Invent Recap: How Software Engineering Changed in 2026",
+      "duration_s": 3945,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
+    },
     "n-38S-opN20": {
       "video_id": "n-38S-opN20",
       "title": "Automated Security for the Entire SDLC",
@@ -27813,6 +28218,15 @@
         "tech talks"
       ],
       "details_at": "2026-08-31T15:35:40+00:00"
+    },
+    "pynld2CT2Ys": {
+      "video_id": "pynld2CT2Ys",
+      "title": "Fake or News: The Walkman Returns, Smart Glasses Fold, and AI Fixes Pizza Problems",
+      "duration_s": 202,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos"
     },
     "q4XmAy6_ucw": {
       "video_id": "q4XmAy6_ucw",
@@ -29985,6 +30399,42 @@
       "published_at": "2026-07-10T08:20:00+00:00",
       "session_page": "https://app.wearedevelopers.com/events/16/session/864"
     },
+    "u83FkUlkFDg": {
+      "video_id": "u83FkUlkFDg",
+      "title": "AI for Enterprise Developers - Dr. Damir Dobric",
+      "duration_s": 1975,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "On this edition of Coffee with Developers we're joined by CEO and Lead Software Architect @ daenet, Dr. Damir Dobric, to look at the Masterclass he'll be leading at 2026's WeAreDevelopers World Congress Europe.\n\n---\n\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-11-12T14:45:13Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "u8B3j8rqYMw": {
       "video_id": "u8B3j8rqYMw",
       "title": "Building a Data-Oriented Future - Mike Acton",
@@ -31292,6 +31742,42 @@
         "tech talks"
       ],
       "details_at": "2026-08-31T15:35:40+00:00"
+    },
+    "xxU3q1G4XWs": {
+      "video_id": "xxU3q1G4XWs",
+      "title": "Working With AI’s Strengths and Weaknesses, Not Against Them - Barbara Forbes",
+      "duration_s": 1847,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "On this episode of Coffee with Developers we're joined by Barbara Forbes, Azure Architect & Consultant at Zure, to talk all about how if we understand AI's strengths and weaknesses, we can work with them rather than against them.\n\n---\n\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-12-02T06:57:16Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "y12O6RLO7r0": {
       "video_id": "y12O6RLO7r0",

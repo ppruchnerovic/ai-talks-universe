@@ -1,6 +1,6 @@
 ---
 id: csVbOSTz_ng
-title: "AI Models Vote on Cyber Attacks + Open-Weight GLM 5.3 Guardrail Removal | EP20"
+title: "AI Models Vote on Cyber Attacks + Open-Weight GLM 5.3 Guardrail Removal | Ep 20"
 slug: ai-models-vote-on-cyber-attacks-open-weight-glm-5-3
 conference: owasp-genai
 conference_name: "OWASP GenAI Security Project"
@@ -19,7 +19,7 @@ topics: ["Security, safety & red teaming", "Training, fine-tuning & model buildi
 transcript: true
 ---
 
-# AI Models Vote on Cyber Attacks + Open-Weight GLM 5.3 Guardrail Removal | EP20
+# AI Models Vote on Cyber Attacks + Open-Weight GLM 5.3 Guardrail Removal | Ep 20
 
 **Speaker not identified**
 

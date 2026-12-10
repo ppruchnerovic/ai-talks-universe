@@ -1,7 +1,7 @@
 {
   "slug": "ray-summit",
   "name": "Ray Summit (Anyscale)",
-  "enumerated_at": "2026-11-09T19:15:13+00:00",
+  "enumerated_at": "2026-12-10T13:27:52+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/playlist?list=PLzTswPQNepXnD-PksryocyeOPdK6CyZw6",
@@ -23,7 +23,7 @@
       "type": "videos"
     }
   ],
-  "count": 508,
+  "count": 511,
   "videos": {
     "-3qrieMBD3U": {
       "video_id": "-3qrieMBD3U",
@@ -106,7 +106,7 @@
     "-dufTVoyIwA": {
       "video_id": "-dufTVoyIwA",
       "title": "Ray Summit 2026: 2-minute Recap",
-      "duration_s": 122,
+      "duration_s": 123,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -124,6 +124,15 @@
       "published_at": "2023-10-12T16:09:09Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:33+00:00"
+    },
+    "-pDVBP7FMIw": {
+      "video_id": "-pDVBP7FMIw",
+      "title": "Post-Training with SkyRL",
+      "duration_s": 5445,
+      "channel": "Anyscale",
+      "label": "Anyscale",
+      "year": null,
+      "source_url": "https://www.youtube.com/@anyscale/videos"
     },
     "-sZvzW40NrM": {
       "video_id": "-sZvzW40NrM",
@@ -154,7 +163,7 @@
     "07XyCSjIwqQ": {
       "video_id": "07XyCSjIwqQ",
       "title": "Evolving and Scaling Ray for the Next Generation of AI Workloads | Google | Ray Summit 2026",
-      "duration_s": 1598,
+      "duration_s": 1599,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -420,6 +429,15 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:33+00:00"
     },
+    "2L8wUcMq-EU": {
+      "video_id": "2L8wUcMq-EU",
+      "title": "Deploy Open-Source Coding Models in Your Own Azure Subscription with vLLM, Ray and Anyscale",
+      "duration_s": 739,
+      "channel": "Anyscale",
+      "label": "Anyscale",
+      "year": null,
+      "source_url": "https://www.youtube.com/@anyscale/videos"
+    },
     "2WTKKH7m5y4": {
       "video_id": "2WTKKH7m5y4",
       "title": "Building a GPU Cloud with Ray at io.net | Ray Summit 2024",
@@ -549,7 +567,7 @@
     "3aFgZJNj7eg": {
       "video_id": "3aFgZJNj7eg",
       "title": "Diffusion Large Language Models | Inception Labs | Ray Summit 2026",
-      "duration_s": 2373,
+      "duration_s": 2374,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -796,7 +814,7 @@
     "6MZ9sI6pAnk": {
       "video_id": "6MZ9sI6pAnk",
       "title": "Beyond Text-to-Video: Omni-Context Generation in a 33B Model | MiniMax | Ray Summit 2026",
-      "duration_s": 1723,
+      "duration_s": 1724,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -1163,7 +1181,7 @@
     "AaiDnelX_3Y": {
       "video_id": "AaiDnelX_3Y",
       "title": "Tailor-Made Inference at Scale | Simplismart | Ray Summit 2026",
-      "duration_s": 777,
+      "duration_s": 778,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -1176,7 +1194,7 @@
     "AdlcL8bPZk8": {
       "video_id": "AdlcL8bPZk8",
       "title": "Operating a Production-Scale Physical AI Data Platform with Ray | Hyundai | Ray Summit 2026",
-      "duration_s": 2093,
+      "duration_s": 2094,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -1189,7 +1207,7 @@
     "B5doxR8q_rU": {
       "video_id": "B5doxR8q_rU",
       "title": "Serving LLMs for Agents at Scale with Ray + vLLM | JPMorgan Chase | Ray Summit 2026",
-      "duration_s": 1650,
+      "duration_s": 1651,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -1202,7 +1220,7 @@
     "BI2tCELCnmI": {
       "video_id": "BI2tCELCnmI",
       "title": "Lessons from Unifying Simulation and RL Training | Torc Robotics | Ray Summit 2026",
-      "duration_s": 1635,
+      "duration_s": 1636,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -1410,7 +1428,7 @@
     "DgRIx2AoyHQ": {
       "video_id": "DgRIx2AoyHQ",
       "title": "Leveraging Agent Skills for Ray Workloads | Anyscale | Ray Summit 2026",
-      "duration_s": 1870,
+      "duration_s": 1871,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -1778,7 +1796,7 @@
     "IWsjvw9mEXY": {
       "video_id": "IWsjvw9mEXY",
       "title": "Lightning on Agentic: Embedded LLM, Anyscale, Novita, and Verda | Ray Summit 2026",
-      "duration_s": 2604,
+      "duration_s": 2605,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -1999,7 +2017,7 @@
     "LR947BdMdO4": {
       "video_id": "LR947BdMdO4",
       "title": "SkyRL: Democratizing RL Training for Researchers | Anyscale | Ray Summit 2026",
-      "duration_s": 2172,
+      "duration_s": 2173,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -2094,7 +2112,7 @@
     "M9Mkrxm9rdY": {
       "video_id": "M9Mkrxm9rdY",
       "title": "Satellite Imagery to Machine-Readable Intelligence | Xoople | Ray Summit 2026",
-      "duration_s": 2318,
+      "duration_s": 2319,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -2237,7 +2255,7 @@
     "N5T7l_TX2TI": {
       "video_id": "N5T7l_TX2TI",
       "title": "From Reservation to 1,600 GPUs: A Petabyte-Scale Ray Data Pipeline | CoreWeave | Ray Summit 2026",
-      "duration_s": 844,
+      "duration_s": 845,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -2302,7 +2320,7 @@
     "NXW1F0DgPDU": {
       "video_id": "NXW1F0DgPDU",
       "title": "Production-Ready Distributed Inference with Ray Serve | Anyscale | Ray Summit 2026",
-      "duration_s": 8898,
+      "duration_s": 8899,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -2506,7 +2524,7 @@
     "PczWRweQ3qg": {
       "video_id": "PczWRweQ3qg",
       "title": "Real-Time Search & Recommendation Systems for AI Commerce | Anyscale | Ray Summit 2026",
-      "duration_s": 9338,
+      "duration_s": 9339,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -2949,7 +2967,7 @@
     "S7rVHuaBVXY": {
       "video_id": "S7rVHuaBVXY",
       "title": "Trillion-Token Pretraining | Adyen | Ray Summit 2026",
-      "duration_s": 1975,
+      "duration_s": 1976,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -3092,7 +3110,7 @@
     "TVLmjuUVYPI": {
       "video_id": "TVLmjuUVYPI",
       "title": "GLM-5 RL Training with vLLM | Prime Intellect | Ray Summit 2026",
-      "duration_s": 1638,
+      "duration_s": 1639,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -3573,7 +3591,7 @@
     "XRHMqpTCeNM": {
       "video_id": "XRHMqpTCeNM",
       "title": "Ray in Production: Engineering Lessons from Spotify's Hendrix Framework | Spotify | Ray Summit 2026",
-      "duration_s": 1912,
+      "duration_s": 1913,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -3651,7 +3669,7 @@
     "Y1izakNit-g": {
       "video_id": "Y1izakNit-g",
       "title": "Scaling the Ray Serve Controller to Thousands of Replicas | Anyscale | Ray Summit 2026",
-      "duration_s": 1406,
+      "duration_s": 1407,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -3807,7 +3825,7 @@
     "Zln7cKS75WY": {
       "video_id": "Zln7cKS75WY",
       "title": "Closing the Train-Inference Divide for Asynchronous RL at Scale | Lila Sciences | Ray Summit 2026",
-      "duration_s": 817,
+      "duration_s": 818,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -4015,7 +4033,7 @@
     "bmACTn-hAMs": {
       "video_id": "bmACTn-hAMs",
       "title": "Multi-Region, Environment Isolated Ray Environments in the Notion Way | Notion | Ray Summit 2026",
-      "duration_s": 1253,
+      "duration_s": 1254,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -4156,7 +4174,7 @@
     "ckfP6i9JWPc": {
       "video_id": "ckfP6i9JWPc",
       "title": "From OOMs to 2x Throughput: Scaling Multimodal Data Curation on Ray | Zoox | Ray Summit 2026",
-      "duration_s": 1850,
+      "duration_s": 1851,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -4338,7 +4356,7 @@
     "ehbse-eGsKg": {
       "video_id": "ehbse-eGsKg",
       "title": "LLM Post-Training and High-Performance Serving | Anyscale | Ray Summit 2026",
-      "duration_s": 8224,
+      "duration_s": 8225,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -4406,7 +4424,7 @@
     "f4BLia48tEU": {
       "video_id": "f4BLia48tEU",
       "title": "Building Self-Serve, Multimodal Medical Image Pipelines with Ray | Heartflow | Ray Summit 2026",
-      "duration_s": 1740,
+      "duration_s": 1741,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -4788,7 +4806,7 @@
     "iJCyTwAn9b0": {
       "video_id": "iJCyTwAn9b0",
       "title": "Foundation Model Distributed Training with Ray | Anyscale | Ray Summit 2026",
-      "duration_s": 8073,
+      "duration_s": 8074,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -5039,7 +5057,7 @@
     "km0KjONE4Ao": {
       "video_id": "km0KjONE4Ao",
       "title": "Multi-Modal Data Processing Pipelines for AI Systems | Anyscale | Ray Summit 2026",
-      "duration_s": 8810,
+      "duration_s": 8811,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -5087,7 +5105,7 @@
     "lhOq0h7KPK8": {
       "video_id": "lhOq0h7KPK8",
       "title": "Scaling PyTorch Training with Ray Data on Uber's Michelangelo AI Platform | Uber | Ray Summit 2026",
-      "duration_s": 1951,
+      "duration_s": 1952,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -5347,7 +5365,7 @@
     "nwdh1wEKing": {
       "video_id": "nwdh1wEKing",
       "title": "Scaling RL with Ray, Kubernetes, and TPUs | Google | Ray Summit 2026",
-      "duration_s": 2050,
+      "duration_s": 2051,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -5421,6 +5439,15 @@
       "published_at": "2024-10-21T23:28:43Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:04+00:00"
+    },
+    "oxKaXsPNMaM": {
+      "video_id": "oxKaXsPNMaM",
+      "title": "10x Faster ETA Model Training for Ride-Hailing | Grab + Anyscale",
+      "duration_s": 190,
+      "channel": "Anyscale",
+      "label": "Anyscale",
+      "year": null,
+      "source_url": "https://www.youtube.com/@anyscale/videos"
     },
     "oyUbrX8ZF54": {
       "video_id": "oyUbrX8ZF54",
@@ -5532,7 +5559,7 @@
     "q30VOFRvCjY": {
       "video_id": "q30VOFRvCjY",
       "title": "Scaling Physical AI & Robotics Systems with Ray | Anyscale | Ray Summit 2026",
-      "duration_s": 8553,
+      "duration_s": 8554,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -6234,7 +6261,7 @@
     "wmNLd05bqGs": {
       "video_id": "wmNLd05bqGs",
       "title": "The Synthetic Data Flywheel | Pinterest | Ray Summit 2026",
-      "duration_s": 2036,
+      "duration_s": 2037,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -6401,7 +6428,7 @@
     "yKt-CpfrOIE": {
       "video_id": "yKt-CpfrOIE",
       "title": "Inside BMW's AI Gateway: Self-Hosting Cost-Efficient AI at Enterprise Scale | BMW | Ray Summit 2026",
-      "duration_s": 1692,
+      "duration_s": 1693,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,
@@ -6414,7 +6441,7 @@
     "yMcejOWY1I4": {
       "video_id": "yMcejOWY1I4",
       "title": "Scaling LLM Workloads on TPUs with Ray: From Pre-Training to Inference | Google | Ray Summit 2026",
-      "duration_s": 1667,
+      "duration_s": 1668,
       "channel": "Anyscale",
       "label": "Anyscale",
       "year": null,

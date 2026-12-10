@@ -1,7 +1,7 @@
 {
   "slug": "goto",
   "name": "GOTO Conferences",
-  "enumerated_at": "2026-11-09T19:16:14+00:00",
+  "enumerated_at": "2026-12-10T13:28:54+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@GOTO-/videos",
@@ -10,7 +10,7 @@
       "count": 800
     }
   ],
-  "count": 825,
+  "count": 843,
   "videos": {
     "-5kK50d-duc": {
       "video_id": "-5kK50d-duc",
@@ -3339,6 +3339,15 @@
       ],
       "details_at": "2026-08-31T15:35:21+00:00"
     },
+    "6BacDyI6COw": {
+      "video_id": "6BacDyI6COw",
+      "title": "Unscripted: What will look obvious in 20 years? • Evan Ratliff & Tim Berglund • GOTO Copenhagen 2026",
+      "duration_s": 2741,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "6Il6jLf49BM": {
       "video_id": "6Il6jLf49BM",
       "title": "The Most Important Programming Invention In 20 Years • Dave Farley • GOTO 2025",
@@ -3480,6 +3489,34 @@
         "Today in Tech"
       ],
       "details_at": "2026-08-31T15:35:21+00:00"
+    },
+    "6aIxXZnJLpI": {
+      "video_id": "6aIxXZnJLpI",
+      "title": "Making Machine Learning Environmentally Sustainable • Charles Humble • GOTO Copenhagen 2026",
+      "duration_s": 2378,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos",
+      "description": "This presentation was recorded at GOTO Copenhagen 2026. #GOTOcon #GOTOcph\nJoin us at GOTO Copenhagen 2027, October 4–8. https://gotocph.com/2027?utm_source=youtube&utm_medium=video&utm_campaign=cph26-talks\n\nCharles Humble - Freelance Techie, Podcaster, Editor, Author & Consultant\n\nRESOURCES\nhttps://www.linkedin.com/in/charleshumble\nhttps://www.conissaunce.com/\nhttps://mastodon.social/@charleshumble@mastodon.social\nhttps://bsky.app/profile/charleshumble.bsky.social\nhttps://gotopia.tech/experts/1384/charles-humble\n\n\nABSTRACT\nAI's rapid growth is having a significant and largely hidden environmental cost — Microsoft and Google have both reported carbon emissions surging by 30-50% in recent years, driven primarily by AI infrastructure.\n\nIn this talk, Charles explores the environmental impact of large language models and offers practical strategies for reducing it at each stage of the AI lifecycle. Topics include demand shifting and shaping, model compression techniques (pruning, distillation, and quantisation), federated learning, speculative decoding, and how choosing where and when to run workloads can reduce software carbon emissions by up to 99%.\n\nTIMECODES\n00:00 Intro     \n01:17 Development and cost of AI    \n07:13 The Hockey Stocl    \n09:38 How much carbon is IT reponsible for?    \n16:29 Project Planning - Making AI green in buisness    \n22:52 Data Collection    \n24:40 Training - Training on renewable energy    \n30:23 Deployment and maintenance    \n34:43 4 Steps to make all computing greener    \n37:26 Wrapping it up    \n39:18 Outro \n\nDownload slides and read the full abstract here:\nhttps://gotocph.com/2026/sessions/4118\n\n\nhttps://bsky.app/profile/gotocon.com\nhttps://www.linkedin.com/company/goto-\nhttps://www.instagram.com/goto_con\n#GOTOcph #GOTO #responsibility  #sustainability  #CharlesHumble\n\nHEAR TALKS LIKE THIS LIVE\nGOTO Copenhagen 2027, October 4–8. Five days of talks, masterclasses and the people behind the tools you use.\nTickets: https://gotocph.com/2027?utm_source=youtube&utm_medium=video&utm_campaign=cph26-talks\nMore GOTO events worldwide: https://gotopia.tech\nSign up for updates: https://gotopia.tech/newsletter\n\nCHANNEL MEMBERSHIP BONUS\nJoin this channel for early access to Book Club episodes, GOTO Copenhagen special offers and other benefits:\nhttps://www.youtube.com/channel/UCs_tLP3AiwYKwdUHpltJPuA/join\n\nSUBSCRIBE TO OUR CHANNEL - new videos posted almost daily.\nhttps://www.youtube.com/user/GotoConferences/?sub_confirmation=1",
+      "published_at": "2026-11-26T13:00:09Z",
+      "tags": [
+        "GOTO",
+        "GOTOcon",
+        "GOTO Conference",
+        "GOTO (Software Conference)",
+        "Videos for Developers",
+        "Computer Science",
+        "Programming",
+        "Software Engineering",
+        "GOTOpia",
+        "Tech",
+        "Software Development",
+        "Tech Channel",
+        "Tech Conference",
+        "Today in Tech"
+      ],
+      "details_at": "2026-12-10T13:33:32+00:00"
     },
     "6bzS5GW6Ad4": {
       "video_id": "6bzS5GW6Ad4",
@@ -3710,6 +3747,34 @@
         "Shamasis Bhattacharya"
       ],
       "details_at": "2026-09-06T13:23:56+00:00"
+    },
+    "7AL-SwEG0PQ": {
+      "video_id": "7AL-SwEG0PQ",
+      "title": "A Brief History of Artificial Intelligence • Tim Berglund • GOTO Copenhagen 2026",
+      "duration_s": 3406,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos",
+      "description": "This presentation was recorded at GOTO Copenhagen 2026. #GOTOcon #GOTOcph\nJoin us at GOTO Copenhagen 2027, October 4–8. https://gotocph.com/2027?utm_source=youtube&utm_medium=video&utm_campaign=cph26-talks\n\nTim Berglund -DevRel leader, teacher, speaker @tlberglund @StarTree \n\nRESOURCES\nhttps://x.com/tlberglund\nhttps://www.linkedin.com/in/tlberglund\nhttps://www.timberglund.com/\nhttps://bsky.app/profile/tlberglund.bsky.social\nhttps://gotopia.tech/experts/640/tim-berglund\n\n\nABSTRACT\nUp until early 2023, I regularly said AI would always have a bright future—and I didn't mean that as a compliment. Sure, deep learning had made us good at building very impressive classifiers in the decade or so prior, but for so long, human-like intelligence was just five years in the future—and that made me a skeptic. Things are different now, but how much skepticism is still warranted? What is it that we've got on our hands? What changes is modern AI bringing with it? Like with so many other questions, the answers are easier if we understand where we've come from.\n\nBeginning with the Turing Test itself, the famous Dartmouth Conference of 1956, and the Perceptron of 1957, we'll trace decades of disappointment and broken promises as we tried to realize the true potential of computing, at the same time grasping for an understanding of what it means to be human. Taking a close look at various technologies along the way, we'll arrive in the 21st century, the revival of neural networks, the advent of the Transformer, and a revolutionary new technology category that has prompted oracles of weal and woe from our most optimistic and apocalyptic technology prophets.\n\nStanding on the edge of the unknown, what elements of the 75-year-old promise have we realized? A close examination gives us a better view of our immediate future as technologists and insight into what it means to be human.\n\nTIMECODES\n00:00 Intro    \n01:38 1950 - Can machines think?    \n04:37 1956 - We just need two months    \n08:27 1958 - The perception    \n11:52 1966 - Eliza    \n15:37 1969 - Neural networks out of favor    \n16:54 1974 - The first AI winter    \n18:09 1985 - What we need is experts    \n20:24 1986 Backpropagation    \n22:55 1987 - The second AI winter    \n24:14 2006 - Deep learning    \n25:20 2007 - NVIDIA Cuda    \n26:15 2008 - Imagenet    \n29:05 2012 - ALEXNET    \n33:15 2015 - OpenAI    \n35:22 2017 - ATTENTION IS ALL YOU NEED    \n36:43 2019 - GBT-2    \n38:11 2020 - GBT-3    \n39:16 2022 - Chat GBT    \n40:49 Back to 2020 - The age of scaling    \n42:06 2025 - The Agentic era    \n47:57 2026 - What can we learn?    \n55:22 outro   \n\nDownload slides and read the full abstract here:\nhttps://gotocph.com/2026/sessions/4010\n\n\nhttps://bsky.app/profile/gotocon.com\nhttps://www.linkedin.com/company/goto-\nhttps://www.instagram.com/goto_con\n#GOTOcph #GOTO #ai  #keynote  #TimBerglund\n\nHEAR TALKS LIKE THIS LIVE\nGOTO Copenhagen 2027, October 4–8. Five days of talks, masterclasses and the people behind the tools you use.\nTickets: https://gotocph.com/2027?utm_source=youtube&utm_medium=video&utm_campaign=cph26-talks\nMore GOTO events worldwide: https://gotopia.tech\nSign up for updates: https://gotopia.tech/newsletter\n\nCHANNEL MEMBERSHIP BONUS\nJoin this channel for early access to Book Club episodes, GOTO Copenhagen special offers and other benefits:\nhttps://www.youtube.com/channel/UCs_tLP3AiwYKwdUHpltJPuA/join\n\nSUBSCRIBE TO OUR CHANNEL - new videos posted almost daily.\nhttps://www.youtube.com/user/GotoConferences/?sub_confirmation=1",
+      "published_at": "2026-12-01T13:00:08Z",
+      "tags": [
+        "GOTO",
+        "GOTOcon",
+        "GOTO Conference",
+        "GOTO (Software Conference)",
+        "Videos for Developers",
+        "Computer Science",
+        "Programming",
+        "Software Engineering",
+        "GOTOpia",
+        "Tech",
+        "Software Development",
+        "Tech Channel",
+        "Tech Conference",
+        "Today in Tech"
+      ],
+      "details_at": "2026-12-10T13:33:32+00:00"
     },
     "7DOhoO5aKvo": {
       "video_id": "7DOhoO5aKvo",
@@ -6037,6 +6102,15 @@
       ],
       "details_at": "2026-09-06T13:23:56+00:00"
     },
+    "B_N494VLqCM": {
+      "video_id": "B_N494VLqCM",
+      "title": "Climbing inside the machine • Linda Liukas • GOTO Copenhagen 2026",
+      "duration_s": 2733,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "BbnBknNNoEQ": {
       "video_id": "BbnBknNNoEQ",
       "title": "Learning Systems Thinking • Diana Montalion & Charles Humble",
@@ -6945,6 +7019,15 @@
         "NFR"
       ],
       "details_at": "2026-09-06T13:23:56+00:00"
+    },
+    "E9dzhstNmCA": {
+      "video_id": "E9dzhstNmCA",
+      "title": "The Making of a Decision • Andrea Magnorsky • GOTO Copenhagen 2026",
+      "duration_s": 2290,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
     },
     "EFXxXFHpS0M": {
       "video_id": "EFXxXFHpS0M",
@@ -11680,6 +11763,15 @@
       ],
       "details_at": "2026-09-06T13:23:56+00:00"
     },
+    "PGHXYcJJVJw": {
+      "video_id": "PGHXYcJJVJw",
+      "title": "Rethinking Observability as a Platform Product • Kasper Borg Nissen • GOTO Copenhagen 2026",
+      "duration_s": 2679,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "PK-y-iG5VnE": {
       "video_id": "PK-y-iG5VnE",
       "title": "Adaptive Socio-Technical Systems with Architecture for Flow • Susanne Kaiser • GOTO 2024",
@@ -12863,6 +12955,15 @@
         "Android"
       ],
       "details_at": "2026-09-06T13:23:57+00:00"
+    },
+    "S-EeB5ITKxA": {
+      "video_id": "S-EeB5ITKxA",
+      "title": "What If Your Biggest Technical Debt Is Social? • Xin Yao • GOTO Copenhagen 2026",
+      "duration_s": 2780,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
     },
     "SAby_EjTTf8": {
       "video_id": "SAby_EjTTf8",
@@ -14483,6 +14584,15 @@
         "Communication"
       ],
       "details_at": "2026-09-06T13:23:57+00:00"
+    },
+    "V0rIn_vb1VU": {
+      "video_id": "V0rIn_vb1VU",
+      "title": "Engineer Confidence with Reliable Training Programs • Jennifer Petoff • GOTO Copenhagen 2026",
+      "duration_s": 2587,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
     },
     "V1dgfrpKzws": {
       "video_id": "V1dgfrpKzws",
@@ -17903,6 +18013,15 @@
       ],
       "details_at": "2026-09-06T13:23:57+00:00"
     },
+    "bT3uEOvakA0": {
+      "video_id": "bT3uEOvakA0",
+      "title": "Shipping Every Day in a Highly Regulated Environment • Anders Sveen • GOTO Copenhagen 2026",
+      "duration_s": null,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "bWhm2rAo12Y": {
       "video_id": "bWhm2rAo12Y",
       "title": "Building Better Software: Why Workflows Beat Code Every Time • Ben Smith & James Beswick",
@@ -18412,7 +18531,7 @@
     "cZ_PqBpZygY": {
       "video_id": "cZ_PqBpZygY",
       "title": "The smoothest reorg\": lessons in collaborative org design • Joakim Sundén • GOTO Copenhagen 2026",
-      "duration_s": null,
+      "duration_s": 2288,
       "channel": "GOTO Conferences",
       "label": "GOTO",
       "year": null,
@@ -21654,6 +21773,15 @@
       ],
       "details_at": "2026-09-06T13:23:57+00:00"
     },
+    "kVOndhi7CI0": {
+      "video_id": "kVOndhi7CI0",
+      "title": "The Philosophy of Software Architecture • Barry O'Reilly • GOTO Copenhagen 2026",
+      "duration_s": 2326,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "kWJYzpvoeEY": {
       "video_id": "kWJYzpvoeEY",
       "title": "Microservices, Where Did It All Go Wrong? • Ian Cooper, James Lewis & Kris Jenkins",
@@ -22983,6 +23111,15 @@
       ],
       "details_at": "2026-08-31T15:35:21+00:00"
     },
+    "nLTlyejEAwg": {
+      "video_id": "nLTlyejEAwg",
+      "title": "How do YOU define Responsible Software? • Rebecca Parsons • GOTO Copenhagen 2026",
+      "duration_s": 2056,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "nLiYjeVSzV0": {
       "video_id": "nLiYjeVSzV0",
       "title": "Connected Car: Simplifying Telematics for the Consumer Market • Toralf Richter • GOTO 2016",
@@ -23095,6 +23232,15 @@
         "Communication"
       ],
       "details_at": "2026-09-06T13:23:58+00:00"
+    },
+    "nXhiYhxJelY": {
+      "video_id": "nXhiYhxJelY",
+      "title": "Spotting Digital Waste in Code Gives You Energy • Wilco Burggraaf • GOTO Copenhagen 2026",
+      "duration_s": 2067,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
     },
     "n_KDkzHO93Y": {
       "video_id": "n_KDkzHO93Y",
@@ -23705,6 +23851,15 @@
       ],
       "details_at": "2026-09-06T13:23:58+00:00"
     },
+    "oeqTLp2LSjc": {
+      "video_id": "oeqTLp2LSjc",
+      "title": "What Science Says About the Intelligence of Groups • Linda Rising • GOTO Copenhagen 2026",
+      "duration_s": 2432,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "oiT6LCWHbTs": {
       "video_id": "oiT6LCWHbTs",
       "title": "Using ClojureScript with Heavy Industrial Equipment • Kevin Lynagh • YOW! 2015",
@@ -24180,6 +24335,15 @@
       ],
       "details_at": "2026-09-06T13:23:58+00:00"
     },
+    "qIHmC_hohSY": {
+      "video_id": "qIHmC_hohSY",
+      "title": "Plus c'est la même chose • Dave Thomas • GOTO copenhagen 2026",
+      "duration_s": 1978,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "qNO8U3-ZzCk": {
       "video_id": "qNO8U3-ZzCk",
       "title": "From Apache Spark to Fighting Health Insurance Denials • Holden Karau & Julian Wood • GOTO 2025",
@@ -24318,6 +24482,15 @@
         "Tech Conference"
       ],
       "details_at": "2026-08-31T15:35:21+00:00"
+    },
+    "qYbrRXQcZHk": {
+      "video_id": "qYbrRXQcZHk",
+      "title": "Playing The Long Game: A Hobby Project For 2029 • Jon Skeet • GOTO Copenhagen 2026",
+      "duration_s": 2388,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
     },
     "qZOgX6zjcSo": {
       "video_id": "qZOgX6zjcSo",
@@ -25153,6 +25326,15 @@
         "Kotlin Multiplatform"
       ],
       "details_at": "2026-09-06T13:23:58+00:00"
+    },
+    "s-yvt_3k2WE": {
+      "video_id": "s-yvt_3k2WE",
+      "title": "Jam-oriented programming: Bringing improvised jazz to engineering • Lu Wilson • GOTO copenhagen 2026",
+      "duration_s": 3287,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
     },
     "s8zmmxHCKXg": {
       "video_id": "s8zmmxHCKXg",
@@ -26374,6 +26556,34 @@
         "Cloud Native"
       ],
       "details_at": "2026-09-06T13:23:58+00:00"
+    },
+    "ufzVi6KPLbc": {
+      "video_id": "ufzVi6KPLbc",
+      "title": "What it's like inside a company staffed almost entirely by AI • Evan Ratliff • GOTO Copenhagen 2026",
+      "duration_s": 2516,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos",
+      "description": "This presentation was recorded at GOTO Copenhagen 2026. #GOTOcon #GOTOcph\nJoin us at GOTO Copenhagen 2027, October 4–8. https://gotocph.com/2027?utm_source=youtube&utm_medium=video&utm_campaign=cph26-talks\n\nEvan Ratliff - Veteran journalist, author, and podcast host. @shellgameshow\n\n\nRESOURCES\nhttps://x.com/ev_rat\nhttps://www.linkedin.com/in/evan-ratliff-2453031\nhttps://www.shellgame.co/\nhttps://gotopia.tech/experts/2149/evan-ratliff\n\n\nABSTRACT\nOver the past two years, for his podcast Shell Game, journalist Evan Ratliff has been exploring the frontiers of how AI agents are filtering into our lives and work. After creating an agent clone of himself in season 1 and turning it loose on the world, in season 2 he set about building a one-person, agent-led startup with a team of AI executives and employees of his own creation. Together they formed an idea, launched a web site, hired a single human employee, launched a product, and attempted to raise money.\n\nHere he will take you inside the how it feels to work alongside an entirely AI team, what happens when things get out of control, and what it might mean for the future of the workplace.\n\nTIMECODES\n00:00 Intro\n01:08 About Me\n03:07 The First Experiment - Making a clone\n05:41 Doing Something A Little DIfferent - The billion dollar startup\n07:23 How I Build The Company - The AI Team\n09:50 How I Buildt The Team\n12:02 Meeting Agent Kyle\n13:01 Initiative Restraint - How to make them do their job\n19:44 Memory - Emergent behaviours\n24:00 Authority - Hire the second human working with AI\n33:13 Connection - Time to make money\n40:16 The Subject Of An Experiement\n41:37 Outro\n\n\n\nDownload slides and read the full abstract here:\nhttps://gotocph.com/2026/sessions/4164\n\n\nhttps://bsky.app/profile/gotocon.com\nhttps://www.linkedin.com/company/goto-\nhttps://www.instagram.com/goto_con\n#GOTOcph #GOTO #ai  #aiagents  #EvanRatliff\n\nHEAR TALKS LIKE THIS LIVE\nGOTO Copenhagen 2027, October 4–8. Five days of talks, masterclasses and the people behind the tools you use.\nTickets: https://gotocph.com/2027?utm_source=youtube&utm_medium=video&utm_campaign=cph26-talks\nMore GOTO events worldwide: https://gotopia.tech\nSign up for updates: https://gotopia.tech/newsletter\n\nCHANNEL MEMBERSHIP BONUS\nJoin this channel for early access to Book Club episodes, GOTO Copenhagen special offers and other benefits:\nhttps://www.youtube.com/channel/UCs_tLP3AiwYKwdUHpltJPuA/join\n\nSUBSCRIBE TO OUR CHANNEL - new videos posted almost daily.\nhttps://www.youtube.com/user/GotoConferences/?sub_confirmation=1",
+      "published_at": "2026-11-11T13:00:07Z",
+      "tags": [
+        "GOTO",
+        "GOTOcon",
+        "GOTO Conference",
+        "GOTO (Software Conference)",
+        "Videos for Developers",
+        "Computer Science",
+        "Programming",
+        "Software Engineering",
+        "GOTOpia",
+        "Tech",
+        "Software Development",
+        "Tech Channel",
+        "Tech Conference",
+        "Today in Tech"
+      ],
+      "details_at": "2026-12-10T13:33:32+00:00"
     },
     "ul5vjXTNSsE": {
       "video_id": "ul5vjXTNSsE",
@@ -28227,6 +28437,15 @@
         "Thoughtworks"
       ],
       "details_at": "2026-09-06T13:23:58+00:00"
+    },
+    "y-iImvuvD8g": {
+      "video_id": "y-iImvuvD8g",
+      "title": "What we (should have) learned from Lord of The Rings • Aino Vonge Corry • GOTO Copenhagen 2026",
+      "duration_s": 2300,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
     },
     "y0j9rzME8YY": {
       "video_id": "y0j9rzME8YY",

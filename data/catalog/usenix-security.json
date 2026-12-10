@@ -1,7 +1,7 @@
 {
   "slug": "usenix-security",
   "name": "USENIX Security Symposium",
-  "enumerated_at": "2026-11-09T19:17:46+00:00",
+  "enumerated_at": "2026-12-10T13:30:27+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@UsenixOrg/videos",
@@ -10,7 +10,7 @@
       "count": 800
     }
   ],
-  "count": 1087,
+  "count": 1095,
   "videos": {
     "-BS22X93nyg": {
       "video_id": "-BS22X93nyg",
@@ -20,6 +20,19 @@
       "label": "USENIX Security",
       "year": null,
       "source_url": "https://www.youtube.com/@UsenixOrg/videos"
+    },
+    "-Ev7pzMglqg": {
+      "video_id": "-Ev7pzMglqg",
+      "title": "USENIX Security '26 - FragFuse: Bypassing Access Control of Large Language Model Agents via Memory-…",
+      "duration_s": 628,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos",
+      "description": "USENIX Security '26 - FragFuse: Bypassing Access Control of Large Language Model Agents via Memory-Based Query Fragmentation and Fusion\n\nZixin Rao, Wentian Zhu, and Chan Aristella Lu, University of Georgia; Zhaorun Chen, University of Chicago; Wei Niu and Le Guan, University of Georgia; Bo Li, University of Illinois Urbana-Champaign; Zhen Xiang, University of Georgia\n\nLarge language model (LLM) agents increasingly rely on long-term memory to support complex task execution, user personalization, and domain adaptation. Meanwhile, emerging access-control mechanisms for LLM agents are being explored to block policy-violating requests, aiming to prevent misuse and improve resource efficiency. In this paper, we reveal a novel attack surface arising from agents' memory operations: prohibited content triggering access control can be fragmented across interactions, stored in long-term memory in a benign-appearing form, and later reconstructed through memory retrieval, without appearing explicitly in the final user query. Specifically, we propose FragFuse, the first attack that enables unprivileged users to bypass agent access control by exploiting this temporal channel introduced by long-term memory. FragFuse operates in three stages: (1) identifying rejection-responsible fragments via black-box adaptive querying with fragment masking; (2) injecting these fragments into memory using marked carrier queries; and (3) retrieving and fusing the stored fragments through a follow-up attack query. While FragFuse can be instantiated manually for individual agents, we propose an optimization scheme that tunes fusion instructions and marker designs on surrogate models, enabling automated attack generation without violating the attacker's threat model assumptions. We evaluate FragFuse across four representative agent settings and task domains, covering three state-of-the-art agent access-control mechanisms. FragFuse achieves an average bypass success rate of 86.3% and an average end-to-end harmful task success rate of 41.1% across all settings, with only 4.4% average task success rate degradation compared to configurations without access control. Additionally, we show that alternative defenses, such as state-of-the-art prompt-injection detectors and perplexity detectors, cannot effectively address our attack.\n\nView the full USENIX Security '26 program at https://www.usenix.org/conference/usenixsecurity26/technical-sessions",
+      "published_at": "2026-11-20T01:49:59Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "-H7GOS-XPSk": {
       "video_id": "-H7GOS-XPSk",
@@ -1549,7 +1562,7 @@
     "5UA847hHM2U": {
       "video_id": "5UA847hHM2U",
       "title": "VehicleSec '26 - Beyond Classical PKI: A Quantum-Safe Authentication Framework for Automotive OTA...",
-      "duration_s": 910,
+      "duration_s": 911,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -2124,7 +2137,7 @@
     },
     "6yZf0kC_Ujw": {
       "video_id": "6yZf0kC_Ujw",
-      "title": "Themis: Detecting Distributed Concurrency Bugs through RPC-Driven Race-Directed Test...",
+      "title": "NSDI '26 - Themis: Detecting Distributed Concurrency Bugs through RPC-Driven Race-Directed Test...",
       "duration_s": 979,
       "channel": "USENIX",
       "label": "USENIX Security",
@@ -2759,7 +2772,7 @@
     "8ogVJCsyyt4": {
       "video_id": "8ogVJCsyyt4",
       "title": "VehicleSec '26 - Charge It to My Neighbor: A Relay Attack on ISO 15118 Plug and Charge Payment",
-      "duration_s": 824,
+      "duration_s": 825,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -6520,7 +6533,7 @@
     "MXTzFy0iBx8": {
       "video_id": "MXTzFy0iBx8",
       "title": "OSDI '26 - ADAngel: Accelerating Arbitrary-Precision Quantized LLMs with Adaptive Computing Mapping",
-      "duration_s": 1036,
+      "duration_s": 1037,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -6534,6 +6547,19 @@
       "label": "USENIX Security",
       "year": null,
       "source_url": "https://www.youtube.com/@UsenixOrg/videos"
+    },
+    "Mba53VacsfE": {
+      "video_id": "Mba53VacsfE",
+      "title": "USENIX Security '26 - The Prompt Stealing Fallacy: Rethinking Metrics, Attacks, and Defenses",
+      "duration_s": 1074,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos",
+      "description": "USENIX Security '26 - The Prompt Stealing Fallacy: Rethinking Metrics, Attacks, and Defenses\n\nZehang Deng, Swinburne University of Technology and CSIRO's Data61; Haoyang Li, The Hong Kong Polytechnic University; Wanlun Ma, Swinburne University of Technology​; Ruoxi Sun and Derui Wang, CSIRO's Data61; Minhui Xue, CSIRO's Data61 and Responsible AI Research (RAIR) Centre, Adelaide University; Haibo Hu, The Hong Kong Polytechnic University; Sheng Wen and Yang Xiang, Swinburne University of Technology\n\nText-to-image (T2I) models are increasingly embedded in creative workflows, where well-crafted prompts function as valuable forms of intellectual property (IP). However, these models are susceptible to prompt stealing attacks (PSAs), where adversaries aim to reconstruct the original prompts used to generate images. In this paper, 1) we identify key shortcomings in current evaluation practices and propose two improved metrics: Style Similarity (SS) and a novel Prompt Significance (PS) score, which together provide a more faithful assessment of PSA effectiveness. Rather than existing metrics that rely solely on semantic similarity between original and stolen information across text or image modalities, the new metrics PS and SS assess attack effectiveness with a more practical focus by explicitly accounting for the importance of modifiers and the style replication of images generated from stolen prompts. 2) Through extensive evaluation using these metrics, we find that existing PSA methods, ranging from soft prompt stealing in white-box settings to hard prompt stealing in black-box settings, are not as effective as reported, especially in recovering high-contribution prompt components. We attribute this to fundamental constrains: white-box methods suffer from mismatched optimization objectives that poorly align with token-level visual semantics, while black-box approaches experience severe information loss due to their decoupling from the target T2I model's generation process. 3) We further introduce PromptThief, a black-box PSA framework that addresses the information loss in prior methods by leveraging reinforcement learning with STS and SS to guide high token-level contribution recovery. PromptThief significantly outperforms existing baselines across multiple metrics and real-world scenarios. 4) We propose and evaluate two defense mechanisms: an adversarial-example-based active approach and a passive scheme through feature-level prompt watermarking. Our evaluation reveals that the active defense offers only limited robustness against adaptive PSAs, highlighting the need for further exploration in this direction. In contrast, the passive watermarking scheme demonstrates strong and consistent detection performance, even under various image transformations, offering a practical and reliable path forward for prompt IP protection.\n\nView the full USENIX Security '26 program at https://www.usenix.org/conference/usenixsecurity26/technical-sessions",
+      "published_at": "2026-11-20T01:49:59Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "Mj9yUVHmxXg": {
       "video_id": "Mj9yUVHmxXg",
@@ -6723,6 +6749,15 @@
         "open access"
       ],
       "details_at": "2026-08-31T15:36:01+00:00"
+    },
+    "NIjCdbEdZQQ": {
+      "video_id": "NIjCdbEdZQQ",
+      "title": "SREcon26 Europe/Middle East/Africa - From Manual Toil to One-Click Recovery: Safe Destructive...",
+      "duration_s": 1237,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos"
     },
     "NJjfIfyDlmo": {
       "video_id": "NJjfIfyDlmo",
@@ -7942,7 +7977,7 @@
     "S-RkeQCrSys": {
       "video_id": "S-RkeQCrSys",
       "title": "USENIX Security '26 - PROBE+DETECT+MITIGATE (PDM): Enabling Cloud Tenants to Self-Defend against Mi…",
-      "duration_s": 1132,
+      "duration_s": 1133,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -9143,7 +9178,7 @@
     "XT7soOM_YuM": {
       "video_id": "XT7soOM_YuM",
       "title": "OSDI '26 - No Buffer, No Bottleneck: Efficient Zero-Copy KV Cache Offloading for Long-Context LLMs",
-      "duration_s": 955,
+      "duration_s": 956,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -9665,7 +9700,7 @@
     "ZBcWJVL1sOU": {
       "video_id": "ZBcWJVL1sOU",
       "title": "VehicleSec '26 - CANBERT+: An Optimized Multi-Layer BERT-Based Intrusion Detection for CAN Bus",
-      "duration_s": 843,
+      "duration_s": 844,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -10331,7 +10366,7 @@
     "amTMZLXjkTY": {
       "video_id": "amTMZLXjkTY",
       "title": "VehicleSec '26 - RAIL: Risk-Aware Human-in-the-Loop Framework with Adaptive Intrusion Response...",
-      "duration_s": 925,
+      "duration_s": 926,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -10390,6 +10425,15 @@
         "open access"
       ],
       "details_at": "2026-08-31T15:36:02+00:00"
+    },
+    "b0PKuM6h2Qc": {
+      "video_id": "b0PKuM6h2Qc",
+      "title": "SREcon26 Europe/Middle East/Africa - All Gas, No Brakes, No Tears: Rebooting SRE for the AI...",
+      "duration_s": 1146,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos"
     },
     "bFGHPHqT35o": {
       "video_id": "bFGHPHqT35o",
@@ -11050,7 +11094,7 @@
     "coVQLejEjgw": {
       "video_id": "coVQLejEjgw",
       "title": "OSDI '26 - Harvesting Sub-Microsecond CXL Memory Stalls with LiteSwitch",
-      "duration_s": 1097,
+      "duration_s": 1098,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -12575,7 +12619,7 @@
     "iRir6SIbW-E": {
       "video_id": "iRir6SIbW-E",
       "title": "OSDI '26 - SMARTTalk: Teaching SMART Logs to Talk to LLMs",
-      "duration_s": 1310,
+      "duration_s": 1311,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -12869,6 +12913,15 @@
       "year": null,
       "source_url": "https://www.youtube.com/@UsenixOrg/videos"
     },
+    "jlItaIQgQHg": {
+      "video_id": "jlItaIQgQHg",
+      "title": "Operation Mango: Scalable Discovery of Taint-Style Vulnerabilities in Binary Firmware Services",
+      "duration_s": 676,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos"
+    },
     "jpYYXMAoY5U": {
       "video_id": "jpYYXMAoY5U",
       "title": "USENIX Security '26 - Zero Knowledge (About) Encryption: A Comparative Security Analysis of Three C…",
@@ -13112,6 +13165,15 @@
       "year": null,
       "source_url": "https://www.youtube.com/@UsenixOrg/videos"
     },
+    "kn86rJQunYY": {
+      "video_id": "kn86rJQunYY",
+      "title": "USENIX Security '26 - Distributed Vector Commitments and Their Applications",
+      "duration_s": 1199,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos"
+    },
     "knmafi_xevY": {
       "video_id": "knmafi_xevY",
       "title": "USENIX ATC '25 - Crash Consistency in Block-Level Caching Systems: An Open CAS Case Study",
@@ -13129,6 +13191,19 @@
         "open access"
       ],
       "details_at": "2026-08-31T15:36:02+00:00"
+    },
+    "kwtzTHhZjm4": {
+      "video_id": "kwtzTHhZjm4",
+      "title": "USENIX Security '26 - Attacks on Approximate Caches in Text-to-Image Diffusion Models",
+      "duration_s": 950,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos",
+      "description": "USENIX Security '26 - Attacks on Approximate Caches in Text-to-Image Diffusion Models\n\nDesen Sun, Shuncheng Jie, and Sihang Liu, University of Waterloo\n\nDiffusion models are a powerful class of generative models that produce images and other content from user prompts, but they are computationally intensive. To mitigate this cost, recent academic and industry work has adopted approximate caching, which reuses intermediate states from similar prompts in a cache. While efficient, this optimization introduces new security risks by breaking isolation among users. This paper provides a comprehensive assessment of the security vulnerabilities introduced by approximate caching. First, we demonstrate a remote covert channel established with the approximate cache, where a sender injects prompts with special keywords into the cache system and a receiver can recover that even after days, to exchange information. Second, we introduce a prompt stealing attack using the approximate cache, where an attacker can recover existing cached prompts from hits. Finally, we introduce a poisoning attack that embeds the attacker's logos into the previously stolen prompt, leading to unexpected logo rendering for the requests that hit the poisoned cache prompts. These attacks are all performed remotely through the serving system, demonstrating severe security vulnerabilities in approximate caching. The code for this work is available.\n\nView the full USENIX Security '26 program at https://www.usenix.org/conference/usenixsecurity26/technical-sessions",
+      "published_at": "2026-11-20T01:49:59Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "kyPYNh0cBSc": {
       "video_id": "kyPYNh0cBSc",
@@ -13439,7 +13514,7 @@
     "mAhWZEh3Src": {
       "video_id": "mAhWZEh3Src",
       "title": "OSDI '26 - Aletheia: Automated Detection of Data Integrity Violations in Microservices",
-      "duration_s": 931,
+      "duration_s": 932,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -13745,7 +13820,7 @@
     "nZ4U0O7FYIc": {
       "video_id": "nZ4U0O7FYIc",
       "title": "WOOT '26 - DisARMed: Attacking ARM TrustZone from Userspace with Memory Aliasing",
-      "duration_s": 1113,
+      "duration_s": 1114,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -15099,6 +15174,15 @@
         "open access"
       ],
       "details_at": "2026-08-31T15:36:03+00:00"
+    },
+    "t9iFQ0IFJ5A": {
+      "video_id": "t9iFQ0IFJ5A",
+      "title": "USENIX Security '26 - Analyzing the WebRTC Ecosystem and Breaking Authentication in DTLS-SRTP",
+      "duration_s": 1013,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos"
     },
     "tAzROrIpPrc": {
       "video_id": "tAzROrIpPrc",

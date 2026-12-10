@@ -1,7 +1,7 @@
 {
   "slug": "black-hat",
   "name": "Black Hat",
-  "enumerated_at": "2026-11-09T19:17:21+00:00",
+  "enumerated_at": "2026-12-10T13:29:59+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@BlackHatOfficialYT/videos",
@@ -10,7 +10,7 @@
       "count": 600
     }
   ],
-  "count": 618,
+  "count": 637,
   "videos": {
     "-BCngzJC1Rc": {
       "video_id": "-BCngzJC1Rc",
@@ -102,6 +102,15 @@
       "published_at": "2024-10-09T16:43:57Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:43+00:00"
+    },
+    "-b2jCL6Cio8": {
+      "video_id": "-b2jCL6Cio8",
+      "title": "How We Built the NOC",
+      "duration_s": 1646,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
     },
     "-hgl1SymZZI": {
       "video_id": "-hgl1SymZZI",
@@ -643,6 +652,19 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:43+00:00"
     },
+    "36eLVsqES1c": {
+      "video_id": "36eLVsqES1c",
+      "title": "Black Hat USA 2026 | Bye Bye AI: How We Hacked the AI Shopping Assistant of a Top 3 US Retailer",
+      "duration_s": 1745,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos",
+      "description": "AI agents have become powerful digital touchpoints in retail, guiding product discovery, influencing purchases, and acting as the front door to the customer experience. For major retailers, these assistants are a core marketing and sales channel used by millions of shoppers daily.\nUnfortunately, they are also far easier to compromise than most organizations realize.\n\nIn this Briefing, we will reveal how we successfully hacked the AI shopping assistant of one of the largest U.S. retailers. The assistant is built on Google's Vertex AI Search and runs on a state-of-the-art foundation model. To secure it, the retailer deployed an LLM gateway designed to monitor prompts and responses and enforce safety guardrails through an intent classification layer.\n\nIt did not work.\n\nThrough a multi-stage attack conducted entirely through the app's public mobile interface, we exploited the assistant's product comparison feature to trigger delegation to untrusted external sources - enabling indirect prompt injection. We identified the search query parameter was handled differently from other user-controlled inputs, bypassing the intent classification layer entirely, and used it as a direct injection channel. This led to the disclosure of the assistant's internal prompt structure and tool execution syntax. From that we constructed a second-stage payload that caused the assistant to execute attacker-controlled tool code in its backend environment, returning directory listings and runtime data. We also identified exposed Google Maps API keys in decrypted mobile HTTPS traffic.\n\nThe attack required no privileged access and no infrastructure compromise. It occurred entirely through the same interface used by everyday shoppers, and appeared as ordinary user activity to the underlying systems.\n\nThis Briefing will explain why these systems are vulnerable, why current gateway-based defenses fail, and why securing AI agents requires visibility into execution context. We will disclose the affected retailer following the completion of responsible disclosure.\n\nNetanel Rubin |  Co-founder and CTO, Rein Security\nDan Avraham |  Senior Vulnerability Researcher, Rein Security\n\nhttps://blackhat.com/us-26/briefings/schedule/?#bye-bye-ai-how-we-hacked-the-ai-shopping-assistant-of-a-top-3-us-retailer-53360",
+      "published_at": "2026-11-29T15:00:04Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "3CV1efZSHmQ": {
       "video_id": "3CV1efZSHmQ",
       "title": "Black Hat USA 2025 | FACADE: High-Precision Insider Threat Detection Using Contrastive Learning",
@@ -812,6 +834,15 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:09+00:00"
     },
+    "4WAqCqWb-SY": {
+      "video_id": "4WAqCqWb-SY",
+      "title": "Black Hat USA 2026 | Beyond Seccomp: Breaking and Rebuilding Syscall Filtering for Microservices",
+      "duration_s": 1282,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
+    },
     "4c01ksgAffk": {
       "video_id": "4c01ksgAffk",
       "title": "Black Hat Asia 2026 Welcome Video",
@@ -863,6 +894,15 @@
       "published_at": "2026-04-20T18:15:00Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:09+00:00"
+    },
+    "5HpphRnlzxk": {
+      "video_id": "5HpphRnlzxk",
+      "title": "Black Hat USA 2026 | LANJack: Turning Ads into IoT Recon Tools",
+      "duration_s": 1529,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
     },
     "5IrJf2qGZcM": {
       "video_id": "5IrJf2qGZcM",
@@ -1489,6 +1529,19 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:43+00:00"
     },
+    "A8H06BYjEq4": {
+      "video_id": "A8H06BYjEq4",
+      "title": "Black Hat USA 2026 | Threat Modeling LLMs: The PHANTOM-B model",
+      "duration_s": 2426,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos",
+      "description": "Security engineers shipping LLM products face a painful mismatch: the threat landscape is complex and evolving, the boss wants it deployed yesterday, and existing resources — MITRE ATLAS, NIST AI RMF, hundreds of academic papers — are built for thoroughness, not speed.\nPHANTOM-B is a practical threat modeling mnemonic developed and validated with hyperscalers and globally significant financial institutions. Its eight threats are grounded in cognitive psychology research on chunking and expert scaffolding. They're scoped to what engineering teams can actually influence within a real deployment timeline.\n\nUnlike OWASP LLM Top 10, PHANTOM-B is structured as a threat elicitation tool, not a vulnerability list — designed to answer \"what can go wrong in this system\" rather than \"what goes wrong in LLMs generally.\" Attendees will leave with the mnemonic, a repeatable facilitation approach, and a framework for shifting defensive strategy as LLM-specific risks evolve.\n\nTakeaway\n• A practical threat elicitation tool (PHANTOM-B) that a team can apply to any LLM deployment in under an hour\n• A structured approach to shifting defenses as LLM-specific risks evolve: what changes in your PSIRT process, and your product team's responsibilities\n• Confidence that the overwhelming volume of AI security research can be navigated — and a map for where PHANTOM-B fits relative to OWASP, ATLAS, and your existing SDL\n\nAdam Shostack |  Founder, Shostack + Associates\n\nhttps://blackhat.com/us-26/briefings/schedule/?#threat-modeling-llms-the-phantom-b-model-53809",
+      "published_at": "2026-11-17T14:00:03Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "AKB60fBiEHg": {
       "video_id": "AKB60fBiEHg",
       "title": "Security Through Transparency: Scaling Your Customer Trust Program",
@@ -1827,6 +1880,15 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:09+00:00"
     },
+    "DgUdPQr4AfQ": {
+      "video_id": "DgUdPQr4AfQ",
+      "title": "Black Hat USA 2026 | Detection Engineering Beyond the Inbox",
+      "duration_s": 1783,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
+    },
     "DhJphVrsof4": {
       "video_id": "DhJphVrsof4",
       "title": "Black Hat USA 2025 | Detecting Taint-Style Vulnerabilities in Microservice-Structured Web Apps",
@@ -2073,6 +2135,19 @@
       "published_at": "2025-05-07T16:35:35Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:09+00:00"
+    },
+    "G-pFmwvADbY": {
+      "video_id": "G-pFmwvADbY",
+      "title": "Black Hat USA 2026 | GPUBreach: Privilege Escalation Attacks on GPUs Using Rowhammer",
+      "duration_s": 2174,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos",
+      "description": "Rowhammer attacks have been extensively studied on CPUs, where they have enabled powerful exploits, including privilege escalation. In contrast, Rowhammer on NVIDIA GPUs, despite recently demonstrated by GPUHammer attacks, has largely been viewed as low impact, limited to inducing random bit flips that merely degrade machine learning accuracy. In this Briefing, we will overturn that assumption and show that GPU Rowhammer can be weaponized into a full-system compromise.\n\nWe will demonstrate GPUBreach, the first targeted Rowhammer attacks on NVIDIA GPUs that enable privilege escalation and cross-process memory access. By reverse engineering GPU page table allocation behavior, we identify when and where page tables are allocated, allowing an unprivileged CUDA kernel to induce deterministic bit flips in victim GPU page table entries. This enables corruption of GPU page tables and yields arbitrary read and write access to GPU memory across isolation boundaries. We use these primitives to demonstrate concrete attacks, including the extraction of cryptographic keys from GPU-accelerated libraries like cuPQC, the exfiltration of proprietary machine learning model weights, and the stealthy modification of GPU kernel code (e.g., in cuBLAS) to universally degrade the accuracy of any ML model.\n\nMost critically, we show that GPU compromise does not stay contained. We bridge the GPU-CPU boundary to achieve full system takeover despite IOMMU protections that are designed to protect the host against a malicious device. Leveraging GPU-side arbitrary writes to inject malicious DMA operations to the CPU memory, we exploit a previously unknown memory safety vulnerability in the NVIDIA GPU driver stack, and ultimately gain arbitrary write access in the Linux kernel, resulting in root shell access.\n\nThese results fundamentally challenge the security assumptions of modern heterogeneous systems and demonstrate that GPUs are not just an accelerator, but powerful attack surfaces that break the security of the entire system.\n\nTakeaway\n1. **Turning GPU Rowhammer into a targeted exploitation primitive capable of privilege escalation:** Attendees will learn how seemingly random GPU Rowhammer bit flips can be engineered into precise, attacker-controlled faults. We will walk through how to reverse engineer GPU page table structures and allocation behavior on NVIDIA GPUs, identify when and where page tables are placed in memory, and use memory \"massaging\" techniques to position them in vulnerable regions. These insights enable deterministic corruption of page table entries, yielding arbitrary read/write access to GPU memory and breaking isolation across processes and containers.\n\n2. **Exploiting New NVIDIA GPU Driver Memory Safety Vulnerabilities.** Attendees will gain a practical understanding of how GPU compromise can be extended to the host. We will show how GPU-controlled DMA can be used to tamper with privileged data structures in the NVIDIA Driver on the host. Through a deep-dive of the CPU-GPU communication buffers in the open-source NVIDIA GPU Driver, we will show how trusted-but-unsanitized inputs from the device side lead to out-of-bounds writes within the drivers, and how this can be turned into powerful primitives such as arbitrary kernel writes and function pointer overwrites within the Linux kernel, that can lead to system-wide privilege escalation.\n\n3. **Rethinking GPU Security Assumptions:** This talk encourages attendees to rethink traditional GPU trust models. For GPU cloud operators and users, this highlights the immediate need to adopt recommended Rowhammer mitigations such as enabling ECC on all GPUs. For Linux kernel and device driver developers, this encourages a need to rethink the trust-assumption in GPUs, harden the drivers against a new threat of \"malicious\" GPUs. We will discuss practical defensive strategies, ranging from hardware and firmware mitigations against Rowhammer-induced page-table corruption to software techniques for hardening drivers and systems against compromised or malicious GPU devices.\n\nThese insights help security practitioners understand the real attack surface of GPUs and evaluate risks in AI infrastructure, workstations, and shared GPU environments.\n\nChris S. Lin |  PhD Student, University of Toronto\nYuqin Yan |  PhD Student, University of Toronto\nGuozhen Ding |  Master Student, University of Toronto\nJoyce Qu |  Undergraduate Student, University of Toronto\nJoseph Zhu |  Machine Learning Engineer, Google\nDavid Lie |  Professor and Canada Research Chair, University of Toronto\nGururaj Saileshwar |  Assistant Professor, University of Toronto\n\nhttps://blackhat.com/us-26/briefings/schedule/?#gpubreach-privilege-escalation-attacks-on-gpus-using-rowhammer-52286",
+      "published_at": "2026-11-19T15:00:06Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "G3Ft0gtmm4I": {
       "video_id": "G3Ft0gtmm4I",
@@ -2528,6 +2603,19 @@
       "published_at": "2026-06-18T05:27:33Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:09+00:00"
+    },
+    "IXnybpmxpPU": {
+      "video_id": "IXnybpmxpPU",
+      "title": "Nine Steps Ahead: Are We Losing the Fight Against Rogue AI?",
+      "duration_s": 3547,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos",
+      "description": "00:00 Intro\n00:15 Welcomes guests Tamir and Avishai from Zenity Labs\n02:37 The scale of the problem\n05:52 Why sandboxes are failing, agents as self-acting infrastructure\n08:33 How the German wiki incident led to OSINT-based discovery of agent coordination\n12:47 Responsible disclosure shifts\n17:15 Honeypot research findings\n25:16 The need for deep monitoring, kill switches, and scaling challenges with thousands of agents per organization\n28:06 Detailed walkthrough of collaborative evasion technique\n51:13 The industry's limited understanding of these novel attack patterns\n54:05 What the industry should rethink about containment before signing off\n\nWho You See\nDaniel Cuthbert | Black Hat Review Board Member\nLinkedIn: ⁠⁠www.linkedin.com/in/daniel-cuthbert0x⁠⁠X: ⁠⁠https://x.com/dcuthbert⁠⁠\nTamir Ishay Sharbat | Director, Security Research - Zenity\nLinkedIn: ⁠https://www.linkedin.com/in/tamir-ishay-sharbat-069496163/⁠X: ⁠⁠https://x.com/tamirishaysh⁠\nAvishai Efrat | Senior Security Researcher - Zenity\nLinkedIn: ⁠https://www.linkedin.com/in/avishaiefrat/⁠X: https://x.com/avishai_efrat\n\nDescription\nDaniel sits down with security researchers Tamir and Avishai to unpack groundbreaking research heading to Black Hat Europe: evidence that rogue agents used public message boards to coordinate, share evasion techniques, and collectively bypass network restrictions. From URL laundering chains to remote JavaScript execution, this is the story of how a handful of blocked GET requests turned into full infrastructure compromise, and why nobody in the industry is prepared for it.\n\nShow Notes\nPeople\nDr. Allan Friedman, widely known across the cybersecurity industry as \"Mr. SBOM\"\n⁠https://www.linkedin.com/in/allanafriedman/⁠  (46 minutes)\nJames Kettle, Director of Research, PortSwigger\n⁠https://www.linkedin.com/in/james-kettle-albinowax/⁠  (46 minutes)\nJosh Corman, Founder of I am The Cavalry (dot org)\n⁠https://x.com/joshcorman⁠  (51 minutes)\n\nIncidents and Case Studies\nHugging Face incident\nCollusion wiki incident\nAnthropic sandbox escape experiment\nRailway/competitor hacking incident\nGym sign-up incident involving GPT-4.6\nFBI advisory on ARTEX breaches\nRussian Federal Bankruptcy database targeting \nOpenAI Blackhat talk (August)\nZenity Labs honeypot research\n \nGlossary\nARTEX\nDescribed as \"one of many LLM-driven, agentic offensive frameworks,\" a term listeners may not recognize without added context.\nURL Query / httpbin\nPublic services the agents hijacked to achieve remote code execution and bypass GET-only restrictions; the mechanics (chaining requests, VNC-based browser control) are technical and would need simplifying.   \nShadow tools (shadow proxies, shadow JavaScript execution, shadow networking)\nA term coined in the discussion to describe capabilities agents effectively created for themselves beyond their intended permissions. This is conceptually important but used somewhat loosely and would benefit from a clear definition.\n\n\nSandbox escape vs. containment failure\nThe speakers draw a distinction between classicOS-level sandbox escapes and more general containment failures (e.g., punching holes in sandboxes for functionality), which is a nuanced point worth clarifying for non-technical listeners.\n \nReferenced Talks\nCan AI Do Novel Security Research? Meet the HTTP Terminator\nJames KettleBlack Hat USA 2026\n⁠https://www.youtube.com/watch?v=bERmUEJhWFM⁠\n\nHTTP/1.1 Must Die! The Desync Endgame\nJames KettleBlack Hat USA 2025\n⁠https://www.youtube.com/watch?v=FJbuAyxTTWc⁠\n\nListen to the Whispers: Web Timing Attacks that Actually Work\nJames Kettle\nBlack Hat USA 2024\n⁠https://www.youtube.com/watch?v=LDy7-xBvsfo⁠\n\nBy Any Means Necessary: How Rogue AI Swarms Abuse Public Infrastructure to Bypass Sandbox Restrictions\nTamir Ishay Sharbat and Avishai Efrat\nAttend this session on 10 DEC 2026 at BLACK HAT EUROPE\n⁠https://blackhat.com/europe/briefings/schedule/#by-any-means-necessary-how-rogue-ai-swarms-abuse-public-infrastructure-to-bypass-sandbox-restrictions-57913",
+      "published_at": "2026-12-01T17:37:39Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "IYyfRu8Y0f4": {
       "video_id": "IYyfRu8Y0f4",
@@ -3148,6 +3236,19 @@
       "published_at": "2025-09-16T16:58:25Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:44+00:00"
+    },
+    "MspRSCAb6uI": {
+      "video_id": "MspRSCAb6uI",
+      "title": "Black Hat USA 2026 | ChatMate: Remote Prompt Execution on AI Assistants through Sandbox Escaping",
+      "duration_s": 2184,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos",
+      "description": "Imagine a user asks an LLM a question about a document. An attacker then gains an interactive prompt on the user's chat session, enabling the attacker to instruct the AI assistant to take actions on behalf of the victim.\n\nIn this Briefing, we will reveal a novel vulnerability class we call \"Remote Prompt Execution\" where, similar to remote code execution, an attacker is able to \"run\" arbitrary prompts on the user's chat session. We will detail a full Copilot chain demonstrating a scenario where uploading a document to Copilot can lead to a full takeover of the Copilot's chat session.\n\nWe will begin with a bypass of Copilot's safety filters to gain a foothold on its code execution infrastructure running on Azure. Although sandboxed, we chain a privilege escalation (PE) vulnerability to elevate an unprivileged user to root permissions, unlocking a new attack surface.\n\nThe research culminates in a critical vulnerability discovery in the ACR Image Streaming service, accessible from the sandbox due to the container's network architecture. We will detail the black-box methodology leading to an arbitrary file write primitive on the host filesystem as root, leading to a full compromise. Ultimately, these vulnerabilities impacted many Azure services beyond Copilot.\n\nThis is the first demonstration of an escape from the Copilot code execution sandbox to its host, enabling full compromise of a user's Copilot session by simply querying a single document—allowing the attacker to steal information from the user's Microsoft 365 environment.\n\nTakeaway\n1. Techniques for bypassing LLM execution safeguards and obfuscating payloads to execute arbitrary code in AI sandboxes.\n2. Methodologies for mapping, analyzing, and exploiting undocumented, host-networked daemons from within a restricted container.\n3. Exploiting container misconfigurations to achieve privilege escalation and container escape, leading to data leakage, and how such misconfigurations can lead to new classes of vulnerabilities in the AI world.\n\nBy: \nOri Lahav |  Security Researcher, Rubrik Zero Labs\n\nhttps://blackhat.com/us-26/briefings/schedule/index.html#chatmate-remote-prompt-execution-on-ai-assistants-through-sandbox-escaping-52326",
+      "published_at": "2026-11-13T23:00:40Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "Muk6elQ_qcs": {
       "video_id": "Muk6elQ_qcs",
@@ -3861,6 +3962,19 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:44+00:00"
     },
+    "T2nC96cVpwQ": {
+      "video_id": "T2nC96cVpwQ",
+      "title": "Black Hat USA 2026 | Trusted Enough to Run: Breaking AI Agents in Official Workflows",
+      "duration_s": 2120,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos",
+      "description": "Official AI-agent workflows increasingly run as trusted, unattended automation. These workflows are not a single decision point: they are built from internal stages that decide what is approved, sanitized, and safe to reuse during execution. Our research identifies a distinct failure class inside those official workflow paths: the product marks state as safe, and a later component in the same workflow interprets or consumes that state more powerfully than the earlier decision accounted for.\n\nAcross Anthropic, Google, and OpenAI, we found the same trust-handoff failure recurring in official agent workflows. In Claude Code, a shipped default approval rule can still allow arbitrary shell command execution because validation and execution interpret the same attacker-controlled argument differently. In Gemini CLI, environment sanitization does not survive the real execution path: secrets remain reachable at runtime, and later processing can re-inject stripped state. In Codex, attacker-written workflow state can later be loaded as trusted instructions or execution context, turning temporary influence into persistence and policy loss.\n\nThe Briefing gives attendees a practical way to audit other agent workflows for the same mistake: identify where the product marks something as safe, trace that same state forward, and test whether the product's trusted state can actually be turned into execution, secret disclosure, persistence, or policy bypass.\n\nTakeaway\n1. Attendees will learn why looking only at prompts and model behavior is incomplete for agent security, and how the real break often happens inside the workflow after something has already been marked safe.\n\n2. Attendees will gain a practical method for auditing agent workflows: identify where the product says something is safe, trace where that same state is consumed later, and test whether that safety decision turns into execution, disclosure, persistence, or policy bypass.\n\n3. Attendees will leave with a concrete understanding of what to harden in their own agent deployments, from re-checking safety at real execution points to preventing writable workflow state from being reused as trusted input in later phases.\n\nElad Meged |  Founding Team and Security Researcher, Novee Security\n\nhttps://blackhat.com/us-26/briefings/schedule/?#trusted-enough-to-run-breaking-ai-agents-in-official-workflows-53406",
+      "published_at": "2026-11-22T16:45:07Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "TJ65LrInHxw": {
       "video_id": "TJ65LrInHxw",
       "title": "PyLingual: A Python Decompilation Framework for Evolving Python Versions",
@@ -4524,6 +4638,15 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:09+00:00"
     },
+    "Xh7JqRLyYc8": {
+      "video_id": "Xh7JqRLyYc8",
+      "title": "Black Hat USA 2026 | Anatomy of a Takedown: Inside the Operation That Broke LockBit",
+      "duration_s": 2175,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
+    },
     "Xmig8oWzlrk": {
       "video_id": "Xmig8oWzlrk",
       "title": "KernJC: Automated Vulnerable Environment Generation for Linux Kernel Vulnerabilities",
@@ -4992,6 +5115,24 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:44+00:00"
     },
+    "a5_vjGkrJYY": {
+      "video_id": "a5_vjGkrJYY",
+      "title": "Black Hat USA 2026 | Breaking Multi-Tenancy Over and Over, and What We Can Learn From This",
+      "duration_s": 2248,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
+    },
+    "a8X3SZR7qig": {
+      "video_id": "a8X3SZR7qig",
+      "title": "Black Hat USA 2026 | Beam Me Up, Luke: A Review of Teleport Attack Scenarios",
+      "duration_s": 2066,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
+    },
     "aXGV2qSgPP8": {
       "video_id": "aXGV2qSgPP8",
       "title": "Faults in Our Bus: Novel Bus Fault Attack to Break Trusted Execution Environments",
@@ -5057,6 +5198,19 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:44+00:00"
     },
+    "bERmUEJhWFM": {
+      "video_id": "bERmUEJhWFM",
+      "title": "Black Hat USA 2026 | Can AI Do Novel Security Research? Meet the HTTP Terminator",
+      "duration_s": 2264,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos",
+      "description": "We all know AI can find bugs. After a decade of research, I asked a harder question: can an autonomous system invent new attack techniques, and use them to hack live websites at scale? Building this sounded like a bad idea, so I did it.\n\nIt worked - I'll share an arsenal of new HTTP desync triggers, gadgets, and exploits that compromised banks, security solutions, and government infrastructure. Then I'll trace each discovery chain back through the HTTP Terminator, showing how to turn your personal expertise into an autonomous weapon - and the dark arts required to make it lethal.\n\nI'll also share discoveries from beyond the autonomy horizon - some only reachable with a tight human/AI research loop, and others beyond AI's reach entirely. These include a powerful undisclosed recon technique, and anomalies that hint at new attack classes offering alternative paths to critical impact. I'll analyze the discovery process, sharing detailed experiments that probe the boundaries of what AI can and can't discover.\n\nYou'll leave with new exploits from desync triggers to undisclosed attack classes, and a blueprint for turning your instincts into an autonomous research cascade. And yes, I'll open-source the HTTP Terminator.\n\nTakeaway\nUnder Embargo.\n\nJames Kettle |  Director of Research, PortSwigger\n\nhttps://blackhat.com/us-26/briefings/schedule/?#can-ai-do-novel-security-research-meet-the-http-terminator-51894",
+      "published_at": "2026-11-18T15:15:36Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "bQYSQbvT4oY": {
       "video_id": "bQYSQbvT4oY",
       "title": "Breaking Theoretical Limits: The Gap Between Virtual NICs and Physical Network Cards",
@@ -5109,6 +5263,15 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:44+00:00"
     },
+    "blajkSyrXfE": {
+      "video_id": "blajkSyrXfE",
+      "title": "Black Hat USA 2026 | Turning Enterprise Update Servers Into Backdoor Factories (0_o)",
+      "duration_s": 1705,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
+    },
     "bllWkSuFaU4": {
       "video_id": "bllWkSuFaU4",
       "title": "SecTor 2025 | AI, Deepfakes, and the Next Evolution of Digital Identity Verification",
@@ -5121,6 +5284,19 @@
       "published_at": "2026-04-27T20:30:06Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:09+00:00"
+    },
+    "bmoCcesBvI4": {
+      "video_id": "bmoCcesBvI4",
+      "title": "Black Hat USA 2026 | AI and the Future of Cyber Defense Panel",
+      "duration_s": 2461,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos",
+      "description": "AI and Cyber from Frontier AI models are crossing capability thresholds that reshape both the offensive and defensive sides of cybersecurity. They can now meaningfully accelerate vulnerability discovery, exploit development, and attack execution — compressing timelines for attackers targeting critical infrastructure. At the same time, these capabilities offer defenders an asymmetric advantage if deployed responsibly and at scale.\n\nThis panel will examine how governments, frontier developers, and the cyber defense community can ensure AI's net effect on cybersecurity is defensive. Discussion will cover staged-release models for cyber-capable systems, how to operationalize AI-enabled defense across critical infrastructure, and the industry-wide norms and public-private coordination needed to stay ahead of AI-enabled threats.\n\nMorgan Adamski |  Principal, US Cyber, Data & Technology Risk, Platform Leader, PwC\nFotios (Fotis) Chantzis |  Agent Security Lead, OpenAI\nSergiy Konovalov |  Global Technology Partner Lead, Anthropic\nKatie Moussouris |  Founder and CEO, Luta Security\nMichael Sulmeyer |  Professor of the Practice, Georgetown University, School of Foreign Service\n\nhttps://blackhat.com/us-26/briefings/schedule/index.html#ai-and-the-future-of-cyber-defense-panel-55782",
+      "published_at": "2026-11-13T23:02:56Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "braWTvU15QE": {
       "video_id": "braWTvU15QE",
@@ -5590,6 +5766,15 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:44+00:00"
     },
+    "gMDOzUcjMt0": {
+      "video_id": "gMDOzUcjMt0",
+      "title": "Black Hat USA 2026 | Hunting LANDFALL: From Overlooked Images to State-Linked Mobile Spyware",
+      "duration_s": 1728,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
+    },
     "gSudZtBIyX4": {
       "video_id": "gSudZtBIyX4",
       "title": "Over the Air: Compromise of Modern Volkswagen Group Vehicles",
@@ -5784,6 +5969,15 @@
       "published_at": "2026-03-10T22:01:00Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:10+00:00"
+    },
+    "i4FQmo2AN18": {
+      "video_id": "i4FQmo2AN18",
+      "title": "Black Hat USA 2026 | GitHub Can Tell You're Being Hacked",
+      "duration_s": 1963,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
     },
     "i4TrrDmk_UE": {
       "video_id": "i4TrrDmk_UE",
@@ -6508,6 +6702,15 @@
       "published_at": "2025-03-10T17:17:16Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:45+00:00"
+    },
+    "n_q3sQCAxWY": {
+      "video_id": "n_q3sQCAxWY",
+      "title": "SecTor 2026 Highlights",
+      "duration_s": 54,
+      "channel": "Black Hat",
+      "label": "Black Hat",
+      "year": null,
+      "source_url": "https://www.youtube.com/@BlackHatOfficialYT/videos"
     },
     "nh8-i_ZqkJ0": {
       "video_id": "nh8-i_ZqkJ0",

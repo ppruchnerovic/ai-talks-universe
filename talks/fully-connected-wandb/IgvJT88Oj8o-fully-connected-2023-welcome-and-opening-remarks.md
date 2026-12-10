@@ -8,7 +8,7 @@ category: "Practitioner AI conferences"
 edition: "Weights & Biases"
 year: 2023
 speakers: []
-channel: null
+channel: "Weights & Biases"
 duration_min: 24
 published_at: null
 video_id: IgvJT88Oj8o
