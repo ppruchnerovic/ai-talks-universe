@@ -9,6 +9,15 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- `fetch_transcripts.py` guards, each replacing a rule in
+  `specs/transcripts.md`: it exits with the reason on every route and
+  `--probe` when `CI` or `GITHUB_ACTIONS` is set; it re-execs into
+  `tools/.venv/bin/python` (once) when `yt_dlp` is not importable; a
+  `_misses.json` entry can only be a `Miss`, built by `Miss.of()`, which
+  raises for a blocked, account or transient error or an HTTP 402 anywhere in
+  the exception's chain (a raw 402 used to be recorded as "no captions"); and
+  a run that wrote a transcript prints the `sync_catalog.py && build_index.py`
+  follow-up even when it was interrupted or failed.
 - `tools/verify.py`: one command for every offline check, in order and
   stopping at the first failure: `ruff`, `check_registry.py`,
   `check_specs.py`, every `tools/test_*.py` by glob, a `talks.db`

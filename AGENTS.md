@@ -37,4 +37,5 @@ for changing the repo.
   interactive shells (a non-login shell must `source` it); `refresh_local.sh`
   and its timer read `~/.config/ai-talks-universe/env` (mode 600). Never write
   a value into the repo.
-- Run the fetcher and enumeration with `tools/.venv/bin/python`, not `python3`.
+- Run enumeration with `tools/.venv/bin/python`, not `python3`; the fetcher
+  re-execs into it by itself.

@@ -76,7 +76,8 @@ then `de es fr pt it nl ja pl uk`), `YTDLP_SUB_LANGS`.
 | `base_lang`, `named_lang`, `lang_ok`, `LANG_RANK`, `UNNAMED_LANGS` | 118-158 | Language tag folding (`en-US`/`en-orig` → `en`); `"none"/""` → `"und"`. `lang_ok` decides which track to *ask for*, never whether to keep a talk. |
 | `BlockedError`, `AccountError`, `TransientError`, `RateLimited(TransientError)` | 161-194 | The three non-video failure classes. |
 | `is_block(e)` | 197 | `BlockedError` or a youtube-transcript-api exception named `IpBlocked`/`TooManyRequests`/`RequestBlocked`. |
-| `about_the_video(e)` | 205 | The gate before writing a miss: not a block, not Account, not Transient. Anything else (incl. `LookupError` and any unknown exception) is a miss. |
+| `about_the_video(e)` | 205 | The gate before writing a miss: nothing in the exception's chain (`__cause__`/`__context__`) is a block, Account, Transient, or an HTTP 401/402/407/408/429/5xx. Anything else (incl. `LookupError` and any unknown exception) is a miss. |
+| `Miss`, `Miss.of(t, e)`, `NotAMiss` | — | The only value `save_misses` takes for this run's misses; `Miss.of` raises `NotAMiss` for a failure `about_the_video` rejects. |
 | `redact`, `normalise_proxy` | 218-238 | Strip creds from printed URLs; accept `host:port:user:pass` vendor lines. |
 | `class Egress` | 241 | One identity: `url` (None = direct), `label`, `strikes`, `fetched`, `blocked_until`, lazy `.api`. |
 | `class Pool` | 270 | `acquire()` leases the least-used free identity exclusively (returns None when all benched), `release`, `bench(e)` (cooldown, strikes reset), `all_benched`, `recovers_in`. |
@@ -104,10 +105,10 @@ then `de es fr pt it nl ja pl uk`), `YTDLP_SUB_LANGS`.
 | `attempt(pool, t, args, key)` | 1392 | One talk: lease → pace (`--min-delay`..`--max-delay`) → `fetch_one` → on block, bench and retry on the next identity (budget `min(len(pool)+1, 8)`; 1 and no lease for off-IP-only sources) → `save` (an `OSError` there is a `TransientError`: a local disk says nothing about the video). `eg.fetched` counts only `yt`/`ytdlp` successes. |
 | `probe` | 1443 | One talk per identity through the *exact* routes only (never kome, so a spent IP cannot read as usable), plus one Supadata call if a key is present (1 credit). Exit 1 if nothing works. |
 | `build_pool` | 1484 | `--proxy` + `--proxy-file` lines, deduped. Direct IP is included only when there are no proxies or `--with-direct`. |
-| `main` | 1505 | CLI, round loop, `--retry-after` parking. Exits before any request when a `--video` id is not in the catalogue. Refuses `supadata-generate` without key or `--limit`, with `--probe` or under `CI`, before any request. |
+| `main` | 1505 | CLI, round loop, `--retry-after` parking. Exits before any work when `CI` or `GITHUB_ACTIONS` is set (`refuse_ci`, every route and `--probe`); re-execs into `tools/.venv/bin/python` when `yt_dlp` is not importable (`reexec_into_venv`, once: `ATU_FETCH_REEXECED`). Exits before any request when a `--video` id is not in the catalogue. Refuses `supadata-generate` without key or `--limit`, or with `--probe`, before any request. Prints the follow-up line in a `finally` when `save()` wrote a transcript. |
 | `run_generate` | 1647 | One capped generate round, always through `run_serial`; prints the selection and the estimated credits, sets `_gen_durations`, and in a `finally` writes the ledger line first, then `_misses.json`, then prunes the job cache of this run's outcomes (`_gen_jobs_prune(fresh)`). |
 | `spent(pool, args, key)` | 1694 | "Nothing left to fetch with": all identities benched and no off-IP route; for off-IP-only sources, just "no off-IP route". |
-| `run_parallel`, `run_serial` | 1706-1796 | Thread pool / serial round. Write misses only via `about_the_video`. |
+| `run_parallel`, `run_serial` | 1706-1796 | Thread pool / serial round. Write misses only as `Miss.of(t, e)`, after `about_the_video`. |
 
 ### `tools/atu.py` — what the fetcher borrows
 
@@ -211,7 +212,8 @@ after sorting and caps the run at one round. Nothing is stored between runs.
 
 Each round re-runs `select()` from disk, so an interrupted or blocked run is
 resumed by repeating the command. `_misses.json` is rewritten after every
-round and at exit. On success the script prints the follow-up:
+round and at exit. When the run wrote a transcript, the script prints the
+follow-up, also when it was interrupted or failed:
 `python3 sync_catalog.py && python3 build_index.py`.
 
 ### Transcript file format — `data/transcripts/<video_id>.json`
@@ -304,21 +306,13 @@ cd uitest && node run.js && cd ..
 
 Rules a model gets wrong without being told:
 
-- **Use `tools/.venv/bin/python`, not `python3`.** The deps and the `yt-dlp`
-  binary live in the venv; `ytdlp_binary()` looks beside the interpreter first.
 - **`--probe` first, then name the route.** If the probe says the IP is
   spent, run `--source supadata --workers 32`; `--source exact` would pay a
   refused API call plus a yt-dlp subprocess per talk while holding the lease.
   `--source exact` is right only when the probe says a free route works and
   you would rather spend a sitting (~25-50 talks) than credits.
-- **Chain `sync_catalog.py && build_index.py` onto the fetch.** A transcript
-  not folded in is invisible to every surface; this has cost 276 transcripts
-  sitting unseen for 39 minutes. See `catalog-sync.md` for what they do.
-- **Never write a network verdict into `_misses.json`.** New exceptions
-  default to "miss" via `about_the_video()`, so a new failure path must raise
-  (or subclass) `BlockedError`/`AccountError`/`TransientError` explicitly and
-  get a test. After a big run read every `detail` — each should be "no
-  captions" (route 1 says "Subtitles are disabled for this video" when the
+- **After a big run read every `detail` in `_misses.json`** — each should be
+  "no captions" (route 1 says "Subtitles are disabled for this video" when the
   uploader turned them off; Supadata says "no timed transcript") or a
   members-only 403.
 - **Do not refetch the twelve `hi` talks.** Their only track is YouTube ASR
@@ -328,9 +322,6 @@ Rules a model gets wrong without being told:
 - **Do not run `enrich.py`'s yt-dlp route and a free-route transcript run
   together** — same per-IP allowance (`docs/STATE.md` §"The quota"). Prefer the
   Data API for metadata.
-- **Do not add the fetcher to CI or the weekly workflow.** GitHub's ranges
-  are blocked outright, and `--source supadata` from a schedule would spend
-  credits unattended.
 - **Corporate/VPN egress lies to the probe.** Zscaler returned `BLOCKED —
   spent` for an IP that fetched 15,871 words minutes later with the proxy
   stopped; a datacenter range is also blocked hardest. Drop it before
