@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Bartosz Ocytko"]
 channel: "AI Native Dev"
 duration_min: 30
 published_at: 2026-11-08T08:25:57Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Scaling Agentic Engineering at Zalando
 
-**Speaker not identified**
+**Bartosz Ocytko**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `30 min`
 

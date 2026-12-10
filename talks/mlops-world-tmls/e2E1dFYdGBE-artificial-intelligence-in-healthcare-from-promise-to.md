@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Muhammad Mamdani"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 28
 published_at: 2026-08-11T13:09:25Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Artificial Intelligence in Healthcare: From Promise to Practice
 
-**Speaker not identified**
+**Muhammad Mamdani**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `28 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "Tessl"
 year: 2026
-speakers: ["Stephane Jourdan"]
+speakers: ["Stephane Jourdan", "Pini Reznik", "Maurilio Cometto", "Simon Rohrer"]
 channel: "AI Native Dev"
 duration_min: 33
 published_at: 2026-07-29T05:54:23Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Stephane Jourdan, Simon Rohrer & Pini Reznik - From Pipelines to Prompts: Surviving the Shift to AI
 
-**Stephane Jourdan**
+**Stephane Jourdan, Pini Reznik, Maurilio Cometto, Simon Rohrer**
 
 `AI DevCon (Tessl)` · `Tessl` · `2026` · `33 min`
 

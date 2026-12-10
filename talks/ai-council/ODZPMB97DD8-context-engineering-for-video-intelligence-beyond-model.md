@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["James Le"]
 channel: "AI Council"
 duration_min: 14
 published_at: 2026-06-18T22:16:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Context Engineering for Video Intelligence: Beyond Model Scale to Real-World Impact | TwelveLabs
 
-**Speaker not identified**
+**James Le**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `14 min`
 

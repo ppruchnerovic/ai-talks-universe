@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Guy Podjarny"]
 channel: "AI Native Dev"
 duration_min: 33
 published_at: 2026-11-08T07:46:18Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Guy Podjarny: Building a Software Factory You Can Trust
 
-**Speaker not identified**
+**Guy Podjarny**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `33 min`
 

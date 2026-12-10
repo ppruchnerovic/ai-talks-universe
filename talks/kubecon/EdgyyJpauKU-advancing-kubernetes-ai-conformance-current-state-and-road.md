@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Janet Kuo", "Yuan Tang", "Mario Fahlandt"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 19
 published_at: 2026-04-09T05:20:33Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Advancing Kubernetes AI Conformance: Current State and Road... Yuan Tang, Mario Fahlandt & Janet Kuo
 
-**Speaker not identified**
+**Janet Kuo, Yuan Tang, Mario Fahlandt**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `19 min`
 

@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Dhari Gandhi"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 18
 published_at: 2026-08-11T13:09:30Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Deploying with Purpose: Embedding Economic Evaluation Across the AI Lifecycle
 
-**Speaker not identified**
+**Dhari Gandhi**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `18 min`
 

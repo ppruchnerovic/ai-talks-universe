@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Yin Ding", "Yue Bao", "Hongbing Zhang"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 26
 published_at: 2026-04-09T05:25:45Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Solving Industrial Challenges With KubeEdge: A Post-Graduation... Yue Bao, Hongbing Zhang & Yin Ding
 
-**Speaker not identified**
+**Yin Ding, Yue Bao, Hongbing Zhang**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `26 min`
 

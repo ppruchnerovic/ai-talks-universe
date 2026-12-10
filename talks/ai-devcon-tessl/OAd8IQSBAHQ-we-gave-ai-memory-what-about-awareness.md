@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Pari Patel"]
 channel: "AI Native Dev"
 duration_min: 30
 published_at: 2026-11-07T18:55:12Z
@@ -21,7 +21,7 @@ transcript: true
 
 # We Gave AI Memory. What About Awareness?
 
-**Speaker not identified**
+**Pari Patel**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `30 min`
 

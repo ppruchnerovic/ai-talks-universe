@@ -7,7 +7,7 @@ conference_name: "Ray Summit (Anyscale)"
 category: "Practitioner AI conferences"
 edition: "Anyscale"
 year: 2026
-speakers: []
+speakers: ["Krishna Toshniwal"]
 channel: "Anyscale"
 duration_min: 28
 published_at: 2026-09-17T16:06:58Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Performant Training for All Workstreams | Latitude AI | Ray Summit 2026
 
-**Speaker not identified**
+**Krishna Toshniwal**
 
 `Ray Summit (Anyscale)` · `Anyscale` · `2026` · `28 min`
 

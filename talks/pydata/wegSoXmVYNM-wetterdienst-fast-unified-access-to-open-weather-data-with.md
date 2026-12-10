@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Benjamin"]
 channel: "PyData"
 duration_min: 30
 published_at: 2026-08-04T22:21:50Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Wetterdienst: Fast, Unified Access to Open Weather Data with Polars [PyCon DE & PyData 2026]
 
-**Speaker not identified**
+**Benjamin**
 
 `PyData` · `PyData` · `2026` · `30 min`
 

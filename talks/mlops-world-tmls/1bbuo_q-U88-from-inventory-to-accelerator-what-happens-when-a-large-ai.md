@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Mendelsohn Chan"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 30
 published_at: 2026-08-11T13:10:08Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Inventory to Accelerator: What Happens When a Large AI Org Builds Data Products No One Can Find
 
-**Speaker not identified**
+**Mendelsohn Chan**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `30 min`
 

@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Nourhan Mohamed"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 74
 published_at: 2026-04-09T05:29:36Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Tutorial: AI on Kubernetes Without the Chaos: Building Reproducible ML Environmen... Nourhan Mohamed
 
-**Speaker not identified**
+**Nourhan Mohamed**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `74 min`
 

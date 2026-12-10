@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Krishnendu Dasgupta", "Joaquin Rodriguez"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 34
 published_at: 2026-04-09T05:27:21Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Privacy as Infrastructure: Declarative Data Protection fo... Joaquin Rodriguez & Krishnendu Dasgupta
 
-**Speaker not identified**
+**Krishnendu Dasgupta, Joaquin Rodriguez**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `34 min`
 

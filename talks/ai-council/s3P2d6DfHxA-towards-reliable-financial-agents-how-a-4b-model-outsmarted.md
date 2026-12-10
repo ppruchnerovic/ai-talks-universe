@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Charles Dickens"]
 channel: "AI Council"
 duration_min: 35
 published_at: 2026-06-16T18:45:35Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Towards Reliable Financial Agents: How a 4B Model Outsmarted a 235B Giant | Snorkel AI
 
-**Speaker not identified**
+**Charles Dickens**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `35 min`
 

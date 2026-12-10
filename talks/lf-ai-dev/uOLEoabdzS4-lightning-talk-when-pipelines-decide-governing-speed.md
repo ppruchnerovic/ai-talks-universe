@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Sundeep Bobba", "Naga Sujitha Vummaneni"]
 channel: "The Linux Foundation"
 duration_min: 21
 published_at: 2026-06-03T18:23:14Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Lightning Talk: When Pipelines Decide: Governing Speed... Sundeep Bobba & Naga Sujitha Vummaneni
 
-**Speaker not identified**
+**Sundeep Bobba, Naga Sujitha Vummaneni**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `21 min`
 

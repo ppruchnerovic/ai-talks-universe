@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Vita Bortnikov", "Kay Yan", "Maroon Ayoub", "Nili Guy", "Tyler Michael Smith"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 81
 published_at: 2026-04-09T05:17:23Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Tutorial: KV-Cache Wins You Can Feel: Building AI-Aware... Tyler S, Kay Y, Vita B, Nili G & Maroon A
 
-**Speaker not identified**
+**Vita Bortnikov, Kay Yan, Maroon Ayoub, Nili Guy, Tyler Michael Smith**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `81 min`
 

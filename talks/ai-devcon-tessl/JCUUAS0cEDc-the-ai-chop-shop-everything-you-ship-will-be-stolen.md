@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Erik Meijer"]
 channel: "AI Native Dev"
 duration_min: 33
 published_at: 2026-11-07T20:40:33Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The AI Chop Shop: Everything You Ship Will Be Stolen
 
-**Speaker not identified**
+**Erik Meijer**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `33 min`
 

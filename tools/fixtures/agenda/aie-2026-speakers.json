@@ -1,0 +1,32 @@
+{
+ "conference": "AI Engineer World's Fair 2026",
+ "dates": "June 29 - July 2, 2026",
+ "totalSpeakers": 5,
+ "speakers": [
+  {
+   "name": "Laurie Voss",
+   "role": "Head of Developer Relations",
+   "company": "Arize AI"
+  },
+  {
+   "name": "Lotte Seifert",
+   "role": "Founder",
+   "company": "SID AI"
+  },
+  {
+   "name": "Maximilian-David Rumpf",
+   "role": "CEO",
+   "company": "SID.ai"
+  },
+  {
+   "name": "Pierluca D'Oro",
+   "role": "Founder",
+   "company": "Programma Labs"
+  },
+  {
+   "name": "swyx",
+   "role": "Curator",
+   "company": "Latent Space / AI Engineer"
+  }
+ ]
+}

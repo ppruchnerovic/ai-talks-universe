@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Akihiro Suda"]
 channel: "The Linux Foundation"
 duration_min: 9
 published_at: 2026-06-03T18:23:58Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Lightning Talk: Alcoholless: Lightweight Security Sandbox for Homebrew, AI Agents, E... Akihiro Suda
 
-**Speaker not identified**
+**Akihiro Suda**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `9 min`
 

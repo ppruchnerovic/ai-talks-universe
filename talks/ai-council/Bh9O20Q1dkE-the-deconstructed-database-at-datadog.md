@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Julien Le Dem", "Pierre Lacave"]
 channel: "AI Council"
 duration_min: 36
 published_at: 2026-06-16T18:45:37Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Deconstructed Database at Datadog
 
-**Speaker not identified**
+**Julien Le Dem, Pierre Lacave**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `36 min`
 

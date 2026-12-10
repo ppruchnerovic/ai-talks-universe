@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Dea Putri"]
 channel: "PyData"
 duration_min: 37
 published_at: 2026-08-23T07:00:19Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Beyond Confidence: Tolerance Intervals for Data-Driven Change Decisions
 
-**Speaker not identified**
+**Dea Putri**
 
 `PyData` · `PyData` · `2026` · `37 min`
 

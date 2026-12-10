@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Yihua Cheng", "Ziwen Ning"]
 channel: "The Linux Foundation"
 duration_min: 41
 published_at: 2026-06-03T18:23:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Scaling LLM Inference With Tiered Caching: Extending LMCache With Amazon... Yihua Cheng & Ziwen Ning
 
-**Speaker not identified**
+**Yihua Cheng, Ziwen Ning**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `41 min`
 

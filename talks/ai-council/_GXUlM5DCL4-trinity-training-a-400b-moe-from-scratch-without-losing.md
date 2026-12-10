@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Lucas Atkins"]
 channel: "AI Council"
 duration_min: 33
 published_at: 2026-06-16T19:14:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Trinity: Training a 400B MoE from Scratch Without Losing Your Mind | Arcee
 
-**Speaker not identified**
+**Lucas Atkins**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `33 min`
 

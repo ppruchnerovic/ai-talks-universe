@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Rainie Li", "Ang Zhang"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 23
 published_at: 2026-04-09T05:19:44Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Idle to Savings: Building a Global Scheduler for Cost‑Efficient Data P... Rainie Li & Ang Zhang
 
-**Speaker not identified**
+**Rainie Li, Ang Zhang**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `23 min`
 

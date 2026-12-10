@@ -7,7 +7,7 @@ conference_name: "Ray Summit (Anyscale)"
 category: "Practitioner AI conferences"
 edition: "Anyscale"
 year: 2026
-speakers: []
+speakers: ["Andrew Dai"]
 channel: "Anyscale"
 duration_min: 32
 published_at: 2026-09-17T16:01:53Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Why Current AI Cannot Truly See the World | Elorian AI | Ray Summit 2026
 
-**Speaker not identified**
+**Andrew Dai**
 
 `Ray Summit (Anyscale)` · `Anyscale` · `2026` · `32 min`
 

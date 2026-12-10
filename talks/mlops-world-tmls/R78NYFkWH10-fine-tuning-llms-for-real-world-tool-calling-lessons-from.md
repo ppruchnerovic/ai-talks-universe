@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Kai Wei Tan"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 28
 published_at: 2026-08-11T13:10:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Fine-Tuning LLMs for Real-World Tool Calling: Lessons from tau2-bench
 
-**Speaker not identified**
+**Kai Wei Tan**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `28 min`
 

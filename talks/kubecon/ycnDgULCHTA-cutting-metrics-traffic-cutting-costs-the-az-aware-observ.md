@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Rodrigo Fior Kuntzer", "Iris Dyrmishi"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 31
 published_at: 2026-04-09T05:19:55Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Cutting Metrics Traffic, Cutting Costs: The AZ-Aware Observ... Iris Dyrmishi & Rodrigo Fior Kuntzer
 
-**Speaker not identified**
+**Rodrigo Fior Kuntzer, Iris Dyrmishi**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `31 min`
 

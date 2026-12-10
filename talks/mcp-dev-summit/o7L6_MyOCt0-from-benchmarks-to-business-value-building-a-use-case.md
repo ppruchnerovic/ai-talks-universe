@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Gaurav Saxena", "Matvey Kukuy"]
 channel: "Agentic AI Foundation"
 duration_min: 17
 published_at: 2026-04-13T23:17:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Benchmarks To Business Value: Building a Use-Case Specific Agen... Gaurav Saxena & Matvey Kukuy
 
-**Speaker not identified**
+**Gaurav Saxena, Matvey Kukuy**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `17 min`
 

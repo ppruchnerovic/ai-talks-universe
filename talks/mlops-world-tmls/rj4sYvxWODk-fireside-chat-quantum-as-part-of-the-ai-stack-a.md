@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Dr. Christian Weedbrook", "April Fong"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 30
 published_at: 2026-08-11T13:09:30Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Fireside Chat: Quantum as part of the AI Stack. A Conversation with CEO of Xanadu
 
-**Speaker not identified**
+**Dr. Christian Weedbrook, April Fong**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `30 min`
 

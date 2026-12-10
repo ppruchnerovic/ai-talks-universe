@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Andrew Qu"]
 channel: "AI Council"
 duration_min: 12
 published_at: 2026-06-18T22:16:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # We Solved Agent Building | Vercel
 
-**Speaker not identified**
+**Andrew Qu**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `12 min`
 

@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Thomas Prexl"]
+speakers: ["Thomas Prexl", "Frank Rust"]
 channel: "PyData"
 duration_min: 30
 published_at: 2026-08-04T22:20:07Z
@@ -21,7 +21,7 @@ transcript: true
 
 # It Works on My Machine: Why LLM Apps Fail Users (Not Tests) [PyCon DE & PyData 2026]
 
-**Thomas Prexl**
+**Thomas Prexl, Frank Rust**
 
 `PyData` · `PyData` · `2026` · `30 min`
 

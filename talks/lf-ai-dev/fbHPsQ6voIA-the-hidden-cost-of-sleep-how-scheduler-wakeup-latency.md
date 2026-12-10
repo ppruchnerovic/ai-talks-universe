@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Shubhang Kaushik"]
 channel: "The Linux Foundation"
 duration_min: 40
 published_at: 2026-06-03T18:19:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Hidden Cost of Sleep: How Scheduler Wakeup Latency Impacts High-Throughput... Shubhang Kaushik
 
-**Speaker not identified**
+**Shubhang Kaushik**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `40 min`
 

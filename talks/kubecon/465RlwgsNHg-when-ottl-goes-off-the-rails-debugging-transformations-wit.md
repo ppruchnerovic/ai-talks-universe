@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Edmo Vamerlatti Costa", "Tyler Helmuth"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 28
 published_at: 2026-04-09T05:28:39Z
@@ -21,7 +21,7 @@ transcript: true
 
 # When OTTL Goes Off the Rails: Debugging Transformations wit... Edmo Vamerlatti Costa & Tyler Helmuth
 
-**Speaker not identified**
+**Edmo Vamerlatti Costa, Tyler Helmuth**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `28 min`
 

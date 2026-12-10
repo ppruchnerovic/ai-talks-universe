@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Max Schmitt"]
 channel: "AI Council"
 duration_min: 13
 published_at: 2026-06-18T22:16:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Make Vibe Coding Safe: How to Test with Playwright | Amazon AGI Lab
 
-**Speaker not identified**
+**Max Schmitt**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `13 min`
 

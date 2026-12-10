@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Natale Vinto", "Christopher Nuland", "Cedric Clyburn", "Legare Kerrison"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 67
 published_at: 2026-04-09T05:24:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Tutorial: Building Intelligent Apps with RAG on Kube... Cedric C, Natale V, Christopher N & Legare K
 
-**Speaker not identified**
+**Natale Vinto, Christopher Nuland, Cedric Clyburn, Legare Kerrison**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `67 min`
 

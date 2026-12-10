@@ -9,6 +9,69 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- `fetch_transcripts.py --video ID` (repeatable): only the named videos are
+  candidates, on every source. It narrows the other filters and never widens
+  them; an id not in the catalogue stops the run before any request. A paid
+  `supadata-generate` run uses it to buy exactly the talks the maintainer
+  approved.
+- `fetch_transcripts.py --source supadata-generate`: an opt-in, paid route
+  that has Supadata transcribe the audio of a talk whose uploader turned
+  captions off (`mode=generate`, 2 credits a minute). Files say
+  `source: "supa-gen"`, `auto_generated: true`, and `timing: "exact"` when
+  every segment of the answer has an offset, else `"estimated"`. It runs only
+  when named, only with `--limit`, never under CI or `refresh_local.sh`, and
+  only on talks `_misses.json` already lists with a known runtime (never
+  members-only ones; a talk whose generate already failed only with
+  `--retry-misses`, which pays again). A failure on the video becomes a miss
+  "supadata generate failed: …"; a paid request is never resent after an
+  unclear failure, an accepted job is cached and resumed rather than bought
+  twice, and each run's spend (the larger of Supadata's billing header and
+  the runtime estimate; a 206 only its header) is appended to the monthly
+  credit ledger. A generate run takes one talk at a time. No credits were
+  spent adding it.
+- 2026 transcript misses retried on the free YouTube route: six talks now
+  have captions (Devoxx 2, NDC, Open Source Summit, MCP Dev Summit, USENIX
+  Enigma). The other 53 have captions turned off by the uploader; 52 of them
+  stay in `_misses.json` with that detail, and the 53rd is the QCon AI talk
+  below. No official site except InfoQ publishes
+  transcripts an anonymous client may fetch; `ai-conferences.md` records what
+  each one offers. A QCon AI talk that InfoQ retitled for YouTube is now one
+  talk with InfoQ's transcript, through a hand-checked alias in `infoq.py`.
+- Three more agenda adapters in `agenda.py`, all by exact title: the TMLS 2026
+  speaker cards for MLOps World / TMLS (50 talks seeded), any pretalx event for
+  PyData's 2026 schedules (the channel's " | Pydata London 26" tag, which keeps
+  an upload to that event, "Keynote - " and a checked "Names - " prefix are
+  stripped) and AI Engineer's `sessions.json` (the " — Name, Company" byline is
+  checked against the session's speakers and their companies from
+  `speakers.json`). PyData (129 talks seeded) and AI Engineer (263) match
+  fewer than half of their agenda sessions, because the corpus holds only
+  part of those agendas; they are seeded on the maintainer's answer, by exact
+  title. The 2026 speaker gap falls from 1,282 to 1,176 talks. Code with Claude, AI Dev, WeAreDevelopers, OWASP GenAI, SANS and
+  LangChain Interrupt have a written reason in `ai-conferences.md` instead.
+- A Sched adapter in `agenda.py`, shared by KubeCon EU 2026, Open Source
+  Summit NA 2026 and MCP Dev Summit NA 2026. It checks an upload's
+  " - Names, Company" byline against the session's speakers and the companies
+  printed on the agenda, and keeps each event to its own playlist. Most of
+  these uploads carry a title cut with "..." before a short speaker list; such
+  a title may match the start of its session's agenda title when every name
+  after "..." is one of that session's speakers (the full name or "First L"),
+  each a different one, and no other session or upload competes. Seeded:
+  KubeCon EU 2026 (120 talks), Open Source Summit NA 2026 (64) and MCP Dev
+  Summit NA 2026 (61); the 2026 speaker gap falls from 1,396 to 1,282 talks.
+  Black Hat has no adapter; the reason is in `ai-conferences.md`.
+- Speakers from three more agendas: AI Council 2026 (76 talks), Ray Summit 2026
+  (11, from the vLLM track's schedule and the featured speakers; no full agenda
+  survives) and AI DevCon (Tessl) 2026 (54, from both Sessionize events,
+  through an adapter for any Sessionize event). A stripped " | Company" suffix
+  must name a session speaker's company, and an agenda that links a recording
+  rejects any other video with the same title. For Tessl's uploads the matcher
+  also reads a "Speaker: Title" byline and titles that YouTube cut at 100
+  characters: a cut edition suffix is stripped, and a cut title may match the
+  start of its own speaker's agenda title when exactly one session qualifies
+  and no other upload competes for it; a title whose cut suffix survives is
+  matched exactly only. Seed entries from a second agenda page (Tessl's London
+  event, Ray Summit's vLLM page) name that page as `session_page`.
+  The 2026 speaker gap falls from 1,507 to 1,396.
 - Speakers from a conference's own agenda: `tools/agenda.py` matches agenda
   sessions to the corpus's talks by exact title and writes the stated speakers
   into a seed, leaving anything ambiguous unmatched. A seed adds
@@ -38,6 +101,11 @@ session-by-session record with numbers and provenance is
   a pull request with the coverage report.
 
 ### Changed
+- Eleven 2026 talks whose uploaders turned captions off now have
+  transcripts, bought with `--source supadata-generate` on 2026-12-10 (622
+  credits, the maintainer's choice of 11 of 52; exact timings, `source:
+  "supa-gen"`). The 2026 transcript gap is 59: 41 misses left unbought, 18
+  members-only.
 - Refresh the catalog on 2026-10-19: 466 new talks and 431 new transcripts;
   rebuild the search indexes for **10,473 talks and 4,042 transcripts**.
   `docs/STATS.md` is regenerated on the new corpus. Every 2026 talk again has
@@ -55,6 +123,11 @@ session-by-session record with numbers and provenance is
   `HISTORY`.
 
 ### Fixed
+- `supadata-generate` saves an exact answer's segments in time order
+  (seam fragments came back up to 24 s early in 9 of the first 11 talks; the
+  11 files were re-sorted offline). HTTP 407/408 are transport failures, not
+  misses, and keep a polled job's id; a 202 without a job id is transient,
+  not "no speech", and a rerun does not buy that talk again.
 - `fetch_transcripts.py --retry-misses` no longer rewrites `_misses.json`
   with only the run's own misses: a narrow `-c` retry wiped every other
   conference's recorded misses. The file is now always loaded and written

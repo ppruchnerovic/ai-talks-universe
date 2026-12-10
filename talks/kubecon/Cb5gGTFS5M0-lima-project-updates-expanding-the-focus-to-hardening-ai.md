@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Akihiro Suda"]
+speakers: ["Akihiro Suda", "Ansuman Sahoo"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 27
 published_at: 2026-04-09T05:25:42Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Lima Project Updates: Expanding the Focus To Hardening AI - Akihiro Suda, NTT & Anshuman Sahoo
 
-**Akihiro Suda**
+**Akihiro Suda, Ansuman Sahoo**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `27 min`
 

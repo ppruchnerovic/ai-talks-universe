@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Vazgen"]
 channel: "PyData"
 duration_min: 19
 published_at: 2026-08-23T07:00:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Beyond CLIP: Implementing CoMM - A Multimodal Contrastive Learning Paper from ICLR 2025
 
-**Speaker not identified**
+**Vazgen**
 
 `PyData` · `PyData` · `2026` · `19 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Soumya Kalra"]
 channel: "AI Council"
 duration_min: 9
 published_at: 2026-06-18T22:16:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Building the Blueprint for Scalable Data Products in Public Sector | City of San Francisco
 
-**Speaker not identified**
+**Soumya Kalra**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `9 min`
 

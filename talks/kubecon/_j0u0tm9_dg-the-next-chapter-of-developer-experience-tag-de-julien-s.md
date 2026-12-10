@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Daniel Oh", "Kevin Dubois", "Graziano Casto", "Mona Borham", "Julien Semaan"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 31
 published_at: 2026-04-09T05:24:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Next Chapter of Developer Experience: TAG De... Julien S, Graziano C, Mona B, Kevin D & Daniel O
 
-**Speaker not identified**
+**Daniel Oh, Kevin Dubois, Graziano Casto, Mona Borham, Julien Semaan**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `31 min`
 

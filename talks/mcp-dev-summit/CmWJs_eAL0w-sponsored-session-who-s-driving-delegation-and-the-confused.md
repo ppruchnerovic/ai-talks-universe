@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Alvaro Inckot", "Vitor Balocco"]
 channel: "Agentic AI Foundation"
 duration_min: 23
 published_at: 2026-04-13T23:18:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Sponsored Session: Who's Driving? Delegation and the Confused Deput... Vitor Balocco & Alvaro Inckot
 
-**Speaker not identified**
+**Alvaro Inckot, Vitor Balocco**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `23 min`
 

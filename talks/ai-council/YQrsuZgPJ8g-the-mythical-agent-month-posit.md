@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Wes McKinney"]
 channel: "AI Council"
 duration_min: 38
 published_at: 2026-06-16T18:45:38Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Mythical Agent-Month | Posit
 
-**Speaker not identified**
+**Wes McKinney**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `38 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Gaurav Nuti"]
 channel: "AI Council"
 duration_min: 26
 published_at: 2026-06-16T18:45:27Z
@@ -21,7 +21,7 @@ transcript: true
 
 # How to Unlock Enterprise Value by Training Your Own Language Models | Snowflake
 
-**Speaker not identified**
+**Gaurav Nuti**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `26 min`
 

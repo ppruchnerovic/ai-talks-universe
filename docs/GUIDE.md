@@ -7,7 +7,7 @@ rebuild, extend and test the whole thing. Design rationale and diagrams are in
 [`ARCHITECTURE.md`](ARCHITECTURE.md); the current numbers and the operational
 handoff in [`STATE.md`](STATE.md).
 
-**10,726 talks from 53 conferences, 4,293 of them with a full transcript.** The
+**10,725 talks from 53 conferences, 4,310 of them with a full transcript.** The
 curated list of which conferences and why is
 [`ai-conferences.md`](../ai-conferences.md); its machine-readable mirror, which
 the pipeline actually reads, is [`conferences.json`](../conferences.json).
@@ -128,8 +128,8 @@ passes the floor — enrichment is what resolves a year — and enumeration cach
 every year regardless, so the floor is a re-derivation away from being moved:
 `sync_catalog.py --no-min-year` rebuilds with the whole catalogue.
 
-Of 19,438 videos enumerated, 10,502 survive; with the 224 presentations that
-exist only on infoq.com the corpus is 10,726. `sync_catalog.py` prints exactly
+Of 19,437 videos enumerated, 10,502 survive; with the 223 presentations that
+exist only on infoq.com the corpus is 10,725. `sync_catalog.py` prints exactly
 what each conference dropped and why, the year floor included.
 
 ### Who gave the talk
@@ -632,7 +632,13 @@ punctuation aside), and writes the agenda's speakers into
 `data/seeds/<slug>-<year>.json`. It never guesses: a title the channel
 shortened, two uploads of one panel, or a recording published before the
 session took place all stay in the unmatched report it prints, which goes
-into the pull request. A seed adds names and never removes one: a match that
+into the pull request. Two kinds of shortened title are the exception, each
+approved by the maintainer for named conferences only: an AI DevCon (Tessl)
+upload that YouTube cut at 100 characters, and a Sched upload such as
+"A Deep Dive on How To Leverage the NVIDIA GB200 for Ultra-Fast... Kevin
+Klues & Jan-Philip Gehrcke" (KubeCon, LF AI & Data, MCP Dev Summit). Both
+match the start of the agenda title only when the speakers check out and
+exactly one session qualifies. A seed adds names and never removes one: a match that
 would replace a speaker the talk already has is reported and left alone. `--dry-run` shows the report without writing.
 
 ### Descriptions, dates and tags
@@ -714,9 +720,10 @@ exists. Within a priority it takes the longest talks first.
 
 It selects on year too, because on AI topics a 2023 talk is rarely worth a unit
 of an allowance that refills over hours. `--year 2026` (repeatable) or
-`--min-year 2026` keeps only those years — 4,133 of the 10,726 talks are 2026,
-of which 4,052 have a transcript, 76 have no captions or are members-only and 4
-are held back from the index as ASR failures, so none is waiting on a fetch —
+`--min-year 2026` keeps only those years — 4,132 of the 10,725 talks are 2026,
+of which 4,069 have a transcript, 59 have none (41 with captions turned off,
+left untranscribed by choice, and 18 members-only) and 4 are held back from
+the index as ASR failures, so none is waiting on a fetch —
 and a talk whose year is not known yet is left out unless
 `--include-unknown-year` says otherwise. This is a selection filter and removes
 nothing: `query.py --year` reads every year the corpus has. What the corpus
@@ -775,6 +782,24 @@ captions YouTube already has, at one credit a talk, rather than paying two
 credits a minute to transcribe audio. Talks over 20 minutes come back as a job
 the fetcher polls — which here is most of them, since it takes the longest
 talks first.
+
+**Captions turned off by the uploader: `--source supadata-generate`.** A video
+with no caption track at all is a miss on every route above. Supadata can
+transcribe its audio instead (`mode=generate`), at **2 credits a minute**
+rather than one a talk, so this route is never part of `auto`/`exact`, never
+runs under CI or `refresh_local.sh`, refuses to start without `--limit`, and
+only ever spends on talks `_misses.json` already lists (never a members-only
+one; one whose generate already failed only with `--retry-misses`, which pays
+again). `--video ID` (repeatable) limits a run to the talks you name, so it
+buys exactly those. Files say `source: "supa-gen"`;
+each run appends its spend to the monthly credit ledger
+(`specs/transcripts-generate.md`; it runs one talk at a time):
+
+```bash
+# name every talk you mean to buy; --limit alone takes the first N misses
+.venv/bin/python fetch_transcripts.py --source supadata-generate --min-year 2026 \
+    --limit 2 --video VIDEO_ID --video VIDEO_ID
+```
 
 **Once `--probe` says the IP is spent, ask for `--source supadata` by name.**
 `--source exact` will still get there, but it pays a refused

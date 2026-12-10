@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Idit Levine", "Vincent Caldeira", "Sara Qasmi", "Carlos Santana", "Hasith Kalpage"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 35
 published_at: 2026-04-09T05:20:35Z
@@ -21,7 +21,7 @@ transcript: true
 
 # AI Agents & Platform Engineering: Efficiency Boost... Hasith K, Vincent C, Sara Q, Idit L & Carlos S
 
-**Speaker not identified**
+**Idit Levine, Vincent Caldeira, Sara Qasmi, Carlos Santana, Hasith Kalpage**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `35 min`
 

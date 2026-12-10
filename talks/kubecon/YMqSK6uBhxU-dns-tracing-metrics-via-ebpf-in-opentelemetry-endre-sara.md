@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Endre Sara", "Nikola Grcevski"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 33
 published_at: 2026-04-27T16:59:33Z
@@ -21,7 +21,7 @@ transcript: true
 
 # DNS Tracing & Metrics Via eBPF in OpenTelemetry- Endre Sara, Causely & Nikola Grcevski, Grafana Labs
 
-**Speaker not identified**
+**Endre Sara, Nikola Grcevski**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `33 min`
 

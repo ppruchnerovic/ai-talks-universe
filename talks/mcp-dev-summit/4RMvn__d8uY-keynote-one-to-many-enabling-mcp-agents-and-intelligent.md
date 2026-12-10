@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Ola Hungerford", "Sandeep Bhat"]
 channel: "Agentic AI Foundation"
 duration_min: 12
 published_at: 2026-04-13T23:17:07Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Keynote: One-To-Many: Enabling MCP, Agents, and Intelligent Systems... Ola Hungerford & Sandeep Bhat
 
-**Speaker not identified**
+**Ola Hungerford, Sandeep Bhat**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `12 min`
 

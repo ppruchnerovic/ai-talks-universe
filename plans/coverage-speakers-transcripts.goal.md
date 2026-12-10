@@ -21,12 +21,52 @@ Turn backstop: 60 per session, 40 per milestone.
   any other with ≥25 2026 talks without speakers in the S1 report.
 - **D3 Matching:** exact normalised title; date (and speaker, where the agenda
   has one) only to break ties. Ambiguous or near-miss → unmatched report, never
-  a seed entry.
+  a seed entry. One exception, decided by the maintainer on 2026-12-09 for
+  ai-devcon-tessl (S3): an upload title that YouTube cut at its 100-character
+  limit may match the start of the agenda title, under the conditions in S3's
+  "Maintainer's answer". A second exception, decided on 2026-12-09 for the
+  Sched conferences kubecon, lf-ai-dev and mcp-dev-summit (S4): an upload
+  title cut with "..." before its speaker names may match the start of the
+  agenda title, under the conditions in S4's "Maintainer's answer". Reworded
+  titles still never match.
 - **D4 Supadata spend:** no paid call before S7's price check. S7 may do at most
   one 1-video smoke run (pre-approved 2026-11-09). S8: 5-video pilot, then
   batches up to 300 credits a day; the spend is pre-approved (2026-11-09) up to
   that cap, so no session waits for an OK. The "Stop and ask" lines of S7 and
-  S8 still apply.
+  S8 still apply. **S7's price check fired (2026-12-09):** generate costs 2
+  credits a minute, and the 52 non-members-only 2026 misses are 1,292 minutes
+  (~2,584 credits, not ≤300). S7 built the route without spending; **S8 must
+  not spend until the maintainer has answered** which misses to transcribe
+  (options A-D in the S7 progress row) and written the answer here.
+  **Maintainer's answer (2026-12-10): option B, Tier 1 only.** S8 generates
+  exactly these 11 videos, 304 min, **622 credits** (2 credits a started
+  minute per video), and no other miss:
+  - code-with-claude (5): `GMIWm5y90xA` opening keynote (96), `tuY2ChJIx48`
+    Beyond the basics with Claude Code (96), `wI0ptqCSL0I` Stop babysitting
+    your agents (76), `7xco5Qd2Oo8` Dario & Daniela Amodei (68), `OFDm3T7pVlc`
+    Building AI-native (58).
+  - the-ai-conference (6): `WfxMx1WgerM` Ion Stoica (50), `GU9msk_eH7w` Peter
+    Norvig (42), `J6eJbzBUk9w` Sergey Levine (30), `Wh2nMuEb83o` Chris Lattner
+    (32), `eC0gKKFa-1M` Emmanuel Ameisen (22), `YOxsU2HBjaI` Yegor
+    Denisov-Blanch (52).
+
+  The other 41 stay misses with their caption detail ("Subtitles are disabled
+  for this video"), which is a fact about the video, so S8's "every 2026 miss
+  ends fetched or with a fact" holds for them. Two of the 41 are re-uploads:
+  `Wiy2TLAij4s` (= `GU9msk_eH7w`, Norvig) and `2DnVMXcOkY4` (= `L0ONcTxWybQ`,
+  AI regulation panel); S8 lists them in `docs/TODO.md` and does not buy them.
+  The fetcher cannot pick videos: `--limit` takes the first N in (priority,
+  longest first) order, which on the-ai-conference would buy the Startup
+  Showdown and the panels. So S8 first adds a repeatable `--video ID` filter
+  (red first, tests in `test_fetch_transcripts.py`) and spends only through
+  it. The 300-credit daily cap still holds (about 3 days of batches); the
+  pilot is the five cheapest of the 11 (`eC0gKKFa-1M`, `J6eJbzBUk9w`,
+  `Wh2nMuEb83o`, `GU9msk_eH7w`, `WfxMx1WgerM`: 176 credits). Any spend beyond
+  these 11 is a new question to the maintainer.
+  **One-time cap exception (maintainer, 2026-12-10):** after day 1 (7 of 11,
+  296 credits), the last four code-with-claude videos (326 credits) are
+  bought the same day, so 2026-12-10 spends the whole 622; the 300-a-day
+  cap applies again afterwards.
 - **D5 Coverage report:** extend `tools/refresh_report.py` (no new tool).
 - **D6 Restricted sites:** S2's research flags robots.txt or terms problems;
   stop and ask before fetching any flagged site. Answered by the maintainer on
@@ -229,6 +269,36 @@ Red first: no (fixture tests come with each adapter). Review wave: milestone onl
 Stop and ask if: robots or terms forbid (D6); fewer than half of a conference's
 agenda sessions match (look for a title-format problem; the bar stays exact).
 
+Maintainer's answer (2026-12-09) to the first attempt's stop-and-ask
+(ai-devcon-tessl, 46 of 116; work so far in `baa079194`, row S3 Notes). Resume
+from there; ai-council and ray-summit are done. For ai-devcon-tessl:
+1. Add the "Speaker[s]: Title" byline (colon instead of " - ") to
+   `tessl_variants`, with the same speaker-prefix check. A dry run gave +3
+   (Guy Podjarny, Ray Myers, Steve Yegge, NYC uploads). Exact title.
+2. Strip an edition suffix that YouTube's 100-character limit cut off (a title
+   of 95 to 100 characters ending in " -" or in the start of a known suffix,
+   such as " - AI Native DevCo" or " - AI N"), only together with a checked
+   speaker prefix. The dry run gave +7 (Batey, Burrows, Trieloff, Marsden,
+   Lopopolo, Jourdan/Rohrer/Reznik, Dubnov). Exact title.
+3. D3 exception: when the upload title is 95 to 100 characters long and its
+   speaker prefix checks out, the rest of the title (at least 30 characters,
+   normalised) may match the start of the agenda title of a session by the
+   same speaker(s). It counts only if exactly one session qualifies and that
+   session has no other candidate; otherwise it is reported as unmatched. It
+   never applies without a checked speaker prefix. The dry run gave +3
+   (Maleix, Roberts, Walter). With 1-3 the count was 59 of 116.
+Each rule needs red checks in `test_agenda.py`: one pair it accepts, and at
+least one it rejects (wrong speaker, title under 95 characters, two sessions
+qualify). Then seed ai-devcon-tessl
+(`python3 agenda.py ai-devcon-tessl`, register the Sessionize source in
+`conferences.json` as the row's Notes say) even if the count stays below half,
+and do not stop again for it. Give the reworded NYC uploads and the London
+sessions with no upload a written reason in `ai-conferences.md`, and update
+`catalog-sync.md` for the three rules and the D3 exception. Do not use
+Supadata for this (D4): titles and descriptions are already in
+`data/talks.json`. The 4 tessl matches withheld as `would-remove-speakers`
+stay withheld (left for a later unit that covers `sync_catalog.py`).
+
 ## Session 4: black-hat and the Sched adapter   (est. 100k, branch `feat/agenda-blackhat-sched`)
 
 /goal Session 4 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S4` line from the session's gate command run after that commit, row S4 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next session's /goal line from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
@@ -239,6 +309,35 @@ kubecon, lf-ai-dev and mcp-dev-summit (2026 editions only; KubeCon has several
 Proof commands and gate: as Session 3, with `--unit S4 --base <S3 done commit>`.
 Red first: no. Review wave: milestone only.
 Stop and ask if: as Session 3.
+
+Maintainer's answer (2026-12-09) to the first attempt's stop-and-ask (the
+Sched agendas match under half; work so far in `5048c0156`, row S4 Notes;
+dry run `.lh/S4/cutrule-dryrun.py`). Resume from there. For kubecon,
+lf-ai-dev and mcp-dev-summit:
+1. Allow the "..." rule (D3 exception): an upload "Head... Names" may match
+   a session only if all of these hold: the normalised Head is at least 30
+   characters long and is the start of the session's bare agenda title; every
+   name after "..." is one of that session's speakers, each a different one;
+   the date and edition guards hold; exactly one session qualifies; and no
+   other upload is a candidate for that session. Otherwise it is reported as
+   unmatched. No "..." and no names means no start match.
+2. Names may be short: the full name, or "First L" (the first name equal and
+   the surname starting with the initial, e.g. "Ajay K" for Ajay Sundar
+   Karuppasamy). A last name cut off by the title limit ("Leona", "Viktó")
+   counts only as the start of a speaker's first name. Names only reject,
+   never make a pair. The dry run gave kubecon +76, lf-ai-dev +21,
+   mcp-dev-summit +9, and the maintainer read the 15 pairs that short names
+   add (all right).
+3. Seed all three even if they stay below half of their agenda sessions, and
+   do not stop again for it. Give the unmatched sessions, the reworded MCP
+   clips and the KubeCon co-located events page (403) a written reason in
+   `ai-conferences.md`.
+The rule needs red checks in `test_agenda.py`: a pair it accepts (full names
+and short names), and pairs it rejects (a wrong name, Head under 30
+characters, two sessions qualify, two uploads for one session, wrong
+edition). Then: seed the three, register each seed source in
+`conferences.json`, update `catalog-sync.md` for the rule and the exception,
+`IDEM`, `refresh_docs.py`, uitest, the review discussion and the gate.
 
 ## Session 5: code-with-claude, mlops-world-tmls, owasp-genai, ai-dev-deeplearning, pydata, then the rest   (est. 110k, branch `feat/agenda-remaining`)
 
@@ -253,6 +352,20 @@ file for the rest instead of running past 150k.
 Proof commands and gate: as Session 3, with `--unit S5 --base <S4 done commit>`.
 Red first: no. Review wave: milestone only.
 Stop and ask if: as Session 3.
+
+Maintainer's answer (2026-12-09) to the first attempt's stop-and-ask
+(ai-engineer 272 of 865, pydata 132 of 295; work so far up to `6656110ce`,
+row S5 Notes; dry runs `.lh/S5/s5-ai-engineer.md`, `s5-pydata.md`). Resume
+from there; mlops-world-tmls is seeded and the written reasons are done.
+Seed ai-engineer and pydata even though they stay below half of their agenda
+sessions, for the same reason as the Sched three in S4: the corpus holds only
+part of these agendas, and the match is still the exact title, with the
+checks the adapters already have. This is not a D3 exception: no new title
+rule, no wider match. Re-seed from the dry runs (263 and 129 entries), register
+both seed sources in `conferences.json`, then `IDEM`, `refresh_docs.py`,
+uitest, the review discussion and the gate. Do not stop again on the match
+rate for these two. S5b (devoxx, berkeley-agentic-ai-summit) stays its own
+row; it is not part of this resume.
 
 ## Milestone M2: cumulative review of S3-S5 (speaker phase)   (est. 60k)
 
@@ -287,7 +400,7 @@ Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → t
 Gate:
 ```
 GATE --unit S6 --base <S5 done commit> \
-  --scope "tools/*.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** CHANGELOG.md CONTRIBUTING.md .github/workflows/tests.yml plans/**" \
+  --scope "tools/*.py tools/fixtures/** conferences.json ai-conferences.md data/** talks/** specs/** docs/** README.md CHANGELOG.md CONTRIBUTING.md .github/workflows/tests.yml plans/**" \
   --tests "tools/test_*.py" \
   --fast "<IDEM> && cd tools && python3 test_fetch_transcripts.py" --full "<FULL>" --baseline .lh/baseline.txt
 ```
@@ -343,25 +456,33 @@ contradict the brief (sync vs async, the same API key).
 /goal Session 8 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S8` line from the session's gate command run after that commit, row S8 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next /goal line (Milestone M3) from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets:
-- Before spending: print the 2026 misses that qualify (not goto members-only)
-  and the expected cost, then proceed: the spend is pre-approved (D4).
-- `--probe`, then a pilot with `--limit 5`; check the files' labels and the
-  ledger; then the rest in `--limit`-capped batches up to the 300-credit daily cap.
-- Every 2026 miss ends fetched or with a `detail` that is a fact about the video.
+- First, red first: add a repeatable `--video ID` filter to
+  `fetch_transcripts.py` (only those videos are candidates; an ID not in the
+  catalogue is an error, not a silent skip), tests in
+  `test_fetch_transcripts.py`. D4's answer: the spend goes only through it.
+- Before spending: print D4's 11 Tier 1 videos and the expected cost (622
+  credits), then proceed: that spend is approved (D4, 2026-12-10).
+- `--probe`, then the pilot: D4's five cheapest, with `--video` and `--limit 5`;
+  check the files' labels and the ledger; then the other six in
+  `--video`/`--limit` batches up to the 300-credit daily cap.
+- Every 2026 miss ends fetched or with a `detail` that is a fact about the
+  video; the 41 misses D4 does not buy keep their caption detail.
 - `IDEM`, `refresh_docs.py`; update the `docs/STATE.md` state table (speaker and
   transcript coverage, credits this month); add a dated write-up to
   `docs/HISTORY.md`; add `docs/TODO.md` lines for anything left.
 - uitest; record the check and skip counts.
 
-Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → the 2026 transcript gap equals members-only plus documented generate failures.
+Proof commands: `cd tools && python3 test_fetch_transcripts.py` → pass; `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → the 2026 transcript gap equals members-only (18) plus the 41 unbought caption-disabled misses (D4) plus documented generate failures.
 Gate:
 ```
-GATE --unit S8 --base <S7 done commit> \
-  --scope "data/** talks/** docs/** README.md CHANGELOG.md specs/** plans/**" \
-  --fast "<IDEM>" --full "<FULL>" --baseline .lh/baseline.txt
+GATE --unit S8 --base <S7 done commit> --red <red commit> \
+  --scope "tools/fetch_transcripts.py tools/test_fetch_transcripts.py data/** talks/** docs/** README.md CHANGELOG.md specs/** plans/**" \
+  --tests "tools/test_fetch_transcripts.py" \
+  --fast "<IDEM> && cd tools && python3 test_fetch_transcripts.py" --full "<FULL>" --baseline .lh/baseline.txt
 ```
-Red first: no. Review wave: milestone only.
-Stop and ask if: the spend would pass 300 credits in a day; more than 20% of
+Red first: yes (the `--video` filter, D4 2026-12-10). Review wave: milestone only.
+Stop and ask if: the spend would pass 300 credits in a day or touch a video
+outside D4's 11 (622 credits in all); more than 20% of
 generate calls fail.
 Manual QA after this session: check two `supa-gen`
 transcripts against their videos.
@@ -376,3 +497,25 @@ Gate: as M1, with `--unit M3`, the union of the S1-S8 scopes plus
 `--review .lh/M3.criteria.md`.
 Also: a final Lessons cleanup;
 `python3 ~/.claude/skills/long-horizon/scripts/calibrate.py --retro plans/coverage-speakers-transcripts.progress.md`.
+
+## Session 5b: devoxx, berkeley-agentic-ai-summit (D2 leftovers)   (est. 60k, branch `feat/agenda-devoxx-berkeley`)
+
+Run only after the S1-S8 stack is merged into `main`; branch from `main` (D1).
+Before it runs: a bead under `atu-viu` with `metadata.unit = S5b`, and an
+`S5b` case in `atu-bd-loop`'s `unit_cfg` (scope, tests and fast as S3).
+
+/goal Session 5b of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S5b` line from the session's gate command run after that commit, row S5b of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message summarises the result. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+
+Bullets: as Session 3, for devoxx (cfp.dev `/api/public/talks`, nine 2026
+events; titles decorated "… By Speaker" and "[VDBUH2026] Speaker: Title", so
+the decorations are stripped only with a checked speaker, as S3-S5 did) and
+berkeley-agentic-ai-summit (the Berkeley RDI summit page, inline YouTube ids:
+a video id on the page pairs a session with a talk directly, no title match
+needed). Re-measure first: on 2026-12-10 (before the merge with `main`) the
+2026 speaker gaps were devoxx 30 of 161 and berkeley-agentic-ai-summit 27 of
+159; after the merge, re-check D2's ≥25 list (`refresh_report.py`) and add
+any new conference to this row or to a written reason.
+Proof commands and gate: as Session 3, with `--unit S5b --base <main after the merge>`.
+Red first: no. Review wave: milestone only (none left: the maintainer decides
+whether S5b gets one).
+Stop and ask if: as Session 3.

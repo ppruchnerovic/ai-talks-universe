@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: ["Faeka Ansari"]
+speakers: ["Nasi Chaudhari", "Faeka Ansari"]
 channel: "The Linux Foundation"
 duration_min: 35
 published_at: 2026-06-03T18:19:33Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Open Source Is Not the Same Anymore - Faeka Ansari, Akuity Inc. & Nasi Chaudhari, Yugabyte
 
-**Faeka Ansari**
+**Nasi Chaudhari, Faeka Ansari**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `35 min`
 

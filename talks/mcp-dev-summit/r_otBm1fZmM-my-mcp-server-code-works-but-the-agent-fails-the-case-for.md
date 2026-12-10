@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Calum Murray", "Wesley Chun"]
 channel: "Agentic AI Foundation"
 duration_min: 27
 published_at: 2026-04-13T23:18:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # My MCP Server Code Works, but the Agent Fails: The Case for MCP-specif... Calum Murray & Wesley Chun
 
-**Speaker not identified**
+**Calum Murray, Wesley Chun**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `27 min`
 

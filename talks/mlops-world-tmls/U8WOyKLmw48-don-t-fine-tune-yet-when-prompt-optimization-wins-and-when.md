@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Travis DePuy"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 26
 published_at: 2026-08-11T13:10:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Don't Fine-Tune Yet: When Prompt Optimization Wins (and When It Doesn't)
 
-**Speaker not identified**
+**Travis DePuy**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `26 min`
 

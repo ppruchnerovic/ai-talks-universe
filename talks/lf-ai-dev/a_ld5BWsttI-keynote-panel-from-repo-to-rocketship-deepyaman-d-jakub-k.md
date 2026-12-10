@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Stephen Chin", "Libby Clark", "Lin Sun", "Jakub Kuderski", "Deepyaman Datta"]
 channel: "The Linux Foundation"
 duration_min: 31
 published_at: 2026-06-03T18:22:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Keynote Panel: From Repo to Rocketship... Deepyaman D, Jakub K, Libby C, Lin S, Stephen C
 
-**Speaker not identified**
+**Stephen Chin, Libby Clark, Lin Sun, Jakub Kuderski, Deepyaman Datta**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `31 min`
 

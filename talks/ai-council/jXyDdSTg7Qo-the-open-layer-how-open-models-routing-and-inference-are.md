@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Scott Breitenother", "Lucas Atkins", "Chris Clark", "Dima Dzhulgakov"]
 channel: "AI Council"
 duration_min: 33
 published_at: 2026-06-17T22:35:22Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Open Layer: How Open Models, Routing, and Inference Are Reshaping Agentic Engineering
 
-**Speaker not identified**
+**Scott Breitenother, Lucas Atkins, Chris Clark, Dima Dzhulgakov**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `33 min`
 

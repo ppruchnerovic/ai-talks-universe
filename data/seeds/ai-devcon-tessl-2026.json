@@ -1,0 +1,589 @@
+{
+  "conference": "ai-devcon-tessl",
+  "channel": "AI Native Dev",
+  "label": "Tessl",
+  "year": 2026,
+  "source": "https://sessionize.com/api/v2/dcbso6w5/view/All",
+  "generated_at": "2026-12-09T08:17:02+00:00",
+  "count": 54,
+  "videos": [
+    {
+      "video_id": "-6SNbcE3C9o",
+      "title": "May Walter - From Blind Spots to Merged PRs: Runtime Intelligence for Continuous Agentic Performance",
+      "duration_s": 1876,
+      "label": "Tessl",
+      "speakers": [
+        "May Walter"
+      ],
+      "session_title": "From Blind Spots to Merged PRs: Runtime Intelligence for Continuous Agentic Performance Optimization",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "-sYhcsy5OwI",
+      "title": "Edouard Maleix - How AI-First Dev Teams Build Collective Intelligence — One Attributed Mistake at",
+      "duration_s": 1951,
+      "label": "Tessl",
+      "speakers": [
+        "Edouard Maleix"
+      ],
+      "session_title": "How AI-First Dev Teams Build Collective Intelligence — One Attributed Mistake at a Time",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "0DQwjoPqolw",
+      "title": "Code Readiness for Agentic Development",
+      "duration_s": 1845,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Tracy Lee",
+        "Coston Perkins"
+      ],
+      "session_title": "Code Readiness for Agentic Development"
+    },
+    {
+      "video_id": "1grkxo4cyKY",
+      "title": "Stephane Jourdan, Simon Rohrer & Pini Reznik - From Pipelines to Prompts: Surviving the Shift to AI",
+      "duration_s": 2008,
+      "label": "Tessl",
+      "speakers": [
+        "Stephane Jourdan",
+        "Pini Reznik",
+        "Maurilio Cometto",
+        "Simon Rohrer"
+      ],
+      "session_title": "From Pipelines to Prompts: Surviving the Shift to AI",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "3NH_i8M1Gqg",
+      "title": "Guy Podjarny: Building a Software Factory You Can Trust",
+      "duration_s": 2000,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Guy Podjarny"
+      ],
+      "session_title": "Building a software factory you can trust."
+    },
+    {
+      "video_id": "5bDYF02lt1E",
+      "title": "A Dream Factory for an Instrument Made of Light",
+      "duration_s": 2204,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Geert Bevin"
+      ],
+      "session_title": "A Dream Factory for an Instrument Made of Light"
+    },
+    {
+      "video_id": "6VRKZQ3pmoU",
+      "title": "James Moss - Using skills to pay the bills: graduating from solo hacks to a team workflow - DevCon26",
+      "duration_s": 1959,
+      "label": "Tessl",
+      "speakers": [
+        "James Moss"
+      ],
+      "session_title": "Using skills to pay the bills: graduating from solo hacks to a team workflow",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "7Sy2gSoxu7o",
+      "title": "Steve Ruiz - Agents on the canvas with tldraw - AI Native DevCon June 2026",
+      "duration_s": 1741,
+      "label": "Tessl",
+      "speakers": [
+        "Steve Ruiz"
+      ],
+      "session_title": "Agents on the canvas with tldraw",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "AHIY1XccX_E",
+      "title": "Peter Wilson & Davide Eynard - cq - Stack Overflow for Agents - AI Native DevCon June 2026",
+      "duration_s": 1892,
+      "label": "Tessl",
+      "speakers": [
+        "Peter Wilson",
+        "Davide Eynard"
+      ],
+      "session_title": "cq - Stack Overflow for Agents",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "BV7RYioryKE",
+      "title": "Maximiliano Firtman - WebMCP: Making Web Apps Faster and Cheaper for Coding Agents - AI DevCon",
+      "duration_s": 1823,
+      "label": "Tessl",
+      "speakers": [
+        "Maximiliano Firtman"
+      ],
+      "session_title": "WebMCP: Making Web Apps Faster and Cheaper for Coding Agents",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "BtGqqd7rbAI",
+      "title": "Operating Coding Agents at Scale",
+      "duration_s": 2082,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Nandini Singhal"
+      ],
+      "session_title": "Operating Coding Agents at Scale"
+    },
+    {
+      "video_id": "EEXVT_8UQ7s",
+      "title": "Automating Design Quality in the Dark Factory",
+      "duration_s": 1731,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Hamza Oza"
+      ],
+      "session_title": "Automating Design Quality in the Dark Factory"
+    },
+    {
+      "video_id": "HgA0spItnZI",
+      "title": "Jack Wotherspoon - Humans vs. Slop: Rewriting the Rules of Open-Source - AI Native DevCon",
+      "duration_s": 1937,
+      "label": "Tessl",
+      "speakers": [
+        "Jack Wotherspoon"
+      ],
+      "session_title": "Humans vs. Slop: Rewriting the Rules of Open-Source",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "I81RrZcQaT8",
+      "title": "AI Agents Are Your New Users",
+      "duration_s": 2002,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Patrick Chanezon",
+        "Jay Gordon"
+      ],
+      "session_title": "AI Agents Are Your New Users"
+    },
+    {
+      "video_id": "IISiUI2z5Ls",
+      "title": "Graph Engineering in Reverse",
+      "duration_s": 1853,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Benjamin Gruenbaum"
+      ],
+      "session_title": "Graph Engineering in Reverse"
+    },
+    {
+      "video_id": "IiAvs9hiQZ0",
+      "title": "Building a Harness That Keeps Up With the Latest Models",
+      "duration_s": 1847,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Nicolas Carmont Zaragoza"
+      ],
+      "session_title": "Building a harness that keeps up with the latest models"
+    },
+    {
+      "video_id": "ItTJpQz35CY",
+      "title": "Dana Lawson - Built for Humans. Now Agents Are Here. - AI Native DevCon June 2026",
+      "duration_s": 1854,
+      "label": "Tessl",
+      "speakers": [
+        "Dana Lawson"
+      ],
+      "session_title": "Built for Humans. Now Agents Are Here.",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "JCUUAS0cEDc",
+      "title": "The AI Chop Shop: Everything You Ship Will Be Stolen",
+      "duration_s": 1990,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Erik Meijer"
+      ],
+      "session_title": "The AI Chop Shop: Everything You Ship Will Be Stolen"
+    },
+    {
+      "video_id": "Jc8gksnyyMM",
+      "title": "Your Agent Isn't Stupid, It's Blind",
+      "duration_s": 1836,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Ran Aroussi"
+      ],
+      "session_title": "Your agent isn't stupid, it's blind."
+    },
+    {
+      "video_id": "KpfnldjO3Iw",
+      "title": "Guy Podjarny - Skills are the new Code - AI Native DevCon June 2026",
+      "duration_s": 1839,
+      "label": "Tessl",
+      "speakers": [
+        "Guy Podjarny"
+      ],
+      "session_title": "Skills are the new Code",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "KzhjnILSP0Y",
+      "title": "Tammuz Dubnov - When Our PM Started Writing Code: What Merge Rate Taught Us About AI Adoption - AI N",
+      "duration_s": 1602,
+      "label": "Tessl",
+      "speakers": [
+        "Tammuz Dubnov"
+      ],
+      "session_title": "When Our PM Started Writing Code: What Merge Rate Taught Us About AI Adoption",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "M6Nhl4zR0uk",
+      "title": "Emma Burrows - How PMs can set up a product brain and become an agent orchestrator - AI Native DevCo",
+      "duration_s": 1629,
+      "label": "Tessl",
+      "speakers": [
+        "Emma Burrows"
+      ],
+      "session_title": "How PMs can set up a product brain and become an agent orchestrator",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "NVzKtCSeoRA",
+      "title": "Ian Thomas - AI Native Engineering - AI Native DevCon June 2026",
+      "duration_s": 1895,
+      "label": "Tessl",
+      "speakers": [
+        "Ian Thomas"
+      ],
+      "session_title": "AI Native Engineering",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "OAd8IQSBAHQ",
+      "title": "We Gave AI Memory. What About Awareness?",
+      "duration_s": 1772,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Pari Patel"
+      ],
+      "session_title": "We Gave AI Memory. What About Awareness?"
+    },
+    {
+      "video_id": "PsEnuv3S5I0",
+      "title": "Luke Marsden - Giving Every Agent Its Own Desktop: Lessons from Dogfooding HelixML - AI Native DevCo",
+      "duration_s": 1911,
+      "label": "Tessl",
+      "speakers": [
+        "Luke Marsden"
+      ],
+      "session_title": "Giving Every Agent Its Own Desktop: Lessons from Dogfooding HelixML",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "R3RrrMMmkRc",
+      "title": "Stop Babysitting Your Agents",
+      "duration_s": 1518,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Jack Wotherspoon"
+      ],
+      "session_title": "Stop Babysitting Your Agents"
+    },
+    {
+      "video_id": "UPukeLcIWrM",
+      "title": "More Team Automation, Less Agent Autonomy",
+      "duration_s": 1151,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Katharina Dzialets"
+      ],
+      "session_title": "More Team Automation, Less Agent Autonomy"
+    },
+    {
+      "video_id": "Uo-Y7AtPlas",
+      "title": "Lars Trieloff - Building AI agents in the browser, for the browser, of the browser - AI Native DevCo",
+      "duration_s": 1903,
+      "label": "Tessl",
+      "speakers": [
+        "Lars Trieloff"
+      ],
+      "session_title": "Building AI agents in the browser, for the browser, of the browser",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "_jYe6_-k7fc",
+      "title": "The Software Factory of Factories",
+      "duration_s": 1994,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Baruch Sadogursky"
+      ],
+      "session_title": "The Software Factory of Factories"
+    },
+    {
+      "video_id": "aWrGSM5vVyc",
+      "title": "Shachar Azriel - Executable Specs: Building a Verification Layer for Agentic Coding - AI DevCon 2026",
+      "duration_s": 1840,
+      "label": "Tessl",
+      "speakers": [
+        "Shachar Azriel"
+      ],
+      "session_title": "Executable Specs: Building a Verification Layer for Agentic Coding",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "bEwkvEUQj_w",
+      "title": "One Harness API to Rule Them All",
+      "duration_s": 1885,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "George Fahmy"
+      ],
+      "session_title": "One Harness API to Rule Them All"
+    },
+    {
+      "video_id": "bFBNXIoLkW4",
+      "title": "Oleg Šelajev - You're absolutely right, it was your home directory! - AI Native DevCon June 2026",
+      "duration_s": 1995,
+      "label": "Tessl",
+      "speakers": [
+        "Oleg Šelajev"
+      ],
+      "session_title": "You're absolutely right, it was your home directory!",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "c8bE0cj7vHY",
+      "title": "Ryan Lopopolo - Harness Engineering: How to Build Software When Humans Steer and Agents Execute",
+      "duration_s": 1788,
+      "label": "Tessl",
+      "speakers": [
+        "Ryan Lopopolo"
+      ],
+      "session_title": "Harness Engineering: How to Build Software When Humans Steer and Agents Execute",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "eagfcdbKStg",
+      "title": "Software Factories for the Software of One",
+      "duration_s": 1947,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Matthias Luebken"
+      ],
+      "session_title": "Software Factories for the Software of One"
+    },
+    {
+      "video_id": "fLMWq3WPWZY",
+      "title": "Memory Without Deterministic Coordinates Is Just Hearsay",
+      "duration_s": 1853,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Veljko Kovac"
+      ],
+      "session_title": "Memory Without Deterministic Coordinates Is Just Hearsay"
+    },
+    {
+      "video_id": "gc5_ICZg9tg",
+      "title": "Joseph Katsioloudes - Code Security Reinvented: Navigating the era of AI - AI Native DevCon June 26",
+      "duration_s": 2118,
+      "label": "Tessl",
+      "speakers": [
+        "Joseph Katsioloudes"
+      ],
+      "session_title": "Code Security Reinvented: Navigating the era of AI",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "guhTp2Q8VX0",
+      "title": "Amit Kushwaha - Benchmarking the Agent Era: Measuring Performance Beyond the LLM - AI Native DevCon",
+      "duration_s": 1839,
+      "label": "Tessl",
+      "speakers": [
+        "Amit Kushwaha"
+      ],
+      "session_title": "Benchmarking the Agent Era: Measuring Performance Beyond the LLM",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "hM-xZk3Wv0I",
+      "title": "Security in GitHub Agentic Workflows",
+      "duration_s": 1725,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Landon Cox"
+      ],
+      "session_title": "Security in GitHub Agentic Workflows"
+    },
+    {
+      "video_id": "iS8NbFAcGYA",
+      "title": "Ray Myers: Dark Factory Considered Harmful",
+      "duration_s": 1986,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Ray Myers"
+      ],
+      "session_title": "Dark Factory Considered Harmful"
+    },
+    {
+      "video_id": "kbvqRWY-bUs",
+      "title": "Don Syme - The Agentic Repository Automation Revolution - AI Native DevCon June 2026",
+      "duration_s": 2048,
+      "label": "Tessl",
+      "speakers": [
+        "Don Syme"
+      ],
+      "session_title": "The Agentic Repository Automation Revolution",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "mB74LGAmmV0",
+      "title": "Daniel Jones & Tomasz Maj - More software, faster - Odevo's AI Native transformation - AI DevCon '26",
+      "duration_s": 2211,
+      "label": "Tessl",
+      "speakers": [
+        "Daniel Jones",
+        "Tomasz Maj"
+      ],
+      "session_title": "More software, faster - Odevo's AI Native transformation",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "niMX5QHChlA",
+      "title": "Scaling Agentic Engineering at Zalando",
+      "duration_s": 1815,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Bartosz Ocytko"
+      ],
+      "session_title": "Scaling Agentic Engineering at Zalando"
+    },
+    {
+      "video_id": "o-IunU6b1t8",
+      "title": "Brian Douglas - The beginners guide to training AI on your own code - AI Native DevCon June 2026",
+      "duration_s": 1904,
+      "label": "Tessl",
+      "speakers": [
+        "Brian Douglas"
+      ],
+      "session_title": "The beginners guide to training AI on your own code",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "oJGX8GYLWxg",
+      "title": "Liran Tal - Your AI Agent Installed Malware Because a SKILL.md Told It To - AI DevCon June 2026",
+      "duration_s": 1959,
+      "label": "Tessl",
+      "speakers": [
+        "Liran Tal"
+      ],
+      "session_title": "Your AI Agent Installed Malware Because a SKILL.md Told It To",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "odbNXv9xXjc",
+      "title": "Simon Martinelli - Lessons from Spec-driven Development - AI Native DevCon June 2026",
+      "duration_s": 1899,
+      "label": "Tessl",
+      "speakers": [
+        "Simon Martinelli"
+      ],
+      "session_title": "Lessons from Spec-driven Development",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "pyYKOLEnsZk",
+      "title": "Hannah Foxwell - The Reinvention of the Dev Team - AI Native DevCon June 2026",
+      "duration_s": 2122,
+      "label": "Tessl",
+      "speakers": [
+        "Hannah Foxwell"
+      ],
+      "session_title": "The Reinvention of the Dev Team",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "ryv0rLrrlOg",
+      "title": "Why Your CTO Is Suddenly Writing Code",
+      "duration_s": 1889,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Rob Zuber"
+      ],
+      "session_title": "Why Your CTO Is Suddenly Writing Code"
+    },
+    {
+      "video_id": "tFffUnSq7VA",
+      "title": "Birgitta Böckeler - State of Play: AI Coding Assistants - AI Native DevCon June 2026",
+      "duration_s": 2522,
+      "label": "Tessl",
+      "speakers": [
+        "Birgitta Böckeler"
+      ],
+      "session_title": "State of Play: AI Coding Assistants",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "tJUAef_dBtU",
+      "title": "Christopher Batey - Building Product Teams in the Age of AI: What We Had to Relearn Every Quarter -",
+      "duration_s": 1863,
+      "label": "Tessl",
+      "speakers": [
+        "Christopher Batey"
+      ],
+      "session_title": "Building Product Teams in the Age of AI: What We Had to Relearn Every Quarter",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "tTcxVv8HHNw",
+      "title": "Lamis Mukta - Learning while you sleep: Beyond memory to dreaming - AI Native DevCon June 2026",
+      "duration_s": 1919,
+      "label": "Tessl",
+      "speakers": [
+        "Lamis Mukta"
+      ],
+      "session_title": "Learning while you sleep: Beyond memory to dreaming",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "uw44gm-LCzU",
+      "title": "Steve Yegge: The Future of AI-Powered Factories",
+      "duration_s": 2271,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Steve Yegge"
+      ],
+      "session_title": "The Future of AI-Powered Factories"
+    },
+    {
+      "video_id": "wuGJNWhUOoE",
+      "title": "Paul Stack - The Humans Architect the System, the AI Writes the Code - AI Native DevCon June 2026",
+      "duration_s": 1876,
+      "label": "Tessl",
+      "speakers": [
+        "Paul Stack"
+      ],
+      "session_title": "​The Humans Architect the System, the AI Writes the Code",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "xHxfeWtkXrM",
+      "title": "Justin Cormack - When Tests Lie: Using Observability to Keep AI Honest - AI Native DevCon June 2026",
+      "duration_s": 1924,
+      "label": "Tessl",
+      "speakers": [
+        "Justin Cormack"
+      ],
+      "session_title": "When Tests Lie: Using Observability to Keep AI Honest",
+      "session_page": "https://sessionize.com/api/v2/24edz0ti/view/All"
+    },
+    {
+      "video_id": "yKoP9E1NL-w",
+      "title": "We Stopped Reading Diffs and Started Verifying Intent",
+      "duration_s": 1826,
+      "label": "AI DevCon NYC 2026",
+      "speakers": [
+        "Ankit Jain"
+      ],
+      "session_title": "We Stopped Reading Diffs and Started Verifying Intent"
+    }
+  ]
+}

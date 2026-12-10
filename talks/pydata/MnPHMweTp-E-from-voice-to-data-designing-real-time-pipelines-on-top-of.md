@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Arina Kostanyan"]
 channel: "PyData"
 duration_min: 24
 published_at: 2026-08-23T07:00:31Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Voice to Data: Designing Real-Time Pipelines on Top of Scraped Sources
 
-**Speaker not identified**
+**Arina Kostanyan**
 
 `PyData` · `PyData` · `2026` · `24 min`
 

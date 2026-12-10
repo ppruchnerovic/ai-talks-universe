@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Amna Jamal"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 33
 published_at: 2026-08-11T13:09:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # A Unified Approach to Building, Running, and Governing AI Agents at Scale
 
-**Speaker not identified**
+**Amna Jamal**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `33 min`
 

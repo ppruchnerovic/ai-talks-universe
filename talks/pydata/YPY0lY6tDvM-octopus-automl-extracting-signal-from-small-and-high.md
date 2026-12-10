@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Nils Haase"]
+speakers: ["Nils Haase", "Andreas Wurl"]
 channel: "PyData"
 duration_min: 29
 published_at: 2026-08-25T18:20:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Octopus AutoML: Extracting Signal from Small and High-Dimensional Data [PyCon DE & PyData 2026]
 
-**Nils Haase**
+**Nils Haase, Andreas Wurl**
 
 `PyData` · `PyData` · `2026` · `29 min`
 

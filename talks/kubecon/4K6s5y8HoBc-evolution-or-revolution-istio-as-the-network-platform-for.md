@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Daniel Grimm", "Mitch Connors"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 27
 published_at: 2026-04-09T05:20:33Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Evolution or Revolution: Istio as the Network Platform for Cloud Nat... Mitch Connors & Daniel Grimm
 
-**Speaker not identified**
+**Daniel Grimm, Mitch Connors**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `27 min`
 

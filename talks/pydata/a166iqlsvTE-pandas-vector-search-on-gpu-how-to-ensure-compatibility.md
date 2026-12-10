@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Aleksandr"]
 channel: "PyData"
 duration_min: 30
 published_at: 2026-08-23T07:00:33Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Pandas + Vector Search on GPU: How to Ensure Compatibility
 
-**Speaker not identified**
+**Aleksandr**
 
 `PyData` · `PyData` · `2026` · `30 min`
 
