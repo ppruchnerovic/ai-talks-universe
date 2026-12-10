@@ -63,7 +63,23 @@ Rules the code enforces (`fetch_supadata_generate`, `select_generate`,
   pays again). `save_misses` keeps that marker: when a caption route's
   verdict replaces a generate failure, the old detail moves to the entry's
   `generate_failed` field. One round, `--limit` talks, same filters and sort
-  as `select()`.
+  as `select()`. **`--video ID`** (repeatable) narrows the run to the named
+  videos, so a paid run buys exactly the talks it was approved for; it never
+  widens these rules (a named members-only video or a talk that is not a miss
+  is still not sent), and an id not in the catalogue stops the run before
+  any request.
+- **Time order:** an exact answer's segments are stably sorted by start
+  before saving. Generate answers carry seam fragments whose offset is
+  earlier than the segment before them (9 of the first 11 talks, up to 24 s
+  back, often repeating a few words); sorting puts each where it was spoken
+  and drops no words.
+- **Transport statuses:** HTTP 407 (a proxy wants credentials) and 408 (the
+  server timed out waiting for the request) are retried like a 5xx on
+  submission and polling and end transient: never a miss, never "job is
+  gone" (which would drop the cached job id and pay again). A 202 without a
+  job id is counted as charged and transient, not "no speech", and leaves an
+  empty `jobId` in the job cache: a later run refuses to submit that talk
+  again and names the cache file, so paying twice takes deleting the entry.
 - **Labels:** `source: "supa-gen"`, `auto_generated: true`, `timing: "exact"`
   only when every segment of the list carries a numeric offset ≥ 0 (a JSON
   `false` is not one; a `null` item is dropped); a list with any segment
@@ -127,7 +143,8 @@ Rules the code enforces (`fetch_supadata_generate`, `select_generate`,
 
 ```bash
 source ~/.bash_profile && cd tools
-.venv/bin/python fetch_transcripts.py --source supadata-generate --min-year 2026 --limit 5
+.venv/bin/python fetch_transcripts.py --source supadata-generate --min-year 2026 --limit 2 \
+    --video VIDEO_ID --video VIDEO_ID
 python3 sync_catalog.py && python3 build_index.py
 ```
 
@@ -135,7 +152,7 @@ python3 sync_catalog.py && python3 build_index.py
 
 | Path | What |
 |---|---|
-| `tools/fetch_transcripts.py` | `GENERATE` … `_gen_header_only` (constants), `generate_credits`, `ledger_path`, `record_spend`, `_gen_pace`, the job cache (`_gen_job_get/_set/_try`, `_gen_jobs_prune`), `_gen_submit`, `_gen_poll`, `fetch_supadata_generate`, `_route_supadata_generate`, `select_generate`, `run_generate`; line numbers in `transcripts.md`'s code map. |
+| `tools/fetch_transcripts.py` | `GENERATE` … `_gen_header_only` (constants), `generate_credits`, `ledger_path`, `record_spend`, `_gen_pace`, the job cache (`_gen_job_get/_set/_try`, `_gen_jobs_prune`), `_gen_submit`, `_gen_poll`, `fetch_supadata_generate`, `_route_supadata_generate`, `video_wanted`, `select_generate`, `run_generate`; line numbers in `transcripts.md`'s code map. |
 | `tools/test_fetch_transcripts.py` | The `supadata-generate` sections and the S7 repair sections at the end of the file: never under other sources, refusals, selection, HTTP shapes, the failure classes, the ledger, a whole run through `main()`, and every review finding as its own check. |
 | `~/.config/ai-talks-universe/credits-YYYY-MM.log` | The month's credit ledger, shared with `refresh_local.sh` (outside the repo). |
 | `~/.cache/ai-talks-universe/supadata-generate-jobs.json` | Accepted jobs not yet on disk (outside the repo). |

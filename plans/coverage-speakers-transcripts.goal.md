@@ -38,6 +38,35 @@ Turn backstop: 60 per session, 40 per milestone.
   (~2,584 credits, not ≤300). S7 built the route without spending; **S8 must
   not spend until the maintainer has answered** which misses to transcribe
   (options A-D in the S7 progress row) and written the answer here.
+  **Maintainer's answer (2026-12-10): option B, Tier 1 only.** S8 generates
+  exactly these 11 videos, 304 min, **622 credits** (2 credits a started
+  minute per video), and no other miss:
+  - code-with-claude (5): `GMIWm5y90xA` opening keynote (96), `tuY2ChJIx48`
+    Beyond the basics with Claude Code (96), `wI0ptqCSL0I` Stop babysitting
+    your agents (76), `7xco5Qd2Oo8` Dario & Daniela Amodei (68), `OFDm3T7pVlc`
+    Building AI-native (58).
+  - the-ai-conference (6): `WfxMx1WgerM` Ion Stoica (50), `GU9msk_eH7w` Peter
+    Norvig (42), `J6eJbzBUk9w` Sergey Levine (30), `Wh2nMuEb83o` Chris Lattner
+    (32), `eC0gKKFa-1M` Emmanuel Ameisen (22), `YOxsU2HBjaI` Yegor
+    Denisov-Blanch (52).
+
+  The other 41 stay misses with their caption detail ("Subtitles are disabled
+  for this video"), which is a fact about the video, so S8's "every 2026 miss
+  ends fetched or with a fact" holds for them. Two of the 41 are re-uploads:
+  `Wiy2TLAij4s` (= `GU9msk_eH7w`, Norvig) and `2DnVMXcOkY4` (= `L0ONcTxWybQ`,
+  AI regulation panel); S8 lists them in `docs/TODO.md` and does not buy them.
+  The fetcher cannot pick videos: `--limit` takes the first N in (priority,
+  longest first) order, which on the-ai-conference would buy the Startup
+  Showdown and the panels. So S8 first adds a repeatable `--video ID` filter
+  (red first, tests in `test_fetch_transcripts.py`) and spends only through
+  it. The 300-credit daily cap still holds (about 3 days of batches); the
+  pilot is the five cheapest of the 11 (`eC0gKKFa-1M`, `J6eJbzBUk9w`,
+  `Wh2nMuEb83o`, `GU9msk_eH7w`, `WfxMx1WgerM`: 176 credits). Any spend beyond
+  these 11 is a new question to the maintainer.
+  **One-time cap exception (maintainer, 2026-12-10):** after day 1 (7 of 11,
+  296 credits), the last four code-with-claude videos (326 credits) are
+  bought the same day, so 2026-12-10 spends the whole 622; the 300-a-day
+  cap applies again afterwards.
 - **D5 Coverage report:** extend `tools/refresh_report.py` (no new tool).
 - **D6 Restricted sites:** S2's research flags robots.txt or terms problems;
   stop and ask before fetching any flagged site. Answered by the maintainer on
@@ -427,25 +456,33 @@ contradict the brief (sync vs async, the same API key).
 /goal Session 8 of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S8` line from the session's gate command run after that commit, row S8 of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message prints the next /goal line (Milestone M3) from the goal file. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
 
 Bullets:
-- Before spending: print the 2026 misses that qualify (not goto members-only)
-  and the expected cost, then proceed: the spend is pre-approved (D4).
-- `--probe`, then a pilot with `--limit 5`; check the files' labels and the
-  ledger; then the rest in `--limit`-capped batches up to the 300-credit daily cap.
-- Every 2026 miss ends fetched or with a `detail` that is a fact about the video.
+- First, red first: add a repeatable `--video ID` filter to
+  `fetch_transcripts.py` (only those videos are candidates; an ID not in the
+  catalogue is an error, not a silent skip), tests in
+  `test_fetch_transcripts.py`. D4's answer: the spend goes only through it.
+- Before spending: print D4's 11 Tier 1 videos and the expected cost (622
+  credits), then proceed: that spend is approved (D4, 2026-12-10).
+- `--probe`, then the pilot: D4's five cheapest, with `--video` and `--limit 5`;
+  check the files' labels and the ledger; then the other six in
+  `--video`/`--limit` batches up to the 300-credit daily cap.
+- Every 2026 miss ends fetched or with a `detail` that is a fact about the
+  video; the 41 misses D4 does not buy keep their caption detail.
 - `IDEM`, `refresh_docs.py`; update the `docs/STATE.md` state table (speaker and
   transcript coverage, credits this month); add a dated write-up to
   `docs/HISTORY.md`; add `docs/TODO.md` lines for anything left.
 - uitest; record the check and skip counts.
 
-Proof commands: `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → the 2026 transcript gap equals members-only plus documented generate failures.
+Proof commands: `cd tools && python3 test_fetch_transcripts.py` → pass; `IDEM` → exit 0; `cd tools && python3 refresh_report.py` → the 2026 transcript gap equals members-only (18) plus the 41 unbought caption-disabled misses (D4) plus documented generate failures.
 Gate:
 ```
-GATE --unit S8 --base <S7 done commit> \
-  --scope "data/** talks/** docs/** README.md CHANGELOG.md specs/** plans/**" \
-  --fast "<IDEM>" --full "<FULL>" --baseline .lh/baseline.txt
+GATE --unit S8 --base <S7 done commit> --red <red commit> \
+  --scope "tools/fetch_transcripts.py tools/test_fetch_transcripts.py data/** talks/** docs/** README.md CHANGELOG.md specs/** plans/**" \
+  --tests "tools/test_fetch_transcripts.py" \
+  --fast "<IDEM> && cd tools && python3 test_fetch_transcripts.py" --full "<FULL>" --baseline .lh/baseline.txt
 ```
-Red first: no. Review wave: milestone only.
-Stop and ask if: the spend would pass 300 credits in a day; more than 20% of
+Red first: yes (the `--video` filter, D4 2026-12-10). Review wave: milestone only.
+Stop and ask if: the spend would pass 300 credits in a day or touch a video
+outside D4's 11 (622 credits in all); more than 20% of
 generate calls fail.
 Manual QA after this session: check two `supa-gen`
 transcripts against their videos.
@@ -460,3 +497,25 @@ Gate: as M1, with `--unit M3`, the union of the S1-S8 scopes plus
 `--review .lh/M3.criteria.md`.
 Also: a final Lessons cleanup;
 `python3 ~/.claude/skills/long-horizon/scripts/calibrate.py --retro plans/coverage-speakers-transcripts.progress.md`.
+
+## Session 5b: devoxx, berkeley-agentic-ai-summit (D2 leftovers)   (est. 60k, branch `feat/agenda-devoxx-berkeley`)
+
+Run only after the S1-S8 stack is merged into `main`; branch from `main` (D1).
+Before it runs: a bead under `atu-viu` with `metadata.unit = S5b`, and an
+`S5b` case in `atu-bd-loop`'s `unit_cfg` (scope, tests and fast as S3).
+
+/goal Session 5b of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S5b` line from the session's gate command run after that commit, row S5b of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message summarises the result. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+
+Bullets: as Session 3, for devoxx (cfp.dev `/api/public/talks`, nine 2026
+events; titles decorated "… By Speaker" and "[VDBUH2026] Speaker: Title", so
+the decorations are stripped only with a checked speaker, as S3-S5 did) and
+berkeley-agentic-ai-summit (the Berkeley RDI summit page, inline YouTube ids:
+a video id on the page pairs a session with a talk directly, no title match
+needed). Re-measure first: on 2026-12-10 (before the merge with `main`) the
+2026 speaker gaps were devoxx 30 of 161 and berkeley-agentic-ai-summit 27 of
+159; after the merge, re-check D2's ≥25 list (`refresh_report.py`) and add
+any new conference to this row or to a written reason.
+Proof commands and gate: as Session 3, with `--unit S5b --base <main after the merge>`.
+Red first: no. Review wave: milestone only (none left: the maintainer decides
+whether S5b gets one).
+Stop and ask if: as Session 3.

@@ -458,6 +458,9 @@ def _supadata_get(url: str, key: str, pace=None) -> tuple[int, dict]:
                 # --workers 32 every request in flight at that moment went with
                 # it.
                 raise AccountError(f"supadata: {why}")
+            if e.code in TRANSPORT_HTTP:
+                last = e          # about the path to Supadata, not the video
+                continue
             if e.code < 500:
                 raise LookupError(f"supadata: HTTP {e.code} {_error_body(e)}")
             last = e
@@ -602,6 +605,11 @@ GEN_MIN_INTERVAL = 1.0
 CONFIG_DIR = (Path(os.environ["ATU_ENV_FILE"]).expanduser().parent
               if os.environ.get("ATU_ENV_FILE")
               else Path.home() / ".config" / "ai-talks-universe")
+
+# HTTP statuses about the path to Supadata, never about a video: a proxy that
+# wants credentials, a request the server timed out waiting for. Retried, then
+# transient; never a miss, and never "job is gone" while polling.
+TRANSPORT_HTTP = (407, 408)
 
 # Accepted generate jobs, by video id, outside the repo like every other HTTP
 # cache: a job survives an interrupt or a failed poll, and the next run polls
@@ -776,6 +784,12 @@ def _gen_submit(video_id: str, key: str) -> tuple[int, dict]:
                     print(f"   (supadata: {why} — dropping that route for this run)")
                 _supadata_off.append(why)
                 raise AccountError(f"supadata: {why}")
+            if e.code in TRANSPORT_HTTP:
+                # Nothing was processed: a proxy wanted credentials (407) or
+                # Supadata gave up waiting for the request (408). Not charged,
+                # not about the video: retried like a 5xx.
+                last = e
+                continue
             if e.code < 500:
                 raise LookupError(f"{GENERATE_FAILED}HTTP {e.code} {_error_body(e)}")
             last = e
@@ -853,6 +867,12 @@ def fetch_supadata_generate(video_id: str, key: str,
     every one of those says it came from generate.
     """
     job = _gen_job_get(video_id)
+    if job == "":
+        # An earlier run's 202 came without a job id: it was charged, and a
+        # new request would buy the talk again. Paying again is a choice.
+        raise TransientError(f"supadata generate: an earlier request was accepted (202) "
+                             f"without a job id and charged; remove {video_id} from "
+                             f"{GEN_JOBS} to pay again")
     if job:
         print(f"   ({video_id}: resuming generate job {job}, nothing charged again)")
         status, data = 202, {"jobId": job}
@@ -861,6 +881,13 @@ def fetch_supadata_generate(video_id: str, key: str,
         if status == 202 and data.get("jobId"):
             job = str(data["jobId"])
             _gen_job_try(video_id, job)
+        elif status == 202:
+            # Accepted (and so counted as charged by _gen_submit) but with no
+            # job to poll: there is no result yet, so no verdict either. The
+            # cache keeps an empty id so a rerun does not buy it again.
+            _gen_job_try(video_id, "")
+            raise TransientError("supadata generate: accepted (202) without a job id; "
+                                 "counted as charged, not resent")
     if status == 202 and job:
         try:
             data = _gen_poll(job, key)
@@ -916,6 +943,10 @@ def fetch_supadata_generate(video_id: str, key: str,
                          "text": text})
     if not segments:
         raise LookupError(f"{GENERATE_FAILED}empty transcript")
+    # Generate answers carry seam fragments whose offset is earlier than the
+    # segment before them (9 of the first 11 talks, up to 24 s back). A stable
+    # sort puts each where it was spoken and drops no words.
+    segments.sort(key=lambda s: s["start"])
     return segments, lang, "exact"
 
 
@@ -1260,11 +1291,23 @@ def save(t: dict, segments, lang, generated, timing, source) -> int:
     return words
 
 
+def video_wanted(vid: str, args) -> bool:
+    """--video narrows a run to the named videos; it never widens one.
+
+    Every other rule of select() and select_generate() still applies, so a
+    named members-only video or a talk that is not a miss is still not bought.
+    """
+    videos = getattr(args, "videos", None)
+    return not videos or vid in videos
+
+
 def select(talks: list[dict], args, misses: dict) -> list[dict]:
     out = []
     for t in talks:
         if not atu.is_youtube_id(t["id"]):
             continue                      # an InfoQ-only talk: no video to fetch from
+        if not video_wanted(t["id"], args):
+            continue
         if args.only and t["conference"] not in args.only:
             continue
         if args.priority and t["priority"] > args.priority:
@@ -1297,6 +1340,8 @@ def select_generate(talks: list[dict], args, misses: dict) -> list[dict]:
     for t in talks:
         miss = misses.get(t["id"])
         if miss is None or not atu.is_youtube_id(t["id"]):
+            continue
+        if not video_wanted(t["id"], args):
             continue
         detail = str(miss.get("detail") or "")
         if MEMBERS_ONLY in detail:
@@ -1473,6 +1518,9 @@ def main() -> None:
     ap.add_argument("--min-duration", type=int, default=0, metavar="MINUTES")
     atu.add_year_args(ap)
     ap.add_argument("--limit", type=int, help="only attempt the first N talks")
+    ap.add_argument("--video", action="append", dest="videos", default=[], metavar="ID",
+                    help="only this video id; repeatable. An id not in the catalogue "
+                         "is an error. Narrows the other filters, never widens them")
     ap.add_argument("--workers", type=int, default=None,
                     help="parallel fetches (default: one per egress identity, min 2, "
                          f"max 8; {OFF_IP_WORKERS} for --source supadata/kome, which "
@@ -1501,6 +1549,11 @@ def main() -> None:
     args = ap.parse_args()
 
     talks = atu.load_talks()
+    if args.videos:
+        known = {t["id"] for t in talks}
+        unknown = [v for v in args.videos if v not in known]
+        if unknown:
+            sys.exit(f"--video: not in the catalogue: {', '.join(unknown)}")
     atu.TRANSCRIPTS.mkdir(parents=True, exist_ok=True)
     # `misses` is what _misses.json holds and is always loaded whole, so every
     # write keeps the entries this run never touched. `--retry-misses` changes
