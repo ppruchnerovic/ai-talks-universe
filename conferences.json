@@ -21,7 +21,8 @@
       "priority": 1,
       "min_duration": 240,
       "sources": [
-        {"type": "channel", "url": "https://www.youtube.com/@aiDotEngineer/videos", "label": "AI Engineer", "first": 900}
+        {"type": "channel", "url": "https://www.youtube.com/@aiDotEngineer/videos", "label": "AI Engineer", "first": 900},
+        {"type": "videos", "seed": "ai-engineer-2026.json", "url": "https://ai.engineer/worldsfair/2026/sessions.json", "label": "AI Engineer", "year": 2026}
       ]
     },
     {
@@ -81,7 +82,8 @@
       "min_duration": 240,
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLfmfepa7S6EM", "label": "AI DevCon NYC 2026", "year": 2026},
-        {"type": "channel", "url": "https://www.youtube.com/@tessl-ai/videos", "label": "Tessl", "first": 300}
+        {"type": "channel", "url": "https://www.youtube.com/@tessl-ai/videos", "label": "Tessl", "first": 300},
+        {"type": "videos", "seed": "ai-devcon-tessl-2026.json", "url": "https://sessionize.com/api/v2/dcbso6w5/view/All", "label": "Tessl", "year": 2026}
       ]
     },
     {
@@ -129,7 +131,8 @@
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl", "label": "MCP Dev Summit NA 2026", "year": 2026},
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdjEl2jZif3XgtTgvNDpJFlO", "label": "MCP Dev Summit Europe 2025", "year": 2025},
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdigAsQ_GMzcPyXaZOeLG04L", "label": "MCP Developers Summit 2025", "year": 2025}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdigAsQ_GMzcPyXaZOeLG04L", "label": "MCP Developers Summit 2025", "year": 2025},
+        {"type": "videos", "seed": "mcp-dev-summit-2026.json", "url": "https://mcpdevsummitna26.sched.com/list/descriptions/", "label": "MCP Dev Summit NA 2026", "year": 2026}
       ]
     },
     {
@@ -159,7 +162,8 @@
       "priority": 2,
       "min_duration": 300,
       "sources": [
-        {"type": "channel", "url": "https://www.youtube.com/@tmls-ai/videos", "label": "MLOps World / TMLS", "first": 700}
+        {"type": "channel", "url": "https://www.youtube.com/@tmls-ai/videos", "label": "MLOps World / TMLS", "first": 700},
+        {"type": "videos", "seed": "mlops-world-tmls-2026.json", "url": "https://www.torontomachinelearning.com/speakers/", "label": "MLOps World / TMLS", "year": 2026}
       ]
     },
     {
@@ -175,7 +179,8 @@
       "match": "Ray Summit|RaySummit",
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLzTswPQNepXnD-PksryocyeOPdK6CyZw6", "label": "Ray Summit 2025 keynotes", "year": 2025},
-        {"type": "channel", "url": "https://www.youtube.com/@anyscale/videos", "label": "Anyscale", "first": 400}
+        {"type": "channel", "url": "https://www.youtube.com/@anyscale/videos", "label": "Anyscale", "first": 400},
+        {"type": "videos", "seed": "ray-summit-2026.json", "url": "https://www.anyscale.com/ray-summit/2026", "label": "Anyscale", "year": 2026}
       ]
     },
     {
@@ -204,7 +209,8 @@
       "min_duration": 600,
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLGVZCDnMOq0qmerwB1eITnr5AfYRGm0DF", "label": "PyData Global 2025", "year": 2025},
-        {"type": "channel", "url": "https://www.youtube.com/@PyDataTV/videos", "label": "PyData", "first": 600}
+        {"type": "channel", "url": "https://www.youtube.com/@PyDataTV/videos", "label": "PyData", "first": 600},
+        {"type": "videos", "seed": "pydata-2026.json", "url": "https://pretalx.pycon.am/pydata-pycon-2026/schedule/", "label": "PyData", "year": 2026}
       ]
     },
     {
@@ -218,7 +224,8 @@
       "priority": 2,
       "min_duration": 240,
       "sources": [
-        {"type": "channel", "url": "https://www.youtube.com/@aiconference/videos", "label": "The AI Conference", "first": 400}
+        {"type": "channel", "url": "https://www.youtube.com/@aiconference/videos", "label": "The AI Conference", "first": 400},
+        {"type": "videos", "seed": "the-ai-conference-2026.json", "url": "https://agenda.aiconference.com/?embedded=1", "label": "The AI Conference", "year": 2026}
       ]
     },
     {
@@ -262,7 +269,8 @@
       "priority": 2,
       "min_duration": 300,
       "sources": [
-        {"type": "channel", "url": "https://www.youtube.com/c/DataCouncil/videos", "label": "Data Council / AI Council", "first": 500}
+        {"type": "channel", "url": "https://www.youtube.com/c/DataCouncil/videos", "label": "Data Council / AI Council", "first": 500},
+        {"type": "videos", "seed": "ai-council-2026.json", "url": "https://www.aicouncil.com/past-events/2026", "label": "Data Council / AI Council", "year": 2026}
       ]
     },
     {
@@ -349,7 +357,8 @@
       "min_duration": 600,
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLj6h78yzYM2MXCOWSN9CqqID6OOvF7wxL", "label": "KubeCon EU 2026", "year": 2026},
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLj6h78yzYM2PnalRBhPCbxEm_rup1b3X0", "label": "Cloud Native AI + Kubeflow Day 2026", "year": 2026}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLj6h78yzYM2PnalRBhPCbxEm_rup1b3X0", "label": "Cloud Native AI + Kubeflow Day 2026", "year": 2026},
+        {"type": "videos", "seed": "kubecon-2026.json", "url": "https://kccnceu2026.sched.com/list/descriptions/", "label": "KubeCon EU 2026", "year": 2026}
       ]
     },
     {
@@ -367,7 +376,8 @@
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6oII-dLqw9vpif0U_kTycj6", "label": "AI_dev Europe 2024", "year": 2024, "scope": "all"},
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6qDStieLBJLajZMcQVgwlxA", "label": "AI.dev 2023", "year": 2023, "scope": "all"},
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi", "label": "Open Source Summit + ELC NA 2026", "year": 2026},
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6qKwLt8A787ggMLHNivOHve", "label": "Open Source Summit EU 2025", "year": 2025}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6qKwLt8A787ggMLHNivOHve", "label": "Open Source Summit EU 2025", "year": 2025},
+        {"type": "videos", "seed": "lf-ai-dev-2026.json", "url": "https://osselcna2026.sched.com/list/descriptions/", "label": "Open Source Summit + ELC NA 2026", "year": 2026}
       ]
     },
     {

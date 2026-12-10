@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Andrew Zigler"]
 channel: "AI Council"
 duration_min: 41
 published_at: 2026-06-17T22:23:04Z
@@ -21,7 +21,7 @@ transcript: true
 
 # 5 Lessons from the Classroom for Evaluating Agents | Dev Interrupted
 
-**Speaker not identified**
+**Andrew Zigler**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `41 min`
 

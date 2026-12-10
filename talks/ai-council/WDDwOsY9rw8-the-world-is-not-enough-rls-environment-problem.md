@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Thais Castello Branco", "Vincent Weisser", "Nic Ouporov", "Sarah Catanzaro"]
 channel: "AI Council"
 duration_min: 46
 published_at: 2026-06-16T17:00:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The World Is Not Enough: RL’s Environment Problem
 
-**Speaker not identified**
+**Thais Castello Branco, Vincent Weisser, Nic Ouporov, Sarah Catanzaro**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `46 min`
 

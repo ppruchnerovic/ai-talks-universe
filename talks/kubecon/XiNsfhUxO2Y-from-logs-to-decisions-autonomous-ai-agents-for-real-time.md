@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Willem Berroubache"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 18
 published_at: 2026-04-09T05:17:23Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Logs to Decisions: Autonomous AI Agents for Real-Time Kubernetes Threat R... Willem Berroubache
 
-**Speaker not identified**
+**Willem Berroubache**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `18 min`
 

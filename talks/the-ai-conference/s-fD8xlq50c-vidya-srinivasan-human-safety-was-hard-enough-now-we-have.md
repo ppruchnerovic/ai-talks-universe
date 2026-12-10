@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Vidya Srinivasan"]
 channel: "The AI Conference™"
 duration_min: 24
 published_at: 2026-10-13T19:44:20Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Vidya Srinivasan: Human Safety Was Hard Enough. Now We Have Agents.
 
-**Speaker not identified**
+**Vidya Srinivasan**
 
 `The AI Conference` · `The AI Conference` · `2026` · `24 min`
 

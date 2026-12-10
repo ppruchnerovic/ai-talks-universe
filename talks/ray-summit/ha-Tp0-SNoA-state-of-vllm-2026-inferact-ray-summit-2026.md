@@ -7,7 +7,7 @@ conference_name: "Ray Summit (Anyscale)"
 category: "Practitioner AI conferences"
 edition: "Anyscale"
 year: 2026
-speakers: []
+speakers: ["Woosuk Kwon", "Zachary Xi"]
 channel: "Anyscale"
 duration_min: 30
 published_at: 2026-09-17T16:07:46Z
@@ -21,7 +21,7 @@ transcript: true
 
 # State of vLLM 2026 | Inferact | Ray Summit 2026
 
-**Speaker not identified**
+**Woosuk Kwon, Zachary Xi**
 
 `Ray Summit (Anyscale)` · `Anyscale` · `2026` · `30 min`
 

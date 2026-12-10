@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Ari Morcos"]
 channel: "The AI Conference™"
 duration_min: 25
 published_at: 2026-10-07T22:53:23Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Ari Morcos: Data Quality is The Compute Multiplier
 
-**Speaker not identified**
+**Ari Morcos**
 
 `The AI Conference` · `The AI Conference` · `2026` · `25 min`
 

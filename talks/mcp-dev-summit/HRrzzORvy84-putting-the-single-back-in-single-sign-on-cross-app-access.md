@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: ["Paul Carleton", "Max Gerber"]
+speakers: ["Max Gerber", "Paul Carleton"]
 channel: "Agentic AI Foundation"
 duration_min: 28
 published_at: 2026-04-13T23:16:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Putting the Single Back in Single Sign-On: Cross-App Access for MCP - Paul Carleton & Max Gerber
 
-**Paul Carleton, Max Gerber**
+**Max Gerber, Paul Carleton**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `28 min`
 

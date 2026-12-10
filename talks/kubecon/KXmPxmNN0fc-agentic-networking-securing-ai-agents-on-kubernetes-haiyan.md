@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Haiyan Meng"]
+speakers: ["Evaline Ju", "Haiyan Meng"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 26
 published_at: 2026-04-09T05:24:09Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Agentic Networking: Securing AI Agents on Kubernetes - Haiyan Meng, Google & Evaline Ju, IBM
 
-**Haiyan Meng**
+**Evaline Ju, Haiyan Meng**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `26 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Geoff Works"]
 channel: "The AI Conference™"
 duration_min: 24
 published_at: 2026-10-07T16:35:09Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Geoff Works: The Million-Dollar Pilot Trap: Why Most AI Agents Never Scale
 
-**Speaker not identified**
+**Geoff Works**
 
 `The AI Conference` · `The AI Conference` · `2026` · `24 min`
 

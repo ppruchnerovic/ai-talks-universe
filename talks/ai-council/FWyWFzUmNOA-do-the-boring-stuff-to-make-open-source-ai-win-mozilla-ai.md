@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["John Dickerson"]
 channel: "AI Council"
 duration_min: 25
 published_at: 2026-06-21T18:12:03Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Do the Boring Stuff to Make Open Source AI Win | Mozilla.ai
 
-**Speaker not identified**
+**John Dickerson**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `25 min`
 

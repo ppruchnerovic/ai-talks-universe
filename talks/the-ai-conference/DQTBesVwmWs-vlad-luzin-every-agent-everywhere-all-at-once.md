@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Vlad Luzin"]
 channel: "The AI Conference™"
 duration_min: 25
 published_at: 2026-10-13T17:58:27Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Vlad Luzin: Every Agent, Everywhere, All at Once
 
-**Speaker not identified**
+**Vlad Luzin**
 
 `The AI Conference` · `The AI Conference` · `2026` · `25 min`
 

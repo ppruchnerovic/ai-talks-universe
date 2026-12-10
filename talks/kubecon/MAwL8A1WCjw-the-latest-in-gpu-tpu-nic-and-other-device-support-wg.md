@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Patrick Ohly", "John Belamaric"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 32
 published_at: 2026-04-09T05:24:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Latest in GPU, TPU, NIC and Other Device Support - WG Device Ma... John Belamaric & Patrick Ohly
 
-**Speaker not identified**
+**Patrick Ohly, John Belamaric**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `32 min`
 

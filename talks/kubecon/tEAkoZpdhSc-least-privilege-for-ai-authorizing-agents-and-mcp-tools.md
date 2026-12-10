@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Nina Polshakova", "Luc Chmielowski"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 27
 published_at: 2026-04-09T05:27:22Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Least-Privilege for AI: Authorizing Agents and MCP Tools with A... Luc Chmielowski & Nina Polshakova
 
-**Speaker not identified**
+**Nina Polshakova, Luc Chmielowski**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `27 min`
 

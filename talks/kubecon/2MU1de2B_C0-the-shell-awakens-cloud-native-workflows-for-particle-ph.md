@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Raulian-Ionut Chiorescu", "Hannes Hansen"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 30
 published_at: 2026-04-09T05:21:40Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Shell Awakens: Cloud Native Workflows for Particle Ph... Raulian-Ionut Chiorescu & Hannes Hansen
 
-**Speaker not identified**
+**Raulian-Ionut Chiorescu, Hannes Hansen**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `30 min`
 

@@ -223,10 +223,10 @@ def claim_for_infoq(videos: dict, found: list[dict]) -> tuple[list[dict], int]:
     infoq.py de-duplicates at fetch time, against the channel as it was that
     day. InfoQ posts to its channel months after the presentation page goes
     up, so a talk fetched as `iq-…` can later appear under a YouTube id — and
-    without this it stayed a permanent second record. The match is the same
-    title match infoq.py makes; on a hit the YouTube record gets what the page
-    gave (abstract, speakers, edition, links) and the transcript file, and the
-    iq- record is not emitted. Idempotent: next run finds the video already
+    without this it stayed a permanent second record. The match is the one
+    infoq.py makes (a hand-checked `YOUTUBE_ALIASES` pair, else the title); on
+    a hit the YouTube record gets what the page gave (abstract, speakers,
+    edition, links) and the transcript file, and the iq- record is not emitted. Idempotent: next run finds the video already
     claimed and the iq- record still absent.
     """
     import infoq
@@ -234,7 +234,8 @@ def claim_for_infoq(videos: dict, found: list[dict]) -> tuple[list[dict], int]:
     by_key = infoq.catalog_index({"videos": videos})
     kept, claimed = [], 0
     for rec in found:
-        vid = infoq.match_existing(infoq.title_key(rec["title"]), by_key)
+        slug = rec["video_id"].removeprefix(atu.INFOQ_ID_PREFIX)
+        vid = infoq.match_presentation(slug, infoq.title_key(rec["title"]), by_key, videos)
         if not vid:
             kept.append(rec)
             continue
@@ -433,7 +434,7 @@ platform platforms tools tooling infrastructure production scale scaling practic
 chief head officer director manager managers lead leads staff product products operations business
 strategy team teams needs architect architects founder founders ceo cto cio vp president senior
 principal engineer engineers scientist scientists analyst analytics advisor advocate evangelist member
-members professor assistant associate web hours speech
+members professor assistant associate web hours speech showdown
 """.split())
 
 PARTICLES = {"van", "von", "de", "der", "den", "del", "di", "da", "le", "la", "el", "bin",

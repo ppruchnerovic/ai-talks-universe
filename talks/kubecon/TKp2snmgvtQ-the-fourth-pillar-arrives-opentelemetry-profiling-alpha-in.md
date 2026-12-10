@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Felix Geisendörfer", "Florian Lehner"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 34
 published_at: 2026-04-09T05:19:53Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Fourth Pillar Arrives: OpenTelemetry Profiling Alpha in A... Felix Geisendörfer & Florian Lehner
 
-**Speaker not identified**
+**Felix Geisendörfer, Florian Lehner**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `34 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Patrick Chanezon", "Jay Gordon"]
 channel: "AI Native Dev"
 duration_min: 33
 published_at: 2026-11-06T21:51:55Z
@@ -21,7 +21,7 @@ transcript: true
 
 # AI Agents Are Your New Users
 
-**Speaker not identified**
+**Patrick Chanezon, Jay Gordon**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `33 min`
 

@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Karthik Guruswamy"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 29
 published_at: 2026-08-11T13:10:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Modeling and Inferencing Customer Intent from Event Sequences: From Glass-box to Transformers
 
-**Speaker not identified**
+**Karthik Guruswamy**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `29 min`
 

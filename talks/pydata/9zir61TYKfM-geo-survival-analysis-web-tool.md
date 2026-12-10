@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Iaroslav"]
 channel: "PyData"
 duration_min: 40
 published_at: 2026-08-23T07:00:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # GEO Survival Analysis Web Tool
 
-**Speaker not identified**
+**Iaroslav**
 
 `PyData` · `PyData` · `2026` · `40 min`
 

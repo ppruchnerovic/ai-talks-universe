@@ -1,0 +1,130 @@
+{
+  "conference": "ray-summit",
+  "channel": "Anyscale",
+  "label": "Anyscale",
+  "year": 2026,
+  "source": "https://www.anyscale.com/ray-summit/2026",
+  "generated_at": "2026-12-09T08:17:03+00:00",
+  "count": 11,
+  "videos": [
+    {
+      "video_id": "7fCwq7pIrkA",
+      "title": "Ray and MAI-Thinking-1 | Microsoft AI | Ray Summit 2026",
+      "duration_s": 1682,
+      "label": "Anyscale",
+      "speakers": [
+        "Shaowei Su"
+      ],
+      "session_title": "Ray and MAI-Thinking-1"
+    },
+    {
+      "video_id": "HQe__iv2m68",
+      "title": "AMD and vLLM: What's New | AMD | Ray Summit 2026",
+      "duration_s": 1938,
+      "label": "Anyscale",
+      "speakers": [
+        "Douglas Lehr"
+      ],
+      "session_title": "AMD and vLLM: What's New",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
+    },
+    {
+      "video_id": "M7fbxwBSIeI",
+      "title": "TorchSpec: Speculative Decoding Training at Scale | Together AI | Ray Summit 2026",
+      "duration_s": 1832,
+      "label": "Anyscale",
+      "speakers": [
+        "Fred Wang"
+      ],
+      "session_title": "TorchSpec: Speculative Decoding Training at Scale",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
+    },
+    {
+      "video_id": "RqKFVTWx_Qo",
+      "title": "Serving vLLM on Agentic Production Workloads | Inferact | Ray Summit 2026",
+      "duration_s": 2195,
+      "label": "Anyscale",
+      "speakers": [
+        "Yifan Qiao",
+        "Zijing Liu"
+      ],
+      "session_title": "Serving vLLM on Agentic Production Workloads",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
+    },
+    {
+      "video_id": "eu1R58lqfDc",
+      "title": "Training Frontier Knowledge Work Agents: A 397B Open Recipe with SkyRL | Mercor | Ray Summit 2026",
+      "duration_s": 2325,
+      "label": "Anyscale",
+      "speakers": [
+        "Edward Hu"
+      ],
+      "session_title": "Training Frontier Knowledge Work Agents: A 397B Open Recipe with SkyRL"
+    },
+    {
+      "video_id": "ha-Tp0-SNoA",
+      "title": "State of vLLM 2026 | Inferact | Ray Summit 2026",
+      "duration_s": 1829,
+      "label": "Anyscale",
+      "speakers": [
+        "Woosuk Kwon",
+        "Zachary Xi"
+      ],
+      "session_title": "State of vLLM 2026",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
+    },
+    {
+      "video_id": "kOMAMEhM_Ag",
+      "title": "Highly Compressed Gemma Models with Custom Quantization-Aware Training | DeepMind | Ray Summit 2026",
+      "duration_s": 1523,
+      "label": "Anyscale",
+      "speakers": [
+        "Sara Smoot"
+      ],
+      "session_title": "Highly Compressed Gemma Models with Custom Quantization-Aware Training",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
+    },
+    {
+      "video_id": "oyUbrX8ZF54",
+      "title": "Performant Training for All Workstreams | Latitude AI | Ray Summit 2026",
+      "duration_s": 1675,
+      "label": "Anyscale",
+      "speakers": [
+        "Krishna Toshniwal"
+      ],
+      "session_title": "Performant Training for All Workstreams"
+    },
+    {
+      "video_id": "q7lyd0womDU",
+      "title": "Serving vLLM on Intel GPUs, CPUs, and Gaudi | Intel | Ray Summit 2026",
+      "duration_s": 1870,
+      "label": "Anyscale",
+      "speakers": [
+        "Chendi Xue"
+      ],
+      "session_title": "Serving vLLM on Intel GPUs, CPUs, and Gaudi",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
+    },
+    {
+      "video_id": "yHuR4iRe73Q",
+      "title": "NVIDIA and vLLM Full-Stack Collaboration for DeepSeek and MiniMax Performance | Ray Summit 2026",
+      "duration_s": 1370,
+      "label": "Anyscale",
+      "speakers": [
+        "Siyuan Fu"
+      ],
+      "session_title": "NVIDIA and vLLM Full-Stack Collaboration for DeepSeek and MiniMax Performance",
+      "session_page": "https://vllm.ai/events/vllm-conference/2026"
+    },
+    {
+      "video_id": "zPyKc7_fbW8",
+      "title": "Why Current AI Cannot Truly See the World | Elorian AI | Ray Summit 2026",
+      "duration_s": 1919,
+      "label": "Anyscale",
+      "speakers": [
+        "Andrew Dai"
+      ],
+      "session_title": "Why Current AI Cannot Truly See the World"
+    }
+  ]
+}

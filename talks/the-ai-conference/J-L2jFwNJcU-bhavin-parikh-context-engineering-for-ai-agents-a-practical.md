@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Bhavin Parikh"]
 channel: "The AI Conference™"
 duration_min: 29
 published_at: 2026-10-07T20:00:25Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Bhavin Parikh: Context Engineering for AI Agents: A Practical Architecture for Production Systems
 
-**Speaker not identified**
+**Bhavin Parikh**
 
 `The AI Conference` · `The AI Conference` · `2026` · `29 min`
 

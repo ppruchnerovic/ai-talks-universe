@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Ankit Yadav"]
 channel: "The AI Conference™"
 duration_min: 10
 published_at: 2026-10-07T23:08:05Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Ankit Yadav: The Shared Layer above Your Coding Agents
 
-**Speaker not identified**
+**Ankit Yadav**
 
 `The AI Conference` · `The AI Conference` · `2026` · `10 min`
 

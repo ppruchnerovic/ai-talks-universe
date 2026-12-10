@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Brandon Waselnuk"]
 channel: "The AI Conference™"
 duration_min: 24
 published_at: 2026-10-13T18:28:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Brandon Waselnuk: Your agents lack context: Here’s how to fix “You’re absolutely right!”
 
-**Speaker not identified**
+**Brandon Waselnuk**
 
 `The AI Conference` · `The AI Conference` · `2026` · `24 min`
 

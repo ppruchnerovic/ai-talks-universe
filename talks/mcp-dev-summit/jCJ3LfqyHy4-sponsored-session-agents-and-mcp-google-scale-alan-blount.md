@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: ["Alan Blount", "Vaibhav Katkade"]
+speakers: ["Vaibhav Katkade", "Alan Blount"]
 channel: "Agentic AI Foundation"
 duration_min: 26
 published_at: 2026-04-13T23:18:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Sponsored Session: Agents and MCP @ Google Scale - Alan Blount & Vaibhav Katkade, Google Cloud
 
-**Alan Blount, Vaibhav Katkade**
+**Vaibhav Katkade, Alan Blount**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `26 min`
 

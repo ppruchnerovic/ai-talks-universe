@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Steve Yegge"]
 channel: "AI Native Dev"
 duration_min: 38
 published_at: 2026-11-07T21:50:45Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Steve Yegge: The Future of AI-Powered Factories
 
-**Speaker not identified**
+**Steve Yegge**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `38 min`
 

@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Thena Sasitharan"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 30
 published_at: 2026-08-11T13:10:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Leading AI Change — The Human Side of Responsible Deployment
 
-**Speaker not identified**
+**Thena Sasitharan**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `30 min`
 

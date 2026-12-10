@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Hamza Oza"]
 channel: "AI Native Dev"
 duration_min: 29
 published_at: 2026-11-07T17:16:34Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Automating Design Quality in the Dark Factory
 
-**Speaker not identified**
+**Hamza Oza**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `29 min`
 

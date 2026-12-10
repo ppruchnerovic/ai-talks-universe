@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Sudeep Das"]
 channel: "The AI Conference™"
 duration_min: 29
 published_at: 2026-10-07T22:18:22Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Sudeep Das: From Recommendations to Agents: Building Goal-Driven Consumer AI at DoorDash
 
-**Speaker not identified**
+**Sudeep Das**
 
 `The AI Conference` · `The AI Conference` · `2026` · `29 min`
 

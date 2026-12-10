@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Rick Crane"]
 channel: "The AI Conference™"
 duration_min: 25
 published_at: 2026-10-07T20:00:51Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Rick Crane: Why Your AI Keeps Getting It Wrong: The Semantic Backbone Fix
 
-**Speaker not identified**
+**Rick Crane**
 
 `The AI Conference` · `The AI Conference` · `2026` · `25 min`
 

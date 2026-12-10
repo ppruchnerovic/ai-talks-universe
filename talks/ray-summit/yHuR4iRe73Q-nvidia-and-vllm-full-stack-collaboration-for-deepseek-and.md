@@ -7,7 +7,7 @@ conference_name: "Ray Summit (Anyscale)"
 category: "Practitioner AI conferences"
 edition: "Anyscale"
 year: 2026
-speakers: []
+speakers: ["Siyuan Fu"]
 channel: "Anyscale"
 duration_min: 23
 published_at: 2026-09-17T16:06:59Z
@@ -21,7 +21,7 @@ transcript: true
 
 # NVIDIA and vLLM Full-Stack Collaboration for DeepSeek and MiniMax Performance | Ray Summit 2026
 
-**Speaker not identified**
+**Siyuan Fu**
 
 `Ray Summit (Anyscale)` · `Anyscale` · `2026` · `23 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Jon Pappas"]
 channel: "The AI Conference™"
 duration_min: 23
 published_at: 2026-10-13T18:15:57Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Jon Pappas: Beyond the Benchmark: Building for the Complexity of Real Marketplaces
 
-**Speaker not identified**
+**Jon Pappas**
 
 `The AI Conference` · `The AI Conference` · `2026` · `23 min`
 

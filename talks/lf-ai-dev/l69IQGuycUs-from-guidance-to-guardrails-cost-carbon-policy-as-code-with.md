@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Machiko Shinozuka", "Kouki Hama"]
 channel: "The Linux Foundation"
 duration_min: 39
 published_at: 2026-06-03T18:22:30Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Guidance To Guardrails: Cost & Carbon Policy-as-Code With OPA... Machiko Shinozuka & Kouki Hama
 
-**Speaker not identified**
+**Machiko Shinozuka, Kouki Hama**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `39 min`
 

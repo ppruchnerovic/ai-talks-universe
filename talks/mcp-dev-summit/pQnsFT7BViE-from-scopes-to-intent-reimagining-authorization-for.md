@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Abhishek Hingnikar", "Andres Aguiar"]
 channel: "Agentic AI Foundation"
 duration_min: 29
 published_at: 2026-04-13T23:18:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Scopes To Intent: Reimagining Authorization for Autonomou... Andres Aguiar & Abhishek Hingnikar
 
-**Speaker not identified**
+**Abhishek Hingnikar, Andres Aguiar**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `29 min`
 

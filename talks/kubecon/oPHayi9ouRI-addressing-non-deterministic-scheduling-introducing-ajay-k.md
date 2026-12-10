@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Priyanka Saggu", "Karthik K N", "Sreeram Venkitesh", "Ajay Sundar Karuppasamy"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 32
 published_at: 2026-04-09T05:17:25Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Addressing Non-Deterministic Scheduling: Introducing... Ajay K, Sreeram V, Karthik N & Priyanka S
 
-**Speaker not identified**
+**Priyanka Saggu, Karthik K N, Sreeram Venkitesh, Ajay Sundar Karuppasamy**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `32 min`
 

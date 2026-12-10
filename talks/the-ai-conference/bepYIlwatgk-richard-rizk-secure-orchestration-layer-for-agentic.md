@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Richard Rizk"]
 channel: "The AI Conference™"
 duration_min: 14
 published_at: 2026-10-07T15:37:18Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Richard Rizk: Secure Orchestration Layer for Agentic Enterprise
 
-**Speaker not identified**
+**Richard Rizk**
 
 `The AI Conference` · `The AI Conference` · `2026` · `14 min`
 

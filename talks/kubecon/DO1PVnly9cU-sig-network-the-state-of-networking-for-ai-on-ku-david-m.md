@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Bowei Du", "David Martin", "Nadia Pinaeva", "Kellen Swain", "Haiyan Meng"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 31
 published_at: 2026-04-09T05:31:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # SIG Network: The State of Networking for AI on Ku... David M, Haiyan M, Bowei D & Kellen S & Nadia P
 
-**Speaker not identified**
+**Bowei Du, David Martin, Nadia Pinaeva, Kellen Swain, Haiyan Meng**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `31 min`
 

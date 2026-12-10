@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Arthur Silva Sens", "Nicolas Takashi"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 33
 published_at: 2026-04-09T05:31:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Schema Inference and Automation: A New Era for Telemetry Mana... Nicolas Takashi & Arthur Silva Sens
 
-**Speaker not identified**
+**Arthur Silva Sens, Nicolas Takashi**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `33 min`
 

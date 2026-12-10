@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Hilliary Lipsig", "Christopher Nuland"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 29
 published_at: 2026-04-09T05:19:43Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Redefining SLIs for LLM Inference: Managing Hybrid Cloud wit... Christopher Nuland & Hilliary Lipsig
 
-**Speaker not identified**
+**Hilliary Lipsig, Christopher Nuland**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `29 min`
 

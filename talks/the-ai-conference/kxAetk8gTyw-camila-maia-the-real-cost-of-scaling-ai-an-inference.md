@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Camila Maia"]
 channel: "The AI Conference™"
 duration_min: 12
 published_at: 2026-10-07T23:08:18Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Camila Maia: The Real Cost of Scaling AI: An Inference Playbook
 
-**Speaker not identified**
+**Camila Maia**
 
 `The AI Conference` · `The AI Conference` · `2026` · `12 min`
 

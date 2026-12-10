@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Jared Hanson"]
 channel: "AI Council"
 duration_min: 21
 published_at: 2026-06-17T22:35:35Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Identity Is the Bottleneck: Why Agents Force a New Security Model | Keycard
 
-**Speaker not identified**
+**Jared Hanson**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `21 min`
 

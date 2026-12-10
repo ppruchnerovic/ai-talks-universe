@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Ezi Ozoani"]
 channel: "AI Council"
 duration_min: 27
 published_at: 2026-06-16T19:14:21Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Lessons From RL Systems That Looked Fine Until They Didn't | Aethon
 
-**Speaker not identified**
+**Ezi Ozoani**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `27 min`
 

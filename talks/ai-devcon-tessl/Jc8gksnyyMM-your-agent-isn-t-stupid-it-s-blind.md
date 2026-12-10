@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Ran Aroussi"]
 channel: "AI Native Dev"
 duration_min: 31
 published_at: 2026-11-07T18:59:54Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Your Agent Isn't Stupid, It's Blind
 
-**Speaker not identified**
+**Ran Aroussi**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `31 min`
 

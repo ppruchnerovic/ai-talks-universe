@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Malika Aubakirova", "Chris Clark"]
 channel: "The AI Conference™"
 duration_min: 26
 published_at: 2026-10-07T16:34:35Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Malika Aubakirova & Chris Clark: The New Economics of AI
 
-**Speaker not identified**
+**Malika Aubakirova, Chris Clark**
 
 `The AI Conference` · `The AI Conference` · `2026` · `26 min`
 

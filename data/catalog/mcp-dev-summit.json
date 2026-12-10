@@ -20,6 +20,13 @@
       "label": "MCP Developers Summit 2025",
       "year": 2025,
       "count": 20
+    },
+    {
+      "url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "label": "MCP Dev Summit NA 2026",
+      "year": 2026,
+      "count": 61,
+      "type": "videos"
     }
   ],
   "count": 162,
@@ -63,11 +70,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "David Nalley"
+      ],
       "description": "Keynote: Welcome Remarks from the AAIF Governing Board Chair - David Nalley, Director of Developer Experience, Amazon Web Services",
       "published_at": "2026-04-13T23:19:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "-X5lx3IOu7M": {
       "video_id": "-X5lx3IOu7M",
@@ -89,11 +99,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Emily Lauber"
+      ],
       "description": "Mix-Up Attacks in MCP: Multi-Issuer Confusion and Mitigations - Emily Lauber, Microsoft\n\nMCP deployments increasingly involve multiple authorization servers / identity providers across tools, registries, gateways, and enterprise environments. That flexibility introduces a classic but under-discussed class of failures: mix up attacks. A mix-up attack is where a client or intermediary confuses which issuer/authorization server it’s interacting with and misroutes sign-in artifacts, such as tokens, to the wrong party, potentially a malicious one.\n\nThis talk gives a clear threat model for mix-up in MCP-style topologies (client↔server↔auth server), then focuses on practical mitigations being discussed in the Auth Mix-Up Attack Prevention WG. I’ll also cover what’s realistic to adopt today in SDKs and servers versus what should be standardized in the MCP Core spec or another standard like OAuth.",
       "published_at": "2026-04-13T23:17:07Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "062ABr355-c": {
       "video_id": "062ABr355-c",
@@ -102,11 +115,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Lahari Chowtoori"
+      ],
       "description": "Your MCP Server Will Probably Be Abandoned...Or Not - Lahari Chowtoori, Amazon Web Services, Inc.\n\nHere's what's going to happen: MCP takes off. Hundreds of MCP servers get built. Most of them end up unmaintained within two years and then issues pile up, PRs go stale, the original author moves on.\n\nI have spent time digging through MCPZoo, a dataset of 56,000+ MCP servers, and the warning signs are already there. Repos with READMEs that just say \"install and run.\" Projects with one contributor and no activity in months. Issues sitting unanswered. The ecosystem is growing fast, but a lot of what's being built has \"abandoned in 6 months\" written all over it.\n\nI'm sure some of you have tried contributing to these projects. Couldn't run the tests. Couldn't understand the structure. Couldn't tell if anyone was still around. That friction isn't just annoying, it's why maintainers burn out and contributors disappear.\n\nIn this talk, I'll break down what makes an MCP server thrive or die. Projects die when newcomers can't onboard, can't run tests, can't understand the structure. The ones that survive do specific things: working CI from day one, a README that gets someone running in under 5 minutes, clear contributor guidelines. I'll show you how to set up your own projects to last.",
       "published_at": "2026-04-13T23:17:07Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "09OrzbZC3AU": {
       "video_id": "09OrzbZC3AU",
@@ -261,11 +277,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Jacob Wilson"
+      ],
       "description": "Keynote: Using MCP for Skills Orchestration and Enterprise Integration - Jacob Wilson, PwC Principal, GenAI Transformation Leader\n\nMost enterprise AI experiences break down at the system boundary, where users know what they need but not which application, process, or data is required to complete it. This session uses procurement as a practical example of a different pattern: a single conversational interface powered by MCP that hides backend complexity while orchestrating work across multiple systems. We’ll show how MCP supports both skills orchestration and enterprise integration, enabling flows such as request classification, requisition creation, status lookup, and intelligent routing between procurement systems. The result is a practical blueprint for scaling system-agnostic workflows across ERP and other back-office functions.",
       "published_at": "2026-04-13T23:17:08Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "3imd6g6nM2s": {
       "video_id": "3imd6g6nM2s",
@@ -274,11 +293,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Jim Clark"
+      ],
       "description": "Dynamic MCPs: Agentic Discovery, Configuration, and Management of MCP Workloads - Jim Clark, Docker\n\nWith the rapid expansion of available MCP servers, we need ways to manage our MCP workloads dynamically. Agents can help us configure agents! This talk explores a set of _primordial_ MCP tools that enable agents to discover, configure, and activate MCP servers at runtime. Rather than focusing on deferred tool loading or context reduction, we examine how agents can discover relevant servers from community registries or private catalogs, elicit configuration from users, and activate tools in the current session. We also examine the use of elicitation URLs as a key building block for constructing portable, reusable MCP configurations.",
       "published_at": "2026-04-13T23:18:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "4RMvn__d8uY": {
       "video_id": "4RMvn__d8uY",
@@ -287,11 +309,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Ola Hungerford",
+        "Sandeep Bhat"
+      ],
       "description": "Keynote: One-To-Many: Enabling MCP, Agents, and Intelligent Systems at Nordstrom - Ola Hungerford, Principal Engineer & Sandeep Bhat, Engineer, Nordstrom\n\nNatural language is becoming a universal interface. Connecting that interface to enterprise systems requires more than protocols. It requires active, thoughtful, and sustained work.\n\nThis talk shares Nordstrom's journey enabling MCP and AI agents across the organization: building secure MCP server standards, navigating OAuth and token management for agent workflows, and creating governance frameworks that let teams experiment while ensuring supportability. We'll cover practical challenges and solutions that make the C in MCP reliable, accurate and secure: knowledge feedback loops, layered access management, and evaluation techniques that make \"one-to-many\" enablement possible.\n\nBeyond the technical, we'll also touch on the human systems work: coordinating across teams when AI initiatives emerge organically, building documentation that drives the right patterns from the start, and patiently creating the organizational foundations that let others follow and build on what you've started.",
       "published_at": "2026-04-13T23:17:07Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "5HasfiWOB2g": {
       "video_id": "5HasfiWOB2g",
@@ -423,11 +449,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Lisa Tagliaferri",
+        "Trevor Dunlap"
+      ],
       "description": "Securing the MCP Ecosystem: Production Patterns for Transparency and Trust - Lisa Tagliaferri & Trevor Dunlap, Chainguard\n\nModel Context Protocol servers are increasingly granted access to critical infrastructure from observability systems and databases to code repositories. This access introduces new supply chain security challenges for teams operating MCP servers in real-world environments.\n\nIn this talk, we share lessons learned from Chainguard’s experience building MCP infrastructure for production. Starting with mcp-grafana, our first hardened MCP server, we reduced known CVEs to 0 at publish time while shrinking image size by 65%. We developed repeatable security patterns for MCP delivery, including automated rebuilds, attack surface minimization, SBOM generation, and SLSA provenance.\n\nWe then applied these same patterns to a different use case: a documentation MCP serving over 1,500 container image guides, enabling secure access through AI assistants. These implementations demonstrate how consistent supply chain controls can support both infrastructure-integrated and content-focused MCP servers.\n\nAttendees will learn practical approaches to threat modeling MCP servers. We’ll also share our challenges and failures, along with open-source workflows the community can adopt across the MCP ecosystem.",
       "published_at": "2026-04-13T23:16:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "9T_BBseYmY8": {
       "video_id": "9T_BBseYmY8",
@@ -477,11 +507,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Kurtis Van Gent",
+        "Wenxin Du"
+      ],
       "description": "Schema To Insight: Architecting Production-Grade Database MCP Tools - Kurtis Van Gent & Wenxin Du, Google\n\nConnecting an LLM to a database is the \"Hello World\" of agentic AI, but scaling that to production requires solving complex problems in security, context management, and reliability. You can't simply feed a 500-table schema into a context window and hope for the best.\nIn this session, the creators of the MCP Toolbox for Databases (12.5k stars) break down the specific architecture required to give agents safe, high-fidelity access to your data. You will learn the patterns that power over 6 million monthly tool calls, including:\n\nRaw SQL vs. Semantic Abstraction: A framework for deciding when to give an agent raw query power vs. when to abstract logic into strict semantic tools.\nSafety & Governance: Implementing read-only guardrails, query validation, and \"Human-in-the-Loop\" friction points to prevent accidental data loss or injection risks.\nReducing Hallucinations: How to format database metadata and column descriptions to drastically improve an agent's query accuracy.",
       "published_at": "2026-04-13T23:18:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "ADI8zrdmN_4": {
       "video_id": "ADI8zrdmN_4",
@@ -490,11 +524,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Sarah Cecchetti"
+      ],
       "description": "Threat Modeling Authorization in MCP - Sarah Cecchetti, OpenID Foundation\n\nThis session will describe the work of the AI Threat Modeling working group within the OpenID Foundation. Security considerations in OAuth were a concern before MCP, and MCP's use of OAuth raises additional concerns including malicious elicitation and code execution requests. I will describe MCP attacks which enable attackers to exfiltrate sensitive data, compromise password-protected accounts, and gain remote control of local machines.",
       "published_at": "2026-04-13T23:17:07Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "BJYiOKgnKaQ": {
       "video_id": "BJYiOKgnKaQ",
@@ -514,11 +551,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Cornelia Davis"
+      ],
       "description": "Durable, Asynchronous, and Tricky: Implementing MCP Tasks in Practice - Cornelia Davis, Temporal\n\nIn November 2025 the Model Context Protocol introduced Tasks, which deliver first-class async semantics, something that is both excellent, and hard. Tasks define long-running operations with explicit client/server coordination, TTLs, and lifecycle states. They require durable state beyond ephemeral connections and require developers address distributed-systems concerns like stable task identity, rediscovery via tasks/list, mismatched sync/async expectations, and failures across retries and restarts.\n\nThis talk digs into all of those concerns through real implementations. We’ll examine what the spec requires, and what it intentionally leaves open (i.e. how durability is achieved), as well as what happens when clients or servers restart mid-task. We’ll talk about how to do idempotency right, and how those choices shape polling, backpressure, and error handling. We’ll also cover how to best do human-in-the-loop when the Task has input_required, all while avoiding any tight coupling between the client and server.\n\nYou’ll come away with concrete practices for building robust async MCP clients and servers, and a clearer mental model of the distributed systems issues the spec encodes.",
       "published_at": "2026-04-13T23:19:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "C_nqAWHsldo": {
       "video_id": "C_nqAWHsldo",
@@ -540,11 +580,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Alvaro Inckot",
+        "Vitor Balocco"
+      ],
       "description": "Sponsored Session: Who's Driving? Delegation and the Confused Deputy Problem for AI Agents - Vitor Balocco & Alvaro Inckot, Runlayer\n\nWhen an AI agent holds your OAuth token, what stops it from acting beyond your intent? We'll cover why OAuth 2.1 alone isn't enough for agentic AI, how the industry is responding (NIST, IETF, major identity vendors), and how to implement delegation that gives agents scoped, auditable, revocable permission to act on behalf of users.",
       "published_at": "2026-04-13T23:18:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "D3pEufcBHQQ": {
       "video_id": "D3pEufcBHQQ",
@@ -572,11 +616,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Carlos Santana"
+      ],
       "description": "Kubernetes-Native Agent Discovery: A Unified Registry for MCP Servers and Skills - Carlos Santana, AWS\n\nAs AI agents become integral to cloud-native architectures, they need a standardized way to discover capabilities available within Kubernetes clusters. Currently, agents must be pre-configured with MCP server endpoints and skill definitions, creating brittleness in dynamic environments where services scale and evolve continuously.\n\nThis talk introduces a Kubernetes-native discovery service: a cluster-scoped registry that exposes both MCP servers and Skills through a unified API. By leveraging Kubernetes primitives like CRDs and proven service discovery patterns, we can make agent capabilities first-class citizens in any cluster.\nAttendees will learn how to implement a dynamic registry enabling agents to query available MCP servers by capability, discover registered Skills with their metadata, and handle lifecycle changes gracefully. We'll demonstrate a working implementation showing agents dynamically assembling their toolset based on cluster state.\n\nThe registry treats MCP servers and Skills as complementary discovery targets. Whether you're running agents in production or just exploring MCP adoption, this talk provides a blueprint for building discoverable agent infrastructure.",
       "published_at": "2026-04-13T23:17:07Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "DoedEqfI6Hg": {
       "video_id": "DoedEqfI6Hg",
@@ -585,11 +632,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Nikolay Rodionov"
+      ],
       "description": "Skills Vs. MCP Vs. Code Mode: Cutting Through the Hype (and the Rage) - Nikolay Rodionov, Alpic\n\nThe AI agent ecosystem is fragmenting into competing paradigms, each promising to be the future of how AI systems interact with the world. Skills are simple markdown local workflows using scripts, MCP provides structured tool access across platforms, and Code Mode solves Context bloat problems by executing MCP Tools as code. Most people think these are competing paradigms. They are not.\n\nThis talk cuts through the hype and developer frustration to examine what these approaches actually enable, how they overlap, and how do they complete each other.\n\n**Key Learnings**\n\n- Clear mental model explaining the concepts behind Skills, MCP, and Code Mode: what each actually does vs. marketing claims\n- How these paradigms complement rather than compete: practical patterns for combining them (Skills in MCP Servers!)\n- Decision framework: when to reach for each approach based on your use case, and a map of in which MCP Client each concept is already implemented\n- Where the ecosystem is heading and how to future-proof your architectural choices",
       "published_at": "2026-04-13T23:18:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "DxZ4mlSRcOc": {
       "video_id": "DxZ4mlSRcOc",
@@ -598,11 +648,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Alex Salazar"
+      ],
       "description": "MCP Gateways: The Control Plane for Agentic Integration - Alex Salazar, Arcade.dev\n\nAs MCP deployments grow beyond a few tools, the failure mode isn’t the model—it’s the integration surface. Teams quickly accumulate many MCP servers, inconsistent authentication, duplicated “almost-the-same” tools, and no single place to apply policy, observe behavior, or onboard agents and new systems.\n\nThis talk introduces the MCP Gateway pattern: a single MCP entrypoint that federates multiple servers into curated tool surfaces for each agent, workflow, or IDE. Borrowing lessons from the API boom, we’ll show how to structure capabilities into layered building blocks—system access, reusable orchestration, and channel-specific experiences—so you avoid point-to-point spaghetti while keeping integrations composable.\n\nYou’ll see a reference architecture that separates front-door caller identity from downstream tool authorization (scoped OAuth or API keys), supports tool allowlists and LLM-facing usage guidance, and adds the controls teams need: routing, versioning, rate limits, audit logs, and end-to-end tracing. You’ll leave with a practical checklist for turning tool sprawl into a governed integration platform that stays interoperable as new agents, clients, and systems arrive.",
       "published_at": "2026-04-13T23:19:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "E515s-EwF9M": {
       "video_id": "E515s-EwF9M",
@@ -611,11 +664,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Peter Smulovics"
+      ],
       "description": "Securing MCP at Scale: From Principles To Production - Peter Smulovics, Morgan Stanley\n\nAs MCP adoption accelerates across platforms, the risks of giving LLMs tool access are growing quickly. This session explores the real threat surface of MCP systems: prompt injection, tool poisoning, unsafe permissions, supply-chain “rug pulls,” cross-tool escalation, and data-exfiltration risks that arise when agents can call arbitrary tools. Building on Microsoft's recent work hardening MCP on Windows, we outline a practical reference architecture for secure deployments: signed and verified tool manifests, unique server identities, scoped capabilities, sandboxed execution, authenticated connections, governance via registries, audit logging, and runtime anomaly detection. Attendees will leave with a blueprint for running MCP in production: what to lock down, how to operate it safely, and how enterprises can integrate MCP into existing security, IAM, and compliance frameworks. This talk equips developers, architects, and security teams to build safer agentic systems and contribute to a more secure MCP ecosystem.",
       "published_at": "2026-04-13T23:18:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "EQrdY42VwMA": {
       "video_id": "EQrdY42VwMA",
@@ -662,11 +718,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Sterling Dreyer"
+      ],
       "description": "Rules Are Not Suggestions: A History of MCP Non-Compliance - Sterling Dreyer, Arcade.dev\n\nLess than 20% of remote MCP servers fully comply with the MCP Specification.\n\nMCP adoption took off quickly, but full compliance didn't follow at the same pace. Today, partial implementations are common across both clients and servers, and the reasons go beyond just a fast-moving spec.\nIn this session, we'll walk you through:\n\n-The first version of the MCP Specification and what it was designed for\n-How MCP evolved to keep up with the quickly evolving AI ecosystem\n-How clients and servers deviate from the spec and why developers choose not to comply\n-What we can do to shrink the gap between design and implementation\nThis isn't a story about bad developers or tight deadlines. It's about how bending the rules has become part of how agents get built.",
       "published_at": "2026-04-13T23:19:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "Ek3FbC0__04": {
       "video_id": "Ek3FbC0__04",
@@ -675,11 +734,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Arnav Balyan"
+      ],
       "description": "MCP Servers in the Wild: Managing Tool Complexity at Scale - Arnav Balyan, Concierge AI\n\nAs MCPs are adopted at scale, certain patterns start to emerge:\n1. Increase in wrong tool calls\n2. increase in token usage, semantic loss\n3. agents skipping the required tool call sequence.\n\nFor high stakes domains such as finance and infrastructure, this leads to reliability and compliance risk.\n\nThis talk presents a new MCP server design pattern for addressing this class of problems called: \"progressive tool exposure\".\nRather than assuming static tools, the MCP server actively controls which tools are visible to the agent at each point in execution. This framework ensures, tools are refreshed, scoped, and changed as the agent progresses through an MCP workflow. This allows the server to direct the agent’s action space, guide execution order, and enforce \"runbooks\" without changing server/ agent capability. This design pattern also tracks state ensuring backtracking of tool calls reverts the server side state, making agent behaviour as transactional on the MCP server.\n\nWe show how such practices reduce invalid tool calls, lower inference costs, and improve determinism for tool heavy systems.",
       "published_at": "2026-04-13T23:17:10Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "FEqgD_m-p5E": {
       "video_id": "FEqgD_m-p5E",
@@ -707,11 +769,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Don Murray"
+      ],
       "description": "Sponsored Session: Future-Proofing AI Agents: The Strategic Role of MCP - Don Murray, Safe Software\n\nEnterprises are embracing generative and agentic AI as models evolve faster than ever, creating uncertainty. The Model Context Protocol (MCP) resolves this by standardizing connections between AI and underlying services. We demonstrate how the ability to both consume and build MCP services provides the flexibility to bring all your data to any AI easily.",
       "published_at": "2026-04-13T23:18:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "GMQCXe1zrWY": {
       "video_id": "GMQCXe1zrWY",
@@ -720,11 +785,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Rohit Ganguly"
+      ],
       "description": "Clients? Servers? Agents? The Beautiful Asymmetry of the MCP Spec - Rohit Ganguly, Descope\n\nSince its inception, we've talked about MCP from the perspective of Clients and Servers. This session focuses on an interesting paradigm taking advantage of the intentional asymmetry of the MCP spec - what if a Client was also a Server? What happens when we break out of a singular client-server pair and into multiple? What can this idea tell us about the future of MCP?\n\nThis session will cover the concept of an \"MCP Agent\" - a Client that is also a Server. We'll construct a system design for this MCP Agent to other servers and MCP agents and touch on several key considerations including auth and scalability.\n\nParticipants are expected to have an introductory knowledge of MCP, the mechanics of how Clients and Servers interact with each other, and a general interest in agent-to-agent communication!",
       "published_at": "2026-04-13T23:19:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "GpD4OWMbmNI": {
       "video_id": "GpD4OWMbmNI",
@@ -744,11 +812,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Max Gerber",
+        "Paul Carleton"
+      ],
       "description": "Putting the Single Back in Single Sign-On: Cross-App Access for MCP - Paul Carleton, Anthropic & Max Gerber, Twilio\n\nPaul Carleton (Anthropic) and Max Gerber (Stitch, now part of Twilio) demo the new IETF draft that kills OAuth consent screen fatigue for MCP. Identity Assertion JWT Authorization Grant (ID-JAG), also known as Cross-App Access (XAA), is the official MCP authorization extension that puts the enterprise workforce IDP back at the center of agent-to-tool access.\n\nThis is a working live demo with a real client (Claude Code and Cursor), a real IDP (Okta), and a real authorization server (Stitch) hitting real MCP servers including Figma, with zero user consent screens.\n\nIf you are deploying MCP inside an enterprise, building an MCP client, or running an identity platform, this is the spec you need to understand.\n\nWhat is covered:\n\n- The Consent Screen Nightmare: What happens on day one at Acme Corp when you spin up Claude Code and get hit with ten MCP servers all demanding individual OAuth approvals.\n- The IT Admin Problem: Why auditing many MCP clients talking to many MCP servers across Google, Slack, Figma, and Jira admin dashboards is impossible at scale.\n- Enterprise Data vs Consumer Data: Why the user is not the right decision maker for enterprise MCP authorization and why the IT admin and workforce IDP have been left out of the flow.\n- The Missing Piece in MCP OAuth: A full walkthrough of the standard MCP OAuth flow and exactly where the IDP is missing.\n- ID-JAG and Cross-App Access Explained: How the Identity Assertion JWT Authorization Grant (draft-ietf-oauth-identity-assertion-authz-grant) inserts the workforce IDP back into the flow and removes the end-user consent step entirely.\n- The Full XAA Flow: Trust relationships, token exchanges, and how the MCP client gets an ID-JAG from the IDP, exchanges it with the authorization server, and receives a standard bearer token.\n- Live Demo 1: Manual token exchange using Okta and Stitch against a demo MCP server.\n- Live Demo 2: Claude Code connecting to multiple MCP servers with zero consent screens after a single Okta login.\n- Live Demo 3: Cursor + Figma MCP using the same XAA flow, proving this is an open protocol across clients.\n- Beyond Friction: Per-session and per-sub-agent scoped access tokens for attribution, blast radius control, and auditing which Claude Code window deleted your database.\n- Q&A: Refresh tokens, OIDC client config, non-MCP use cases, and what still needs to change in clients, IDPs, and authorization servers.\n\nLinks and Resources:\n\n- XAA playground and developer docs: https://xaa.dev\n- IETF Draft (Identity Assertion JWT Authorization Grant): https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-assertion-authz-grant/\n- MCP Authorization spec: https://modelcontextprotocol.io\n- Enterprise-Managed Authorization Profile for MCP (SEP-646 / SEP-990): https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization\n- Stitch (Twilio): https://stytch.com\n- Okta Developer blog on XAA: https://developer.okta.com/blog/2026/01/20/xaa-dev-playground\n\nTimestamps (approximate, adjust as needed):\n\n00:00 Intro: Paul Carleton (Anthropic) and Max Gerber (Twilio)\n01:12 Day one at Acme: the consent screen nightmare\n02:21 The IT admin problem: auditing MCP across many servers\n03:51 Enterprise data vs consumer data\n04:17 Why workforce IDP and SSO matter\n05:13 Standard MCP OAuth flow review and what is missing\n06:32 Introducing Cross-App Access (XAA) and ID-JAG\n07:18 XAA as an official MCP authorization extension\n07:58 The full ID-JAG flow end to end\n09:08 Live demo: manual token exchange with Okta and Stitch\n11:28 Live demo: Claude Code with zero consent screens\n12:53 Live demo: Cursor plus Figma MCP via XAA\n15:08 Takeaways: attribution and scoped per-session tokens\n16:58 Scoped tokens for sub-agents and orchestrators\n17:33 Summary: one login, central control, future identity wins\n18:06 Q&A: refresh tokens, IDP config, non-MCP use cases\n\n#MCP #OAuth #EnterpriseAI",
       "published_at": "2026-04-13T23:16:15Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "HbM5Mnoyu7w": {
       "video_id": "HbM5Mnoyu7w",
@@ -786,11 +858,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Daniel Abdelsamed"
+      ],
       "description": "Your #1 Docs Audience Isn't Human: Dev Ed's MCP Strategy at Apollo - Daniel Abdelsamed, Apollo GraphQL\n\nAI agents are rapidly becoming the primary consumers of technical documentation. At Apollo GraphQL, our traffic data shows agents on pace to become our #1 traffic source, prompting a shift in how we write, structure, and serve docs. We now have two distinct audiences that read differently: AI needs patterns, not paragraphs. Connecting sentences that help humans are now wasted tokens.\n\nAs the sole documentation engineer at Apollo, I’ve spent the past year building MCP tooling for our docs. This talk covers what worked, what failed, how we tested, and what surprised us.\n\nI’ll walk through the evolution from serving AI full pages to chunked retrieval strategies that balance completeness with token usage. You’ll see how we used AI tooling to restructure docs for AI readability and exposed them as MCP tools agents are compelled to use.\n\nTo measure progress, we built an evaluation suite: a sandboxed runner that executes end-user prompts against our MCP server, builds an application, seals the output, then passes it to a second model for scoring against a reference solution and rubric. I’ll demo this live and share how it produced stable metrics in a non-deterministic AI world.",
       "published_at": "2026-04-13T23:19:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "IDWqWdLESgY": {
       "video_id": "IDWqWdLESgY",
@@ -897,11 +972,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Elliot Garreffa"
+      ],
       "description": "Building ChatGPT Apps: Principles for a New Kind of Interface - Elliot Garreffa, Ghost Team\n\nChatGPT apps aren't websites or mobile apps. They're a new primitive - lightweight tools invoked within a conversation, surfacing minimal UI to move the user forward.\n\nWebsites are destinations. Mobile apps are rich installed experiences with device access. ChatGPT apps are in-flow utilities - joining tasks already in progress. You don't own the screen or control the journey. The model decides when to invoke you.\n\nWrong mental model = wrong architecture.\n\nDrawing on first-hand experience shipping ChatGPT apps for enterprise clients, we'll cover the principles separating apps that work from those that don't:\n\n- Scoping around single, sharp intent vs building a platform inside a chat\n- Where conversational interfaces add genuine value - and where you're fighting the medium\n- Leveraging context and memory instead of requiring users to re-establish state\n- Using ChatGPT as infrastructure vs distribution\n- Testing and iterating when the model controls invocation\n\nWe'll walk through concrete implementation examples and lessons learned.",
       "published_at": "2026-04-13T23:18:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "Lo4nyYuERsY": {
       "video_id": "Lo4nyYuERsY",
@@ -921,11 +999,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Jake Diamond-Reivich"
+      ],
       "description": "MCP: The Gateway to Real-Time Human–AI Collaboration in Jupyter at Scale - Jake Diamond-Reivich, Project Jupyter\n\nAdditional Authors/Contributors:\nAndrey Velichkevich – Kubeflow Steering Committee\nZach Sailer - Jupyter Executive Council\n\nJupyter Notebooks are critical medium for code, data, and ML, demanding a paradigm shift for AI assistance. With Jupyter's real-time collaboration and cloud-native evolution, it's becoming a powerful portal to a full data platform, beyond mere notebooks.\n\nThis session explores MCP as the essential framework for human-AI synergy within this expanded Jupyter ecosystem. Leveraging Jupyter's extensibility, MCP expands its API, opening gateways to services across the entire data, ML, and AI landscape. By extending Jupyter’s real-time collaborative models, MCP enables AI agents to seamlessly co-create alongside human developers. This integration moves beyond traditional AI coding assistance, fostering true parallel work without conflicting edits, eliminating friction and accelerating development.\n\nThe speakers will give the live demo showing how MCP provides the blueprint for connecting AI assistance directly with the Jupyter environment, both locally and in the cloud. This empowers builders to redefine human-AI interaction and unlock unprecedented productivity across the entire AI development lifecycle – from data preparation and feature engineering to LLMs fine-tuning and evaluations.",
       "published_at": "2026-04-13T23:19:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "OSoEX7jY0m4": {
       "video_id": "OSoEX7jY0m4",
@@ -966,11 +1047,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Shaun Smith",
+        "Kurtis Van Gent"
+      ],
       "description": "Stateless: The Future of MCP Transports - Shaun Smith, Hugging Face & Kurtis Van Gent, Google\n\nMCP is becoming stateless in one of the largest changes to the protocol since its launch.\n\nThis change simplifies the deployment of robust servers, making MCP ready for the next wave of scaled usage driven by agents and use cases like MCP Apps.\n\nThis session led by members of the Transports Working Group:\n- Explores the upcoming changes - and sharing real data from Google and Hugging Face on the motivation behind them.\n- Details the latest approaches on handling serverless Elicitation, Sampling and Sessions.\n- Introduces the application and infrastructure patterns that can take advantage of the stateless protocol.\n\nWe'll also update on the latest roadmap status and expected migration timelines and approach",
       "published_at": "2026-04-13T23:19:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "OjglGeBvDBs": {
       "video_id": "OjglGeBvDBs",
@@ -1017,11 +1102,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Roy Derks",
+        "Gautam Baghel"
+      ],
       "description": "When MCP Becomes a Product - Gautam Baghel, HashiCorp & Roy Derks, IBM\n\nMCP servers often begin as simple side projects. You build a quick integration, get a basic connection working, and show a demo. But as users begin to rely on your tool, the stakes change. In this talk, we share the lessons learned from taking multiple of MCP servers from initial Proofs of Concept to robust production standards, supporting tens of thousands of developers across open-source and enterprise environments. These are the real-world realities of treating your MCP server as a shipping product.",
       "published_at": "2026-04-13T23:18:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "Rk9y-27dpko": {
       "video_id": "Rk9y-27dpko",
@@ -1076,11 +1165,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Dariusz Jędrzejczyk"
+      ],
       "description": "MCP Meets Java: Engineering the MCP Java SDK - Dariusz Jędrzejczyk, Broadcom\n\nImplementing the Model Context Protocol (MCP) in Java poses a challenge: mapping a fast-evolving specification onto a language that favors strict type safety and stability. This session explores the evolution of the official MCP Java SDK, moving beyond naive implementation to address the \"hectic\" reality of a shifting protocol while providing an enterprise-grade AI enabler.\n\nWe’ll discuss the transition from early bidirectional transports to recent Streamable HTTP with sessions and stateless patterns. You’ll learn how Java’s type system led to a \"correct-by-construction\" approach, ensuring invalid states are unrepresentable, rather than just throwing runtime errors. We will cover Java-specific security considerations, including pluggable authorization hooks designed for a fragmented security ecosystem.\n\nFinally, we’ll share lessons on balancing abstraction with pragmatism: how we decoupled JSON serialization for pluggability and managed the friction between Java’s synchronous heritage and MCP’s asynchronous nature. Whether you're building AI-enabled apps or designing cross-language SDKs, this talk provides a blueprint for robust MCP adoption.",
       "published_at": "2026-04-13T23:16:15Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "SfdRReLa93s": {
       "video_id": "SfdRReLa93s",
@@ -1121,11 +1213,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Sebastian Villanelo",
+        "Rocío Bayon"
+      ],
       "description": "From Chaos To Clarity: How MCP Transforms Incident Response - Sebastian Villanelo & Rocío Bayon, PagerDuty\n\nImagine being on-call at 3 AM: alerts fire, you scramble between the incident, monitoring dashboards, Slack, runbooks, and ticketing systems. Each tool switch drains cognitive capacity during your highest-stress moments.\n\nCurrent reality: On-call engineers navigate 5-10 tools under pressure. Managers manually coordinate team responses. Stakeholders interrupt for updates. Result: burnout, delayed resolution, human error.\n\nMCP-powered future: Natural language handles coordination, knowledge retrieval, and status updates. Responders focus on solving problems, not navigating tools. Managers orchestrate responses conversationally. Stakeholders self-serve information.\n\nAttendees learn production patterns for building MCP servers that reduce human fatigue in critical operations: safety mechanisms for high-stakes automation, balancing AI assistance with human oversight, context preservation across operations, and testing strategies for mission-critical workflows.",
       "published_at": "2026-04-13T23:17:09Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "TXe9hkWgxOI": {
       "video_id": "TXe9hkWgxOI",
@@ -1226,11 +1322,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Enrico Toniato"
+      ],
       "description": "Sponsored Session: The Self-Improving MCP Server: Agents in a Live Development Loop - Enrico Toniato, Manufact\n\nWhat if your AI agent could build and refine its own MCP server while you watch? We'll demonstrate a live development loop where coding agents iterate on MCP servers and UI widgets in real time . no restarts, no broken workflows. Using hot module reloading for both the protocol primitives and the UI, agents can preview and refine their output in real time.",
       "published_at": "2026-04-13T23:18:15Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "Xh__6GtirHM": {
       "video_id": "Xh__6GtirHM",
@@ -1239,11 +1338,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Anton Pidkuiko",
+        "Olivier Chafik"
+      ],
       "description": "MCP Apps Best Practices: Patterns and Pitfalls - Olivier Chafik & Anton Pidkuiko, Anthropic\n\nMCP Apps open a new world of possibilities for interactions in AI chats.\nWhile SEP-1865 defines how they work, this talk is about how to build them well.\n\nWe'll share the patterns emerging from real MCP Apps development: understanding the data flow between servers, apps, and models — including the interplay of tool inputs and results (streamed or complete), when to use structuredContent versus _meta, how model context updates propagate, how to create tools visible to your app only, etc.\n\nBeyond the protocol mechanics, we'll cover practical concerns: building apps that work across hosts, handling authenticated data at scale, managing state persistence, and keeping heavy visualizations performant. We'll also walk through the common pitfalls — the silent failures and subtle bugs that waste hours — and the debugging workflows and tools that surface them.\n\nYou'll leave with tricks and patterns you can apply immediately and a mental model for reasoning about MCP Apps architecture.",
       "published_at": "2026-04-13T23:16:15Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "XqjOcKEUSRQ": {
       "video_id": "XqjOcKEUSRQ",
@@ -1300,11 +1403,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Den Delimarsky"
+      ],
       "description": "Demistifying Client ID Metadata Documents in MCP - Den Delimarsky, Anthropic\n\nWith the recent specification update, MCP moved away from using DCR as the default in favor of Client ID Metadata Documents (CIMD). It's a new approach to client registration already adopted by such projects like Bluesky, and now making its way to the MCP ecosystem. CIMD is significantly easier to use than DCR while providing the same security guarantees and a much more flexible approach to client governance. In this session, you will learn about the transition from DCR to CIMD, how you should design your MCP servers (and MCP clients) around this new requirement, and what the future holds for broader CIMD adoption.",
       "published_at": "2026-04-13T23:17:09Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "Z5C9LSpQrYw": {
       "video_id": "Z5C9LSpQrYw",
@@ -1313,11 +1419,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Jan Curn"
+      ],
       "description": "Code Mode Is Best Served in the Shell - Jan Curn, Apify\n\nMCP adoption is growing, but most agent integrations still treat tools as a prompt-time API, burning context tokens on tool definitions, re-copying intermediate results, and losing accuracy along the way. This improper use also leads to unfair criticism of MCP itself.\n\nTo address this problem, Cloudflare proposed MCP “code mode”: instead of prompt-time JSON tool calls, the model generates small programs that call tools via an API and run in a sandbox. This dramatically reduces overhead while improving accuracy in chained tool use. An alternative approach recently implemented by Cursor and Anthropic uses dynamic tool discovery to load only the relevant tools into context.\n\nIn this talk, we’ll introduce 𝚖𝚌𝚙𝚌 (https://github.com/apify/mcpc), a new open-source universal CLI client for MCP that brings both code mode and dynamic tool discovery to where they shine: the terminal. With persistent sessions, JSON output for scripting, and an MCP proxy for sandboxing, mcpc is an invaluable tool for AI engineers. We’ll live-demo a practical workflow that invokes multiple MCP servers in parallel, filters and transforms results locally, and then turns the interaction into reusable scripts.",
       "published_at": "2026-04-13T23:18:16Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "ZKagb-ZkNnI": {
       "video_id": "ZKagb-ZkNnI",
@@ -1355,11 +1464,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Daniel Hodges"
+      ],
       "description": "Bridging Kernel Space and AI: Building an MCP Server for Linux Scheduler Observability - Daniel Hodges, Meta\n\nThe Model Context Protocol enables AI assistants to interface with external tools and data sources, but most examples focus on high-level APIs and databases. This talk explores building a production MCP server that exposes low-level Linux kernel observability data to AI assistants, enabling natural language debugging of complex systems.\n\n`scxtop` is an observability tool for Linux's new sched_ext extensible scheduler framework (https://github.com/sched-ext/scx/tree/main/tools/scxtop). By implementing MCP, it allows developers to ask questions like \"Why is my application experiencing high scheduling latency?\" and receive AI-driven analysis that correlates kernel tracing data, hardware topology, performance counters, and scheduler internals.",
       "published_at": "2026-04-13T23:19:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "_wtJzDf068w": {
       "video_id": "_wtJzDf068w",
@@ -1400,11 +1512,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Riley Scheid"
+      ],
       "description": "Lessons Learned Building Intelligent UIs With MCP Apps - Riley Scheid, Reboot (reboot.dev)\n\nWith MCP Apps, AI interactions are no longer limited to text. MCP Apps unlock the full power of the web within AI chat, allowing us to build AI-enriched UIs that persist, react and collaborate in real-time.\n\nThrough a series of demos and code deep-dives, I’ll showcase foundational patterns that we've found to be effective as MCP Apps gain ubiquity.\n\nDurability: Demo a “text snippet saver” that persists across conversation, thread, and even different AI clients enabling shared memory that follows you everywhere.\n\nAsync tasks: Start an async audio transcription job, monitor it with a progress bar, and receive a completion notification in chat, while other work continues.\n\nRealtime sync: See the job we just ran come alive as we play the original audio file with the text transcript rendering in perfect sync.\n\nMultiplayer: Join me in a live collaborative drawing demo accessible through a public MCP server. Draw your best race car in real-time while we watch everyone’s creations come to life. The best drawing wins a prize!\n\nThe purpose of these demos is to spark imagination and show a glimpse of the future of intelligent UIs that go beyond the capabilities of the modern web.",
       "published_at": "2026-04-13T23:18:16Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "baardVGG3v0": {
       "video_id": "baardVGG3v0",
@@ -1413,11 +1528,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Jonathan Leitschuh"
+      ],
       "description": "MCPwned: Hacking MCP Servers With One Skeleton Key Vulnerability - Jonathan Leitschuh, Independent\n\nMCPwned weaponizes a widely overlooked MCP-spec weakness, browser-based DNS rebinding, against SSE & streaming-HTTP MCP servers to exfiltrate data and escalate access.\n\nThis skeleton key vulnerability hacks your locally running MCP server, just by getting you to visit a malicious website.",
       "published_at": "2026-04-13T23:18:16Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "byIYL20QazQ": {
       "video_id": "byIYL20QazQ",
@@ -1426,11 +1544,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Adam Cowley"
+      ],
       "description": "UI in the Age of AI - Adam Cowley, Neo4j\n\nWhen the backend can reason, what does that mean for the frontend? Let's look at how to build UIs that support reasoning and adapt to any task.\n\nThe way we interact with software is changing. LLM-powered applications, with human-in-the-loop, are handling repetitive tasks that used to require forms and workflows. But bolting a chatbot onto your existing UI isn't enough - extracting structured data from natural language is fragile, adding frustration and friction for users.\n\nIn this talk, we'll explore how tool-calling and protocols like MCP provide deterministic contracts with non-deterministic systems, what human-in-the-loop looks like when the UI adapts to the task at hand rather than forcing users through fixed workflows.",
       "published_at": "2026-04-13T23:16:15Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "cGki4V11sPs": {
       "video_id": "cGki4V11sPs",
@@ -1469,11 +1590,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Becky Brooks"
+      ],
       "description": "Deploying MCP at Scale Without Skipping Compliance - Becky Brooks, MCP Manager by Usercentrics\n\nWith EU AI Act enforcement beginning this year, teams deploying MCP need to understand what regulators will actually look for in production systems.\n\nThis talk is a practical guide for builders and IT teams deploying MCP at scale without dodging compliance. We’ll break down the concrete requirements emerging from regulation, including audit logs, traceability, access controls, and oversight mechanisms, and show how they map directly to MCP-based architectures.\n\nWe’ll cover how compliance applies across the systems MCP touches, from internal tools and data sources to the emerging MCP Apps ecosystem, where consumer-facing workflows introduce new expectations around transparency, consent, and accountability as AI increasingly mediates how brands and consumers interact.\n\nAttendees will leave with a clear picture of what it takes to deploy MCP that works in production and holds up under regulatory scrutiny.",
       "published_at": "2026-04-13T23:18:15Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "d2l4Tvt6onQ": {
       "video_id": "d2l4Tvt6onQ",
@@ -1482,11 +1606,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Erica Beavers"
+      ],
       "description": "Mental Reset: How To Rethink Your User Flow in the Age of MCP & ChatGPT Apps - Erica Beavers, Alpic\n\nRemember when the mobile app stores launched? The first wave of apps were glorified websites, until someone made you tilt your phone to \"drink\" a virtual beer. That novelty unlocked the iPhone's true potential: apps that felt native to the device. Today, we're at a similar inflection point with ChatGPT Apps and MCP integrations.\n\nAfter building dozens of AI-powered applications, we’ve identified some interaction patterns that truly shine and those that fall flat.\n\nThis talk explores what makes ChatGPT (& MCP) apps fundamentally different from traditional software.\n\nWe'll examine novel use cases like adaptive gaming where models seamlessly adopt complex roles, analytics tools that merge interactive visualizations with conversational insights, and SaaS integrations that surface the right features at the right time.\n\nYou’ll learn how to design for this new paradigm: what to expose, how users move through AI-native workflows, and what doesn’t work. Your product now lives inside the highest-distribution AI platform. The real question isn’t whether to build for it, but how to make apps that feel truly revolutionary.",
       "published_at": "2026-04-13T23:18:16Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "dQnolGPNdQ4": {
       "video_id": "dQnolGPNdQ4",
@@ -1514,11 +1641,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Sam Partee"
+      ],
       "description": "The Tool Abstraction Problem: Lessons Learned Building 1000+ MCP Tools - Sam Partee, Arcade.dev\n\nBefore MCP, Arcade was building tools for LLM agents. We've shipped over 1,000 tools—first as native Arcade tools with our own protocol and eventually adopting MCP. The main lesson: the hard part isn't writing the code, it's finding the right abstraction.\n\nMost MCP tools today are thin wrappers around APIs. `GET /users/{id}` becomes `get_user(id)`. But this creates a mismatch—LLMs reason about tasks (\"find the customer who complained last week\"), not endpoints. The question is: where should tools sit on the abstraction spectrum?\n\n**Too low-level:** The agent needs to chain together many calls. Each step is a chance to fail, and the model has to maintain context across all of them. You're asking the LLM to be a programmer at runtime.\n\n**Too high-level:** You end up enumerating every possible task as its own tool. This defeats the point of having a general-purpose agent and your tool schema balloons, eating context and degrading selection accuracy.\n\nIn this talk:\n\n- The common pitfalls we see in MCP tool design\n- Our design philosophy for optimized tools\n- Multiple real-world use cases and the tools that work for them\n- Outlook on future tool development",
       "published_at": "2026-04-13T23:17:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "eMKyBHlqAm4": {
       "video_id": "eMKyBHlqAm4",
@@ -1540,11 +1670,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Donnie Adams"
+      ],
       "description": "Building a Workflow Engine on MCP: Orchestrating Processes With Tasks - Donnie Adams, Obot AI\n\nWhat if your workflow engine wasn't just a consumer of MCP servers, but was itself built entirely on the MCP protocol? This talk explores a novel architecture that uses MCP's newest primitives to create a production-ready workflow orchestration system.\n\nWe'll demonstrate how MCP's task framework provides natural workflow step management, while sampling enables intelligent decision-making at each stage. You'll see how dynamic tool definition works at both workflow and step levels, allowing workflows to adapt their capabilities on the fly. We'll also cover practical challenges like handling OAuth authentication flows mid-execution and coordinating multiple MCP servers within a single workflow.\nThrough a real-world case study you'll see how MCP's composability transforms workflow design. Rather than building yet another workflow engine that happens to use MCP tools, we'll show how treating MCP as the foundation protocol unlocks new patterns for distributed, intelligent automation.\n\nAttendees will leave with a deeper understanding of the MCP specification and how the capabilities can be composed to create production-ready workflow applications.",
       "published_at": "2026-04-13T23:19:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "fulofLB7bZk": {
       "video_id": "fulofLB7bZk",
@@ -1680,11 +1813,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Jim Zemlin"
+      ],
       "description": "Keynote: Opening Remarks - Jim Zemlin, Executive Director, Agentic AI Foundation & CEO, The Linux Foundation",
       "published_at": "2026-04-13T23:19:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "iYouIi6QBn8": {
       "video_id": "iYouIi6QBn8",
@@ -1693,11 +1829,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Milan Williams",
+        "Katrina Liu"
+      ],
       "description": "If You Can Secure It Here, You Can Secure It Anywhere - Milan Williams & Katrina Liu, Semgrep\n\nHere's the thing about being a security company: you can't ship a vulnerable MCP server. For us, getting pwned isn’t just embarrassing - it gets us on the front page of Hacker News. Our customers trust us to protect them from nation-state attackers, well-funded adversaries (and the odd teenager attacking for lolz.)\n\nAt the same time, the MCP ecosystem is still maturing. Hardening standards for sophisticated attackers don't exist yet. And with high-profile supply chain attacks now targeting agents, attackers are actively exploiting the trust developers place in their toolchains. Last year, a flaw in mcp-remote turned into a remote code execution nightmare, exposing over 400,000 developers. That's the reality we're building in.\n\n\nWhen it came to our MCP server, we built it using the same rigor we use to protect the world's largest companies. This talk covers the threat model we designed against, gaps in MCP's current design that required workarounds, and ultimately how we built an MCP server trusted by enterprise customers, and hardened against even the most novel attacks. If we can secure it here, you can secure it anywhere.",
       "published_at": "2026-04-13T23:18:15Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "ideYDMJKujE": {
       "video_id": "ideYDMJKujE",
@@ -1706,11 +1846,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Sam Morrow"
+      ],
       "description": "MCP Vs CLIs: Why Agents Need Purpose-Built Interfaces - Sam Morrow, GitHub\n\nYou approve one sudo command (Ubuntu's default timeout is 15 minutes), so now your agent can `rm -rf /` your entire machine without asking again. You could run in a sandbox, but even there, `gh` can add a public SSH key to your account, or leak a token into the context window.\n\nThese aren't hypotheticals. Agents have deleted production databases and wiped drives using interfaces designed for humans, not autonomous AI. CLIs optimize for human ergonomics; APIs optimize for programmatic flexibility. Neither provides what agents need: structural safety boundaries, workflow context, graceful error recovery and auditable actions.\n\nMCP can solve virtually all of these. This talk explores what breaks when agents use CLIs and APIs, and how MCP addresses these failures through protocol-level security, structured tool definitions, workflow guidance, consent flows, and registries.\n\nWe'll see why MCP offers the only sane path forward for safe agentic AI, and how it enables enterprise governance that unlocks mass corporate adoption. We'll also discuss gaps that still need addressing. You'll leave knowing exactly why \"just use CLIs\" is dangerous advice—and what to do instead.",
       "published_at": "2026-04-13T23:19:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "isKuHXRf6wM": {
       "video_id": "isKuHXRf6wM",
@@ -1730,11 +1873,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Michael Schwartz"
+      ],
       "description": "Golem To Murderbot: Challenges With Agentic Security Delegation Via MCP - Michael Schwartz, Gluu\n\nTo implement \"Zero Trust\", authorization must be enforced consistently across every layer: inside the agent, in the cloud (like MCP gateways and services), and down to the database. Each layer needs its own dynamic authorization decision engine, yet those decisions must remain aligned and explainable.\n\nAs AI agents become first-class actors in enterprise systems, traditional security models start to strain. This session examines how agentic workflows challenge today’s delegation mechanisms, especially when agents act autonomously, chain operations, or cross trust boundaries. We’ll explore where OAuth works well and where it falls short.\n\nThe session argues for centralized policy management using Cedar, decoupled from application code to prevent policy drift. It will introduce emerging governance models like GovOps, which treat policies, schemas, and authorization logic as managed assets with lifecycle controls and automated compliance. Attendees will leave with a practical ideas for secure agent delegation and governing agentic systems at scale.\n\nThe discussion frame is two narratives: a 15th century myth and a 2025 Apple TV mini-series based Martha Wells' books.",
       "published_at": "2026-04-13T23:18:16Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "jCJ3LfqyHy4": {
       "video_id": "jCJ3LfqyHy4",
@@ -1743,11 +1889,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Vaibhav Katkade",
+        "Alan Blount"
+      ],
       "description": "Sponsored Session: Agents and MCP @ Google Scale - Alan Blount & Vaibhav Katkade, Google Cloud\n\nBuild, scale, govern, and optimize your agents using Google's ecosystem alongside the Model Context Protocol (MCP). This session will zoom through the complete agent lifecycle. We will vibe-code ADK agents with AntiGravity and it will use skills to access WebMCP. We will then tackle infrastructure, showing you how to effectively scale your usage with remote MCP servers, Google Cloud hosting, and decompose into multi-agent systems with A2A. Finally, we will cover critical governance strategies, highlighting how to manage your MCPs, agents, and API tools securely using Apigee or an OSS stack featuring an MCP-enhanced Envoy proxy.",
       "published_at": "2026-04-13T23:18:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "jFWIWfw0Nfs": {
       "video_id": "jFWIWfw0Nfs",
@@ -1756,11 +1906,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Jerome Swannack"
+      ],
       "description": "What if MCP was Symmetric? - Jerome Swannack, Anthropic\n\n* What if MCP was Symmetric? An exploration on what would be possible if servers could call tools from clients.",
       "published_at": "2026-04-13T23:19:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "jI9NTVX68T0": {
       "video_id": "jI9NTVX68T0",
@@ -1801,11 +1954,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Lorenzo Verna",
+        "Pietro Valfrè"
+      ],
       "description": "Beyond the Sandbox: Security at the Host Layer - Lorenzo Verna & Pietro Valfrè, Denied\n\nSecurity in the MCP ecosystem has primarily followed a \"Henhouse Model\": building a perimeter to manage who enters with which keys. While we’ve become adept at granting agents the access they need to be productive, a new challenge is emerging. Because agents often operate with the user’s broad privileges, it is no longer just about managing entry; it is about ensuring that an agent's actions remain consistently aligned with the user’s intent.\n\nWhile sandboxing is vital for isolation, it cannot \"undo\" the real world. When an agent uses an MCP tool to send an email, modify a calendar, or trigger a financial API, it steps through a \"one-way door.\" Unlike local code, these actions lack a git revert.\n\nWe believe the most sustainable path forward is to move the primary authorization boundary to the Host. In this session, we propose an architectural approach that shifts outbound security to the application layer. By centering protection where context is richest, we can simplify server development and provide a more reliable way to manage the unpredictable nature of autonomous workflows.",
       "published_at": "2026-04-13T23:16:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "jwDHkWZ6V3U": {
       "video_id": "jwDHkWZ6V3U",
@@ -1885,11 +2042,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Anton Lysov"
+      ],
       "description": "From Cypher to Conversation: MCP at WestJet - Anton Lysov, WestJet\n\nAt WestJet, our flight schedule is modeled in a Neo4j graph database - airports, routes, aircrafts, seasonal schedules. The data is rich, but accessing it required Cypher expertise most stakeholders don't have.\n\nI built an MCP server to change that. By creating a proxy layer connecting Claude to our Neo4j database, I enabled non-technical colleagues to query complex flight relationships using natural language. No Cypher. No waiting for developers. Just questions and answers.\n\nThis talk covers the journey from idea to working pilot: why I chose MCP, how I architected a proxy server wrapping the Neo4j MCP server, and what I learned deploying it internally. I'll give a live demo showing how analysts can explore our flight network conversationally.\n\nThis isn't a top-down initiative. It's about individual ownership - recognizing potential in data your team already maintains and using MCP to unlock value for people who couldn't access it before.\nWhether you're exploring MCP for enterprise data or graph databases, this talk offers a practical, beginner-friendly blueprint.",
       "published_at": "2026-04-13T23:18:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "lRYv4STCYAc": {
       "video_id": "lRYv4STCYAc",
@@ -1934,11 +2094,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Vincent McLeese"
+      ],
       "description": "If the LLM Can't Find You, You Don't Exist: Discoverability for MCP-Apps and ChatGPT Apps - Vincent McLeese, Ghost Team\n\nThe next wave of MCP servers face the same challenge: discoverability. If an LLM doesn't know when to invoke your tool, it doesn't exist. This will compound - ChatGPT has ~80 apps today, but as more LLMs launch app stores and MCP adoption accelerates, there will be millions.\n\nDrawing from research optimizing ChatGPT apps since launch, this talk reveals metadata patterns that determine whether AI systems surface your tools - principles that apply directly to MCP server development.\n\nWhat I'll cover:\n- Two-channel discovery: How static search (registries i.e. ChatGPT's App Store) and dynamic invocation (LLM tool selection) require different optimization strategies.\n\n- How LLMs read metadata: How tool names, descriptions, and parameters shape invocation decisions.\n\n- The golden prompt set: Testing methodology using direct, indirect, and negative prompts to measure recall and precision.\n\n- What converts: Fixed templates, workflow handoffs, context preservation vs anti-patterns that fail.\n\n- Measuring success: Citation tracking, false positive monitoring, and iteration loops that compound discoverability gains.",
       "published_at": "2026-04-13T23:18:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "mYKMwZcGynw": {
       "video_id": "mYKMwZcGynw",
@@ -1960,11 +2123,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Aidan Sochowski",
+        "Alexander Frazer"
+      ],
       "description": "Shadow MCP: Finding the MCPs Nobody Approved - Aidan Sochowski & Alexander Frazer, Runlayer\n\nShadow IT is back - but this time it's AI-powered. Employees are configuring MCP servers directly in Cursor, Claude Desktop, and VS Code, creating a blind spot that traditional security tools miss. These shadow MCPs operate outside centralized control, enabling data exfiltration, supply chain attacks, and compliance violations.\n\nThis talk exposes the shadow MCP problem and presents a comprehensive detection and response framework:\n\n- Why shadow MCPs are uniquely dangerous (AI amplifies access, automates actions, no audit trail)\n- Discovery techniques: IDE config scanning, MDM integration, network detection patterns\n- Classification: distinguishing managed vs shadow servers across device fleets\n- Response playbooks: triage, investigation, remediation by risk level\n\nI'll share real vulnerability examples from official MCPs (GitHub, Asana, Supabase, Postmark) and demonstrate automated detection through IDE hooks (Cursor, Claude Code) and MDM platforms (SimpleMDM, Jamf).\n\nAttendees will leave with practical techniques for gaining visibility into shadow MCP usage and a framework for bringing unauthorized integrations under organizational control.",
       "published_at": "2026-04-13T23:18:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "nctYH0NrXvM": {
       "video_id": "nctYH0NrXvM",
@@ -1984,11 +2151,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Gaurav Saxena",
+        "Matvey Kukuy"
+      ],
       "description": "From Benchmarks To Business Value: Building a Use-Case Specific Agent Evaluation Framework - Gaurav Saxena, Independent & Matvey Kukuy, Archestra.AI\n\nWhile frontier models achieve impressive scores on benchmarks like MCP Atlas (62.3%) and SWE-bench (62.1%), these metrics don't answer the critical question: \"Will this agent work for OUR specific use-case?\"This talk presents a practical framework for building custom agent evaluation systems tailored to your organization's needs. We'll cover the complete lifecycle: data collection and categorization, open-source instrumentation patterns, and production monitoring for long-term performance tracking. You'll learn to construct evaluation datasets reflecting actual workloads, implement testing harnesses mirroring production constraints, and establish monitoring pipelines that catch degradations early.We'll demonstrate techniques for measuring agent reliability across accuracy, latency, cost, and safety dimensions while accounting for real-world variables: prompt engineering, data quality, MCP tool availability, and model selection. Attendees will leave with actionable strategies to build confidence in production deployments and create feedback loops for continuous improvement.",
       "published_at": "2026-04-13T23:17:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "ovhQMuKLcpI": {
       "video_id": "ovhQMuKLcpI",
@@ -2029,11 +2200,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Paulina Xu"
+      ],
       "description": "Enterprise-Ready MCP: Security Patterns and the \"4-Legged\" Identity Challenge - Paulina Xu, Agentic Fabriq\n\nAs MCP evolves from local developer workflows to shared, remote infrastructure, new security & identity challenges emerge. Patterns that work for single-user, local MCP setups often break down when MCP servers become gateways serving thousands of users, agents, and tools. This session explores the architectural patterns required to deploy MCP securely in enterprise environments. We’ll examine common failure modes such as data overexposure, unsafe bulk operations, topic-based disclosure, and weak audit controls, and map them to practical MCP-level mitigations including least-privilege access, tool-level guardrails, and privacy-aware logging. \n\nA focus of the talk is the “4-Legged” Identity Challenge: when a user interacts with a web app, which calls an agent, which then calls a remote MCP server. This model is not natively handled by standard OAuth flows. We’ll cover approaches such as token exchange, pre-provisioned trust, and interactive authorization, and discuss how emerging MCP capabilities like protected resource metadata support scalable identity discovery. Attendees will leave with a blueprint for moving from local MCP development to secure, production-ready MCP deployments.",
       "published_at": "2026-04-13T23:16:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "pQnsFT7BViE": {
       "video_id": "pQnsFT7BViE",
@@ -2042,11 +2216,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Abhishek Hingnikar",
+        "Andres Aguiar"
+      ],
       "description": "From Scopes To Intent: Reimagining Authorization for Autonomous Agents - Andres Aguiar & Abhishek Hingnikar, Okta\n\nThe Model Context Protocol (MCP) has standardized how we connect models to data, but the security layer remains a work in progress. Currently, MCP implements authorization via standard OAuth scopes.\n\nWhile this works for handling coarse-grained tool access, it presents challenges for finer grained permissions.\n\nTo solve this, we must move toward intent-based authorization—a model where agents are authorized to perform actions based on the specific context of a task, rather than a pre-approved list of capabilities.\n\nThis presentation will dissect the consequences of the current OAuth model on agent design and present ideas of how to address them. We will discuss how to implement dynamic authorization that allows agents to be helpful without being intrusive, ensuring that security scales alongside intelligence.",
       "published_at": "2026-04-13T23:18:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "q1CG02bYEqY": {
       "video_id": "q1CG02bYEqY",
@@ -2068,11 +2246,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Ricardo Ferreira"
+      ],
       "description": "The Seven Deadly Sins With MCP - Ricardo Ferreira, Redis\n\nPicture your MCP server exposing your database to an overeager LLM that tries to \"optimize\" your schemas at 3 AM. Sinful? Absolutely. As MCP becomes the standard for connecting LLMs to real systems, teams are speedrunning mistakes like this—causing memory leaks, runaway polling, and permission scopes so wide they make the sudo commands executed in production look cautious.\n\nThis session breaks down the seven deadly sins developers must be aware about MCP: gluttony (resource abuse), sloth (lazy errors), wrath (aggressive polling), greed (permission overreach), pride (overengineering), envy (tool sprawl), and lust (unsafe exposure). Each of these sins can turn a powerful protocol like MCP into a recipe for disaster.\n\nBy examining each sin, its patterns, and its symptoms, you'll learn how to spot and avoid them, along with the technical practices that make MCP deployments reliable. Come learn how to ship with absolution. Instead of yet another pager alert.",
       "published_at": "2026-04-13T23:17:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "rRkrNYtnpfQ": {
       "video_id": "rRkrNYtnpfQ",
@@ -2094,11 +2275,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Calum Murray",
+        "Wesley Chun"
+      ],
       "description": "My MCP Server Code Works, but the Agent Fails: The Case for MCP-specific Evaluations - Calum Murray & Wesley Chun, Red Hat\n\nYou can write a perfect MCP server (clean code, typed schemas, 100% code coverage), yet agent interactions still fail. This is the probabilistic gap: your server is deterministic, but its user (the agent) is stochastic.\n\nStandard “Agent Evals” are often the wrong tool to fix this. They judge the final outcome (was the answer good?), not the process. They struggle to provide useful insights into how the agent understands and uses your MCP server, instead focusing on providing insights into the agent itself.\n\nIn this session, we introduce mcpchecker, an open source framework for MCP server evaluations. We will show how to build integration tests specifically for the agent-MCP server interface, allowing you to isolate and debug these interactions.\n\nStop guessing why agents fail. Learn to test your server’s semantic interface and prove that agents can actually understand it.",
       "published_at": "2026-04-13T23:18:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "s413Hw1HXoU": {
       "video_id": "s413Hw1HXoU",
@@ -2126,11 +2311,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Nate Barbettini"
+      ],
       "description": "URL Elicitation Deep Dive: Third-party OAuth Solved (and More!) - Nate Barbettini, Arcade.dev\n\nThe Nov 2025 release of MCP introduced a new client capability: URL Elicitation. This capability is game-changing for MCP servers that interact with external systems. But don't just take our word for it... Hear it straight from the author of the spec!\n\nIn this talk, Nate (lead author of URL Elicitation) will break down the \"what\" and \"why\" of this new addition to the protocol. You'll learn about:\n- Why it's a mistake to reuse or \"pass through\" OAuth tokens from one server to another\n- The confused deputy problem and other common pitfalls to watch out for\n- How URL Elicitation unlocks a secure way for MCP servers to call external services that use OAuth or API keys, require payments, or gather sensitive information\n- The correct security patterns for any remote MCP server project today\n\nNo need to be a security expert to attend! Nate will break down the problems and solutions in clear, relatable language, and provide crucial guidance for anyone building MCP servers in 2026 and beyond.",
       "published_at": "2026-04-13T23:19:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "sie1xizIA4M": {
       "video_id": "sie1xizIA4M",
@@ -2158,11 +2346,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Bob Dickinson"
+      ],
       "description": "Code Mode Without the Code - Bob Dickinson, TeamSpark\n\nMajor AI players (Cloudflare, Anthropic, Docker) advocate \"Code Mode\" - having LLMs generate wrapper MCP servers to orchestrate tools, drastically reducing context usage. However, executing LLM-generated code introduces security risks and compliance challenges.\n\nmcpGraph provides Code Mode benefits without code execution risks. It's a YAML-based DSL for declarative MCP tool orchestration using directed graphs. Tools are defined as graphs with MCP nodes, JSONata transforms, and JSON Logic conditionals, all inspectable and auditable, and exposed to agents as MCP tools themselves.\n\nWe'll cover and demo three MCP servers: mcpGraph (the core engine), mcpGraphToolkit (agent development tools for building/testing/deploying graphs, with associated agent skills), and mcpGraphUX (visual inspection and debugging).\n\nThis approach delivers Code Mode efficiency while maintaining security, observability, and compliance—no arbitrary code execution required.\n\nmcpGraph is open source and available at: https://github.com/TeamSparkAI/mcpGraph\n\nThe presentation will be largely based on this document (and referenced videos): https://github.com/TeamSparkAI/mcpGraph/blob/main/docs/no-code-code-mode.md",
       "published_at": "2026-04-13T23:18:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "usc2XRStxbw": {
       "video_id": "usc2XRStxbw",
@@ -2190,11 +2381,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Rizel Scarlett"
+      ],
       "description": "Intent Engineering: The Death of the Mono-Directional Prompt - Rizel Scarlett, Block, Inc.\n\nYou give an agent a complex task. It says \"Absolutely!\" Then it deletes your production database.\n\nAs engineers adopt AI agents, a common frustration is emerging: agents confidently make the wrong move. The response has been \"skill issue,\" \"write better prompts,\" \"add more context,\" \"make a plan first.\" But not everyone wants to master prompt engineering or maintain context files just to get an agent to understand them.\n\nThe missing layer is Intent. Unlike context, intent is ambiguous, implicit, and dynamic. Users don’t always know what they want upfront, and they change their minds once they see options. Forcing that complexity into a one-way text prompt is brittle by design and leads to \"context rot.\"\n\nThis talk introduces intent engineering: designing agent workflows that don’t require perfect prompts or perfect context, but instead discover, confirm, and align user intent over time.\n\nUsing goose, Rizel will show how MCP Elicitation, MCP Sampling, and MCP Apps let agents ask what you mean, reason about what you might mean, and show you what they think you mean before acting.\n\nTogether, these patterns move us beyond mono-directional prompts and toward genuine collaboration.",
       "published_at": "2026-04-13T23:17:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "vdug7B1-dSs": {
       "video_id": "vdug7B1-dSs",
@@ -2216,11 +2410,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Jeremiah Lowin"
+      ],
       "description": "Sponsored Session: Model Context Pragmatism - Jeremiah Lowin, Prefect\n\nMCP is poised to be the connective tissue between large‑language models and the data they need. Despite this, many teams still stall at the prototype stage. This talk distills what actually works in production, what still breaks, and why.\n\nI’ll share some lessons building FastMCP, the framework used to build 70% of MCP servers across all languages. We’ll look at the real environments where MCP is thriving, the hurdles teams hit when they move to productize it. Finally, we’ll share a view of the road ahead as context becomes a first‑class product surface.",
       "published_at": "2026-04-13T23:18:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "vmlyP862lB8": {
       "video_id": "vmlyP862lB8",
@@ -2229,11 +2426,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Boteng Yao",
+        "Erica Hughberg"
+      ],
       "description": "MCP Traffic Handling at Scale: Stateless Design, Proxies, and the Road Ahead - Erica Hughberg, Tetrate & Boteng Yao, Google\n\nAs MCP adoption grows, teams are facing a new set of challenges: session management across fleets, policy enforcement for agents and users, and operating MCP traffic at scale.\n\nWe’ll explore how proxies currently handle stateful MCP sessions, how stateless designs dramatically simplify scaling and operations, and how proxies like Envoy can enforce authorization, tool safety, and policy without becoming bottlenecks. The discussion will also look ahead to emerging MCP proposals, including stateless transports, async tasks, and server discovery, and why alignment between protocol evolution and proxy implementations matters for the ecosystem.\n\nAttendees will leave with concrete architectural insights, practical lessons learned, and a clearer picture of where MCP traffic handling is headed and how to build for it now.",
       "published_at": "2026-04-13T23:18:17Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "wIbQp0rJj78": {
       "video_id": "wIbQp0rJj78",
@@ -2335,11 +2536,15 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Adam Seligman",
+        "Zayne Turner"
+      ],
       "description": "Keynote: Enterprise MCP - The Data Plane for Autonomous Agents - Adam Seligman, CTO & Zayne Turner, Developer Advocate, Workato\n\nConnecting agents to tools is the easy part. Governing what they do with that access — what they can reach, under what conditions, with full visibility into what happened — that's the layer most enterprises are still building from scratch.\n\nAfter 100+ enterprise MCP deployments across finance, HR, IT, and operations, one pattern keeps emerging: every organization is building the same missing layer. Not the model. Not the tools. The data plane that governs how autonomous systems operate inside the enterprise.\n\nWorkato CTO Adam Seligman will name the pattern and frame what that layer looks like at scale. Developer Advocate Zayne Turner will open the architecture behind a real deployment — showing how the data plane turns MCP from demo-ready integration into production-ready infrastructure.\n\nAutonomy without control is risky. Data control without autonomy is stagnation. The enterprises that win will build both.",
       "published_at": "2026-04-13T23:19:13Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "zsoCFSeYvkc": {
       "video_id": "zsoCFSeYvkc",
@@ -2348,11 +2553,14 @@
       "channel": "Agentic AI Foundation",
       "label": "MCP Dev Summit NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLjULwdJUtFdhIBhibLEogtK1XYCNaFyFl",
+      "source_url": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:54+00:00",
+      "speakers": [
+        "Aaron Parecki"
+      ],
       "description": "Evolution, Not Revolution: How MCP Is Reshaping OAuth - Aaron Parecki, Okta\n\nThe impulse to rewrite the auth stack for AI agents is strong, but we cannot design away the fundamental relationships standards protect. This session explores how MCP is reshaping OAuth—not abandoning it—to meet the ecosystem's unique challenges:\n\nThe \"Unregistered Client\" Problem: Traditional OAuth requires pre-registration. MCP breaks this. We’ll see how Client ID Metadata Documents (CIMD) allow agents to bring their own identities to arbitrary servers, how it improves on Dynamic Client Registration, and how to mitigate the risks of unregistered clients.\n\nSeparation of Concerns: Why your MCP server shouldn't be your Authorization Server. We’ll cover how Protected Resource Metadata (RFC 9728) enables dynamic auth server discovery, keeping agents lightweight and security boundaries clean.\n\nEnterprise-Managed Authorization: To stop \"click-through fatigue,\" we’ll introduce the Identity Assertion Authorization Grant. This moves consent to the enterprise policy layer, enabling secure, scalable adoption.\n\nJoin me to secure the agent ecosystem—from discovery to governance—not by reinventing the wheel, but by making incremental improvements to the way it turns.",
       "published_at": "2026-04-13T23:19:15Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:12+00:00"
+      "tags": []
     },
     "zzIoinEd_bM": {
       "video_id": "zzIoinEd_bM",

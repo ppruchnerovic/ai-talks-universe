@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: []
+speakers: ["Sally Ann O'Malley"]
 channel: "AI Engineer"
 duration_min: 22
 published_at: 2026-05-22T17:00:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Lobster Trap: OpenClaw in Containers from Local to K8s and Back — Sally Ann O'Malley, Red Hat
 
-**Speaker not identified**
+**Sally Ann O'Malley**
 
 `AI Engineer` · `AI Engineer` · `2026` · `22 min`
 

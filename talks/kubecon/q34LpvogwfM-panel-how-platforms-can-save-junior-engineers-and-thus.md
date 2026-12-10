@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Jennifer Riggins", "Paula Kennedy", "Leena Mooneeram", "Molly Clarke"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 29
 published_at: 2026-04-09T05:21:44Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Panel: How Platforms Can Save Junior Engineers (and Thus... Jennifer R, Leena M, Molly C & Paula K
 
-**Speaker not identified**
+**Jennifer Riggins, Paula Kennedy, Leena Mooneeram, Molly Clarke**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `29 min`
 

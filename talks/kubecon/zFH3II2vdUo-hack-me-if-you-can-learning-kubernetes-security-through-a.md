@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Aoi Takahashi", "Keita Mochizuki"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 29
 published_at: 2026-04-09T05:21:44Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Hack Me If You Can: Learning Kubernetes Security Through a Role-P... Aoi Takahashi & Keita Mochizuki
 
-**Speaker not identified**
+**Aoi Takahashi, Keita Mochizuki**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `29 min`
 

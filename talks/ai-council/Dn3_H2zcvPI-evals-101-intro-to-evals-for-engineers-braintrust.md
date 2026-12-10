@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Curtis Galione"]
 channel: "AI Council"
 duration_min: 39
 published_at: 2026-06-16T18:45:39Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Evals 101: Intro to Evals for Engineers | Braintrust
 
-**Speaker not identified**
+**Curtis Galione**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `39 min`
 

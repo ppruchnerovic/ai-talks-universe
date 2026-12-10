@@ -1942,3 +1942,72 @@ regenerated with the method of the 2026-09-14 snapshot, checked first by
 reproducing that snapshot's figures from its own commit: every number matched
 except one speaker and about 70 Markdown lines, both from edits made after
 that snapshot was taken.
+
+## Paid transcription of eleven caption-less talks — 2026-12-10
+
+Plan S8 of `plans/coverage-speakers-transcripts.md`. After the free-route
+retry of 2026-12-09 (S6), 52 talks from 2026 still had no transcript because
+their uploaders turned YouTube captions off, and the 18 goto talks are
+members-only. S7 built `fetch_transcripts.py --source supadata-generate`
+(Supadata transcribes the audio, 2 credits a started minute) without
+spending: all 52 would have cost about 2,584 credits, most of a month's
+3,000, so the maintainer was asked. The answer (D4 in the goal file, option
+B, "tier 1"): only the talks worth that price, 11 videos, 304 minutes, 622
+credits. Code with Claude 2026's opening keynote, *Beyond the basics with
+Claude Code*, *Stop babysitting your agents*, the conversation with Dario
+and Daniela Amodei and *Building AI-native*; and from The AI Conference the
+keynotes of Ion Stoica, Peter Norvig, Sergey Levine, Chris Lattner and
+Emmanuel Ameisen, and Yegor Denisov-Blanch's *Will AI Replace Software
+Engineers?*.
+
+`--limit` alone could not buy that set: it takes the first N in (priority,
+longest first) order, which on The AI Conference means the Startup Showdown
+and the panels. So the fetcher gained a repeatable `--video ID` (written
+test first, 13 checks): only the named videos are candidates, every other
+rule still holds (a named members-only video or a non-miss is still not
+sent), and an id not in the catalogue stops the run before any request.
+
+The free `--probe` over the 2026 scope found nothing unfetched and sent
+nothing. Then three runs, all on 2026-12-10, one talk at a time:
+
+| Run | Videos | Credits (ledger) | Result |
+|---|---:|---:|---|
+| Pilot, D4's five cheapest | 5 | 176 | 5 ok |
+| Amodei conversation, Denisov-Blanch | 2 | 120 | 2 ok |
+| The other four Code with Claude talks | 4 | 326 | 4 ok |
+
+The third run took the day past the plan's 300-credit daily cap; the
+maintainer allowed it once (recorded in D4) rather than spreading the same
+622 credits over three days. Every answer carried per-segment offsets, so
+all eleven files say `source: "supa-gen"`, `auto_generated: true`,
+`timing: "exact"` (the brief's open question from S7: generate does return
+timed segments). Each run's ledger line equals the catalogue-runtime
+estimate it printed before starting. No generate call failed.
+
+The ASR is good but not perfect on names: Ion Stoica's introduction reads
+"Ian Stojka". The manual QA of the plan checks two of the files against
+their videos.
+
+The 2026 transcript gap went from 70 to **59**: 41 caption-disabled misses
+left unbought on purpose (The AI Conference 37, and one each for AMLD,
+Databricks Data + AI Summit, KubeCon and RSAC), 18 members-only, 0 pending,
+0 generate failures. Two of the 41 are re-uploads of talks the corpus
+already has (`docs/TODO.md`). `query.py --stats`: 10,725 talks, 4,310
+transcripts (4,079 exact), 2026 4,069 of 4,132.
+
+### After the review discussion
+
+The S8 review discussion found that the generate answers carry seam
+fragments out of time order: 79 segments in 9 of the 11 files start before
+the segment above them, most by under a second, a few by up to 24 s (a
+short phrase repeated at a chunk boundary, as in Chris Lattner's "way to
+live life"). The route now sorts an exact answer's segments stably by start
+before saving, and the 11 files on disk were sorted the same way offline (no
+refetch, no words dropped; 9 files changed). The same discussion moved HTTP
+407 and 408 to transport failures (never a miss, never a dropped job id) and
+made a 202 without a job id transient instead of "no speech"; round 2
+added that such a 202 leaves an empty job id in the job cache, so a rerun
+refuses to buy that talk again. A few words repeated at chunk seams remain
+in the text (for example "But I love Python" twice in Lattner's talk): they
+are the ASR's output, now at the time they were spoken, and trimming them
+would be editing the transcript (`docs/TODO.md`).

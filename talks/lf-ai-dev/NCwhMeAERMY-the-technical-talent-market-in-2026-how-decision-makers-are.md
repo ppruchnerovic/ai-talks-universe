@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Clyde Seepersad", "Anna Hermansen"]
 channel: "The Linux Foundation"
 duration_min: 47
 published_at: 2026-06-03T18:24:51Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Technical Talent Market in 2026: How Decision-makers Are... Anna Hermansen & Clyde Seepersad
 
-**Speaker not identified**
+**Clyde Seepersad, Anna Hermansen**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `47 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Elliot Marx"]
 channel: "The AI Conference™"
 duration_min: 21
 published_at: 2026-10-07T22:18:01Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Elliot Marx: Two Halves of Inference to Build, Eval & Run Agents
 
-**Speaker not identified**
+**Elliot Marx**
 
 `The AI Conference` · `The AI Conference` · `2026` · `21 min`
 

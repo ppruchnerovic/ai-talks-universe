@@ -67,7 +67,7 @@ A source entry:
 
 | Key | Meaning |
 |---|---|
-| `type` | `channel` (25), `playlist` (59), `videos` (1: a seed file), `infoq` (1: infoq.com pages). |
+| `type` | `channel` (25), `playlist` (59), `videos` (11: seed files), `infoq` (1: infoq.com pages). |
 | `url` | Identity of the source. `merge_source()` deletes a cached video only when the source with the same `url` no longer lists it. For a seed it is the agenda URL, for documentation only. |
 | `label` | Becomes the talk's `edition` (and the catalog record's `label`). |
 | `year` | Set when a playlist is one edition; overrides every other year signal (`atu.year_of` reads it first). |
@@ -143,9 +143,9 @@ from the previous file when nothing else changed (`generated_at()`, line
 | Path | Shape | Who writes | Role in derivation |
 |---|---|---|---|
 | `data/catalog/<slug>.json` | `{slug, name, enumerated_at, sources[{url,label,year,count,stale?}], count, videos{<id>: {video_id, title, duration_s, channel, label, year, source_url, description?, published_at?, tags?, details_at?, page_url?, infoq_at?…}}}` | `sync_catalog.py --refresh` (listing), `enrich.py` (details), `infoq.py` (onto matched records), `sync_seeds()`/`sync_infoq()` (folded in every run) | The only input `build_talks()` reads per conference. |
-| `data/seeds/<name>.json` | `{conference, channel, label, year, source, generated_at, count, videos[{video_id, title, duration_s, description, speakers, tags, published_at, session_page}]}` | `import_kb.py` | `enumerate_seed()` (line 127) turns each into a catalog record; `SEED_FIELDS` (line 124) win over enrichment because `details_at` is stamped. Only one today: `wearedevelopers-wwc26.json`, 358 talks. |
+| `data/seeds/<name>.json` | `{conference, channel, label, year, source, generated_at, count, videos[{video_id, title, duration_s, description, speakers, tags, published_at, session_page}]}` | `import_kb.py`, `agenda.py` | `enumerate_seed()` (line 127) turns each into a catalog record; `SEED_FIELDS` (line 124) win over enrichment because `details_at` is stamped. Eleven today: `wearedevelopers-wwc26.json` (358 unlisted talks, the full record) and ten agenda seeds of talks the channel already lists, `the-ai-conference-2026.json` (82), `ai-council-2026.json` (76), `ray-summit-2026.json` (11), `ai-devcon-tessl-2026.json` (54), `kubecon-2026.json` (120), `lf-ai-dev-2026.json` (64), `mcp-dev-summit-2026.json` (61), `mlops-world-tmls-2026.json` (50), `pydata-2026.json` (129) and `ai-engineer-2026.json` (263) ( entries are `{video_id, title, duration_s, label, speakers, session_title}`, plus `session_page` when the session came from another page than the seed's `source` (it stays in the catalogue record), so only `speakers` and `source_url` change on the talk — `catalog-sync.md` §`tools/agenda.py`). |
 | `data/infoq/<edition>.json` | `{edition, name, year, fetched_at, count, talks{<slug>: {slug, page_url, title, description, speakers, has_transcript, matched_youtube?, …}}}` | `infoq.py` | `enumerate_infoq()` (line 179) emits `iq-` records for talks with no `matched_youtube`; `claim_for_infoq()` (line 219) folds an `iq-` record onto a YouTube record whose title now matches, moving its transcript. |
-| `data/transcripts/<id>.json` | `{video_id, title, conference, language, auto_generated, source, timing: exact|estimated, word_count, segments[{start, duration, text}]}` (compact JSON) | `fetch_transcripts.py`, `infoq.py`, `import_kb.py` | Inlined into the markdown; indexed by `build_index.py`. `_misses.json` sits beside them — never count transcripts by filename prefix. |
+| `data/transcripts/<id>.json` | `{video_id, title, conference, language, auto_generated, source, timing: exact|estimated, word_count, segments[{start, duration, text}]}` (compact JSON) | `fetch_transcripts.py`, `infoq.py`, `import_kb.py` | Inlined into the markdown; indexed by `build_index.py`. `_misses.json` sits beside them (`{id: {conference, reason, detail[, generate_failed]}}`, see `transcripts.md`) — never count transcripts by filename prefix. |
 
 Depth on these lives in `catalog-sync.md` and `transcripts.md`.
 
@@ -251,7 +251,7 @@ Rules a model gets wrong:
 - **Do not build a youtube.com link from `id` without `atu.is_youtube_id()`.** `iq-` ids can be exactly 11 URL-safe characters. Use `url`/`youtube_url` from the record, or `atu.watch_url()`.
 - **Transcript presence is a file, not a field.** Check `atu.transcript_path(id).exists()` (or the markdown's `transcript:` line, which is derived from it). Count transcripts by exact id: `_misses.json` and 48 ids beginning with `_` break any prefix filter.
 - **A derive-time rule is only measurable on the drop report.** `sync_catalog.py` prints per-conference drop reasons and the topic distribution on every run; after changing `AI_TERMS`, `TOPICS`, `NOT_A_NAME` or a threshold, read that output for a conference that suddenly moved, and run `test_topics.py` / `test_speakers.py`. The sanity threshold is the 10% shrink guard; anything smaller passes silently.
-- **`speakers` and `topics` come from the record's stated data first.** A seed's or InfoQ's `speakers` list bypasses the name filter entirely, so a bad name in a seed goes straight into a field weighted 4x in both rankers. Fix it in the seed, not with a filter.
+- **`speakers` and `topics` come from the record's stated data first.** A seed's or InfoQ's `speakers` list bypasses the name filter entirely, so a bad name in a seed goes straight into a field weighted 4x in both rankers. Fix it in the seed, not with a filter. This is why `agenda.py` matches agenda sessions to talks by exact normalised title and leaves every near miss unmatched; the only start-of-title matches are the two maintainer-approved exceptions in `catalog-sync.md` (rule 9, titles YouTube cut at 100 characters, ai-devcon-tessl only; rule 10, Sched "Head... Names" titles of kubecon, lf-ai-dev and mcp-dev-summit), each with checked speakers and exactly one qualifying session.
 - **`year` is the edition's year, not the upload year.** A playlist `year` in the registry beats `published_at`; adding a per-edition playlist is the way to correct a mis-dated batch, not editing records.
 - **Preserve the record order and the byte-identity.** Anything that makes `sync_catalog.py` output differ between two no-op runs (a wall clock, a set iterated unsorted) is a bug: it dirties a 15 MB tracked file and defeats `git diff` as the change log.
 
@@ -287,7 +287,7 @@ erDiagram
         string video_id
         string language "the track's real language, never a lie"
         string timing "exact | estimated"
-        string source "yt | ytdlp | supa | kome | infoq | import"
+        string source "yt | ytdlp | supa | supa-gen | kome | infoq | import"
         int word_count
         list segments "start, duration, text"
     }

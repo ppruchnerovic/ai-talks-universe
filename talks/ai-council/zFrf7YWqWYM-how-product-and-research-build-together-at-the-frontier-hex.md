@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Izzy Miller", "Olivia Koshy"]
 channel: "AI Council"
 duration_min: 53
 published_at: 2026-06-16T18:45:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # How Product and Research Build Together at the Frontier | Hex
 
-**Speaker not identified**
+**Izzy Miller, Olivia Koshy**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `53 min`
 

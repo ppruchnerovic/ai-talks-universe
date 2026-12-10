@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Naheil McAvinue"]
 channel: "AI Council"
 duration_min: 27
 published_at: 2026-06-16T18:45:26Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Breaking the Proof-of-Concept Cycle: Stop Prototyping and Get Into Production | GitLab
 
-**Speaker not identified**
+**Naheil McAvinue**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `27 min`
 

@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Johnu George", "Antonin Stefanutti", "Valentina Rodriguez Sosa", "Michael Zazula", "Alexander Perlman"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 30
 published_at: 2026-04-09T05:31:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Kubeflow in Cloud Native AI: Orchestrati... Johnu G, Valentina S, Antonin S, Alexander P & Michael Z
 
-**Speaker not identified**
+**Johnu George, Antonin Stefanutti, Valentina Rodriguez Sosa, Michael Zazula, Alexander Perlman**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `30 min`
 

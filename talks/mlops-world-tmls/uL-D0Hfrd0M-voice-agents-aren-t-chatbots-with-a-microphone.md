@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Rod Rivera"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 27
 published_at: 2026-08-11T13:10:08Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Voice Agents Aren't Chatbots With a Microphone
 
-**Speaker not identified**
+**Rod Rivera**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `27 min`
 

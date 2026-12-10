@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Mario Lazo"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 26
 published_at: 2026-08-11T13:09:30Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Meaning Gap: Your Agent Is Correct. Your Deployment Is Not.
 
-**Speaker not identified**
+**Mario Lazo**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `26 min`
 

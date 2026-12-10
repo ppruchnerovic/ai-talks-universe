@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Shasvat Desai"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 30
 published_at: 2026-08-11T13:10:08Z
@@ -21,7 +21,7 @@ transcript: true
 
 # INSPIRE: Intent-aware Neural Sponsored Product Retrieval for E-commerce
 
-**Speaker not identified**
+**Shasvat Desai**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `30 min`
 

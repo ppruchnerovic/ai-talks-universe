@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Maksim Afanasyev"]
 channel: "PyData"
 duration_min: 47
 published_at: 2026-08-23T07:00:03Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The d9d Project: Building an extensible and scalable distributed training framework for LLMs
 
-**Speaker not identified**
+**Maksim Afanasyev**
 
 `PyData` · `PyData` · `2026` · `47 min`
 

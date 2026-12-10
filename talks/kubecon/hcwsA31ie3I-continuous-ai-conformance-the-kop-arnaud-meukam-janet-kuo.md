@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Arnaud Meukam", "Janet Kuo", "Justin Santa Barbara", "Ciprian Hacman"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 22
 published_at: 2026-04-09T05:29:38Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Continuous AI Conformance: The kOp... Arnaud Meukam, Janet Kuo, Justin Santa Barbara, Ciprian Hacman
 
-**Speaker not identified**
+**Arnaud Meukam, Janet Kuo, Justin Santa Barbara, Ciprian Hacman**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `22 min`
 

@@ -34,8 +34,9 @@ domain below.
 |---|---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | System boundaries, major flows, artifact ownership, cross-domain dependencies | `specs/`, `docs/ARCHITECTURE.md` |
 | [data-model.md](data-model.md) | The record/derivation diagrams, registry schema, what a talk record contains, how speakers/topics/year/AI filter are derived, the four corpus representations, shared helpers | `conferences.json`, `ai-conferences.md`, `tools/atu.py`, `tools/check_registry.py`, `talks/`, `data/talks.{json,csv}`, `tools/test_speakers.py`, `tools/test_topics.py` |
-| [catalog-sync.md](catalog-sync.md) | The pipeline-stage diagram, enumerating listings, enriching metadata, importing seeds or InfoQ, deriving the corpus, adding a conference | `tools/sync_catalog.py`, `tools/enrich.py`, `tools/infoq.py`, `tools/import_kb.py`, `data/catalog/`, `data/seeds/`, `data/infoq/`, `tools/test_infoq.py` |
+| [catalog-sync.md](catalog-sync.md) | The pipeline-stage diagram, enumerating listings, enriching metadata, importing seeds or InfoQ, taking speakers from a conference agenda, deriving the corpus, adding a conference | `tools/sync_catalog.py`, `tools/enrich.py`, `tools/infoq.py`, `tools/import_kb.py`, `tools/agenda.py`, `data/catalog/`, `data/seeds/`, `data/infoq/`, `tools/test_infoq.py`, `tools/test_agenda.py`, `tools/fixtures/agenda/` |
 | [transcripts.md](transcripts.md) | Fetcher diagrams, fetching captions, the route ladder, the four failure classes, the per-IP quota and egress pool, running an extraction | `tools/fetch_transcripts.py`, `data/transcripts/`, `logs/`, `tools/test_fetch_transcripts.py` |
+| [transcripts-generate.md](transcripts-generate.md) | The opt-in paid `--source supadata-generate` route: Supadata's docs and price, by name only, known misses only, honest labels, never paid twice, the credit ledger | `tools/fetch_transcripts.py`, `tools/test_fetch_transcripts.py` |
 | [search-cli.md](search-cli.md) | Ranking, index and excerpt diagrams, the query language, ranking, the SQLite schema and `DB_SCHEMA_VERSION`, excerpt budgets, CLI output formats | `tools/query.py`, `tools/excerpt.py`, `data/talks.db`, `tools/test_query.py`, `tools/test_stem.py`, `tools/test_excerpt.py` |
 | [search-browser.md](search-browser.md) | The browser request diagram, static page, its ranking and facets, the shard and meta file formats, the index builder, the UI test suites | `index.html`, `tools/build_index.py`, `tools/assemble_site.sh`, `data/search-meta.json`, `data/tindex/`, `tools/uitest/` |
 | [semantic.md](semantic.md) | The semantic integration diagram, opt-in embedding layer, its install, how it fuses into `query.py`, graceful absence | `tools/semantic.py`, `tools/build_embeddings.py`, `tools/install_semantic.sh`, `tools/requirements-semantic.txt`, `tools/test_semantic.py`, `data/embeddings/` |
@@ -47,7 +48,7 @@ domain below.
 * Change a system boundary or a flow across domains → ARCHITECTURE.md, then the linked contract owner.
 * Change what counts as a talk, who spoke, or what it is about → data-model.md, then catalog-sync.md for the rerun.
 * Add or fix a conference → data-model.md (registry schema) and catalog-sync.md (recipe).
-* Get more transcripts, or a fetch is failing → transcripts.md. Read its quota section before any run.
+* Get more transcripts, or a fetch is failing → transcripts.md. Read its quota section before any run. Paying to transcribe audio (captions turned off) → transcripts-generate.md.
 * Change search results in the terminal or the skill → search-cli.md. If the browser must match, also search-browser.md.
 * Change the page, ranking in the browser, or a UI test → search-browser.md.
 * Change a CLI flag or output field → search-cli.md, then skill.md for what must be updated in `SKILL.md`.

@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Kshitij Grover", "Ellen Perfect", "Eduardo Olivares"]
 channel: "AI Council"
 duration_min: 34
 published_at: 2026-06-17T22:34:53Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Pricing AI Agents | Orb
 
-**Speaker not identified**
+**Kshitij Grover, Ellen Perfect, Eduardo Olivares**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `34 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Benn Stancil", "Jason Ganz"]
 channel: "AI Council"
 duration_min: 28
 published_at: 2026-06-16T18:45:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Benchmarking AI Agents Against Realistic Analytical Tasks with ADE-bench
 
-**Speaker not identified**
+**Benn Stancil, Jason Ganz**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `28 min`
 

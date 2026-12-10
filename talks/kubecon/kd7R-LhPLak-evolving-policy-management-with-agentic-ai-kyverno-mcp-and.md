@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Shuting Zhao", "Dahu Kuang"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 30
 published_at: 2026-04-09T05:19:55Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Evolving Policy Management with Agentic AI: Kyverno MCP and Kagent for... Shuting Zhao & Dahu Kuang
 
-**Speaker not identified**
+**Shuting Zhao, Dahu Kuang**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `30 min`
 

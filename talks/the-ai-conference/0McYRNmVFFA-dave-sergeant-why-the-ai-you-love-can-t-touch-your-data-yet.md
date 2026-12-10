@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Dave Sergeant"]
 channel: "The AI Conference™"
 duration_min: 12
 published_at: 2026-10-07T22:54:07Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Dave Sergeant: Why the AI You Love Can't Touch Your Data (Yet)
 
-**Speaker not identified**
+**Dave Sergeant**
 
 `The AI Conference` · `The AI Conference` · `2026` · `12 min`
 

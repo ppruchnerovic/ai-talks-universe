@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Hagay Lupesko"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 30
 published_at: 2026-08-11T13:09:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Squeezing More Juice Out of Your LLM API: Performance Optimizations and How to Leverage Them
 
-**Speaker not identified**
+**Hagay Lupesko**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `30 min`
 

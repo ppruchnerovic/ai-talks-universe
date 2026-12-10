@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Jaclyn Konzelmann"]
 channel: "The AI Conference™"
 duration_min: 53
 published_at: 2026-10-07T20:00:40Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Jaclyn Konzelmann: The Agentic Shift: How to Build Products When AI Can Actually Do Things
 
-**Speaker not identified**
+**Jaclyn Konzelmann**
 
 `The AI Conference` · `The AI Conference` · `2026` · `53 min`
 

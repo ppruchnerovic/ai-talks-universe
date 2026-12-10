@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Dariusz Jędrzejczyk"]
 channel: "Agentic AI Foundation"
 duration_min: 27
 published_at: 2026-04-13T23:16:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # MCP Meets Java: Engineering the MCP Java SDK - Dariusz Jędrzejczyk, Broadcom
 
-**Speaker not identified**
+**Dariusz Jędrzejczyk**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `27 min`
 

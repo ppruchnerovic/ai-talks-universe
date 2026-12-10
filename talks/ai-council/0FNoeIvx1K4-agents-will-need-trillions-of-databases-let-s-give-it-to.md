@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Glauber Costa"]
 channel: "AI Council"
 duration_min: 34
 published_at: 2026-06-19T21:38:29Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Agents will need trillions of databases. Let's give it to them! | Turso
 
-**Speaker not identified**
+**Glauber Costa**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `34 min`
 

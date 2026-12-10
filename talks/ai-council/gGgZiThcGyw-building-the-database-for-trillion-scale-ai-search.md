@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Nikhil Benesch"]
 channel: "AI Council"
 duration_min: 37
 published_at: 2026-06-16T18:45:03Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Building the Database for Trillion-Scale AI Search | turbopuffer
 
-**Speaker not identified**
+**Nikhil Benesch**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `37 min`
 

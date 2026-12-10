@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Nikhil Benesch", "Alex Mashrabov", "Silas Alberti", "Brie Wolfson"]
 channel: "AI Council"
 duration_min: 42
 published_at: 2026-06-16T17:00:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Born Different: How AI Natives Build Startups
 
-**Speaker not identified**
+**Nikhil Benesch, Alex Mashrabov, Silas Alberti, Brie Wolfson**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `42 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Eric Ries", "Tim O’Reilly"]
 channel: "The AI Conference™"
 duration_min: 22
 published_at: 2026-10-07T15:36:05Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Eric Ries & Tim O’Reilly | Keynote: Building AI Companies That Matter
 
-**Speaker not identified**
+**Eric Ries, Tim O’Reilly**
 
 `The AI Conference` · `The AI Conference` · `2026` · `22 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Sachin Garg", "Sameeksha Garg"]
 channel: "The Linux Foundation"
 duration_min: 16
 published_at: 2026-06-03T18:22:26Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Lightning Talk: Simple Yet Scalable MLOps: Bridging the Gap Between... Sachin Garg & Sameeksha Garg
 
-**Speaker not identified**
+**Sachin Garg, Sameeksha Garg**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `16 min`
 

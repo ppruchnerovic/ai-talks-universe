@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Lisa Shen"]
 channel: "The AI Conference™"
 duration_min: 23
 published_at: 2026-10-07T22:40:36Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Lisa Shen: Building Production-Ready AI Agents on Google Cloud Run
 
-**Speaker not identified**
+**Lisa Shen**
 
 `The AI Conference` · `The AI Conference` · `2026` · `23 min`
 

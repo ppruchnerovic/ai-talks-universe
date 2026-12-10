@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Mehdi Ouazza"]
+speakers: ["Mehdi Ouazza", "Dumky de Wilde"]
 channel: "PyData"
 duration_min: 87
 published_at: 2026-08-04T22:20:19Z
@@ -21,7 +21,7 @@ transcript: true
 
 # SQL is Dead, Long Live SQL: Engineering reliable analytics agent from scratch
 
-**Mehdi Ouazza**
+**Mehdi Ouazza, Dumky de Wilde**
 
 `PyData` · `PyData` · `2026` · `87 min`
 

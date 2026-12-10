@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Thomas Poignant", "Lukas Reining", "Alexandra Oberaigner", "André Silva"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 30
 published_at: 2026-04-09T05:10:50Z
@@ -21,7 +21,7 @@ transcript: true
 
 # OpenFeature Update From the Ma... Lukas Reining, André Silva, Thomas Poignant & Alexandra Oberaigner
 
-**Speaker not identified**
+**Thomas Poignant, Lukas Reining, Alexandra Oberaigner, André Silva**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `30 min`
 

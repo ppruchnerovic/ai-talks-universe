@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Diana Kelley"]
 channel: "AI Council"
 duration_min: 40
 published_at: 2026-06-17T22:35:52Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Agentic AI: From Risk Awareness to Practical Control | Noma Security
 
-**Speaker not identified**
+**Diana Kelley**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `40 min`
 

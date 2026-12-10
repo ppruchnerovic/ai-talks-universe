@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Braulio Dumba", "Paolo Dettori"]
+speakers: ["Paolo Dettori", "Braulio Dumba"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 34
 published_at: 2026-04-09T05:23:08Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Three Shades of Isolation: A Multi-tenancy Fortress - Braulio Dumba & Paolo Dettori, IBM
 
-**Braulio Dumba, Paolo Dettori**
+**Paolo Dettori, Braulio Dumba**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `34 min`
 
