@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Vincent McLeese"]
 channel: "Agentic AI Foundation"
 duration_min: 19
 published_at: 2026-04-13T23:18:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # If the LLM Can't Find You, You Don't Exist: Discoverability for MCP-Apps and Chat... Vincent McLeese
 
-**Speaker not identified**
+**Vincent McLeese**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `19 min`
 

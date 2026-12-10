@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Godfrey Nolan"]
 channel: "The Linux Foundation"
 duration_min: 35
 published_at: 2026-06-03T18:22:30Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Talking To Drones: Natural Language Control of PX4 Using a Phone, MCP, and ChatGPT... Godfrey Nolan
 
-**Speaker not identified**
+**Godfrey Nolan**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `35 min`
 

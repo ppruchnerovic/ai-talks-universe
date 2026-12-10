@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Steven Karis"]
 channel: "AI Council"
 duration_min: 40
 published_at: 2026-06-16T18:30:29Z
@@ -21,7 +21,7 @@ transcript: true
 
 # What It Takes to Build Reliable AI Systems for Production Operations | Resolve AI
 
-**Speaker not identified**
+**Steven Karis**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `40 min`
 

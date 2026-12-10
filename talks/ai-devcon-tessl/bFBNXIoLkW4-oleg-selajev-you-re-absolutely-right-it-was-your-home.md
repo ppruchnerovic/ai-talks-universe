@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "Tessl"
 year: 2026
-speakers: []
+speakers: ["Oleg Šelajev"]
 channel: "AI Native Dev"
 duration_min: 33
 published_at: 2026-07-25T05:51:04Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Oleg Šelajev - You're absolutely right, it was your home directory! - AI Native DevCon June 2026
 
-**Speaker not identified**
+**Oleg Šelajev**
 
 `AI DevCon (Tessl)` · `Tessl` · `2026` · `33 min`
 

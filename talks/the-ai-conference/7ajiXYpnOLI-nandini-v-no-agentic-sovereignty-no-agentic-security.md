@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Nandini V."]
 channel: "The AI Conference™"
 duration_min: 11
 published_at: 2026-10-07T15:40:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Nandini V.: No Agentic Sovereignty, No Agentic Security
 
-**Speaker not identified**
+**Nandini V.**
 
 `The AI Conference` · `The AI Conference` · `2026` · `11 min`
 

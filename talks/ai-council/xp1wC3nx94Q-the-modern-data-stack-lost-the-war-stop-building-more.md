@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Leonhard Spiegelberg"]
 channel: "AI Council"
 duration_min: 11
 published_at: 2026-06-18T22:16:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The Modern Data Stack Lost the War: Stop Building more DataFrame APIs | OpenAI
 
-**Speaker not identified**
+**Leonhard Spiegelberg**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `11 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Zach Lloyd"]
 channel: "The AI Conference™"
 duration_min: 26
 published_at: 2026-10-13T18:12:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Zach Lloyd: Building a Self-Improving Software Factory
 
-**Speaker not identified**
+**Zach Lloyd**
 
 `The AI Conference` · `The AI Conference` · `2026` · `26 min`
 

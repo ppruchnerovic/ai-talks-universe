@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Cansu Kavili Örnek", "Anneli Sara Banderby"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 15
 published_at: 2026-04-09T05:15:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Cloud Native Theater | Cloud Native University... Cansu Kavili Örnek and Anneli Sara Banderby
 
-**Speaker not identified**
+**Cansu Kavili Örnek, Anneli Sara Banderby**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `15 min`
 

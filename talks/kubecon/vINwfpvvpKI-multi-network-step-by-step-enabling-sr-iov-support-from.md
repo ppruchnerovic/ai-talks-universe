@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Lionel Jouin", "Masaharu Kanda"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 36
 published_at: 2026-04-09T05:19:55Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Multi-Network Step-by-Step: Enabling SR-IOV Support From Kubernetes... Masaharu Kanda & Lionel Jouin
 
-**Speaker not identified**
+**Lionel Jouin, Masaharu Kanda**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `36 min`
 

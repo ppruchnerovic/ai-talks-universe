@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Jonathan LaCour"]
 channel: "The AI Conference™"
 duration_min: 20
 published_at: 2026-10-13T18:15:26Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Jonathan LaCour: Closing the Gap Between AI Ideas and Business Impact
 
-**Speaker not identified**
+**Jonathan LaCour**
 
 `The AI Conference` · `The AI Conference` · `2026` · `20 min`
 

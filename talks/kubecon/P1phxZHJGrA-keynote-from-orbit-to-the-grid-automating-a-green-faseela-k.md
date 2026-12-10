@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Faseela K", "Michael Reichenbach", "Chris Holmes"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 18
 published_at: 2026-03-27T06:12:35Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Keynote: From Orbit to the Grid: Automating a Green... Faseela K, Chris Holmes & Michael Reichenbach
 
-**Speaker not identified**
+**Faseela K, Michael Reichenbach, Chris Holmes**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `18 min`
 

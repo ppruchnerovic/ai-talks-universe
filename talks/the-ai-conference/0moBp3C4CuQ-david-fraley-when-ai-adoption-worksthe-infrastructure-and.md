@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["David Fraley"]
 channel: "The AI Conference™"
 duration_min: 30
 published_at: 2026-10-13T17:51:41Z
@@ -21,7 +21,7 @@ transcript: true
 
 # David Fraley: When AI Adoption Works—The Infrastructure and People Problems That Come Next
 
-**Speaker not identified**
+**David Fraley**
 
 `The AI Conference` · `The AI Conference` · `2026` · `30 min`
 

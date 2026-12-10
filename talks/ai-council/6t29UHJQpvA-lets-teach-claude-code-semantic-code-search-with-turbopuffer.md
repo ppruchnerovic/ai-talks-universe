@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Kuba Rogut"]
 channel: "AI Council"
 duration_min: 15
 published_at: 2026-06-16T18:45:16Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Let’s Teach Claude Code Semantic Code Search With turbopuffer
 
-**Speaker not identified**
+**Kuba Rogut**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `15 min`
 

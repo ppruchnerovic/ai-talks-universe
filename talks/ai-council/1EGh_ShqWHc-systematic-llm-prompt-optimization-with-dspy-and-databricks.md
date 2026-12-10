@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Robert Martin-Short"]
 channel: "AI Council"
 duration_min: 41
 published_at: 2026-06-16T18:45:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Systematic LLM Prompt Optimization with DSPy and Databricks
 
-**Speaker not identified**
+**Robert Martin-Short**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `41 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Vijay Rangarajan"]
 channel: "The AI Conference™"
 duration_min: 26
 published_at: 2026-10-07T16:34:58Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Vijay Rangarajan: What Trusting an Agent With 65,000 Files Taught Us
 
-**Speaker not identified**
+**Vijay Rangarajan**
 
 `The AI Conference` · `The AI Conference` · `2026` · `26 min`
 

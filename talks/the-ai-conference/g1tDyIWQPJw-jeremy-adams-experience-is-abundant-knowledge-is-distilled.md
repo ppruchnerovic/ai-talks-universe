@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Jeremy Adams"]
 channel: "The AI Conference™"
 duration_min: 22
 published_at: 2026-10-07T16:35:19Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Jeremy Adams: Experience Is Abundant. Knowledge Is Distilled.
 
-**Speaker not identified**
+**Jeremy Adams**
 
 `The AI Conference` · `The AI Conference` · `2026` · `22 min`
 

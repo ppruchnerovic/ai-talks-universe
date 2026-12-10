@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Aram Butavyan"]
 channel: "PyData"
 duration_min: 28
 published_at: 2026-08-23T07:00:14Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From SFT to GRPO: Fine-Tuning Open LLMs for Reasoning on Real GPU Budgets
 
-**Speaker not identified**
+**Aram Butavyan**
 
 `PyData` · `PyData` · `2026` · `28 min`
 

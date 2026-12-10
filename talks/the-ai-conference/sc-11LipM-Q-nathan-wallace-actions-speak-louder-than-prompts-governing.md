@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Nathan Wallace"]
 channel: "The AI Conference™"
 duration_min: 12
 published_at: 2026-10-07T15:40:00Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Nathan Wallace: Actions speak louder than prompts: governing what AI agents actually do
 
-**Speaker not identified**
+**Nathan Wallace**
 
 `The AI Conference` · `The AI Conference` · `2026` · `12 min`
 

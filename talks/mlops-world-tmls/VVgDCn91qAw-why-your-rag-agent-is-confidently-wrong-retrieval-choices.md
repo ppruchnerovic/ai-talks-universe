@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["David vonThenen"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 35
 published_at: 2026-08-11T13:10:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Why Your RAG Agent Is Confidently Wrong: Retrieval Choices That Actually Matter
 
-**Speaker not identified**
+**David vonThenen**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `35 min`
 

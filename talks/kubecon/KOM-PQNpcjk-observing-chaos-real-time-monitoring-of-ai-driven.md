@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Ricardo Aravena", "Josh Halley"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 31
 published_at: 2026-04-09T05:25:42Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Observing Chaos: Real-Time Monitoring of AI-Driven Kubernetes Destr... Josh Halley & Ricardo Aravena
 
-**Speaker not identified**
+**Ricardo Aravena, Josh Halley**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `31 min`
 

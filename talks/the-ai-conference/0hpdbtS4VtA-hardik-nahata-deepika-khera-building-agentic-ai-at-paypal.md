@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Hardik Nahata", "Deepika Khera"]
 channel: "The AI Conference™"
 duration_min: 25
 published_at: 2026-10-07T22:17:36Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Hardik Nahata & Deepika Khera: Building Agentic AI at PayPal: Platform, Governance, and Agent Design
 
-**Speaker not identified**
+**Hardik Nahata, Deepika Khera**
 
 `The AI Conference` · `The AI Conference` · `2026` · `25 min`
 

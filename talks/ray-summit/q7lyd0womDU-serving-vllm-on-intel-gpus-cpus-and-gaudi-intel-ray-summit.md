@@ -7,7 +7,7 @@ conference_name: "Ray Summit (Anyscale)"
 category: "Practitioner AI conferences"
 edition: "Anyscale"
 year: 2026
-speakers: []
+speakers: ["Chendi Xue"]
 channel: "Anyscale"
 duration_min: 31
 published_at: 2026-09-17T16:01:51Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Serving vLLM on Intel GPUs, CPUs, and Gaudi | Intel | Ray Summit 2026
 
-**Speaker not identified**
+**Chendi Xue**
 
 `Ray Summit (Anyscale)` · `Anyscale` · `2026` · `31 min`
 

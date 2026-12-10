@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Madge Miller", "Jennifer Strong"]
 channel: "The AI Conference™"
 duration_min: 15
 published_at: 2026-10-07T15:42:29Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Fireside Chat: Madge Miller, Neo4j & Jennifer Strong, SHIFT
 
-**Speaker not identified**
+**Madge Miller, Jennifer Strong**
 
 `The AI Conference` · `The AI Conference` · `2026` · `15 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Yaroslav Bulatov"]
 channel: "AI Council"
 duration_min: 37
 published_at: 2026-06-17T23:59:14Z
@@ -21,7 +21,7 @@ transcript: true
 
 # What comes after Deep Learning? | Incept Labs
 
-**Speaker not identified**
+**Yaroslav Bulatov**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `37 min`
 

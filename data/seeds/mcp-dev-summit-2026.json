@@ -1,0 +1,639 @@
+{
+  "conference": "mcp-dev-summit",
+  "channel": "Agentic AI Foundation",
+  "label": "MCP Dev Summit NA 2026",
+  "year": 2026,
+  "source": "https://mcpdevsummitna26.sched.com/list/descriptions/",
+  "generated_at": "2026-12-09T08:52:54+00:00",
+  "count": 61,
+  "videos": [
+    {
+      "video_id": "-P-pLV187Bw",
+      "title": "Keynote: Welcome Remarks from the AAIF Governing Board Chair - David Nalley",
+      "duration_s": 483,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "David Nalley"
+      ],
+      "session_title": "Keynote: Welcome Remarks from the AAIF Governing Board Chair"
+    },
+    {
+      "video_id": "-nb9g3Bj3uk",
+      "title": "Mix-Up Attacks in MCP: Multi-Issuer Confusion and Mitigations - Emily Lauber, Microsoft",
+      "duration_s": 1445,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Emily Lauber"
+      ],
+      "session_title": "Mix-Up Attacks in MCP: Multi-Issuer Confusion and Mitigations"
+    },
+    {
+      "video_id": "062ABr355-c",
+      "title": "Your MCP Server Will Probably Be Abandoned...Or Not - Lahari Chowtoori, Amazon Web Services, Inc.",
+      "duration_s": 1531,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Lahari Chowtoori"
+      ],
+      "session_title": "Your MCP Server Will Probably Be Abandoned...Or Not"
+    },
+    {
+      "video_id": "30WU_6_wplc",
+      "title": "Keynote: Using MCP for Skills Orchestration and Enterprise Integration - Jacob Wilson",
+      "duration_s": 621,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Jacob Wilson"
+      ],
+      "session_title": "Keynote: Using MCP for Skills Orchestration and Enterprise Integration"
+    },
+    {
+      "video_id": "3imd6g6nM2s",
+      "title": "Dynamic MCPs: Agentic Discovery, Configuration, and Management of MCP Workloads - Jim Clark, Docker",
+      "duration_s": 1431,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Jim Clark"
+      ],
+      "session_title": "Dynamic MCPs: Agentic Discovery, Configuration, and Management of MCP Workloads"
+    },
+    {
+      "video_id": "4RMvn__d8uY",
+      "title": "Keynote: One-To-Many: Enabling MCP, Agents, and Intelligent Systems... Ola Hungerford & Sandeep Bhat",
+      "duration_s": 732,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Ola Hungerford",
+        "Sandeep Bhat"
+      ],
+      "session_title": "Keynote: One-To-Many: Enabling MCP, Agents, and Intelligent Systems at Nordstrom"
+    },
+    {
+      "video_id": "8eGmT6fZfGk",
+      "title": "Securing the MCP Ecosystem: Production Patterns for Transparency... Lisa Tagliaferri & Trevor Dunlap",
+      "duration_s": 1197,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Lisa Tagliaferri",
+        "Trevor Dunlap"
+      ],
+      "session_title": "Securing the MCP Ecosystem: Production Patterns for Transparency and Trust"
+    },
+    {
+      "video_id": "9u3ZLfqXYQU",
+      "title": "Schema To Insight: Architecting Production-Grade Database MCP Tools - Kurtis Van Gent & Wenxin Du",
+      "duration_s": 1474,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Kurtis Van Gent",
+        "Wenxin Du"
+      ],
+      "session_title": "Schema To Insight: Architecting Production-Grade Database MCP Tools"
+    },
+    {
+      "video_id": "ADI8zrdmN_4",
+      "title": "Threat Modeling Authorization in MCP - Sarah Cecchetti, OpenID Foundation",
+      "duration_s": 1616,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Sarah Cecchetti"
+      ],
+      "session_title": "Threat Modeling Authorization in MCP"
+    },
+    {
+      "video_id": "CD0DlPaVdN8",
+      "title": "Durable, Asynchronous, and Tricky: Implementing MCP Tasks in Practice - Cornelia Davis, Temporal",
+      "duration_s": 1727,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Cornelia Davis"
+      ],
+      "session_title": "Durable, Asynchronous, and Tricky: Implementing MCP Tasks in Practice"
+    },
+    {
+      "video_id": "CmWJs_eAL0w",
+      "title": "Sponsored Session: Who's Driving? Delegation and the Confused Deput... Vitor Balocco & Alvaro Inckot",
+      "duration_s": 1387,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Alvaro Inckot",
+        "Vitor Balocco"
+      ],
+      "session_title": "Sponsored Session: Who's Driving? Delegation and the Confused Deputy Problem for AI Agents"
+    },
+    {
+      "video_id": "DKZYsomOjtQ",
+      "title": "Kubernetes-Native Agent Discovery: A Unified Registry for MCP Servers and Skills - Carlos Santana",
+      "duration_s": 1623,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Carlos Santana"
+      ],
+      "session_title": "Kubernetes-Native Agent Discovery: A Unified Registry for MCP Servers and Skills"
+    },
+    {
+      "video_id": "DoedEqfI6Hg",
+      "title": "Skills Vs. MCP Vs. Code Mode: Cutting Through the Hype (and the Rage) - Nikolay Rodionov, Alpic",
+      "duration_s": 1319,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Nikolay Rodionov"
+      ],
+      "session_title": "Skills Vs. MCP Vs. Code Mode: Cutting Through the Hype (and the Rage)"
+    },
+    {
+      "video_id": "DxZ4mlSRcOc",
+      "title": "MCP Gateways: The Control Plane for Agentic Integration - Alex Salazar, Arcade.dev",
+      "duration_s": 2622,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Alex Salazar"
+      ],
+      "session_title": "MCP Gateways: The Control Plane for Agentic Integration"
+    },
+    {
+      "video_id": "E515s-EwF9M",
+      "title": "Securing MCP at Scale: From Principles To Production - Peter Smulovics, Morgan Stanley",
+      "duration_s": 1566,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Peter Smulovics"
+      ],
+      "session_title": "Securing MCP at Scale: From Principles To Production"
+    },
+    {
+      "video_id": "EcgYMY4eUTo",
+      "title": "Rules Are Not Suggestions: A History of MCP Non-Compliance - Sterling Dreyer, Arcade.dev",
+      "duration_s": 1162,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Sterling Dreyer"
+      ],
+      "session_title": "Rules Are Not Suggestions: A History of MCP Non-Compliance"
+    },
+    {
+      "video_id": "Ek3FbC0__04",
+      "title": "MCP Servers in the Wild: Managing Tool Complexity at Scale - Arnav Balyan, Concierge AI",
+      "duration_s": 1063,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Arnav Balyan"
+      ],
+      "session_title": "MCP Servers in the Wild: Managing Tool Complexity at Scale"
+    },
+    {
+      "video_id": "Fp-31qAW1PQ",
+      "title": "Sponsored Session: Future-Proofing AI Agents: The Strategic Role of MCP - Don Murray, Safe Software",
+      "duration_s": 1112,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Don Murray"
+      ],
+      "session_title": "Sponsored Session: Future-Proofing AI Agents: The Strategic Role of MCP"
+    },
+    {
+      "video_id": "GMQCXe1zrWY",
+      "title": "Clients? Servers? Agents? The Beautiful Asymmetry of the MCP Spec - Rohit Ganguly, Descope",
+      "duration_s": 1279,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Rohit Ganguly"
+      ],
+      "session_title": "Clients? Servers? Agents? The Beautiful Asymmetry of the MCP Spec"
+    },
+    {
+      "video_id": "HRrzzORvy84",
+      "title": "Putting the Single Back in Single Sign-On: Cross-App Access for MCP - Paul Carleton & Max Gerber",
+      "duration_s": 1705,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Max Gerber",
+        "Paul Carleton"
+      ],
+      "session_title": "Putting the Single Back in Single Sign-On: Cross-App Access for MCP"
+    },
+    {
+      "video_id": "Hw668yuvkAo",
+      "title": "Your #1 Docs Audience Isn't Human: Dev Ed's MCP Strategy at Apollo - Daniel Abdelsamed",
+      "duration_s": 1441,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Daniel Abdelsamed"
+      ],
+      "session_title": "Your #1 Docs Audience Isn't Human: Dev Ed's MCP Strategy at Apollo"
+    },
+    {
+      "video_id": "Km4ZZW0Aohc",
+      "title": "Building ChatGPT Apps: Principles for a New Kind of Interface - Elliot Garreffa, Ghost Team",
+      "duration_s": 1370,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Elliot Garreffa"
+      ],
+      "session_title": "Building ChatGPT Apps: Principles for a New Kind of Interface"
+    },
+    {
+      "video_id": "NPcY4ccny7E",
+      "title": "MCP: The Gateway to Real-Time Human–AI Collaboration in Jupyter at Scale - Jake Diamond-Reivich",
+      "duration_s": 1329,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Jake Diamond-Reivich"
+      ],
+      "session_title": "MCP: The Gateway to Real-Time Human–AI Collaboration in Jupyter at Scale"
+    },
+    {
+      "video_id": "OguRYXwyR70",
+      "title": "Stateless: The Future of MCP Transports - Shaun Smith, Hugging Face & Kurtis Van Gent, Google",
+      "duration_s": 1603,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Shaun Smith",
+        "Kurtis Van Gent"
+      ],
+      "session_title": "Stateless: The Future of MCP Transports"
+    },
+    {
+      "video_id": "RjOWGzovw_U",
+      "title": "When MCP Becomes a Product - Gautam Baghel, HashiCorp & Roy Derks, IBM",
+      "duration_s": 1351,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Roy Derks",
+        "Gautam Baghel"
+      ],
+      "session_title": "When MCP Becomes a Product"
+    },
+    {
+      "video_id": "SeXqcwkLOrk",
+      "title": "MCP Meets Java: Engineering the MCP Java SDK - Dariusz Jędrzejczyk, Broadcom",
+      "duration_s": 1601,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Dariusz Jędrzejczyk"
+      ],
+      "session_title": "MCP Meets Java: Engineering the MCP Java SDK"
+    },
+    {
+      "video_id": "T8sx0-JP1DM",
+      "title": "From Chaos To Clarity: How MCP Transforms Incident Response - Sebastian Villanelo & Rocío Bayon",
+      "duration_s": 1393,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Sebastian Villanelo",
+        "Rocío Bayon"
+      ],
+      "session_title": "From Chaos To Clarity: How MCP Transforms Incident Response"
+    },
+    {
+      "video_id": "XMPoyrgClxE",
+      "title": "Sponsored Session: The Self-Improving MCP Server: Agents in a Live Development Loop - Enrico Toniato",
+      "duration_s": 1085,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Enrico Toniato"
+      ],
+      "session_title": "Sponsored Session: The Self-Improving MCP Server: Agents in a Live Development Loop"
+    },
+    {
+      "video_id": "Xh__6GtirHM",
+      "title": "MCP Apps Best Practices: Patterns and Pitfalls - Olivier Chafik & Anton Pidkuiko, Anthropic",
+      "duration_s": 1794,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Anton Pidkuiko",
+        "Olivier Chafik"
+      ],
+      "session_title": "MCP Apps Best Practices: Patterns and Pitfalls"
+    },
+    {
+      "video_id": "YRLPR3o9fnI",
+      "title": "Demistifying Client ID Metadata Documents in MCP - Den Delimarsky, Anthropic",
+      "duration_s": 1504,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Den Delimarsky"
+      ],
+      "session_title": "Demistifying Client ID Metadata Documents in MCP"
+    },
+    {
+      "video_id": "Z5C9LSpQrYw",
+      "title": "Code Mode Is Best Served in the Shell - Jan Curn, Apify",
+      "duration_s": 1578,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Jan Curn"
+      ],
+      "session_title": "Code Mode Is Best Served in the Shell"
+    },
+    {
+      "video_id": "_eMGiEQbSjM",
+      "title": "Bridging Kernel Space and AI: Building an MCP Server for Linux Scheduler Observabil... Daniel Hodges",
+      "duration_s": 1799,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Daniel Hodges"
+      ],
+      "session_title": "Bridging Kernel Space and AI: Building an MCP Server for Linux Scheduler Observability"
+    },
+    {
+      "video_id": "aRSO4yfCLxQ",
+      "title": "Lessons Learned Building Intelligent UIs With MCP Apps - Riley Scheid, Reboot (reboot.dev)",
+      "duration_s": 1639,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Riley Scheid"
+      ],
+      "session_title": "Lessons Learned Building Intelligent UIs With MCP Apps"
+    },
+    {
+      "video_id": "baardVGG3v0",
+      "title": "MCPwned: Hacking MCP Servers With One Skeleton Key Vulnerability - Jonathan Leitschuh, Independent",
+      "duration_s": 1561,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Jonathan Leitschuh"
+      ],
+      "session_title": "MCPwned: Hacking MCP Servers With One Skeleton Key Vulnerability"
+    },
+    {
+      "video_id": "byIYL20QazQ",
+      "title": "UI in the Age of AI - Adam Cowley, Neo4j",
+      "duration_s": 1481,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Adam Cowley"
+      ],
+      "session_title": "UI in the Age of AI"
+    },
+    {
+      "video_id": "cjsr-HKiZok",
+      "title": "Deploying MCP at Scale Without Skipping Compliance - Becky Brooks, MCP Manager by Usercentrics",
+      "duration_s": 1418,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Becky Brooks"
+      ],
+      "session_title": "Deploying MCP at Scale Without Skipping Compliance"
+    },
+    {
+      "video_id": "d2l4Tvt6onQ",
+      "title": "Mental Reset: How To Rethink Your User Flow in the Age of MCP & ChatGPT Apps - Erica Beavers, Alpic",
+      "duration_s": 1512,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Erica Beavers"
+      ],
+      "session_title": "Mental Reset: How To Rethink Your User Flow in the Age of MCP & ChatGPT Apps"
+    },
+    {
+      "video_id": "ddvDuSJgGZY",
+      "title": "The Tool Abstraction Problem: Lessons Learned Building 1000+ MCP Tools - Sam Partee, Arcade.dev",
+      "duration_s": 989,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Sam Partee"
+      ],
+      "session_title": "The Tool Abstraction Problem: Lessons Learned Building 1000+ MCP Tools"
+    },
+    {
+      "video_id": "f8vPMlm0MaI",
+      "title": "Building a Workflow Engine on MCP: Orchestrating Processes With Tasks - Donnie Adams, Obot AI",
+      "duration_s": 1557,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Donnie Adams"
+      ],
+      "session_title": "Building a Workflow Engine on MCP: Orchestrating Processes With Tasks"
+    },
+    {
+      "video_id": "iTtMKaTsBFU",
+      "title": "Keynote: Opening Remarks - Jim Zemlin",
+      "duration_s": 416,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Jim Zemlin"
+      ],
+      "session_title": "Keynote: Opening Remarks"
+    },
+    {
+      "video_id": "iYouIi6QBn8",
+      "title": "If You Can Secure It Here, You Can Secure It Anywhere - Milan Williams & Katrina Liu, Semgrep",
+      "duration_s": 1051,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Milan Williams",
+        "Katrina Liu"
+      ],
+      "session_title": "If You Can Secure It Here, You Can Secure It Anywhere"
+    },
+    {
+      "video_id": "ideYDMJKujE",
+      "title": "MCP Vs CLIs: Why Agents Need Purpose-Built Interfaces - Sam Morrow, GitHub",
+      "duration_s": 1529,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Sam Morrow"
+      ],
+      "session_title": "MCP Vs CLIs: Why Agents Need Purpose-Built Interfaces"
+    },
+    {
+      "video_id": "ixQorHltcfw",
+      "title": "Golem To Murderbot: Challenges With Agentic Security Delegation Via MCP - Michael Schwartz, Gluu",
+      "duration_s": 1598,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Michael Schwartz"
+      ],
+      "session_title": "Golem To Murderbot: Challenges With Agentic Security Delegation Via MCP"
+    },
+    {
+      "video_id": "jCJ3LfqyHy4",
+      "title": "Sponsored Session: Agents and MCP @ Google Scale - Alan Blount & Vaibhav Katkade, Google Cloud",
+      "duration_s": 1571,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Vaibhav Katkade",
+        "Alan Blount"
+      ],
+      "session_title": "Sponsored Session: Agents and MCP @ Google Scale"
+    },
+    {
+      "video_id": "jFWIWfw0Nfs",
+      "title": "What if MCP was Symmetric? - Jerome Swannack, Anthropic",
+      "duration_s": 1422,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Jerome Swannack"
+      ],
+      "session_title": "What if MCP was Symmetric?"
+    },
+    {
+      "video_id": "jTkKzNUT1fw",
+      "title": "Beyond the Sandbox: Security at the Host Layer - Lorenzo Verna & Pietro Valfrè, Denied",
+      "duration_s": 1234,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Lorenzo Verna",
+        "Pietro Valfrè"
+      ],
+      "session_title": "Beyond the Sandbox: Security at the Host Layer"
+    },
+    {
+      "video_id": "l8m0YpNf4XI",
+      "title": "From Cypher to Conversation: MCP at WestJet - Anton Lysov, WestJet",
+      "duration_s": 899,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Anton Lysov"
+      ],
+      "session_title": "From Cypher to Conversation: MCP at WestJet"
+    },
+    {
+      "video_id": "mTlfhStD3VE",
+      "title": "If the LLM Can't Find You, You Don't Exist: Discoverability for MCP-Apps and Chat... Vincent McLeese",
+      "duration_s": 1113,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Vincent McLeese"
+      ],
+      "session_title": "If the LLM Can't Find You, You Don't Exist: Discoverability for MCP-Apps and ChatGPT Apps"
+    },
+    {
+      "video_id": "mpmV_t-i0K8",
+      "title": "Shadow MCP: Finding the MCPs Nobody Approved - Aidan Sochowski & Alexander Frazer, Runlayer",
+      "duration_s": 2047,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Aidan Sochowski",
+        "Alexander Frazer"
+      ],
+      "session_title": "Shadow MCP: Finding the MCPs Nobody Approved"
+    },
+    {
+      "video_id": "o7L6_MyOCt0",
+      "title": "From Benchmarks To Business Value: Building a Use-Case Specific Agen... Gaurav Saxena & Matvey Kukuy",
+      "duration_s": 1025,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Gaurav Saxena",
+        "Matvey Kukuy"
+      ],
+      "session_title": "From Benchmarks To Business Value: Building a Use-Case Specific Agent Evaluation Framework"
+    },
+    {
+      "video_id": "pJPocx9_kT8",
+      "title": "Enterprise-Ready MCP: Security Patterns and the \"4-Legged\" Identity Challenge - Paulina Xu",
+      "duration_s": 1589,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Paulina Xu"
+      ],
+      "session_title": "Enterprise-Ready MCP: Security Patterns and the \"4-Legged\" Identity Challenge"
+    },
+    {
+      "video_id": "pQnsFT7BViE",
+      "title": "From Scopes To Intent: Reimagining Authorization for Autonomou... Andres Aguiar & Abhishek Hingnikar",
+      "duration_s": 1728,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Abhishek Hingnikar",
+        "Andres Aguiar"
+      ],
+      "session_title": "From Scopes To Intent: Reimagining Authorization for Autonomous Agents"
+    },
+    {
+      "video_id": "qgH5mOsQw64",
+      "title": "The Seven Deadly Sins With MCP - Ricardo Ferreira, Redis",
+      "duration_s": 1537,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Ricardo Ferreira"
+      ],
+      "session_title": "The Seven Deadly Sins With MCP"
+    },
+    {
+      "video_id": "r_otBm1fZmM",
+      "title": "My MCP Server Code Works, but the Agent Fails: The Case for MCP-specif... Calum Murray & Wesley Chun",
+      "duration_s": 1597,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Calum Murray",
+        "Wesley Chun"
+      ],
+      "session_title": "My MCP Server Code Works, but the Agent Fails: The Case for MCP-specific Evaluations"
+    },
+    {
+      "video_id": "sXIw3xZTVZ0",
+      "title": "URL Elicitation Deep Dive: Third-party OAuth Solved (and More!) - Nate Barbettini, Arcade.dev",
+      "duration_s": 1708,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Nate Barbettini"
+      ],
+      "session_title": "URL Elicitation Deep Dive: Third-party OAuth Solved (and More!)"
+    },
+    {
+      "video_id": "tTCnNsaPX5Q",
+      "title": "Code Mode Without the Code - Bob Dickinson, TeamSpark",
+      "duration_s": 1478,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Bob Dickinson"
+      ],
+      "session_title": "Code Mode Without the Code"
+    },
+    {
+      "video_id": "v2rlaPQnK4I",
+      "title": "Intent Engineering: The Death of the Mono-Directional Prompt - Rizel Scarlett, Block, Inc.",
+      "duration_s": 1361,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Rizel Scarlett"
+      ],
+      "session_title": "Intent Engineering: The Death of the Mono-Directional Prompt"
+    },
+    {
+      "video_id": "vfOe10Ww6s0",
+      "title": "Sponsored Session: Model Context Pragmatism - Jeremiah Lowin, Prefect",
+      "duration_s": 1896,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Jeremiah Lowin"
+      ],
+      "session_title": "Sponsored Session: Model Context Pragmatism"
+    },
+    {
+      "video_id": "vmlyP862lB8",
+      "title": "MCP Traffic Handling at Scale: Stateless Design, Proxies, and the Roa... Erica Hughberg & Boteng Yao",
+      "duration_s": 1402,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Boteng Yao",
+        "Erica Hughberg"
+      ],
+      "session_title": "MCP Traffic Handling at Scale: Stateless Design, Proxies, and the Road Ahead"
+    },
+    {
+      "video_id": "zsQjoUECVRc",
+      "title": "Keynote: Enterprise MCP - The Data Plane for Autonomous Agents - Adam Seligman & Zayne Turner",
+      "duration_s": 610,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Adam Seligman",
+        "Zayne Turner"
+      ],
+      "session_title": "Keynote: Enterprise MCP - The Data Plane for Autonomous Agents"
+    },
+    {
+      "video_id": "zsoCFSeYvkc",
+      "title": "Evolution, Not Revolution: How MCP Is Reshaping OAuth - Aaron Parecki, Okta",
+      "duration_s": 1389,
+      "label": "MCP Dev Summit NA 2026",
+      "speakers": [
+        "Aaron Parecki"
+      ],
+      "session_title": "Evolution, Not Revolution: How MCP Is Reshaping OAuth"
+    }
+  ]
+}

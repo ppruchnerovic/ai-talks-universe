@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Calvin French-Owen"]
 channel: "AI Council"
 duration_min: 37
 published_at: 2026-06-16T18:45:14Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Calvin French-Owen on the Future of Agentic Coding
 
-**Speaker not identified**
+**Calvin French-Owen**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `37 min`
 

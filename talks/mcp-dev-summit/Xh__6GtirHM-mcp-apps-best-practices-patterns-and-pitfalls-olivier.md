@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: ["Olivier Chafik", "Anton Pidkuiko"]
+speakers: ["Anton Pidkuiko", "Olivier Chafik"]
 channel: "Agentic AI Foundation"
 duration_min: 30
 published_at: 2026-04-13T23:16:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # MCP Apps Best Practices: Patterns and Pitfalls - Olivier Chafik & Anton Pidkuiko, Anthropic
 
-**Olivier Chafik, Anton Pidkuiko**
+**Anton Pidkuiko, Olivier Chafik**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `30 min`
 

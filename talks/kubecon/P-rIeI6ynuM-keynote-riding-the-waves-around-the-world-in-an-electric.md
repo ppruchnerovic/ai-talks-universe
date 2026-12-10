@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Ricardo Rocha", "Klaus Ohlmann"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 14
 published_at: 2026-03-27T06:13:25Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Keynote: Riding the Waves: Around the World in an Electric Glider... Ricardo Rocha & Klaus Ohlmann
 
-**Speaker not identified**
+**Ricardo Rocha, Klaus Ohlmann**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `14 min`
 

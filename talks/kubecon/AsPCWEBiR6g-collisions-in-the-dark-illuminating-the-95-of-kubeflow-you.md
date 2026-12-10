@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Amine Lahouel", "Laura Llinares"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 25
 published_at: 2026-04-09T05:19:43Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Collisions in the Dark: Illuminating the 95% of Kubeflow You Can't... Amine Lahouel & Laura Llinares
 
-**Speaker not identified**
+**Amine Lahouel, Laura Llinares**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `25 min`
 

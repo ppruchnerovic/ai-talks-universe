@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Ryan Brooks"]
 channel: "The AI Conference™"
 duration_min: 21
 published_at: 2026-10-13T17:52:05Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Ryan Brooks: Your Evals Probably Aren’t Dev-Friendly
 
-**Speaker not identified**
+**Ryan Brooks**
 
 `The AI Conference` · `The AI Conference` · `2026` · `21 min`
 

@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Roland Huss"]
+speakers: ["Bilgin Ibryam", "Roland Huss"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 29
 published_at: 2026-04-09T05:10:52Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Make GenAI Production-Ready With Kubernetes Patterns - Roland Huss, Red Hat & Bilgin Ibryam, Diagrid
 
-**Roland Huss**
+**Bilgin Ibryam, Roland Huss**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `29 min`
 

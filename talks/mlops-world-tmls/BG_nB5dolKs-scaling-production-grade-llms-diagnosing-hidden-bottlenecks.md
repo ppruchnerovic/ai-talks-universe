@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Deepkamal Gill", "Mehul Soni"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 25
 published_at: 2026-08-11T13:09:26Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Scaling Production-Grade LLMs: Diagnosing Hidden Bottlenecks in Training and Inference Systems
 
-**Speaker not identified**
+**Deepkamal Gill, Mehul Soni**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `25 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Stephen Malito"]
 channel: "The AI Conference™"
 duration_min: 14
 published_at: 2026-10-13T18:29:04Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Stephen Malito: One Deployment, Five Capabilities: Building a Production Voice Agent on Edge Compute
 
-**Speaker not identified**
+**Stephen Malito**
 
 `The AI Conference` · `The AI Conference` · `2026` · `14 min`
 

@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Rohit Agrawal", "Yan Avlasov", "Leonardo da Mata", "Erica Hughberg", "Kateryna Nezdolii"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 33
 published_at: 2026-04-09T05:13:26Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Cloud Native Theater | EnvoyCon: The End of a De... Erica H, Kateryna N, Yan A, Rohit A & Leonardo M
 
-**Speaker not identified**
+**Rohit Agrawal, Yan Avlasov, Leonardo da Mata, Erica Hughberg, Kateryna Nezdolii**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `33 min`
 

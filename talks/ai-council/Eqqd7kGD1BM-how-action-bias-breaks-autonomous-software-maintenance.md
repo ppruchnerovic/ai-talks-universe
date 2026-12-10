@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Mark Niklas Mueller"]
 channel: "AI Council"
 duration_min: 11
 published_at: 2026-06-18T22:16:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # How Action Bias Breaks Autonomous Software Maintenance | LogicStar.ai
 
-**Speaker not identified**
+**Mark Niklas Mueller**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `11 min`
 

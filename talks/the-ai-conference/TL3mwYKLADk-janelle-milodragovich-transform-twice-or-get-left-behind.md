@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Janelle Milodragovich"]
 channel: "The AI Conference™"
 duration_min: 25
 published_at: 2026-10-13T19:44:47Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Janelle Milodragovich: Transform Twice or Get Left Behind
 
-**Speaker not identified**
+**Janelle Milodragovich**
 
 `The AI Conference` · `The AI Conference` · `2026` · `25 min`
 

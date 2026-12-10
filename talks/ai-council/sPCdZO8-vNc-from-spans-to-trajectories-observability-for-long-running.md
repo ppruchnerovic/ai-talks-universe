@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Sunny Bakhda"]
 channel: "AI Council"
 duration_min: 27
 published_at: 2026-06-17T22:34:53Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Spans to Trajectories: Observability for Long-Running Agents | HoneyHive
 
-**Speaker not identified**
+**Sunny Bakhda**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `27 min`
 

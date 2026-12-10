@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Ashley Wolf", "Karolyn Maynard", "Natali Vlatko", "Paulette Avolio", "Rashida Toliver"]
 channel: "The Linux Foundation"
 duration_min: 42
 published_at: 2026-06-03T18:24:53Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Panel Discussion: OSPOs at Scale: Doing More... Ashley W, Karolyn M, Natali V, Paulette A, Rashida T
 
-**Speaker not identified**
+**Ashley Wolf, Karolyn Maynard, Natali Vlatko, Paulette Avolio, Rashida Toliver**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `42 min`
 

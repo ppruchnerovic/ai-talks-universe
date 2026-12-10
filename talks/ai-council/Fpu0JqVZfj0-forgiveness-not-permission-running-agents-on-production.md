@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Jacopo Tagliabue"]
 channel: "AI Council"
 duration_min: 33
 published_at: 2026-06-17T22:34:53Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Forgiveness, Not Permission: Running Agents On Production Data | Bauplan
 
-**Speaker not identified**
+**Jacopo Tagliabue**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `33 min`
 

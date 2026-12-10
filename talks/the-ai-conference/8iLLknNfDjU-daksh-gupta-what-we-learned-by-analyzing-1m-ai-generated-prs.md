@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Daksh Gupta"]
 channel: "The AI Conference™"
 duration_min: 20
 published_at: 2026-10-07T20:00:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Daksh Gupta: What We Learned by Analyzing 1M AI-Generated PRs
 
-**Speaker not identified**
+**Daksh Gupta**
 
 `The AI Conference` · `The AI Conference` · `2026` · `20 min`
 

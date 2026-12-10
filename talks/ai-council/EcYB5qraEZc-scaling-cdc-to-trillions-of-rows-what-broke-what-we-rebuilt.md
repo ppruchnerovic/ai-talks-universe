@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Robin Tang"]
 channel: "AI Council"
 duration_min: 19
 published_at: 2026-06-16T18:45:10Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Scaling CDC to Trillions of Rows: What Broke, What We Rebuilt, and What AI Demands Next | Artie
 
-**Speaker not identified**
+**Robin Tang**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `19 min`
 

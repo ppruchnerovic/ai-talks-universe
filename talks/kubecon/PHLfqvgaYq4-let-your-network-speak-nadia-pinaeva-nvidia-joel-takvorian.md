@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Nadia Pinaeva"]
+speakers: ["Joel Takvorian", "Nadia Pinaeva"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 32
 published_at: 2026-04-09T05:23:09Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Let Your Network Speak! - Nadia Pinaeva, NVIDIA & Joel Takvorian, Red Hat
 
-**Nadia Pinaeva**
+**Joel Takvorian, Nadia Pinaeva**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `32 min`
 

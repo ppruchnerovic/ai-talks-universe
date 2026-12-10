@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Nandini Singhal"]
 channel: "AI Native Dev"
 duration_min: 35
 published_at: 2026-11-06T21:38:00Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Operating Coding Agents at Scale
 
-**Speaker not identified**
+**Nandini Singhal**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `35 min`
 

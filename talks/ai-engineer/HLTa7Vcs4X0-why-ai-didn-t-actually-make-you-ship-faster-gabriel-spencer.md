@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: []
+speakers: ["Gabriel Spencer-Harper"]
 channel: "AI Engineer"
 duration_min: 11
 published_at: 2026-10-02T21:30:22Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Why AI Didn't Actually Make You Ship Faster — Gabriel Spencer-Harper, Meticulous
 
-**Speaker not identified**
+**Gabriel Spencer-Harper**
 
 `AI Engineer` · `AI Engineer` · `2026` · `11 min`
 

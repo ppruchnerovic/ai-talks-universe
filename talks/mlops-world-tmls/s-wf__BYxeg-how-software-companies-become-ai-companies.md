@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Alet Blanken"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 28
 published_at: 2026-08-11T13:09:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # How Software Companies Become AI Companies
 
-**Speaker not identified**
+**Alet Blanken**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `28 min`
 

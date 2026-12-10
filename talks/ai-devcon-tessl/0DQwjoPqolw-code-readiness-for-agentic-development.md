@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Tracy Lee", "Coston Perkins"]
 channel: "AI Native Dev"
 duration_min: 31
 published_at: 2026-11-07T17:55:09Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Code Readiness for Agentic Development
 
-**Speaker not identified**
+**Tracy Lee, Coston Perkins**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `31 min`
 

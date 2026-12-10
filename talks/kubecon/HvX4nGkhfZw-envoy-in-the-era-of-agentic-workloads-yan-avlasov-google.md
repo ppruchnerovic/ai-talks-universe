@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Yan Avlasov"]
+speakers: ["Yan Avlasov", "Erica Hughberg"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 32
 published_at: 2026-04-09T05:17:21Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Envoy in the Era of Agentic Workloads - Yan Avlasov, Google & Erica Hughberg, Tetrate
 
-**Yan Avlasov**
+**Yan Avlasov, Erica Hughberg**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `32 min`
 

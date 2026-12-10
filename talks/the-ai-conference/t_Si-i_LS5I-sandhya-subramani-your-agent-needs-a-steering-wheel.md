@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Sandhya Subramani"]
 channel: "The AI Conference™"
 duration_min: 28
 published_at: 2026-10-07T19:59:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Sandhya Subramani: Your Agent Needs a Steering Wheel
 
-**Speaker not identified**
+**Sandhya Subramani**
 
 `The AI Conference` · `The AI Conference` · `2026` · `28 min`
 

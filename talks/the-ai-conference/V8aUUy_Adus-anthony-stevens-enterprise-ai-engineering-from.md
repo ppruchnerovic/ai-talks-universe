@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Anthony Stevens"]
 channel: "The AI Conference™"
 duration_min: 29
 published_at: 2026-10-07T15:36:39Z
@@ -21,7 +21,7 @@ transcript: false
 
 # Anthony Stevens: Enterprise AI Engineering: From Modernization to Autonomous Software Delivery
 
-**Speaker not identified**
+**Anthony Stevens**
 
 `The AI Conference` · `The AI Conference` · `2026` · `29 min`
 

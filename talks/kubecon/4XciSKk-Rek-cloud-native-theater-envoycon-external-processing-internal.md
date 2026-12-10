@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Jens Kat"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 20
 published_at: 2026-04-09T05:15:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Cloud Native Theater | EnvoyCon: External Processing, Internal Leverage: MCP Tool Calls... Jens Kat
 
-**Speaker not identified**
+**Jens Kat**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `20 min`
 

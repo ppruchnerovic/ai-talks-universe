@@ -7,7 +7,7 @@ conference_name: "AI Engineer"
 category: "Practitioner AI conferences"
 edition: "AI Engineer"
 year: 2026
-speakers: ["Jonas Templestein"]
+speakers: ["Misha Kaletsky", "Jonas Templestein"]
 channel: "AI Engineer"
 duration_min: 64
 published_at: 2026-05-14T14:00:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Make your own event-sourced agent harness using stream processors — Jonas Templestein, Iterate
 
-**Jonas Templestein**
+**Misha Kaletsky, Jonas Templestein**
 
 `AI Engineer` · `AI Engineer` · `2026` · `64 min`
 

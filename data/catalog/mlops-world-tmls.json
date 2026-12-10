@@ -8,6 +8,13 @@
       "label": "MLOps World / TMLS",
       "year": null,
       "count": 616
+    },
+    {
+      "url": "https://www.torontomachinelearning.com/speakers/",
+      "label": "MLOps World / TMLS",
+      "year": 2026,
+      "count": 50,
+      "type": "videos"
     }
   ],
   "count": 616,
@@ -640,8 +647,12 @@
       "duration_s": 1793,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Mendelsohn Chan"
+      ],
       "description": "Mendelsohn Chan, Staff Deployment Architect, Applied AI, Alation\n\n\n\nAbout the Speaker:\nMendelsohn is a Solutions Architect at Alation specializing in Applied AI, where he works at the intersection of product, engineering, and go-to-market strategy for agentic AI and data intelligence solutions. With over a decade of experience in data and AI, his career spans data engineering, data warehousing, consulting, and a tenure at Databricks before joining Alation\n\n\nAbstract:\nMost large AI organizations have a data problem that isn't what they think it is. The problem isn't missing data — it's data that exists, was built deliberately, is maintained by real people, and still isn't being reused. It sits in a pipeline nobody else can find.\nThis talk examines what happens when a large-scale AI organization shifts from a project-centric to a product-centric operating model — and discovers that building data products doesn't automatically mean anyone benefits from them. Across a portfolio of more than 140 data products supporting five distinct AI strategies, the patterns are consistent: data scientists rebuild ingestion pipelines for data that already exists, reusable frameworks go undiscovered by the teams who need them most, and the inventory grows while the acceleration effect of reuse does not.\nThis is not a clean success story. We'll walk through what the product-centric model solved, what it didn't, and what the discovery and trust gap actually costs — in terms practitioners recognize: the project that started from scratch because no one knew a shared datamart existed; the parser framework that sat idle while three teams built their own. We'll then cover what it takes to close the gap: building a searchable, unified context layer that makes data products findable, evaluable, and reusable without requiring every team to know what every other team built.\nPractitioners will leave with a diagnostic framework: how to distinguish a discovery problem from a data quality problem, the leading indicators that your organization has an invisible asset layer, and the ordering of interventions that helps — starting with discoverability, then trust signals, then governance.",
       "published_at": "2026-08-11T13:10:08Z",
       "tags": [
@@ -656,8 +667,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:22+00:00"
+      ]
     },
     "1dWT0KiwF7A": {
       "video_id": "1dWT0KiwF7A",
@@ -690,8 +700,12 @@
       "duration_s": 1813,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Hagay Lupesko"
+      ],
       "description": "Hagay Lupesko, Senior Vice President of Engineering, Cerebras Systems\n\nAbout the Speaker:\nHagay is Senior Vice President of AI Inference at Cerebras Systems, where he leads the development of the world’s fastest AI inference service powered by the Cerebras Wafer Scale Engine. He brings over 20 years of experience across software engineering and machine learning, with leadership roles spanning Meta AI, AWS ML, and Databricks Mosaic AI. His work focuses on large-scale AI infrastructure for training and serving state of the art AI models.\n\nAbstract:\nMost developers use LLM APIs like a black box: pick a model, send requests, and live with whatever performance they get. This talk argues that this is the wrong way to think about performance. Modern inference stacks implement optimizations such as prompt caching, speculative decoding, disaggregated inference, and more. But for those optimization gains to be maximized, the application needs to use the API in the right way. I will explain the key optimizations that matter, how they work at a high level, and what API users can do to fully benefit from them in practice. The focus is not on theory or provider internals. It is on helping practitioners get better real-world performance from the same LLM APIs.",
       "published_at": "2026-08-11T13:09:28Z",
       "tags": [
@@ -706,8 +720,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:22+00:00"
+      ]
     },
     "1pTpvHHFaE8": {
       "video_id": "1pTpvHHFaE8",
@@ -961,8 +974,12 @@
       "duration_s": 1662,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Abhimanyu Anand"
+      ],
       "description": "Abhimanyu Anand, Sr. Data Scientist, Elastic\n\nAbout the Speaker:\nAbhimanyu is a Senior Data Scientist at Elastic, where he works on the development and evaluation of enterprise-grade AI agents. He holds an M.Sc. in Big Data Analytics from Trent University, specializing in natural language processing.\n\nThroughout his career, he has designed and deployed robust AI solutions across a range of industries, including social media, e-commerce, and metals and mining.\n\nAbstract:\nYour agent eval says accuracy improved. But did latency spike? Does your LLM-based metric even agree with human judgment? And is that 5% gain real or noise? Do we ship it or not?\nIf you're evaluating AI agents, you've likely encountered hidden failures such as:\n\n1. Improving accuracy with a tool change also increases tool calls and latency, and a single positive metric masks overall degradation.\n2. LLM-based evaluators are nondeterministic, so a score increase may only reflect sensitivity to a prompt change, not an improved user experience.\n3. Without robust testing, you might be shipping coin-flip gains that will disappear on the next run.\n\nIn this session, I'll walk through how we addressed these at Elastic. Using a real experiment as an example, I'll cover the evaluation setup we built to catch these failures. This includes multi-metric evaluation to expose tradeoffs (accuracy, tool usage, and latency) and a claim-level correctness evaluator (we developed in house) validated against human judgment to ensure LLM-based scores are meaningful. I'll also discuss key significance testing principles we used to filter out noise and verify real gains. \nAlong the way, I'll show the prompt structure behind our evaluator and examples of practical results.",
       "published_at": "2026-08-11T13:09:30Z",
       "tags": [
@@ -977,8 +994,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:22+00:00"
+      ]
     },
     "32QgpBZCZQg": {
       "video_id": "32QgpBZCZQg",
@@ -2288,8 +2304,12 @@
       "duration_s": 1550,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Mehdi Rezagholizadeh"
+      ],
       "description": "Mehdi Rezagholizadeh, Principal Research Scientist, AMD\n\nAbout the Speaker:\nMehdi Rezagholizadeh is a Principal Member of the Technical Committee at AMD. Before joining AMD, he was a Principal Research Scientist at Huawei Noah's Ark Lab Canada, where he worked since 2017 and served as the leader of the Canada NLP team for over six years. His research and projects focused on deep learning and its applications in NLP, computer vision (CV), and speech processing. He has contributed to advancements in generative adversarial networks, computational NLP, and efficient solutions for training, model architecture, and inference of pre-trained models.\n\nMehdi holds more than 15 patents and has authored over 50 publications in leading conferences and journals, including TACL, NeurIPS, AAAI, ACL, NAACL, EMNLP, EACL, Interspeech, and ICASSP. Additionally, he has actively contributed to the academic and industrial communities by organizing prominent workshops, such as the NeurIPS Efficient Natural Language and Speech Processing (ENLSP) workshops (2021–2024), and by serving on technical committees for ACL, EMNLP, NAACL, and EACL, including as Area Chair and Senior Area Chair for NAACL 2024. Over his career, he has successfully supervised more than 20 M.Sc. and Ph.D. interns in both industrial and academic settings.\n\nHe earned his B.Sc. in 2009 and M.Sc. in 2011 from the University of Tehran and completed his Ph.D. in 2016 at McGill University in Electrical and Computer Engineering (Centre for Intelligent Machines).\n\nAbstract: \n Long-context capabilities are becoming essential for modern LLM applications, from document understanding and agent workflows to code, RAG, and multi-step reasoning. But supporting long sequences efficiently is still one of the hardest practical challenges in large-scale model training and inference, especially when memory, bandwidth, and latency become the real bottlenecks rather than raw compute alone. In this talk, I will discuss the key systems and modeling considerations for long-context training and inference on AMD GPUs.\n\nI will cover the main sources of cost in long-sequence workloads, including KV-cache growth, attention complexity, memory movement, parallelism strategies, and kernel efficiency. I will also discuss practical approaches to make long-context workloads feasible in production and research settings, including efficient attention variants, context extension strategies, distributed training design, cache optimization, precision choices, and inference-time serving trade-offs.\n\nThe talk is grounded in a practitioner-focused perspective: what actually matters when moving from promising ideas to stable, scalable implementations on AMD hardware. The goal is to provide a clear view of the design space and a practical roadmap for building efficient long-context systems on modern AMD GPU platforms.",
       "published_at": "2026-08-11T13:10:06Z",
       "tags": [
@@ -2304,8 +2324,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:22+00:00"
+      ]
     },
     "8FCIk6Gxa0c": {
       "video_id": "8FCIk6Gxa0c",
@@ -2604,8 +2623,13 @@
       "duration_s": 1291,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Alex Shpurov",
+        "Daniel Johnson"
+      ],
       "description": "Alex Shpurov, CTO, 01 Quantum\nDaniel Johnson, Software Engineer, 01 Quantum\n\n\nAbout the Speaker:\nAlex is a hands-on Software, AI, and Cloud Engineer with 30+ years of experience building and scaling fintech systems for some of North America's top tier-1 financial institutions, including Capital One, RBC, TD, and Bank of America. His work spans cloud-native architecture, production AI and agentic systems, and cutting-edge cryptography — including blockchain, Zero-Knowledge Proofs, and Post-Quantum Security. He's the founder of FHE-Studio, an open-source IDE for privacy-first AI built on fully homomorphic encryption, and holds 14 granted US patents across AI, cryptography, cloud, and blockchain. An AWS Certified Solutions Architect and TMLS Agentic AI Committee member, Alex brings rare depth at the intersection of finance, AI, and security — with a track record of not just designing systems, but actually shipping them.\n\n\nDaniel holds a PhD in Applied Mathematics from Carleton University (2025) and is a post-quantum cryptography researcher currently working with 01 Quantum and the NC-CIPSeR lab at Carleton. His doctoral work produced some of the field's most notable recent results- including the discovery of the Lattice Reconstitution Attack (LRA), which broke the HPPK KEM in under one second with 100% success, and a variant that matches the world record for cracking the 1978 Merkle-Hellman scheme. Daniel has also developed novel attacks on NTRU and NTRU Prime, implemented at scale on national supercomputing infrastructure. Since completing his doctorate, he has turned his focus to Fully Homomorphic Encryption applied to AI decision tree models, exploring the unsolved challenge of achieving simultaneous client and model privacy. A University Medal recipient in Mathematics from his undergraduate years at Carleton, Daniel brings equal passion for solving hard problems and making complex ideas accessible to others.  \n\n\nAbstract:\nThis virtual talk will introduce the 01 Quantum AI Marketplace concept and demonstrate an example of an FHE-encrypted decision tree. The demo will show a client logging in with private data, encrypting that data using fully homomorphic encryption, sending it to a model owner, and receiving encrypted inference results. \nDecision trees are a useful starting point for encrypted inference because they are deterministic and interpretable: for a given input, the model follows a clear path to a prediction. In an FHE setting, however, that path cannot be followed with normal plaintext branching. Instead, the tree logic is transformed into encrypted comparisons, path scoring, and leaf selection, allowing the model owner to evaluate the decision tree without accessing the client’s raw data.\nThe client then decrypts the result and obtains the final prediction.\nThe second part of the talk will explain why FHE development is fundamentally different from regular AI software development. Unlike traditional applications, FHE systems cannot rely on normal branching over private data. Comparisons are difficult and often approximate, algorithms must be redesigned as mathematical circuits, and performance depends heavily on packing, rotations, multiplicative depth, and parameter selection.\nAttendees will leave with a practical understanding of how encrypted inference works, why it matters for sensitive-data AI use cases, and what engineering challenges must be solved to make FHE-based AI systems production-ready. This session is intended for AI leaders, applied ML engineers, privacy engineers, and technical decision-makers exploring secure AI deployment models.",
       "published_at": "2026-08-11T13:10:10Z",
       "tags": [
@@ -2620,8 +2644,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:22+00:00"
+      ]
     },
     "96v_xBqwnyw": {
       "video_id": "96v_xBqwnyw",
@@ -2757,8 +2780,12 @@
       "duration_s": 1917,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Abhinav Arun"
+      ],
       "description": "Abhinav Arun, Senior AI Research Scientist, Domyn\n\n\nAbout the Speaker:\nAbhinav Arun is a Senior AI Research Scientist at Domyn, where he leads the development of advanced AI systems and large-scale Knowledge Graphs for the financial domain. His work spans multi-agent orchestration pipelines, Knowledge Graph-grounded reasoning, and LLM powered systems for complex financial analytics. He leads research efforts behind the FinReflectKG (one of the largest open source financial knowledge graphs) ecosystem - covering financial multi-hop reasoning, graph-linked causal analysis and question answering, evaluation frameworks, and semantic alignment pipeline - with multiple accepted papers at venues including NeurIPS and ICAIF.\n\nWith a strong focus on building responsible and explainable AI systems, Abhinav’s work pushes LLMs to reason more like real financial analysts - grounded in structured, interconnected evidence across filings, vendors, and time. He is passionate about bridging cutting-edge AI with real-world finance, building systems that are explainable, scalable, and analyst-centric.\n\n\nAbstract:\nMulti-hop question answering over financial disclosures is often constrained more by evidence retrieval than by reasoning capability. Relevant facts are dispersed across filings, fiscal periods, and peer firms, and noisy long-context inputs degrade reliability even for strong reasoning models. We introduce FinReflectKG–MultiHop, a large-scale benchmark grounded in a temporally indexed financial knowledge graph derived from SEC 10-K filings, containing multi-hop QA pairs spanning intra-document, inter-year, and cross-company reasoning regimes. Questions are generated from statistically informed 2–3 hop typed motifs and paired with provenance-linked evidence to enable controlled evaluation of evidence structure. Across multiple open-weight reasoning LLMs and six structured evidence protocols, KG-linked provenance consistently improves correctness while reducing token usage by over 70% relative to text-window and semantic retrieval baselines. Our results demonstrate that reasoning reliability in finance is fundamentally governed by evidence composition and structure, and that model scaling alone cannot compensate for poorly organized retrieval contexts.",
       "published_at": "2026-08-11T13:10:08Z",
       "tags": [
@@ -2773,8 +2800,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "9O4IgMY1ZGY": {
       "video_id": "9O4IgMY1ZGY",
@@ -2782,8 +2808,12 @@
       "duration_s": 1900,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Andrew D’Souza"
+      ],
       "description": "Andrew D'Souza, CEO/Founder, Boardy\nGraham Toppin, Co-Founder, Peerlabs AI\n\nAbout the Speaker:\nAndrew D’Souza is the Founder and CEO of Boardy, the AI superconnector that has become every founder’s first call when they need to close a round, make a key hire, or land a customer. Boardy learns a founder’s story and connects them to the right investors, talent, and partners through high-trust introductions. Andrew previously co-founded Clearco, deploying $2.5B+ into 10,000+ startups as one of the world’s largest e-commerce investors.\n\nGraham is a recognized expert in databases, artificial intelligence, distributed systems, and computational linguistics, specializing in developing complex distributed systems and Cloud/IoT technologies at the scale of hundreds of millions of users, thousands of nodes.\nAs a leader, he has held a range of critical roles over the last 30 years, most recently helping to lead Wattpad to a successful exit.\nAs a technologist, Graham has led teams to many patents and papers, all the while transitioning breakthrough research into innovative products, and holds a number of patents himself in these areas.\nHe has also been a leadership coach for over a decade, and maintains an unshakeable belief in people - in particular, growing and nurturing high performing, inclusive teams and leaders.\nGraham holds a BMath in Computer Science and Software Engineering from the University of Waterloo.\n\nAbstract:\nNetworking and relationship capital are among the most consequential — and least systematized — inputs to business outcomes. At Boardy, we rebuilt the entire logic of professional introductions using AI: from how we evaluate supply quality, to how we prioritize matches, to how we make real-time decisions about who gets connected to whom and why. This talk walks through the strategic and executive decisions that shaped Boardy's AI architecture — not the engineering, but the why behind the build. Andrew will cover how Boardy's leadership team approached the classic build vs. buy tension, how they defined ROI for AI investments without clean historical data, and what frameworks emerged from operating an AI-native company at the intersection of trust, relationships, and automation.",
       "published_at": "2026-08-11T13:10:06Z",
       "tags": [
@@ -2798,8 +2828,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "9TL-wpvfRd0": {
       "video_id": "9TL-wpvfRd0",
@@ -3143,8 +3172,13 @@
       "duration_s": 1492,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Deepkamal Gill",
+        "Mehul Soni"
+      ],
       "description": "Deepkamal Gill, Senior AI/ML Scientist, The Vanguard Group\nMehul Soni, Senior AI Research Engineer, Enterprise AI Research, The Vanguard Group\n\nAbout the Speaker:\nDeepkamal Kaur Gill is a Senior Applied AI Scientist at Vanguard, where she builds production-grade LLM systems for high-stakes financial applications. Her work spans data generation, post-training, and evaluation, with a focus on building reliable, low-latency AI systems under real-world constraints.\n\nDeepkamal holds a Master’s in Computer Science from the University of Toronto and is an active contributor to the AI community through research, mentorship, and initiatives supporting women in technology. At TMLS, she brings a practitioner’s perspective on what it truly takes to scale LLMs in production.\n\nMehul is a Senior AI Engineer at Vanguard, specializing in building enterprise-scale LLM and agentic AI systems that bridge applied research and production impact. She brings over five years of industry experience applying AI/ML techniques to solve complex business problems. Her work spans LLM post-training, multi-agent systems, evaluation frameworks, and AI systems engineering, with a strong emphasis on translating cutting-edge research into scalable, production-ready solutions. Mehul is actively engaged in AI and professional communities, contributing to initiatives that promote mentorship and inclusive growth, such as Women in Data Science.\n\nAbstract:\nWhile recent advances in LLMs emphasize improved model capabilities, many systems fail to scale in real-world production settings. Beyond a certain point, adding GPUs or data yields diminishing returns: training stops scaling efficiently, hardware remains underutilized, and inference latency is dominated by system constraints rather than compute. These failures are often silent, poorly documented, and difficult to diagnose in distributed environments.\n\nIn this talk, we share lessons from building enterprise-scale domain LLM systems, focusing on the system-level bottlenecks that limit scaling in practice. We examine failure modes across distributed training and inference—including communication overhead, pipeline imbalance, numerical instability during training as well as memory-bound decoding, KV cache growth, and throughput–latency tradeoffs at inference—and show how they manifest in production systems.\n\nRather than introducing new modeling techniques, this session presents a practical, symptom-driven approach to debugging: identifying failure patterns, tracing their root causes, and applying targeted mitigations. The key takeaway is that scaling LLMs is fundamentally a systems problem, and attendees will leave with a concrete framework to diagnose bottlenecks and make better design decisions when moving from prototype to production.",
       "published_at": "2026-08-11T13:09:26Z",
       "tags": [
@@ -3159,8 +3193,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "BKLwwvKk0DE": {
       "video_id": "BKLwwvKk0DE",
@@ -3193,8 +3226,12 @@
       "duration_s": 1858,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Bang Liu"
+      ],
       "description": "Bang Liu, Associate Professor, University of Montreal & Mila\n\n\nAbout the Speaker:\nBang Liu is an associate professor in the Department of Computer Science and Operations Research at the University of Montreal (UdeM), Canada. He is an associate member of the Mila - Quebec AI Institute, a member of Institut Courtois at UdeM, and a Canada CIFAR AI Chair. His research focuses on natural language processing, large language models and agents, multimodal and embodied learning, and AI for Science (e.g., materials science). He has published more than 100 papers and tutorials in high-level conferences and journals. He has served as the area chair of conferences such as NeurIPS, ICLR, ACL, EMNLP, NAACL, and IJCAI, as well as the action editor of the Neural Networks journal. He has received the Amazon Research Award (2025 Spring), 2025 WAIC Yunfan Award (Bright Star), the 2024 WAIC Yunfan Award (Rising Star), the University of Montreal Research Excellence Award, the WWW 2023 Best Paper Nomination, the George Walker PhD Thesis Award, etc.\n\n\nAbstract:\nThis talk explores how agentic intelligence can improve along two axes: evolving a single agent and coordinating multiple agents. First, I introduce Programmatic Skill Networks, a framework in which agents continually acquire, repair, stabilize, and refactor reusable skills, turning a static skill library into an evolving structure for long-horizon learning. Second, I examine when multi-agent systems are actually preferable to scaling up a single agent under the same budget. The key message is that scale-out only helps when communication is reliable, shared failures are low, and the organization gains exceed single-agent compute scaling. These results suggest that future agents should be not only larger, but self-improving, reusable, and principled in how they coordinate.",
       "published_at": "2026-08-11T13:10:25Z",
       "tags": [
@@ -3209,8 +3246,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "BWXF8h2_8-A": {
       "video_id": "BWXF8h2_8-A",
@@ -3945,8 +3981,13 @@
       "duration_s": 1927,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Armando Benitez",
+        "Ozge Yeloglu"
+      ],
       "description": "Ozge Yeloglu, Vice President, CIBC\nArmando Benitez, VP, Advanced Analytics & AI, BMO Capital Markets\nChad Koziel, CDAO & Head of AI, Layer 6\nMatt Clements, VP, AI, Tangerine\nPatricia Arocena, CTO, Head of AI & Innovation, RBC\n\nAbout the Speakers:\nOzge: Özge Yeloğlu is the Vice President, Advanced Analytics &amp; AI at CIBC, where she leads AI delivery, research, governance and change management. Previously, Ozge led data and artificial intelligence technical teams for Microsoft Canada.\nShe has a diverse background, ranging from academia to startups and she enjoys bringing\nthese different perspectives to her everyday work life. Outside of the office, Ozge puts her skills\nand knowledge to use as a mentor for start-up founders through Creative Destruction Lab (CDL) in Toronto. She’s also a founding member of the Sandpiper VC focusing on female led startups across Canada while also increasing the number of female investors in the investment ecosystem. She is also a board member at Digital Research Alliance of Canada, focusing on Sovereign AI Compute efforts.\n\n\nArmando Benitez is the Chief Data & Analytics Officer (CDAO) and Head of AI at BMO Capital Markets. He leads a team of engineers, strategists, and AI professionals who create end-to-end solutions at the intersection of Finance and Technology.\n\nAs CDAO, Armando shapes the strategic vision for data and analytics, integrating AI into business processes to drive innovation and improve decision-making. His leadership promotes data-driven insights and aligns technological initiatives with business goals.\n\nArmando joined BMO's ETF desk in 2016 after working on data products for fraud detection and recommender systems at Paytm. With a background in High Energy Physics, he brings a unique perspective to the team.",
       "published_at": "2026-08-11T13:09:30Z",
       "tags": [
@@ -3961,8 +4002,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "EBk4bnPnD-Y": {
       "video_id": "EBk4bnPnD-Y",
@@ -4416,8 +4456,12 @@
       "duration_s": 1928,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Zy Niu"
+      ],
       "description": "Zy Niu, Head of AI, Xanadu Quantum Technologies\n\nAbout the Speaker: \nHead of AI at Xanadu leading efforts in accelerating R&D with AI/ML towards building Xanadu's quantum computer.\n\nAbstract:\nBuilding a fault-tolerant quantum computer is one of the hardest engineering challenges of our time — spanning chip design and fabrication, system engineering and control, error correction, quantum architecture, quantum software, and quantum algorithms. At Xanadu, we found that the bottleneck isn't just physics; it's the sheer cognitive overhead of orchestrating research across dozens of interdependent teams, simulators, codebases, and datasets.\n\nAI, with its recent advancements, has become a natural part of how we tackle this complexity -- not as a side project, but as core infrastructure. Agentic systems now operate in the background across our R&D pipeline, autonomously navigating codebases, running analyses, and connecting insights across teams. Combined with ML-driven tools built in-house for tasks like photonic chip characterization and design optimization, these systems are compressing feedback loops that once took days into minutes.\n\nThis talk explores how the convergence of agentic AI and domain-specific machine learning is quietly reshaping the pace of quantum computing R&D. We share lessons learned from deploying these tools in a real hardware program, the cultural shift required to trust AI as a research partner, and why we believe the road to fault tolerance runs through AI as much as it runs through physics.",
       "published_at": "2026-08-11T13:09:28Z",
       "tags": [
@@ -4432,8 +4476,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "FixBGg7qws8": {
       "video_id": "FixBGg7qws8",
@@ -4891,8 +4934,12 @@
       "duration_s": 1943,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Dippu Kumar Singh"
+      ],
       "description": "Dippu Kumar Singh, Leader Of Emerging Technologies (Apps), Fujitsu North America Inc.\n\n\nAbout the Speaker:\nDippu Kumar Singh has over 16 years of experience at the intersection of industry innovation and advanced research. He is a recognized authority in building scalable, trustworthy, and commercially viable AI systems. Being a Leader for Emerging Technologies at Fujitsu North America, Dippu specializes in bridging the gap between theoretical AI concepts and enterprise-grade implementation.  His strategic leadership has spearheaded multi-million in sales pipelines and delivered remarkable savings through AI-driven \n optimizations in transportation, manufacturing, utilities, and supply chain logistics.\n\n\nAbstract:\nStateless autonomous agents in production typically stall at a 44% task success rate due to repeated API failures, a pattern of relying on ephemeral context windows instead of persistent learning. \n\nTo close this gap, we present Agentic Memory, a reflection-episodic memory architecture that combines vector storage, automated reflection loops, and heuristic extraction to enable continuous agent learning without model fine-tuning. Across diverse simulated enterprise workflows including IT incident response and data pipeline orchestration, Agentic Memory achieves task completion rates ranging from 85% to 95%, with peak performance (93.3%) in complex, multi-step scenarios. \n\nThe method outperforms five standard stateless and naive-RAG agent baselines across all evaluation scenarios. Our background \"\"Critic\"\" process extracts and indexes failure heuristics with near-zero latency overhead (latency penalty ≤ 0.05s) while significantly reducing the API error rate compared to baseline approaches. The framework integrates episodic vector stores, actor-critic reflection patterns, and shared experience banks to address the amnesia and reliability gap in autonomous agent operations.",
       "published_at": "2026-08-11T13:10:10Z",
       "tags": [
@@ -4907,8 +4954,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "HhHyGJhdZwo": {
       "video_id": "HhHyGJhdZwo",
@@ -5522,8 +5568,12 @@
       "duration_s": 1784,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Thena Sasitharan"
+      ],
       "description": "Thena Sasitharan, Director, People Change Management - Advanced Analytics & AI, CIBC\n\nAbout the Speaker:\nThena Sasitharan leads the design and execution of people change strategies to support CIBC's adoption of AI tools and transformations. With more than six years of change management experience — most recently at EY — Thena has built a reputation for turning complex transformations into lasting organizational shifts, particularly within financial services. She excels at guiding teams through disruption and embedding sustainable change, ensuring technology initiatives are adopted effectively and efficiently. Thena brings a people-first mindset to her leadership at CIBC.\n\nAbstract: \nAs financial institutions accelerate AI adoption, the most persistent barriers to success aren't technical; they are organizational, cultural, and human. Governance frameworks stall without cultural buy-in. Risk policies go unimplemented when frontline teams don't understand them. Budgets are approved for AI initiatives that quietly fail at the adoption layer.\n\nThis session explores how CIBC is approaching AI transformation through a people-first change management lens—bridging the gap between executive strategy and ground-level execution. Drawing on the enterprise-wide rollout of CIBC's GenAI platform and the lessons now being applied to tailored AI solutions across the organization, this talk will address:\n\n-The human gap in AI governance; where accountability breaks down and how leaders can close it\n\n-How to build organizational readiness for AI adoption across regulated, risk-sensitive environments\n\n-The intersection of policy, procurement, and people - navigating competing constraints without losing momentum\n\n-Measuring what matters: shifting from deployment metrics to adoption, capability, and cultural indicators\n\n-Practical frameworks for aligning executive accountability with employee-level AI literacy and trust",
       "published_at": "2026-08-11T13:10:06Z",
       "tags": [
@@ -5538,8 +5588,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "Jm3AwVmZLYU": {
       "video_id": "Jm3AwVmZLYU",
@@ -5647,8 +5696,12 @@
       "duration_s": 1810,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Shasvat Desai"
+      ],
       "description": "Shasvat Desai, Staff Machine Learning Scientist, Walmart Global Tech\n\n\n\nAbout the Speaker:\nI am currently a Machine Learning Scientist in the Sponsored Products Search team at Walmart that is responsible for powering the advertising technology for Walmart's e-commerce platform. My work spans the domain of semantic query and item understanding, retrieval (traditional IR and neural networks), ranking, and ad auction and monetization. Apart from product dev, I work on applied research. Recently, I got a paper accepted at SIGIR 2026, Industry track: https://arxiv.org/pdf/2604.07930\n\n\nAbstract:\nWalmart holds the largest share of the U.S. e-commerce grocery market, where food and beverage categories generate some of the highest search traffic and, consequently, drive a substantial portion of sponsored search revenue. At this scale, even small mismatches between user intent and retrieved products can lead to significant losses in both user engagement and monetization. Yet, understanding user intent in grocery search is inherently challenging. Queries are typically short, ambiguous, and highly diverse, often underspecifying critical preferences.\nFor example, a query like schar white bread implicitly encodes a gluten-free preference through brand association, while queries such as chickpea pasta or oatmilk reflect underlying dietary preferences like gluten-free, plant based, or lactose-free alternatives. Failing to capture these signals results in retrieving products that might be semantically similar but misaligned with the user’s true needs.\nFrom the advertiser’s perspective, many products are explicitly designed to target specific intents—such as dietary preferences or size variants—and must be surfaced at the right moment to be effective. For example, a brand like Quest Nutrition, which sells high-protein, low-sugar snacks, wants its products to appear for queries like protein bars, low carb snacks, or keto snacks, even when these attributes might not be explicitly stated in the product title text. When retrieval systems fail to capture these intent signals, relevant products are not shown to the right users at the right time. From an advertiser’s perspective, this means their products are missing high-intent opportunities where conversion is most likely. Over time, this leads to lower returns on ad spend, reduced trust in the platform, and potential advertiser attrition. Losing advertisers directly translates to a loss in advertising revenue and weakens the overall sponsored search ecosystem. This challenge is further amplified in sponsored search, where only a limited number of ad slots are available, making precise relevance essential. Thus, we propose INSPIRE (Intent-aware Neural Sponsored Product Retrieval for E-commerce), an intent aware retrieval framework for sponsored search that leverages structured intent signals to better align user queries with relevant food and beverage products. INSPIRE represents intent as a set of structured, multi-dimensional attributes derived from both user queries and product content, capturing explicit signals (e.g., brand, flavor) as well as implicit preferences (e.g., dietary constraints, cuisine types) that are often not directly expressed in queries.\nWe develop a weakly supervised intent learning pipeline, where a large language model serves as a teacher to generate structured intent annotations from product titles and descriptions. We then distill these annotations by using them to finetune a lightweight student LLM model through LoRA based supervised finetuning (LoRA-SFT) that predicts intent attributes—such as brand, flavor, dietary preference, ingredient, product subtype, and cuisine type—at Walmart catalog scale. We then introduce an intent-augmented dense retrieval framework, where predicted intents are incorporated into query and product representations within a bi-encoder, enabling more precise matching between queries and sponsored products. To support real-world usage, we deploy the system as a scalable inference service. The distilled student model is served via a high-throughput API powered by vLLM, enabling efficient intent prediction over large product catalogs with low latency. This design ensures that intent-aware retrieval can be applied in production settings while maintaining efficiency and scalability.",
       "published_at": "2026-08-11T13:10:08Z",
       "tags": [
@@ -5663,8 +5716,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "KA4MYlIeQdI": {
       "video_id": "KA4MYlIeQdI",
@@ -5753,8 +5805,13 @@
       "duration_s": 1155,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Korede Adegboye",
+        "Mefta Sadat"
+      ],
       "description": "Korede Adegboye, Machine Learning Engineer, Priceline\nMefta Sadat, Machine Learning Engineer, Priceline\n\nAbout the Speakers: \nKorede Adegboye is a Machine Learning Engineer at Priceline focused on AI quality, reliability, and evaluation systems. Their work centers on helping teams move fast with confidence by building evaluation frameworks, feedback loops, and safety nets for ML and LLM systems. They focus on making quality measurable in practice, detecting when performance regresses, and giving teams clearer signals for when systems are ready to ship or need attention.\n\nMefta Sadat is a Staff ML Engineer on the AI/ML Platform team at Priceline, building the AI/ML platform: MLOps, agentic AI, and the data infrastructure behind them. His work focuses on agent orchestration, tool use, evaluation, and the infrastructure required to run autonomous systems reliably at scale.\n\nAbstract:\nMost teams can get an LLM workflow to look good in a demo. Far fewer have a reliable answer for what happens after that.\n\nThis talk focuses on the day 2 to day 10 problems of real-world LLM systems: how to keep evals useful as prompts, workflows, and failure modes change over time. I’ll share a practical framework for operationalizing evals through automated dataset curation, failure-mode detection, and uncertainty-aware decisioning. I’ll also cover how batching and flexible compute can make evaluation fast enough to support real developer workflows instead of becoming a bottleneck.\n\nThe session bridges familiar ML evaluation discipline with the realities of LLM systems. I’ll show how to move beyond static benchmarks, how to use failure signals to keep eval sets relevant, and how to design eval feedback loops that help teams move faster with more confidence. The goal is to give practitioners a concrete path from ad hoc prompt checks to a durable evaluation system for production LLMs.",
       "published_at": "2026-08-11T13:09:28Z",
       "tags": [
@@ -5769,8 +5826,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "KNHZDGHT06c": {
       "video_id": "KNHZDGHT06c",
@@ -6589,8 +6645,12 @@
       "duration_s": 1757,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Karthik Guruswamy"
+      ],
       "description": "Karthik Guruswamy, Financial AI Strategy Lead, Teradata\n\nAbout the Speaker:\nKarthik is an AI Strategist at Teradata, supporting Financial Services customers in the US and Canada. I As a Data Scientist and Technologist, he works to create interesting solutions that help create business outcomes for our customers. Before Teradata, Karthik worked for various startups supporting customers in forward engineering roles. He has also had several cofounding member roles in companies and currently holds several patents across various domains. Karthik lives in the Silicon Valley Bay Area.\n\nAbstract:\nTabular data is ubiquitous worldwide, driving solutions for generic business problems, applied time series forecasting, and beyond. This inherent heterogeneity had hindered Tabular Foundation Models (TFMs) from rapidly generalizing to unseen datasets.\n\nIn-Context Learning (ICL) offers a promising path for TFMs, enabling dynamic task adaptation without fine-tuning. Moving beyond re-purposed language models, we propose combining ICL-based retrieval with self-supervised learning to train dedicated TFMs. We evaluate real versus synthetic pre-training data, demonstrating that real data captures complex signals critical for improving downstream generalization. Incorporating this real data yields significantly faster training and superior adaptability across diverse contexts.\n\nOur resulting model, TabDPT, achieves strong performance across varied classification and regression benchmarks. Importantly, our pre-training procedure demonstrates that scaling model and data size drives consistent, power-law performance improvements. This echoes foundational scaling laws, confirming that robust, large-scale, and equitable TFMs are highly achievable. We have open-sourced our complete training and inference pipeline.",
       "published_at": "2026-08-11T13:10:06Z",
       "tags": [
@@ -6605,8 +6665,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:23+00:00"
+      ]
     },
     "NukaTHITecE": {
       "video_id": "NukaTHITecE",
@@ -7011,8 +7070,13 @@
       "duration_s": 9247,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Sarwar Bhuiyan",
+        "Prashanth Rao"
+      ],
       "description": "Prashanth Rao, AI Engineer, LanceDB\nSarwar Bhuiyan, AI Engineer, LanceDB\n\nAbout the Speakers:\nPrashanth Rao is an AI Engineer at LanceDB, where he works on modern data infrastructure for AI applications, with a focus on vector databases, retrieval systems, and compound AI pipelines. His work sits at the intersection of data engineering and machine learning, helping teams build scalable systems that power LLM-driven products beyond basic vector search. Outside of his day-to-day engineering work, Prashanth is active in the AI and data community—writing technical content, speaking at events, and sharing practical insights on building production-ready AI systems and learning effectively as an engineer.\n\nSarwar Bhuiyan is a solutions engineer at LanceDB, helping prospects and customers apply LanceDB to improving their search, data exploration/curation and machine learning training pipelines. He’s been working as a software engineer and data practitioner for 20+ years in domains from web applications, distributed systems, search, stream processing and now multimodal lakehouses.\n\nAbstract:\nModern machine learning and model training pipelines depend on petabytes of multimodal data — images, videos, point clouds, text and more — yet data I/O and storage remain critical bottlenecks when experimenting and doing research. This workshop session addresses that gap by introducing Lance, an open-source columnar format designed for ML workloads, and LanceDB, the multimodal retrieval library built on to of Lance. We begin with Lance's architecture and what makes it uniquely suited to multimodal training — fast random access, native blob storage, and built-in versioning, and then move into live integration examples with PyTorch and Hugging Face Datasets. From there, we work through a 3D world-model dataset case study, discuss benchmarks on I/O performance during data loading, and show how to add derived features like embeddings and annotations without rewriting existing data, and scale data loading for distributed training. Attendees will leave with working-level knowledge of how to use a modern, purpose-built open source format and a practical understanding of how to replace fragmented storage stacks with a single, scalable data layer that keeps their GPUs fed during model training.",
       "published_at": "2026-08-11T13:09:04Z",
       "tags": [
@@ -7027,8 +7091,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "P9kI903WtQU": {
       "video_id": "P9kI903WtQU",
@@ -7061,8 +7124,12 @@
       "duration_s": 4903,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Naman Goyal"
+      ],
       "description": "Naman Goyal, Senior Machine Learning Engineer, Google DeepMind\n\nAbout the Speaker: \nNaman Goyal is a Machine Learning Software Engineer at Google DeepMind, working on advanced reasoning, planning, and instruction-following for Gemini. He is a co-author on Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities.\n\nEarlier, he worked on the perception stack for autonomous vehicles at NVIDIA, multimodal learning for document understanding at Apple, and deep metric learning for image retrieval at Adobe Research. He holds a Master's in Computer Science from Columbia University, where his thesis explored multimodal learning and on-device NLP for code-switching speakers. He speaks regularly on production-AI topics at venues including The AI Conference, the Agentic AI Summit, DeveloperWeek, and ODSC East.\n\nAbstract: \nAs AI models become more capable, the focus in production environments is shifting from full automation to effective human-AI collaboration. How should humans and AI systems work together on complex tasks that neither can optimally handle alone? This 1.5-hour workshop explores the ML foundations of collaborative intelligence. We will cover concrete production patterns for three areas: determining when models should defer to humans, communicating confidence and uncertainty, and utilizing training paradigms that produce models that are better collaborators (not just better predictors). I will ground these concepts in real-world production AI use-cases.",
       "published_at": "2026-08-11T13:09:26Z",
       "tags": [
@@ -7077,8 +7144,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "PWM4YIrtzN8": {
       "video_id": "PWM4YIrtzN8",
@@ -7086,8 +7152,12 @@
       "duration_s": 2047,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Olivier Blais"
+      ],
       "description": "Olivier Blais, VP of AI, Moov AI\n\nAbout the Speaker: \nOlivier Blais is the Co-founder and VP of Artificial Intelligence at Moov AI, a Publicis Groupe company and Canadian leader in applied AI and data solutions. He has led strategic AI initiatives for over 100 organizations across the country.\n\nAppointed in 2025 by Canada’s Minister of Artificial Intelligence, Evan Solomon, to the national AI Strategy Task Force, Olivier helps shape the country’s long-term vision for AI innovation, ethics, and competitiveness. He also serves as Co-Chair of the Government of Canada’s Advisory Council on AI, Chair of the Canadian Mirror Committee on AI at ISO/IEC, and Project Leader of the ISO standard on AI system quality and conformity assessment, driving global discussions on responsible and trustworthy AI.\n\nA trusted advisor to major enterprises such as Air Transat, Industriel Alliance, and Pratt & Whitney, Olivier champions AI that empowers people — delivering real impact through innovation, security, and societal progress.\n\nAbstract:\nEveryone agrees that moving from conversational tools to autonomous, multi-agent systems is the future. But the demos lie. In production, the \"Agentic Shift\" is hitting a massive wall: evaluation is fundamentally broken. When engineering, legal, and product teams can’t even agree on the definition of \"good,\" processes fail, user trust evaporates, and compliance teams hit the brakes.\n\nDrawing from international efforts to standardize AI system quality and conformity assessment, alongside hard lessons learned deploying autonomous agents in highly regulated industries (banking, insurance, healthcare) this session bypasses the hype to look at why AI evaluations actually fail. We will dissect the gap between human-machine teaming in theory versus reality, why logging traces isn't enough, and how to build scenario-based evaluations that satisfy both the engineers building the agents and the governance teams protecting the enterprise.",
       "published_at": "2026-08-11T13:09:30Z",
       "tags": [
@@ -7102,8 +7172,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "PWuS6iS9le4": {
       "video_id": "PWuS6iS9le4",
@@ -7773,8 +7842,12 @@
       "duration_s": 1708,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Kai Wei Tan"
+      ],
       "description": "Kai Wei Tan, Senior Forward Deployed Engineer, Coreweave\n\n\nAbout the Speaker:\nKai Wei Tan is a Senior Forward Deployed Engineer at CoreWeave, where he partners closely with enterprise customers to design and deploy production-grade AI systems. Previously a Lead AI Software Engineer at Boston Consulting Group, he built and scaled generative AI solutions for Fortune 100 companies, leading end-to-end development of LLM-powered agents and real-time decisioning systems.\n\n\nAbstract:\nGetting LLMs to reliably call tools in production is not just a prompting problem but also a training problem but most practitioners lack a principled way to measure progress. This talk uses tau2-bench, a rigorous tool-calling benchmark, as the backbone for a complete fine-tuning workflow: generating training scenarios, running supervised fine-tuning, and applying reinforcement learning to push past the ceiling of imitation. The result is a model measurably better at domain-specific tool use with concrete before/after numbers. Practitioners leave with a reusable approach: use a structured benchmark to drive your fine-tuning loop, not just to evaluate at the end.",
       "published_at": "2026-08-11T13:10:10Z",
       "tags": [
@@ -7789,8 +7862,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "R9HUZjEYZqA": {
       "video_id": "R9HUZjEYZqA",
@@ -8194,8 +8266,12 @@
       "duration_s": 2493,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Steven Waslander"
+      ],
       "description": "Steven Waslander, Professor, University of Toronto\n\nAbout the Speaker: \nProf. Steven Waslander is a leading authority on autonomous robotics, including self-driving cars and multirotor drones.  He received his B.Sc.E.in 1998 from Queen’s University, his M.S. in 2002 and his Ph.D. in 2007, both from Stanford University in Aeronautics and Astronautics.\n\nHe was recruited to the University of Waterloo from Stanford in 2008, where he led the Autonomoose project, the first self-driving car to be tested on public roads by a Canadian university.  In 2018, he joined the University of Toronto Institute for Aerospace Studies (UTIAS), and founded the Toronto Robotics and Artificial Intelligence Laboratory (TRAILab).\n\nAbstract:\n Agentic reasoning for robots is rapidly becoming a reality, allowing flexible natural language interaction with human operators and enabling a wide range of navigation, object handling and recall tasks in a variety of settings.\n\nIn this talk, Prof. Waslander will discuss the ongoing efforts in his lab to make useful agentic robots for the warehouse and outdoor settings, by integrating open world perception with agentic reasoning for reliable open world navigation, and by adding multi-faceted memory - spatial, descriptive and visual -  to enable experience recall for temporal question answering.  Together, these advances allow a wide variety of spatial, semantic, functional and temporal tasks to be completed by robots without any fine-tuning to specific domains.",
       "published_at": "2026-08-11T13:09:25Z",
       "tags": [
@@ -8210,8 +8286,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "S6Q-79F1_Uw": {
       "video_id": "S6Q-79F1_Uw",
@@ -8319,8 +8394,12 @@
       "duration_s": 10606,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "David Rosenberg"
+      ],
       "description": "David Rosenberg, Head of Machine Learning Strategy, CTO Office,  Bloomberg\n\nAbout the Speaker: \nDavid Rosenberg leads the Machine Learning Strategy team in the Office of the CTO at Bloomberg. He was a co-author of the BloombergGPT research paper, which explored what it would take to build a large language model tailored to the financial domain. He was previously an adjunct associate professor at NYU’s Center for Data Science, where he twice received the “Professor of the Year” award. Before joining Bloomberg, David served as Chief Scientist at Sense Networks, a location data analytics and mobile advertising company. He holds a Ph.D. in statistics from UC Berkeley, an S.M. in applied mathematics from Harvard University, and a B.S. in mathematics from Yale University.\n\nAbstract: \nReinforcement Learning for Large Language Models: A Modern View is a 3-hour tutorial for the Toronto Machine Learning Summit. It provides a motivation-first, mathematically rigorous introduction to reinforcement-learning-style post-training for large language models, aimed at machine learning researchers and advanced students who want a principled view of the methods behind modern LLM alignment and adaptation.\n\nThe tutorial starts with a brief overview of the contemporary LLM post-training pipeline and then develops the policy-gradient foundations needed to understand these methods from first principles. Instead of treating the field as a sequence of named algorithms, it organizes the material around the major design dimensions that distinguish practical approaches: how the training signal is obtained, how variance is reduced, how policy drift is controlled, how KL regularization is imposed and estimated, and how credit is assigned within a completion. Throughout, the tutorial emphasizes the tradeoffs encoded by these choices and distinguishes clearly between mathematically established results, theory-motivated arguments, practical heuristics, and empirical findings.\n\nThis perspective is then used to place methods such as REINFORCE, PPO-style RLHF, DPO, RLOO, and GRPO in a common mathematical framework, and to connect them to published descriptions of post-training in recent frontier models. Participants will leave with a unified understanding of the foundations of LLM post-training, the main ideas behind current methods, and the research questions that remain open.",
       "published_at": "2026-08-11T13:09:25Z",
       "tags": [
@@ -8335,8 +8414,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "SZxlwuQ-f_4": {
       "video_id": "SZxlwuQ-f_4",
@@ -8401,8 +8479,13 @@
       "duration_s": 2042,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Anneswa Ghosh",
+        "Sriram Selvam"
+      ],
       "description": "Sriram Selvam, Senior Software Engineer, Microsoft\nAnneswa Ghosh, Applied Scientist, Microsoft\n\n\nAbout the Speaker:\nSriram Selvam is a Senior Software Engineer at Microsoft AI with over 14 years of industry experience, specializing in generative search and the deployment of Large Language Model (LLM) applications across distributed systems. He was a core founding team member behind Bing's Generative Search framework and continues to build AI solutions that enhance user experiences at scale.\n\nAlongside his engineering role, Sriram is an independent researcher deeply invested in the ethical challenges of AI, particularly long-term privacy, sensitive data memorization, and responsible model behavior. His recent work includes co-developing PANORAMA, a large-scale synthetic dataset of 384,000 samples from realistic human profiles, built to model the distribution and context of Personally Identifiable Information (PII) in online content. This work enables robust model auditing and provides researchers with the open-source tooling needed to evaluate privacy-preserving mitigation strategies. Sriram holds an M.S. in Computer Science from the University of Utah.\n\nAnneswa Ghosh is an Applied Scientist at Microsoft AI, where she works on the Shopping team building intelligent consumer experiences across Microsoft Edge, Bing Search\nand Copilot. She has contributed to innovative AI-powered shopping features, including coupon savings experiences in Edge and shopping recommendations in Microsoft’s consumer Copilot. Her work combines strong applied research depth with production execution, particularly in machine evaluations, recommendation quality, ranking systems, and building 0-to-1 recommendation systems that help users make better purchasing decisions.\n\nAnneswa’s research background spans deep learning, large-scale prediction systems, privacy-preserving AI, and responsible model evaluation. Her master’s thesis at the University of Utah, Spectrum Usage Analysis and Prediction using LSTM Networks, applied LSTM-based deep learning methods to wireless spectrum usage prediction, studying frequency utilization and identifying under-utilized bands with predictable usage patterns. More recently, she co-developed PANORAMA, a large-scale synthetic dataset of 384,789 samples from 9,674 realistic human profiles, designed to model how Personally Identifiable Information (PII) and sensitive attributes appear in online content. This work provides researchers with open-source resources for auditing privacy risks, evaluating sensitive data memorization, and developing mitigation strategies for safer LLM deployment.\n\n\nAbstract:\nTo address the critical gap in privacy risk assessment, we introduce PANORAMA (Profile-based Assemblage for Naturalistic Online Representation and Attribute Memorization Analysis). PANORAMA is a large-scale, fully synthetic text corpus containing 384,789 samples derived from 9,674 internally consistent synthetic human profiles. Generated using constrained selection and reasoning LLMs, the dataset spans six distinct online modalities, including social media posts, forum discussions, reviews, and marketplace listings. This session will explore how PANORAMA accurately emulates the naturalistic distribution and variety of sensitive data, enabling researchers to systematically study PII memorization, conduct rigorous model auditing, and benchmark privacy-preserving techniques without exposing real user data.",
       "published_at": "2026-08-11T13:10:08Z",
       "tags": [
@@ -8417,8 +8500,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "Ss465YlyWGY": {
       "video_id": "Ss465YlyWGY",
@@ -8426,8 +8508,12 @@
       "duration_s": 1980,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Amna Jamal"
+      ],
       "description": "Amna Jamal, Data and AI Market Leader, IBM Canada\n\nAbout the Speaker: \nAmna Jamal is IBM's Data and AI Market Leader for Canada, where she drives the national strategy for trustworthy and responsible AI adoption across enterprise and public sector organizations. With a Ph.D. in Engineering from the National University of Singapore and over eight years of experience spanning data science, applied ML, and AI strategy, Amna brings both deep technical credibility and sharp market perspective to the stage.\n\nHer career has taken her from real-time event analytics research at NUS to building production data science systems across Singapore and Canada — before landing at IBM, where she has spent nearly five years at the intersection of AI innovation and enterprise trust. Today, her focus is squarely on AI governance in Canada: helping organizations navigate the regulatory landscape, operationalize responsible AI frameworks, and build the internal controls needed to deploy AI with confidence at scale.\n\nA recognized voice in the Canadian AI community with expertise in Generative AI, data governance, and agentic systems, Amna is passionate about making trustworthy AI not just a compliance checkbox — but a competitive advantage.\n\nAbstract: \nAs enterprises scale from prototype to production, the challenge is no longer building AI agents — it's operating them reliably across complex, multi-framework environments. \n\nDevelopers are already using their preferred SDKs and ADKs, but what's missing is a unified control plane to build, run, evaluate, observe, and govern agents at enterprise scale.\n\nDrawing on feedback from 100+ real-world deployments, this talk explores what it takes to move beyond disconnected tooling toward an agentic operations platform — one that spans major frameworks, enforces governance through RBAC and guardrails, provides long-term memory and context management, and delivers the telemetry, auditability, and security controls that production systems demand.\n\nWe'll cover the engineering decisions behind unified identity management, fine-grained authorization, credential management, agent isolation, and continuous monitoring — and what \"\"trust by design\"\" actually looks like when agents and humans share the same operational environment.",
       "published_at": "2026-08-11T13:09:28Z",
       "tags": [
@@ -8442,8 +8528,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "SsCznZf7TVM": {
       "video_id": "SsCznZf7TVM",
@@ -8794,8 +8879,13 @@
       "duration_s": 1917,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Lily Ren",
+        "Suhas Pai"
+      ],
       "description": "Suhas Pai, CTO, Hudson Labs\nLily Ren, Co-Founder, Fruitless Labs\n\nAbout the Speakers: \nSuhas Pai is a NLP researcher and co-founder/CTO at Hudson Labs, a Toronto based Y-combinator backed startup. He is the author of the book 'Designing Large Language Model Applications', published by O'Reilly Media. He has contributed to the development of several open-source LLMs over the years and published a variety of independent research. Suhas is active in the ML community, being Chair of the TMLS (Toronto Machine Learning Summit) conference since 2021. He is also a frequent speaker at AI conferences worldwide, and hosts regular seminars discussing the latest research in the field of NLP.\n\nLily Xiaojun Ren is the co-founder of Fruitless Labs, an independent AI research organization based in Toronto. Alongside her research, she serves as a Senior AI Product Manager at TELUS, leading the development of enterprise AI products for TELUS Health. Her work on Diffusion Large Language Models has been published at ICLR, and she actively supports the local community as a co-organizer of the Toronto LLM Meetup Group.\n\nAbstract:\nIn this talk, we will rethink language generation beyond the autoregressive paradigm. We will introduce diffusion LLMs as a new family of models that generate through iterative denoising instead of strict left-to-right decoding. We will explain how masked diffusion corrupts text, learns to recover it, and enables parallel token generation. We will compare diffusion decoding with autoregressive decoding across speed, infilling, controllability, and planning. We will examine the practical challenges, including length control, denoising schedules, and blockwise generation. We will end by asking whether the future of language models is autoregressive, diffusion-based, or a hybrid of both.",
       "published_at": "2026-08-11T13:10:06Z",
       "tags": [
@@ -8810,8 +8900,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "U46xN-0UiEk": {
       "video_id": "U46xN-0UiEk",
@@ -8894,8 +8983,12 @@
       "duration_s": 1583,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Travis DePuy"
+      ],
       "description": "Travis DePuy, AI Solution Engineer, Weights & Biases\n\n\nAbout the Speaker:\nTravis is an expert solutionizer who likes long walks in the park and tinkering with interesting technology.\n\n\nAbstract:\nFine-tuning feels like the natural next step when your model isn't performing — but it's often the wrong one. Before committing to a training run, it's worth asking: have you fully exhausted what you can achieve without touching the weights?\nIn this talk, we'll break down the tradeoffs between prompt optimization and fine-tuning — when each approach earns its cost, and what the signals look like in practice. We'll make it concrete using Weights & Biases Models and Weave, walking through a real evaluation workflow that tracks experiments, surfaces behavioral differences, and helps you measure whether a change actually moved the needle.\nThere's no universal answer to which approach wins. But there is a better way to find out — and it starts with having the right evals in place before you make the call.",
       "published_at": "2026-08-11T13:10:06Z",
       "tags": [
@@ -8910,8 +9003,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "UE_w2QVqhTY": {
       "video_id": "UE_w2QVqhTY",
@@ -9169,8 +9261,12 @@
       "duration_s": 2112,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "David vonThenen"
+      ],
       "description": "David vonThenen, Sr Ai/ML Engineer, Office of the CTO, NetApp\n\n\nAbout the Speaker:\nDavid is a Senior AI/ML Engineer within the Office of the CTO at NetApp, where he’s dedicated to empowering developers to build, scale, and deploy AI/ML solutions in production environments. He brings deep expertise in building and training models for applications such as NLP, vision, real-time analytics, and even classifying debilitating diseases. His mission is to help users build, train, and deploy AI models efficiently, making advanced machine learning accessible to users of all levels.\n\nBefore NetApp, he was heavily involved in the AI/ML community, specifically in conversational AI solutions and driving AI platform growth in a DevRel and pre-sales role. David frequently shares his insights at industry conferences and events, offering hands-on guidance for implementing AI/ML in cloud environments. David's prior experience includes contributing to the Kubernetes and CNCF ecosystems, working hands-on with VMware virtualization, implementing backup/recovery solutions, and developing hardware storage adapter firmware and drivers.\n\n\nAbstract:\nMost RAG discussions start and end with vector embeddings. That makes sense because vector search is approachable, fast to prototype, and widely supported. But semantic similarity is not the same thing as answer retrieval. When teams rely on embeddings as the default for every use case, they often end up with systems that sound convincing while returning weak, incomplete, or confidently incorrect answers. This talk reframes retrieval as the real design decision in RAG, not a backend detail.\n\nWe will walk through the major retrieval options at a high level, including vector, graph, and BM25 approaches, and explain where each one fits. Then we will show why hybrid designs, such as Vector + Graph and Vector + BM25, often produce stronger results by combining semantic context with stronger grounding and greater precision. The goal is to give AI engineers a practical mental model for choosing a retrieval approach based on the shape of their data and the kinds of answers they need, rather than defaulting to embeddings because everyone else did.",
       "published_at": "2026-08-11T13:10:10Z",
       "tags": [
@@ -9185,8 +9281,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "VX17JNON4nk": {
       "video_id": "VX17JNON4nk",
@@ -10029,8 +10124,12 @@
       "duration_s": 1494,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Nima Safei"
+      ],
       "description": "Nima Safaei, Sr. Data Scientist, Scotiabank\n\nAbout the Speakers:\nNima holds a Ph.D. in Systems and Industrial Engineering with a strong foundation in Applied Mathematics. He completed a postdoctoral fellowship at the C-MORE Lab (Center for Maintenance Optimization & Reliability Engineering) at the University of Toronto, where he worked on machine learning and operations research (ML/OR) projects in close collaboration with industry and service-sector partners.\n\nHe was part of the Maintenance Support and Planning Department at Bombardier Aerospace, applying ML/OR methodologies to reliability and survival analysis, maintenance optimization, and airline operations planning.\n\nNima is currently a Senior Data Scientist within the Corporate Functions Analytics team at Scotiabank in Toronto, Canada. His research and applied work span machine learning, optimization, and large-scale decision-making systems. He has authored over 40 peer-reviewed journal articles and book chapters in leading venues and holds one granted patent. His work has been featured at major machine learning and AI conferences, including NeurIPS, ICML, NVIDIA GTC, GRAPH+AI, and TMLS.\n\nAbstract:\nCausal discovery algorithms infer directed acyclic graphs (DAGs) from observational data but are highly sensitive to hyperparameters, structural constraints, and assumptions that are difficult to identify from data alone. We propose an LLM-guided causal discovery framework in which a large language model (LLM) acts as a domain-aware expert to inform the calibration of causal models. The LLM encodes prior knowledge about plausible causal directions, temporal ordering, lag structures, and exclusion constraints, which are translated into structured priors and tuning parameters for time-lagged causal discovery algorithms.\n\nWe apply the proposed approach to macroeconomic systems, where variables exhibit delayed and interdependent causal relationships. Empirical results show that LLM-guided calibration yields more stable and interpretable causal graphs and improves out-of-sample prediction of macroeconomic indicators compared to purely data-driven baselines. This work demonstrates how LLMs can bridge expert knowledge and statistical causal inference in complex dynamical systems.",
       "published_at": "2026-08-11T13:09:26Z",
       "tags": [
@@ -10045,8 +10144,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "YZ4H4jBf6IU": {
       "video_id": "YZ4H4jBf6IU",
@@ -10289,8 +10387,12 @@
       "duration_s": 1058,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Dhari Gandhi"
+      ],
       "description": "Dhari Ghandi, AI Project Manager, Vector Institute AI\n\nAbout the Speaker:\nDhari Gandhi is a PMP-certified AI Project Manager at the Vector Institute, where she leads applied AI initiatives that bridge technical delivery with real-world impact. She is also a co-author of the ResAI (Responsible AI) Guide, an open-source, risk-based framework designed to help decision-makers, from product leads to compliance teams, govern generative AI responsibly through actionable strategies that address real deployment risks.\n\nAbstract: \nAs AI adoption accelerates across sectors, many organizations are discovering a persistent gap: technically strong models often fail to translate into measurable real-world value. In practice, AI initiatives frequently stall not because the models underperform, but because economic impact, operational fit, and long-term sustainability were never rigorously evaluated.\n\nThis executive-focused talk introduces a practical framework for embedding economic evaluation throughout the AI lifecycle, from business problem definition and data acquisition through deployment, monitoring, and scale decisions. Moving beyond traditional model metrics, the session outlines how organizations can systematically assess costs, benefits, risks, and time horizons to determine whether an AI system is truly worth building and sustaining.\n\nDrawing on applied experience supporting AI deployments across healthcare, finance, and public sector contexts, the talk presents:\n\n- A structured definition of economic evaluation for AI\n\n- The “evaluation stack” for multi-dimensional value assessment\n\n- Lifecycle checkpoints where value is created, eroded, or misestimated\n\n- Practical tools including ROI, cost-benefit, cost-effectiveness, and budget impact analysis\n\n- A real-world triage AI case illustrating how value must be validated continuously—not assumed\n\nDesigned for executive and senior technical leaders, this session provides a clear, actionable lens to move AI initiatives beyond experimentation toward accountable, economically defensible deployment. Attendees will leave with concrete strategies to forecast value earlier, avoid common failure patterns, and make more confident scale-or-retire decisions for AI investments.",
       "published_at": "2026-08-11T13:09:30Z",
       "tags": [
@@ -10305,8 +10407,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "_3CKG4r0yg0": {
       "video_id": "_3CKG4r0yg0",
@@ -10632,8 +10733,12 @@
       "duration_s": 1811,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Afsaneh Fazly"
+      ],
       "description": "Afsaneh Fazly, Founder and Principal, Astaria AI\n\n\nAbout the Speaker:\nAfsaneh Fazly holds a PhD in AI from the University of Toronto and brings over two decades of experience advancing intelligent systems across academia, industry, and startups. She currently serves as AI Research Director at RBC Borealis. Her work spans foundation models, language and multimodal intelligence, and applied machine learning, with a focus on translating research into real-world impact. She has contributed extensively to the AI research community through publications and patents, and has led and mentored large multidisciplinary teams of engineers, scientists, and researchers. Her career reflects a consistent ability to bridge scientific rigor with large-scale system design and deployment.\n\nAfsaneh has held leadership roles across global enterprises and high-growth ventures, including building and scaling AI R&D programs at Samsung AI Centre Toronto, leading data science and AI initiatives at VerticalScope, and delivering production-grade AI systems for flagship products at Thomson Reuters. She is a co-founder of Evolo Analytics, where she helped secure multi-million-dollar pre-seed funding, and currently advises startups and organizations on AI strategy, systems, and commercialization through her work at AXL Venture Studio and Astaria AI.\n\nDeeply committed to strengthening Canada’s AI ecosystem, she is passionate about educating and mentoring the next generation of researchers and practitioners, and advancing the responsible and impactful adoption of AI.\n\n\nAbstract:\nFor the past two decades, enterprise software has largely followed the SaaS model: applications organize work through dashboards, forms, and APIs, while humans interpret information and coordinate tasks across multiple tools. Advances in large language models and agentic systems are beginning to change that structure. AI agents can now interpret user intent, retrieve context across systems, call tools, and execute multi-step workflows. As a result, software is gradually shifting from static interfaces toward systems that can actively perform work.\nThis shift does not mean SaaS disappears. Instead, applications increasingly become execution layers that agents interact with, while reasoning and workflow orchestration move into an agentic control layer above them. In legal workflows, for example, an agent can review large volumes of contracts, extract key clauses, compare them to internal policies, and surface potential risks for human review. In construction and engineering projects, agents can analyze plans, specifications, and contracts together to identify inconsistencies or obligations before they become costly issues in the field. The central question is therefore not whether AI replaces SaaS, but where durable advantage moves when software systems can reason over context and dynamically orchestrate work.\nThis talk explores how the emerging agentic stack is reshaping the software landscape and what it means for organizations building or deploying AI-driven products. It is intended for founders, product leaders, engineers, and executives who want to understand how AI agents are likely to transform software design, product strategy, and competitive advantage.",
       "published_at": "2026-08-11T13:10:08Z",
       "tags": [
@@ -10648,8 +10753,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:24+00:00"
+      ]
     },
     "a0Tmi0QOuPw": {
       "video_id": "a0Tmi0QOuPw",
@@ -10972,8 +11076,12 @@
       "duration_s": 2140,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Niels Bantilan"
+      ],
       "description": "Niels Bantilan, Chief ML Engineer, Union.ai\n\n\n\nAbout the Speaker:\nNiels is the Chief Machine Learning Engineer at Union, a core maintainer of Flyte, an open source AI orchestration platform, and creator of Pandera, a data validation and testing tool for dataframes. His mission is to help ML and AI practitioners be more productive.\n\nHe has a Masters in Public Health Informatics, and prior to that a background in developmental biology and immunology. His research interests include reinforcement learning, NLP, ML in creative applications, and fairness, accountability, and transparency in automated systems.\n\n\nAbstract:\nWith popular general purpose tools like Claude Code and OpenClaw, it’s easy to forget that there’s still a lot of work to do to incorporate agents into products that have strict security requirements and/or proprietary context to work really well. At the end of the day, AI engineers still need to build and maintain the artifacts that power agents, be it code, markdown files of skills and context, MCP servers, or vector databases.\n\nOn top of that, agents are uniquely able to recover from failures that occur at the semantic layer of the application, but it doesn’t come for free. To get durable, self-healing agents, we still need a cohesive toolchain to effectively observe, debug, version control, and recover from failures at the networking and logical layers.\n\nIn this talk, we’ll decompose the agent orchestration stack from beginning to end drawing from lessons learned at Union.ai building our own internal agents and working with customers who are shipping agents on our platform.",
       "published_at": "2026-08-11T13:10:08Z",
       "tags": [
@@ -10988,8 +11096,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "cFZsn1zutx0": {
       "video_id": "cFZsn1zutx0",
@@ -11105,8 +11212,12 @@
       "duration_s": 1748,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Jessica Wang"
+      ],
       "description": "Jessica Wang, DevRel Engineer, Braintrust\n\n\nAbout the Speaker:\nJess is a devrel engineer at Braintrust and builds a bunch of educational content around evals and AI. She creates technical content on her own social platforms and hosts a podcast on all things tech. Previously, Jess worked as a software engineer at Microsoft and DoorDash. Outside of work, she enjoys playing pickleball, tennis, flag football, and ultimate frisbee.\n\n\nAbstract:\nAI evals let you replace gut feelings with quantifiable decisions. This talk breaks the basic concepts of evals, including the four core components: datasets, tasks, scoring, and experiments. Then, to solidify the concept, we’ll walk through a real eval comparing agentic search versus vector search for coding agents. We'll also cover practical challenges like tracing Claude Code subprocess calls and why a single eval run is never enough. You'll leave with a concrete framework for building evals that actually inform your ship decisions.",
       "published_at": "2026-08-11T13:10:10Z",
       "tags": [
@@ -11121,8 +11232,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "co3logJvghQ": {
       "video_id": "co3logJvghQ",
@@ -11362,8 +11472,12 @@
       "duration_s": 1684,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Muhammad Mamdani"
+      ],
       "description": "Muhammad Mamdani, Professor and Director, University of Toronto\n\nAbout the Speaker:\nDr. Mamdani is Clinical Lead – Artificial Intelligence at Ontario Health and Director of the University of Toronto Temerty Faculty of Medicine Centre for Artificial Intelligence Research and Education in Medicine (T-CAIREM). Previously, Dr. Mamdani was Vice President of Data Science and Advanced Analytics at Unity Health Toronto where his team deployed over 50 AI solutions to improve patient outcomes and hospital efficiency. Dr. Mamdani is also Professor in the Department of Medicine of the Temerty Faculty of Medicine, the Leslie Dan Faculty of Pharmacy, and the Institute of Health Policy, Management and Evaluation of the Dalla Lana School of Public Health. He is also an Affiliate Scientist at IC/ES and a Faculty Affiliate of the Vector Institute. In 2024, Dr. Mamdani’s team received the national Solventum Health Care Innovation Team Award by the Canadian College of Health Leaders. Also in 2024, Dr. Mamdani was named international AI Leader of the Year by AIMed. Previously, Dr. Mamdani was named among Canada’s Top 40 under 40. He has published over 600 studies in peer-reviewed medical journals. Dr. Mamdani obtained a Doctor of Pharmacy degree (PharmD) from the University of Michigan (Ann Arbor) and completed a fellowship in pharmacoeconomics and outcomes research at the Detroit Medical Center. During his fellowship, Dr. Mamdani obtained a Master of Arts degree in Economics from Wayne State University with a concentration in econometric theory. He then completed a Master of Public Health degree from Harvard University with a concentration in quantitative methods.\n\nAbstract:\nArtificial intelligence has the potential to transform healthcare yet its adoption has been slow. This presentation will review the potential for AI in healthcare using real world examples and discuss the challenges in its adoption.",
       "published_at": "2026-08-11T13:09:25Z",
       "tags": [
@@ -11378,8 +11492,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "e3rSy6i4Kxk": {
       "video_id": "e3rSy6i4Kxk",
@@ -11476,8 +11589,13 @@
       "duration_s": 3636,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Himanshu Joshi",
+        "Sunita Kumari"
+      ],
       "description": "Himanshu Joshi, AI Safety and Alignment Researcher, Collective Human + Machine Intelligence (COHUMAIN) Labs\nSunita Kumari, AI Solutions Architect, Manulife\n\nAbout the Speakers: \nHimanshu Joshi is the Founder and CEO of COHUMAIN Labs, where he leads initiatives on collective intelligence between humans and machines. He spearheaded the development of SAFEALIGN AI, a platform focused on the safe, secure, and aligned deployment of agentic AI in enterprises. Previously, he served as a Team Lead for the  AI Projects at the Vector Institute for Artificial Intelligence, driving responsible AI initiatives that generated over $170 million in documented enterprise value across Fortune 500 organizations.\n\nAn internationally recognized thought leader in agentic AI, governance, and AI security, Himanshu has authored books and LinkedIn Learning courses on AI adoption and published 15+ peer-reviewed papers at leading venues including NeurIPS, ICLR, IEEE, AAAI, and ICDM. He serves as Program Chair for the AAAI 2026 AI Governance Workshop and contributes as a track lead and reviewer across major global AI conferences. He is also the recipient of the AI Ally of the Year 2025 (North America): Special Jury Award.\n\nHe completed the EPGM at the MIT Sloan School of Management and is pursuing doctoral research on human-AI collective intelligence, alongside an M.S. in Artificial Intelligence at the University of Texas at Austin. He also holds double M.S. degrees in Technology and Strategy.\n\nSunita Kumari is an AI Solutions Architect at Manulife with over 15 years of experience in technology, data, cloud, and artificial intelligence. She specializes in building enterprise AI and Generative AI solutions, with expertise in AI strategy, responsible AI, data governance, and intelligent automation. Sunita is passionate about helping organizations adopt AI responsibly while driving innovation and business value.\n\nEnterprise deployment of autonomous multi-agent systems (MAS) has surged, yet existing governance frameworks designed for traditional software or single-agent systems prove inadequate for managing emergent behaviors, coordination vulnerabilities, and distributed agency. We introduce \\textbf{meta-governance}, by means of SafeAlign AI Governance and Responsible AI OS via the use of specialized intelligent agents to monitor and control operational agent fleets, as a scalable paradigm for achieving comprehensive Safety, Alignment, Governance, and Security (SAGS) in production MAS deployments. Through analysis of regulatory requirements (EU AI Act, NIST AI RMF, Singapore Framework), documented failure modes, and novel attack vectors, including inter-agent trust exploitation, we establish design principles for production-grade MAS governance systems. We validate these principles through deployment scenarios in regulated industries (financial services, healthcare, and pharmaceuticals), managing 100+ operational agents, demonstrating that meta-governance can achieve sub-second intervention latency, 100 % safety-critical policy compliance, and automated decision handling while maintaining comprehensive audit trails. Our framework addresses the fundamental asymmetry between attack propagation speed and human oversight capacity, enabling enterprises to deploy autonomous agents at scale with regulatory compliance and risk mitigation.",
       "published_at": "2026-08-11T13:09:26Z",
       "tags": [
@@ -11492,8 +11610,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "eIkn0Q_rA8U": {
       "video_id": "eIkn0Q_rA8U",
@@ -11593,8 +11710,12 @@
       "duration_s": 1728,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Ahmed Radwan"
+      ],
       "description": "Ahmed Radwan, Machine Learning Specialist, Vector Institute\n\nAbout the Speaker:\nAhmed Radwan is a Machine Learning Specialist at the Vector Institute, where his research sits at the intersection of multimodal AI, large language models, and responsible AI. He is the lead developer of SONIC-O1, the first open-source omnimodal benchmark for evaluating multimodal LLMs on real-world audio-video understanding, and the creator of UnBias+, a production-grade open-source toolkit for automated bias detection and debiasing in text. His broader work spans agentic system design, LLM hallucination reduction, and fairness evaluation, with research published in IEEE journals and international AI conferences. He has conducted research across the Vector Institute, York University, and KAUST.\n\nAbstract: \nMultimodal Large Language Models (MLLMs) are a major focus of recent AI research. However, most prior work focuses on static image understanding, while their ability to process sequential audio-video data remains underexplored. This gap highlights the need for a high-quality benchmark to systematically evaluate MLLM performance in a real-world setting. We introduce SONIC-O1, a comprehensive, fully human-verified benchmark spanning 13 real-world conversational domains with 4,958 annotations and demographic metadata. SONIC-O1 evaluates MLLMs on key tasks, including open-ended summarization, multiple-choice question (MCQ) answering, and temporal localization with supporting rationales (reasoning). \n\nExperiments on closed- and open-source models reveal limitations. While the performance gap in MCQ accuracy between two model families is relatively small, we observe a substantial 22.6% performance difference in temporal localization between the best performing closed-source and open-source models. Performance further degrades across demographic groups, indicating persistent disparities in model behavior. Overall, SONIC-O1 provides an open evaluation suite for temporally grounded and socially robust multimodal understanding.",
       "published_at": "2026-08-11T13:09:28Z",
       "tags": [
@@ -11609,8 +11730,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "fUS6QTTGgjA": {
       "video_id": "fUS6QTTGgjA",
@@ -12134,8 +12254,12 @@
       "duration_s": 1659,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Matthew Mazzarell"
+      ],
       "description": "Matthew Mazzarell, AI Lead, Financial Services, Americas, Teradata\n\n\nAbout the Speaker:\nMatt Mazzarell is AI Lead, Financial Services, Americas at Teradata. He helps customers across the US and Canada apply AI with Teradata technologies to solve high-value business problems. His extensive experience with distributed processing platforms enables customers to optimize their AI workflows to run at large scale. He has built AI capabilities that have shaped product direction and driven meaningful shifts in customer strategy. Before joining Teradata, Matt worked in both startup and established engineering environments, where he honed his skills across multiple disciplines.\n\n\nAbstract:\nAll organizations hold valuable information that originates as or can be translated into text. AI models extract semantic meaning and store the results in large-scale vector databases, which LLMs can then leverage to derive actionable insight. The desired goal is to scale with large enterprise datasets without compromising analytical integrity. This session presents a workflow that automatically segments text data, identifies patterns, and generates insight to drive business outcomes. Two case studies will be discussed: Database Query Optimization and Automated Topic Detection — two very different problems solved with similar analytical techniques operating at massive scale.",
       "published_at": "2026-08-11T13:10:10Z",
       "tags": [
@@ -12150,8 +12274,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "hQROasQ_WHM": {
       "video_id": "hQROasQ_WHM",
@@ -12913,8 +13036,12 @@
       "duration_s": 650,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Amit Kumar Padhy"
+      ],
       "description": "Amit Kumar Padhy, Senior Computer Scientist II, Adobe Inc.\n\n\nAbout the Speaker:\nAmit Kumar Padhy is a Senior Computer Scientist II and Lead Architect at Adobe. Based in Sunnyvale in the San Francisco Bay Area, he works out of Adobe’s San Jose, California headquarters. He specializes in cloud-native platforms, distributed systems, and AI-enabled digital commerce, and architects and modernizes mission-critical, event-driven microservices at global scale, emphasizing reliability, performance, cost optimization, and platform governance. Amit is an invited keynote speaker at international IEEE conferences and has delivered PRO-level talks at leading industry events, including DeveloperWeek, ProductWorld, and major IEEE, AI, and Data Summits. He also serves on advisory boards for IEEE and ACM conferences.\n\n\nAbstract:\nDistributed commerce platforms don't fail because features are missing, they fail at the seams. A product is created in Catalog, but pricing is incomplete. Promotions don't qualify. A compliance rule blocks three regions. The system says \"\"launched.\"\" The business knows it isn't.\n\nThis talk replaces traditional workflow orchestration with a production-tested, multi-agent swarm model that coordinates Pricing, Catalog, Promotions, Tax, and Compliance in real time, driving products to a verified sellable state, not just workflow completion.\n\nWe'll walk through a concrete architecture: Planner Agents using ReAct-style reasoning to decompose onboarding goals into dynamic execution graphs; Domain Agents that invoke live APIs (Pricing Runtime, Billing Preview, Tax engines) as tools; Validator Agents enforcing regulatory and pricing integrity at every step; and a Coordinator Agent maintaining shared state via a blackboard-pattern memory layer over Kafka-backed events.\n\nThe hard lessons are where this talk earns its value. We over-used LLMs and paid for it in latency and cost, until we scoped them strictly to planning and exception handling. Centralized orchestration became a bottleneck, until we shifted to loosely coupled, domain-specific agents. Compliance flows exposed the limits of probabilistic reasoning, until we layered in deterministic, rule-based validators as a fallback.\n\nAttendees will leave with a working blueprint for LLM-agent swarms that handle uncertainty across distributed systems, recover through intelligent compensation (not blind retries), and produce auditable decision traces, so when something fails, you know why, not just where.\n\nKey takeaways: event-driven agent coordination patterns, selective LLM invocation strategies, saga/compensation design for agent failures, and a practical observability model built around decision reasoning.\"",
       "published_at": "2026-08-11T13:10:10Z",
       "tags": [
@@ -12929,8 +13056,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "kt6y1EIJMoQ": {
       "video_id": "kt6y1EIJMoQ",
@@ -13266,8 +13392,12 @@
       "duration_s": 1918,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Zeke Miller"
+      ],
       "description": "Zeke Miller, Director, Machine Learning Engineering, Workday\n\n\n\nAbout the Speaker:\nZeke Miller is Director of Engineering for Agent Factory at Workday, where he combines deep expertise in programming language theory, code health, and AI to build production-grade agentic systems for data and software engineering. Previously a Staff Software Engineer at Google, he was the Uber Tech Lead for Gemini for Data, leading efforts on Code Assist, Conversational Analytics, Data Science Agents, NL2SQL, and LookML generation in Google Cloud. Zeke’s background spans Code AI in Google Labs and privacy-centric systems in Ads Privacy Sandbox, grounded in a Computer Science degree from the Rochester Institute of Technology, giving him a uniquely practical perspective on how LLMs and agents are transforming the software and data stack at scale.\n\n\nAbstract:\nMost enterprise AI architectures put the “intelligence” in a thick agent layer: elaborate tool graphs, custom planners, and hand‑rolled orchestration logic. That feels robust—until the next model, framework, or interaction pattern ships and you’re stuck rewriting the whole thing. In this talk, Zeke Miller shares how Workday’s Agent Factory team flipped that mindset: treating agents as a thin, rewritable veneer on top of a thick foundation of systems of record, systems of action, and governance. Using real examples from conversational analytics and HR/finance workflows, he’ll show how a single well‑designed connector plus strong evals outperformed months of bespoke agent engineering, how they use evals as an executable contract between users and systems, and how they bake security and auditability in from day one. Attendees leave with a concrete mental model and patterns for building agentic systems that can change quickly without breaking the parts of the business that can’t.",
       "published_at": "2026-08-11T13:10:08Z",
       "tags": [
@@ -13282,8 +13412,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "lo6OOTlSS6A": {
       "video_id": "lo6OOTlSS6A",
@@ -13442,8 +13571,12 @@
       "duration_s": 1841,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Cameron Wolfe"
+      ],
       "description": "Cameron Wolfe, Staff Research Scientist, Netflix\n\n\nAbout the Speaker:\nI’m currently a Staff Research Scientist on the Globalization team at Netflix focused on multimodal LLMs. The Globalization team removes language barriers from the Netflix experience as we deliver movies and TV shows to 300+ million members across 190+ countries in 30+ languages. We are responsible for the translation and cultural adaptation of all aspects of member interaction on Netflix (e.g., subtitles and dubbing).\n\nI earned my Ph.D. in Computer Science from Rice University in Houston, TX. My research interests are related to math and machine/deep learning, including non-convex optimization, theoretically-grounded algorithms for deep learning, continual learning, and practical tricks for building better systems with neural networks. \n\n\nAbstract:\nThis talk describes how Netflix built an LLM-as-a-Judge system to evaluate the quality of show synopses at scale. We will cover why synopsis evaluation is challenging, how quality is decomposed into criteria like tone, clarity, precision, and factuality, and how Netflix designed specialized judges, rubric-based scoring, consensus sampling, and agent-style factuality checks to make automated evaluation more reliable.",
       "published_at": "2026-08-11T13:10:10Z",
       "tags": [
@@ -13458,8 +13591,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "ma2RE5mgMko": {
       "video_id": "ma2RE5mgMko",
@@ -13747,8 +13879,12 @@
       "duration_s": 1770,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Graham Toppin"
+      ],
       "description": "Graham Toppin, Co-Founder, Peerlabs AI\n\nAbout the Speaker: \nGraham is a recognized expert in databases, artificial intelligence, distributed systems, and computational linguistics, specializing in developing complex distributed systems and Cloud/IoT technologies at the scale of hundreds of millions of users, thousands of nodes.\nAs a leader, he has held a range of critical roles over the last 30 years, most recently helping to lead Wattpad to a successful exit.\n\nAs a technologist, Graham has led teams to many patents and papers, all the while transitioning breakthrough research into innovative products, and holds a number of patents himself in these areas.\nHe has also been a leadership coach for over a decade, and maintains an unshakeable belief in people - in particular, growing and nurturing high performing, inclusive teams and leaders.\nGraham holds a BMath in Computer Science and Software Engineering from the University of Waterloo.\n\nAbstract:\nAt the beginning of the year, sovereign-cloud infrastructure was estimated to be\nnear 80 billion dollars in 2026. As Generative AI has reached the operational\nproving ground, companies are becoming hyper-aware of the implications of\nSovereign AI to their costs, revenues and competitive moats. In parallel,\nopen-weight models and local inference have achieved near parity with frontier\nmodels for many tasks. But sovereignty is not only about where your data sits.\nHow you measure, adapt and inspect your own models, and the instruments to\nmanage them (e.g. token-level confidence, fine-tuning, model introspection) are\nbeing withdrawn on the closed frontier.\n\nIn this talk, we will separate the sovereignties the term usually conflates:\ndata, model, compute, and operational. We will also show where local and\nopen-weight LLMs are already sufficient, drawing on current production practice\nfor confidence, customization, and provider independence.\n\nFinally, we will show that, as raw capability commoditizes and the closed levers\ndisappear, companies will find differentiation and strategic advantage in\narchitecture and discipline, the components, abstractions, evaluations, roles,\nand team structures sovereign AI demands. That is where the highly valued AI\ninitiatives and migrations actually spend their time, and where most stall.",
       "published_at": "2026-08-11T13:09:30Z",
       "tags": [
@@ -13763,8 +13899,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "naUQUfEab_4": {
       "video_id": "naUQUfEab_4",
@@ -13797,8 +13932,12 @@
       "duration_s": 1552,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Mario Lazo"
+      ],
       "description": "Mario Lazo, Principal Solution Architect for Data and AI, Insight Global Consulting\n\nAbout the Speaker:\nMario Lazo is a Principal AI Solution Architect at Insight Global Consulting, where he leads large-scale AI and automation programs across healthcare and financial services. His work focuses on translating AI strategy into production systems that deliver tangible operational and human impact.\n\nMario has implemented high-volume document automation processing over 6,000 invoices per day for a major health system and earned an Innovation Award for deploying a fax referral automation solution that reduced patient intake delays—improving care coordination and saving lives.\n\nHe previously served as graduate faculty teaching the evolution from “vibe coding” to applied agent engineering, and authored AI Data Privacy & Protection. He sits on the TMLS 2026 and MLOps World Steering Committees and is completing the MIT Professional Education program in Applied Agentic AI for Organizational Transformation.\n\nHis practitioner ethos is built around a single principle: closing the gap between AI pilots and production.\n\nAbstract:\nEvery agent deployment has a postmortem — or it should. Across 120+ production workflows in healthcare, financial services, and global telecommunications, the pattern behind both the failures and the survivors is consistent: the most expensive problems weren't technical, they were organizational.\n\nThis talk examines the hidden variable that determines whether production AI systems live or die in regulated environments: the organizational readiness to close the meaning gap between what an agent outputs and what a human actually needs to act responsibly — and to build enough trust to keep that system online after the first anomaly.\n\nLLMs optimize for statistical similarity; humans require meaning. \"Top 10,\" \"Best 10,\" and \"Highest 10\" can cluster identically in vector space, yet imply completely different decisions for the person on the other end. Multiply that LLM Similarity Trap across every handoff between agent output and human judgment, and you get the most expensive unsolved problem in enterprise AI — one no model update will fix.\n\nThis is not a framework talk. It is a what-actually-happened talk grounded in real incidents: an executive who shut down eleven weeks of production gains after a single anomaly because no one gave her a vocabulary for \"91% accuracy\"; a frontline team that quietly routed around a bot for six months because it never fit how they actually worked; and a clinical team that became the loudest internal champions for an AI system because they were involved before a single line of production code was written.\n\nFrom these cases and my post-go-live experiences implementing GenAI workflows and agents, the talk distills a six-part operational playbook: the 4 Modes of Human-Agent Collaboration, the Agent Seniority Ladder, the Dignity Clause, the 3-Tier AI Literacy Model, the Aikido Framework for organizational resistance, and the Protocol of Interaction. Each emerged from a production failure — not a lab or a slide deck. The playbook is grounded in a four-layer architecture that connects technical human-in-the-loop design to organizational accountability — because confidence thresholds and escalation routing without named human ownership above them are just infrastructure with no one responsible for what comes out.\n\nThe audience leaves with one question: in your current agent deployment, who owns the meaning gap — and how, specifically, are you closing it?",
       "published_at": "2026-08-11T13:09:30Z",
       "tags": [
@@ -13813,8 +13952,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "nmxOJCRk9IA": {
       "video_id": "nmxOJCRk9IA",
@@ -14038,8 +14176,12 @@
       "duration_s": 1785,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Anthony Caterini"
+      ],
       "description": "Anthony Caterini, Senior Research Machine Learning Scientist, Layer 6 AI (Division of TD Bank)\n\nAbout the Speaker:\nAnthony is a Senior Research Machine Learning Scientist, leading a team responsible for delivering predictive models in the finance & trading space. Prior to joining Layer 6, Anthony completed a PhD in the Department of Statistics at the University of Oxford, with a focus on statistical machine learning and generative modelling. He also completed a BMath and MMath at the University of Waterloo, with several internships focused on finance and research. Besides the applied side, Anthony has also helped deliver over fifteen research papers to top conferences and journals whilst at Layer 6, focusing on the areas of generative modelling, tabular data analysis, and anomaly detection.\n\nAbstract: \nTabular data is ubiquitous worldwide, driving solutions for generic business problems, applied time series forecasting, and beyond. This inherent heterogeneity had hindered Tabular Foundation Models (TFMs) from rapidly generalizing to unseen datasets. In-Context Learning (ICL) offers a promising path for TFMs, enabling dynamic task adaptation without fine-tuning. Moving beyond re-purposed language models, we propose combining ICL-based retrieval with self-supervised learning to train dedicated TFMs. We evaluate real versus synthetic pre-training data, demonstrating that real data captures complex signals critical for improving downstream generalization. Incorporating this real data yields significantly faster training and superior adaptability across diverse contexts. Our resulting model, TabDPT, achieves strong performance across varied classification and regression benchmarks. Importantly, our pre-training procedure demonstrates that scaling model and data size drives consistent, power-law performance improvements. This echoes foundational scaling laws, confirming that robust, large-scale, and equitable TFMs are highly achievable. We have open-sourced our complete training and inference pipeline.",
       "published_at": "2026-08-11T13:09:30Z",
       "tags": [
@@ -14054,8 +14196,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "o_2RA_-Tjso": {
       "video_id": "o_2RA_-Tjso",
@@ -14429,8 +14570,13 @@
       "duration_s": 1612,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Vathy Kamulete",
+        "Javeria Ahmed"
+      ],
       "description": "Javeria Ahmed, Senior Manager, Retail Risk Modelling, Royal Bank of Canada (RBC)\nVathy Kamulete, Director, Retail Risk Modelling, Royal Bank of Canada (RBC)\n\nAbout the Speakers: \nJaveria Ahmed is a Senior Manager at RBC working on Retail Risk Models with a background in Computational & Applied Math with 4+ years of experience in the financial services sector. Javeria has led projects and models focusing on the intersection of risk modelling and the automotive industry and is particularly passionate about auto shopping behavior, dealer gaming and fraud and their impact in the viability of risk models. \n\nVathy Kamulete is a Director in Retail Risk Modelling at RBC with a background in statistics and economics and extensive experience in model risk management and machine learning. Prior to joining Retail Risk Modelling as a Director, Vathy spent more than four years in Enterprise Model Risk Management, where he supported the validation and governance of AI and machine learning models. His interests include Bayesian methods, model risk, explainable AI, and the responsible application of advanced analytics to business problems.\n\nAbstract: \nFeature importance estimation is crucial for model interpretability, but traditional permutation-based methods break down when features exhibit dependencies. Standard permutation importance shuffles features independently, creating out-of-distribution samples that don't reflect realistic data relationships—leading to unreliable and often misleading importance scores. As warned by Hooker et al. (2021), unrestricted permutation forces extrapolation.\n\nThis talk introduces a conditional subgroup approach for computing model-agnostic feature importance that respects feature dependencies through row and column blocking strategies. The method combines two complementary Model-X techniques that model the joint feature distribution:\n\n1. Conditional Imputation: Using Gaussian Copula and other statistical models to replace masked features while preserving the joint feature distribution, avoiding impossible feature combinations.\n\n2. Restricted Permutations: Partitioning samples into blocks using Random Trees Embedding, then permuting features only within similar samples to maintain local feature dependencies.\n\nThe approach uses Fraction of Variance Unexplained (FVU) as a variance-based sensitivity measure with well-defined bounds [0,1], making it comparable across problems. Unlike SHAP or standard permutation importance, this method correctly handles multicollinear features without requiring model retraining or manual feature dropping.\"\"\"",
       "published_at": "2026-08-11T13:09:26Z",
       "tags": [
@@ -14445,8 +14591,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "qlgqzvq_0ww": {
       "video_id": "qlgqzvq_0ww",
@@ -14454,8 +14599,12 @@
       "duration_s": 1793,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Dawn Song"
+      ],
       "description": "Dawn Song, Professor, Computer Science, UC Berkeley\n\n\nAbout the Speaker:\nDawn Song is a Professor in Computer Science at UC Berkeley and Co-Director of Berkeley Center for Responsible Decentralized Intelligence. Her research interest lies in AI safety and security, Agentic AI, deep learning, security and privacy, and decentralization technology. She is the recipient of numerous awards including the MacArthur Fellowship, the Guggenheim Fellowship, the NSF CAREER Award, the Alfred P. Sloan Research Fellowship, the MIT Technology Review TR-35 Award, ACM SIGSAC Outstanding Innovation Award, and more than 10 Test-of-Time Awards and Best Paper Awards from top conferences in Computer Security and Deep Learning. She has been recognized as Most Influential Scholar (AMiner Award), for being the most cited scholar in computer security. She is an ACM Fellow and an IEEE Fellow, and an Elected Member of American Academy of Arts and Sciences. She obtained her Ph.D. degree from UC Berkeley. She is also a serial entrepreneur and has been named on the Female Founder 100 List by Inc. and Wired25 List of Innovators.\n\n\nAbstract:\nRecent advancements in AI and LLM agents have unlocked powerful new capabilities across a wide range of applications. However, these advancements also bring significant risks that must be addressed. In this talk, I will explore the various risks associated with building and deploying AI and LLM agents and discuss approaches to mitigate them. I will also examine how frontier AI and LLM agents could be misused, particularly in cyber security attacks, and how they may reshape the cyber security landscape. Ensuring a safe AI future demands a sociotechnical approach. I will outline our recent proposal for a science- and evidence-based AI policy, highlighting key priorities to deepen our understanding of AI risks, develop effective mitigation approaches, and guide the development of robust AI policies.",
       "published_at": "2026-08-11T13:10:10Z",
       "tags": [
@@ -14470,8 +14619,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "qrx_aQCsVxY": {
       "video_id": "qrx_aQCsVxY",
@@ -14720,8 +14868,13 @@
       "duration_s": 1802,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Dr. Christian Weedbrook",
+        "April Fong"
+      ],
       "description": "Dr. Christian Weedbrook, Founder and CEO, Xanadu\nApril Fong (Moderator), Senior Editor, Report on Business, The Globe and Mail\n\nAbout the Speakers:\nDr. Christian Weedbrook is the CEO and Founder of Xanadu Quantum Technologies, a Canadian quantum technology company with a mission to build quantum computers that are useful and available to people everywhere. After obtaining a PhD from the University of Queensland and working as a postdoctoral researcher at Massachusetts Institute of Technology and the University of Toronto in the field of quantum physics, Dr. Weedbrook determined photonics would be the most credible path for scaling quantum computing and founded Xanadu. Since 2016, the company has been building fault-tolerant quantum computers using light particles, paving the way for quantum computers that can operate at room temperature.\n\nUnder Dr. Weedbrook’s leadership, Xanadu has grown from a Toronto startup into one of the world’s leading photonic quantum computing companies, and the first of its kind to list on the public markets (NASDAQ/TSX: XNDU). The company is backed by more than $500 million USD in funding and is recognized internationally for its breakthroughs in scalable quantum technologies.\n\nApril Fong is a senior editor and deputy personal finance editor with The Globe and Mail’s Report on Business. She was previously Executive Editor of The Logic, where she helped shape its editorial strategy, led its award‑winning daily newsletter, and moderated live events on business, innovation and policy.\n\nA former senior digital producer at BNN Bloomberg, April has also worked at the Financial Post and China Economic Review in Shanghai, covering global business and technology news. She taught Business Reporting at her alma mater, Carleton University’s School of Journalism and Communication.\n\nAbstract:\nFireside Chat: Quantum as part of the AI Stack. A conversation with CEO of Xanadu\nWe will be discussing;\n\nQuantum as part of the AI stack \n\nHardware-software co-design and what PennyLane looks like as a developer platform.\nReal applications: chemistry, materials, drug discovery, optimization, and honesty about where quantum doesn’t help yet.\n\nThe Canadian deep-tech story: built in Toronto, dual-listed on Nasdaq and TSX.\nFounder journey: evictions, failed first chip, to $16B valuation.\n\nRegulated industries - finance, pharma, defence, where Xanadu has partnerships",
       "published_at": "2026-08-11T13:09:30Z",
       "tags": [
@@ -14736,8 +14889,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "rtUJqPGe8xs": {
       "video_id": "rtUJqPGe8xs",
@@ -14770,8 +14922,12 @@
       "duration_s": 1685,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Alet Blanken"
+      ],
       "description": "Alet Blanken, Vice President, AI Engineering, Workday\n\nAbout the Speaker: \nAlet Blanken is Vice President of AI Engineering at Workday, where she leads the strategy, development, and deployment of Generative AI solutions that transform analytics across Looker, BigQuery, and large-scale databases. With over 15 years of experience building and leading high-performing engineering teams at Google Cloud, Amazon Web Services, and ACI Worldwide, she operates at the intersection of Generative AI and data analytics to deliver scalable, secure, and production-ready systems.\n\nHer work spans LLMs, retrieval-augmented generation (RAG), anomaly detection, and predictive modeling to unlock actionable insights and automate complex analytical workflows. Alet holds degrees in Information Technology and Industrial Psychology, along with a PMP and AWS Solutions Architect certifications, and brings a rare blend of deep technical expertise and human-centered leadership to the TMLS stage.\n\nAbstract:\nEvery software company claims to be becoming an AI company. In practice, most are re‑running the wrong playbook: treating AI like another infrastructure migration instead of the current shift in how products are designed, shipped, and operated.\n\nIn this talk, Alet Blanken, VP of AI Engineering at Workday, shares a practitioner’s playbook for that transition, grounded in Workday’s journey building agentic systems in HR and finance at scale. She’ll cover why AI is not analogous to on‑prem → SaaS, how product design must start from the first demo and traffic patterns, and why code is now the cheapest part of the stack. Attendees will see how Workday structures its architecture around durable systems of record and action, fast iteration loops on real usage data, and a culture that treats reliability, latency, and trust as first‑class metrics. The goal is to leave with a realistic picture of what it takes for a software company to truly operate as an AI company.",
       "published_at": "2026-08-11T13:09:28Z",
       "tags": [
@@ -14786,8 +14942,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:25+00:00"
+      ]
     },
     "s3L35puUWSA": {
       "video_id": "s3L35puUWSA",
@@ -15423,8 +15578,12 @@
       "duration_s": 1603,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Rod Rivera"
+      ],
       "description": "Rod Rivera, Developer Relations Engineer, Rasa\n\n\n\nAbout the Speaker:\nRod Rivera is a Professor of the Practice in AI at ITAM and a Developer Relations Engineer at Rasa. With over 15 years of experience across three continents, Rod specializes in Sovereign Agent Architectures — autonomous, always-on AI systems designed for operational leverage. He has led ML initiatives for global technology leaders including Alibaba Cloud, Huawei, and Samsung. Rod focuses on educating the next generation of builders on how to build and operate persistent, credentialed, and auditable AI digital employees.\n\n\nAbstract:\nVoice isn't text with audio glued on. It's a concurrent system with no \"send\" button, where silence is a signal and every word is irreversible. We'll walk through various common failures and the architecture that fixes each.\nThese are problems you own, not model limits you wait out. We'll show what the fixes look like and how Rasa makes them first-class with runnable examples and what's changed for voice in 2026.\nYou'll leave able to diagnose why your agent feels broken and how to fix it.",
       "published_at": "2026-08-11T13:10:08Z",
       "tags": [
@@ -15439,8 +15598,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:26+00:00"
+      ]
     },
     "uYPJiguM1is": {
       "video_id": "uYPJiguM1is",
@@ -15448,8 +15606,12 @@
       "duration_s": 1722,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Ketan Umare"
+      ],
       "description": "Ketan Umare, Co-Founder and CEO, Union.ai\n\n\nAbout the Speaker:\nKetan Umare is Co-Founder and CEO of Union.ai, an AI development infrastructure company helping organizations build, deploy, and scale production AI. Union.ai provides a single platform that unifies infra-aware orchestration, model training, inference, and compliance, enabling teams to escape pilot purgatory and ship AI faster.\n\nKetan is also a leading contributor to Flyte, the open-source, Kubernetes-native AI/ML orchestrator used by 3,500+ companies. He led the original engineering team behind Flyte, building it to power dynamic, large-scale, and fault-tolerant AI workflows. Today, Union builds on that foundation to help enterprises operationalize mission-critical AI systems with lower costs, faster iteration cycles, and production-grade reliability.\n\nPrior to founding Union, Ketan held senior engineering leadership roles at Amazon, Oracle, and Lyft, where he worked on large-scale distributed systems and data platforms.\n\nIn his spare time, he enjoys spending time with his two daughters and exploring the outdoors.\n\n\nAbstract:\nAgent demos are easy; durable production agents are not. While tools like Claude Code and OpenClaw simplify prototyping, teams still need to manage the code, context, tools, and infrastructure that make agents work in real environments. This talk breaks down the orchestration stack behind production agents: how to make them observable, debuggable, and durable, and how to design for recovery when failures happen across reasoning, tool use, networking, and execution. Drawing from real-world engineering experience, the session will outline practical patterns for building self-healing agent systems that can operate reliably in production.",
       "published_at": "2026-08-11T13:10:06Z",
       "tags": [
@@ -15464,8 +15626,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:26+00:00"
+      ]
     },
     "uax_LJDFdAI": {
       "video_id": "uax_LJDFdAI",
@@ -15851,8 +16012,12 @@
       "duration_s": 2581,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Ion Stoica"
+      ],
       "description": "Ion Stoica, Professor, UC Berkeley\n\nAbout the Speaker: \nIon Stoica is a Professor in the EECS Department and holds the Xu Bao Chancellor Chair at the University of California, Berkeley. He is the Director of the Sky Computing Lab and the Executive Chairman of Databricks and Anyscale. His current research focuses on AI systems and cloud computing, and his work includes numerous open-source projects such as vLLM, SGLang, Chatbot Arena, SkyPilot, Ray, and Apache Spark. He is a Member of the National Academy of Engineering, an Honorary Member of the Romanian Academy, and an ACM Fellow. He has also co-founded several companies, including LMArena (2025), Anyscale (2019), Databricks (2013), and Conviva (2006). \n\nAbstract:\nAI has taken the world by storm, enabling new applications, exacerbating GPU shortages, and raising concerns about the accuracy of model outputs. In this talk, I will present several projects I have worked on to address these challenges: Apache Spark, a scalable big-data processing framework; Ray, a distributed framework for scaling AI workloads; and vLLM and SGLang, two high-throughput inference engines for large language models. I will discuss how these efforts evolved from research prototypes into widely adopted industry tools, and I will conclude with key lessons learned and directions for future research.",
       "published_at": "2026-08-11T13:10:06Z",
       "tags": [
@@ -15867,8 +16032,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:26+00:00"
+      ]
     },
     "wsKaQEigPKE": {
       "video_id": "wsKaQEigPKE",
@@ -16290,8 +16454,13 @@
       "duration_s": 1358,
       "channel": "Toronto Machine Learning Society (TMLS)",
       "label": "MLOps World / TMLS",
-      "year": null,
-      "source_url": "https://www.youtube.com/@tmls-ai/videos",
+      "year": 2026,
+      "source_url": "https://www.torontomachinelearning.com/speakers/",
+      "details_at": "2026-12-09T09:43:09+00:00",
+      "speakers": [
+        "Denys Linkov",
+        "Afseen Syeda"
+      ],
       "description": "Denys Linkov, Head of ML, Wisedocs\nAfseen Syeda, AI Medical Data Specialist, Wisedocs\n\nAbout the Speakers:\nML and AI Leader focused on building useful and scalable products. Strong focus on customer outcomes with expertise in Agents,  LLMs, RAG and MLOps. Experienced at managing teams of 25+\n\nCurrently Head of ML at Wisedocs, previously started the ML team at Voiceflow. Teach ML at UofT (CSC412 Probabilistic ML and CSC490 ML in Industry Capstone) and on LinkedIn Learning (17 courses)\n\nHave spoken at numerous conferences in Canada, US and UK on ML product development, evaluations, team structure, ML for startups and LLM integrations.\n\nBeyond technology, I have enjoy reading and working with the community on green energy, transportation and housing initiatives \n\nAfseen\nAfseen is a Lead Prompt Engineer at Wisedocs, where she works alongside the machine learning team to design and refine prompts that make AI more effective at processing and reasoning over complex medical documents. Her work focuses on getting the most out of AI models through thoughtful prompting, whether that means improving how accurately information is extracted or making workflows more efficiently.\n\nAbstract: \nThe world runs on the data and processes stored in un structured documents. Models are becoming incredibly capable of summarizing and extracting contents, but how well do they perform fuzzy, human style synthesis tasks? This talk will cover our experience building complex internal document processing evals",
       "published_at": "2026-08-11T13:09:28Z",
       "tags": [
@@ -16306,8 +16475,7 @@
         "machine learning operations",
         "mlops",
         "education"
-      ],
-      "details_at": "2026-08-31T15:35:26+00:00"
+      ]
     },
     "z-wW2uwDDnA": {
       "video_id": "z-wW2uwDDnA",

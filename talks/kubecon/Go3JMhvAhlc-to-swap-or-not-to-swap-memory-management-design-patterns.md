@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Nic Vermande"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 35
 published_at: 2026-04-09T05:25:42Z
@@ -21,7 +21,7 @@ transcript: true
 
 # To Swap or Not To Swap: Memory Management Design Patterns for AI Workloads in Kuber... Nic Vermande
 
-**Speaker not identified**
+**Nic Vermande**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `35 min`
 

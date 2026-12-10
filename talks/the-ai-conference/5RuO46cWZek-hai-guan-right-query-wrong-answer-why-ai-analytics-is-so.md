@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Hai Guan"]
 channel: "The AI Conference™"
 duration_min: 28
 published_at: 2026-10-07T23:10:03Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Hai Guan: Right Query, Wrong Answer: Why AI Analytics Is So Hard, and How to Fix It
 
-**Speaker not identified**
+**Hai Guan**
 
 `The AI Conference` · `The AI Conference` · `2026` · `28 min`
 

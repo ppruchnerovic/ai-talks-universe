@@ -25,6 +25,12 @@ Four routes, tried cheapest first:
      "language" is "en" by assumption — the one route where that field is
      not reported by the supplier.
 
+Not a rung of that ladder: `--source supadata-generate` has supadata transcribe
+the audio ("source": "supa-gen") of talks _misses.json already lists, for a
+video whose uploader turned captions off. It costs 2 credits a minute, so it
+runs only when named, only with --limit, never under CI, and appends its spend
+to ~/.config/ai-talks-universe/credits-YYYY-MM.log.
+
 READ THIS BEFORE A BIG RUN. YouTube meters the caption endpoint per egress IP
 with an allowance that refills over hours; a consumer connection yields roughly
 20-25 talks before it closes, and slowing down does not raise that number. Only
@@ -62,12 +68,17 @@ Output: data/transcripts/<video_id>.json
 from __future__ import annotations
 
 import argparse
+import contextlib
+import datetime as dt
 import glob
+import http.client
 import json
+import math
 import os
 import random
 import re
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
@@ -76,6 +87,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 import atu
 
@@ -388,12 +400,22 @@ def retry_after_seconds(e: urllib.error.HTTPError) -> float:
         return 0.0        # an HTTP-date; the backoff is close enough
 
 
-def _supadata_get(url: str, key: str) -> tuple[int, dict]:
+def _error_body(e: urllib.error.HTTPError) -> str:
+    """The error body, squashed, or "" if it cannot be read (cut off, closed)."""
+    try:
+        return " ".join(e.read().decode("utf-8", "replace").split())[:160]
+    except (OSError, http.client.HTTPException, ValueError):
+        return ""
+
+
+def _supadata_get(url: str, key: str, pace=None) -> tuple[int, dict]:
     req = urllib.request.Request(url, headers={"x-api-key": key, "User-Agent": UA})
     last = None
     for attempt in range(4):
         if attempt:
             time.sleep(2 ** attempt + random.uniform(0, 1.5))
+        if pace:
+            pace()      # the generate route's polls: every attempt is paced
         try:
             with urllib.request.urlopen(req, timeout=120) as resp:
                 body = resp.read().decode("utf-8")
@@ -436,12 +458,17 @@ def _supadata_get(url: str, key: str) -> tuple[int, dict]:
                 # --workers 32 every request in flight at that moment went with
                 # it.
                 raise AccountError(f"supadata: {why}")
+            if e.code in TRANSPORT_HTTP:
+                last = e          # about the path to Supadata, not the video
+                continue
             if e.code < 500:
-                detail = " ".join(e.read().decode("utf-8", "replace").split())[:160]
-                raise LookupError(f"supadata: HTTP {e.code} {detail}")
+                raise LookupError(f"supadata: HTTP {e.code} {_error_body(e)}")
             last = e
-        except (urllib.error.URLError, TimeoutError, ConnectionError,
-                json.JSONDecodeError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError,
+                UnicodeDecodeError, http.client.HTTPException) as e:
+            # HTTPException covers IncompleteRead: the connection closed
+            # before the body did. Uncaught, about_the_video() took it for a
+            # verdict on the video.
             last = e
     if isinstance(last, urllib.error.HTTPError) and last.code == 429:
         # Outlasted the backoff. That is a verdict on how hard we are pushing,
@@ -544,6 +571,383 @@ def fetch_supadata(video_id: str, key: str) -> tuple[list[dict], str]:
         return segments, got
     segments, got, _ = _supadata_once(video_id, key, base_lang(alt))
     return segments, got
+
+
+# --- opt-in route: supadata.ai mode=generate ---------------------------------
+#
+# AI transcription from the audio, for the talks whose uploader turned captions
+# off, so no caption route can ever answer. It is paid by the minute rather
+# than by the video, so it is never part of a ladder: only `--source
+# supadata-generate` reaches it, only with --limit, never under CI, and only
+# for talks _misses.json already says the caption routes gave up on.
+
+GENERATE = "supadata-generate"
+GEN_ROUTE = "supa-gen"
+# Every verdict on the video from this route starts with this, so the
+# _misses.json detail says which route failed and select_generate() can keep a
+# second run from paying for the same failure again.
+GENERATE_FAILED = "supadata generate failed: "
+# What a miss says when the video sits behind a channel membership (the same
+# string refresh_report.py counts as members-only). Supadata cannot reach those
+# either: "only publicly accessible videos can be transcribed".
+MEMBERS_ONLY = "requires channel membership"
+# docs.supadata.ai/get-transcript and supadata.ai/pricing, read 2026-12-09:
+# "1 generated transcript minute = 2 credits"; job polling is free; requests
+# that fail on their side (5xx) are not charged. Rounding of a partial minute
+# is not documented, so the ledger rounds up per talk and never under-counts.
+GEN_CREDITS_PER_MIN = 2
+# Generating is slower than reading a caption track; a job still running after
+# an hour is left for a rerun (TransientError), never written off as a miss.
+GEN_JOB_DEADLINE = 3600
+# The repo's politeness rule for transcript sites, kept for this API too: at
+# least a second between the starts of two generate requests, across workers.
+GEN_MIN_INTERVAL = 1.0
+CONFIG_DIR = (Path(os.environ["ATU_ENV_FILE"]).expanduser().parent
+              if os.environ.get("ATU_ENV_FILE")
+              else Path.home() / ".config" / "ai-talks-universe")
+
+# HTTP statuses about the path to Supadata, never about a video: a proxy that
+# wants credentials, a request the server timed out waiting for. Retried, then
+# transient; never a miss, and never "job is gone" while polling.
+TRANSPORT_HTTP = (407, 408)
+
+# Accepted generate jobs, by video id, outside the repo like every other HTTP
+# cache: a job survives an interrupt or a failed poll, and the next run polls
+# it instead of paying for a second one.
+GEN_JOBS = Path.home() / ".cache" / "ai-talks-universe" / "supadata-generate-jobs.json"
+
+# What this process may have been charged for, by video id: the credits
+# Supadata reported in `x-billable-requests` (0 when it sent none). A request
+# whose answer never arrived is in here too, because it may have been accepted.
+# run_generate() turns it into the ledger line.
+_generate_charged: dict[str, int] = {}
+# Talk durations for the route, set by run_generate(): untimed text is spread
+# over the real runtime, not over its own word count.
+_gen_durations: dict[str, float] = {}
+# Videos whose answer was a 206: charged only what the header reports, never
+# the runtime price (no transcript was generated).
+_gen_header_only: set[str] = set()
+_gen_lock = threading.Lock()          # the pacer
+_gen_jobs_lock = threading.Lock()     # the job cache
+_gen_last = [0.0]
+_gen_paced = 0                        # requests the pacer has let through
+
+
+def generate_credits(duration_s) -> int:
+    """What generating a talk this long costs, rounded up to whole minutes."""
+    minutes = max(1, math.ceil(float(duration_s or 0) / 60))
+    return minutes * GEN_CREDITS_PER_MIN
+
+
+def ledger_path(day: dt.date | None = None) -> Path:
+    """The month's credit ledger refresh_local.sh also reads and writes."""
+    return CONFIG_DIR / f"credits-{(day or dt.date.today()):%Y-%m}.log"
+
+
+def record_spend(credits: int, day: dt.date | None = None) -> Path | None:
+    """Append one 'YYYY-MM-DD N' line, the native route's ledger format.
+
+    refresh_local.sh sums the second column to find what is left of the month,
+    so a generate run that spent credits outside the daily refresh still
+    lowers what the next refresh may spend.
+    """
+    if credits <= 0:
+        return None
+    day = day or dt.date.today()
+    path = ledger_path(day)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("a", encoding="utf-8") as f:
+        f.write(f"{day:%Y-%m-%d} {credits}\n")
+    return path
+
+
+def _gen_pace() -> None:
+    """Hold each generate request until a second after the previous one started."""
+    global _gen_paced
+    with _gen_lock:
+        wait = _gen_last[0] + GEN_MIN_INTERVAL - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _gen_last[0] = time.time()
+        _gen_paced += 1
+
+
+def _gen_jobs_load() -> dict:
+    try:
+        return json.loads(GEN_JOBS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _gen_job_get(video_id: str) -> str | None:
+    with _gen_jobs_lock:
+        return (_gen_jobs_load().get(video_id) or {}).get("jobId")
+
+
+def _gen_job_set(video_id: str, job: str | None) -> None:
+    """Remember (or forget, with None) the accepted job for a video.
+
+    The file is replaced whole (a temp file, then os.replace), so a reader or
+    an interrupt never sees it half written; the lock keeps two workers from
+    losing each other's entries.
+    """
+    with _gen_jobs_lock:
+        jobs = _gen_jobs_load()
+        if job is None:
+            if jobs.pop(video_id, None) is None:
+                return
+        else:
+            jobs[video_id] = {"jobId": job, "at": int(time.time())}
+        GEN_JOBS.parent.mkdir(parents=True, exist_ok=True)
+        fd, tmp = tempfile.mkstemp(dir=GEN_JOBS.parent, prefix=".jobs-", suffix=".json")
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                json.dump(jobs, f, indent=1, sort_keys=True)
+            os.replace(tmp, GEN_JOBS)
+        except BaseException:
+            with contextlib.suppress(OSError):
+                os.unlink(tmp)
+            raise
+
+
+def _gen_jobs_prune(fresh: dict) -> None:
+    """Forget the jobs whose outcome is on disk: a transcript, or a generate
+    verdict *this run* recorded. An older generate miss proves nothing about a
+    job a --retry-misses run has just paid for and could not finish."""
+    with _gen_jobs_lock:
+        jobs = _gen_jobs_load()
+    for vid in list(jobs):
+        if atu.transcript_path(vid).exists() or str(
+                (fresh.get(vid) or {}).get("detail") or "").startswith(GENERATE_FAILED):
+            _gen_job_try(vid, None)
+
+
+def _gen_job_try(video_id: str, job: str | None) -> None:
+    """_gen_job_set, but a cache that cannot be written costs nothing.
+
+    The job is already paid for; failing here would leave it unpolled and,
+    worse, turn a local disk error into a miss.
+    """
+    try:
+        _gen_job_set(video_id, job)
+    except OSError as e:
+        print(f"   ({video_id}: could not update the generate job cache {GEN_JOBS}: {e})")
+
+
+def _billed(resp) -> int:
+    headers = getattr(resp, "headers", None)
+    try:
+        return max(0, int(float((headers.get("x-billable-requests") if headers else None) or 0)))
+    except (TypeError, ValueError, AttributeError):
+        return 0
+
+
+def _gen_submit(video_id: str, key: str) -> tuple[int, dict]:
+    """The paid request. Never resent once it may have reached Supadata.
+
+    A 5xx is not charged (their docs) and a 429 was refused, so both are
+    retried. A timeout, a dropped connection or an unreadable body leaves it
+    unknown whether a job was started: resending could buy the same talk
+    twice, so the talk is counted as charged and left for a later run.
+    """
+    q = urllib.parse.urlencode({"url": atu.WATCH.format(vid=video_id), "mode": "generate"})
+    req = urllib.request.Request(f"{SUPADATA_API}?{q}",
+                                 headers={"x-api-key": key, "User-Agent": UA})
+    last = None
+    for attempt in range(4):
+        if attempt:
+            time.sleep(2 ** attempt + random.uniform(0, 1.5))
+        _gen_pace()
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                status = resp.status
+                billed = _billed(resp)
+                # Recorded before the body is read: the header is the charge,
+                # whether or not the rest of the answer arrives.
+                prev = _generate_charged.get(video_id)
+                _generate_charged[video_id] = max(prev or 0, billed)
+                if status == 206:
+                    _gen_header_only.add(video_id)
+                body = resp.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                last = e
+                wait = retry_after_seconds(e)
+                print(f"   (supadata generate: 429 rate limited"
+                      f"{f' — waiting {wait:.0f}s' if wait else ''}, attempt {attempt + 1}/4)")
+                if wait:
+                    time.sleep(wait)
+                continue
+            if e.code in (401, 402):
+                why = {401: "bad API key", 402: "out of credits"}[e.code]
+                if not _supadata_off:
+                    print(f"   (supadata: {why} — dropping that route for this run)")
+                _supadata_off.append(why)
+                raise AccountError(f"supadata: {why}")
+            if e.code in TRANSPORT_HTTP:
+                # Nothing was processed: a proxy wanted credentials (407) or
+                # Supadata gave up waiting for the request (408). Not charged,
+                # not about the video: retried like a 5xx.
+                last = e
+                continue
+            if e.code < 500:
+                raise LookupError(f"{GENERATE_FAILED}HTTP {e.code} {_error_body(e)}")
+            last = e
+            continue
+        except (urllib.error.URLError, ConnectionRefusedError, socket.gaierror) as e:
+            # urllib wraps in URLError only what fails while connecting, in the
+            # TLS handshake or while sending (AbstractHTTPHandler.do_open);
+            # waiting for the answer fails bare, below. So the request never
+            # reached Supadata: not charged, retried like a 5xx.
+            last = e
+            continue
+        except (TimeoutError, ConnectionError, http.client.HTTPException) as e:
+            _generate_charged.setdefault(video_id, 0)
+            raise TransientError(f"supadata generate: {type(e).__name__} after submitting, "
+                                 f"not resent ({str(e)[:100]})") from None
+        except UnicodeDecodeError as e:
+            # Supadata answered and charged, but the bytes are not its JSON.
+            raise TransientError(f"supadata generate: undecodable answer ({e})") from None
+        except BaseException:
+            # Ctrl-C, or anything else, while the request was in flight: it may
+            # have been accepted, so it is counted rather than lost.
+            _generate_charged.setdefault(video_id, 0)
+            raise
+        if body.lstrip()[:9].lower().startswith(("<!doctype", "<html")):
+            # A proxy between here and there answered instead (the Zscaler
+            # interstitial): the request never reached Supadata.
+            if prev is None:
+                _generate_charged.pop(video_id, None)
+            else:
+                _generate_charged[video_id] = prev
+            raise TransientError("supadata: an intercepting proxy returned HTML, not the "
+                                 "API's JSON — see the UA note at the top of this file")
+        try:
+            return status, (json.loads(body) if body.strip() else {})
+        except json.JSONDecodeError as e:
+            raise TransientError(f"supadata generate: unreadable answer ({e})") from None
+    if isinstance(last, urllib.error.HTTPError) and last.code == 429:
+        raise RateLimited("supadata: rate limited after 4 attempts — lower --workers")
+    raise TransientError(f"supadata generate: {type(last).__name__} after 4 attempts "
+                         f"({str(last)[:120]})")
+
+
+def _gen_poll(job: str, key: str) -> dict:
+    """Wait for an accepted job. Polling is free, so its failures are retried.
+
+    A 404 here is about the job (results are kept an hour), not the video:
+    the cached id is dropped and the talk stays retryable.
+    """
+    deadline = time.time() + GEN_JOB_DEADLINE
+    while True:
+        time.sleep(6)
+        try:
+            _s, data = _supadata_get(f"{SUPADATA_API}/{urllib.parse.quote(job)}", key,
+                                     pace=_gen_pace)
+        except LookupError as e:
+            raise TransientError(f"supadata generate: job {job} is gone ({str(e)[:100]})") from None
+        state = data.get("status")
+        if state in ("completed", "failed"):
+            return data
+        if time.time() > deadline:
+            raise TransientError(f"supadata generate: job still running after "
+                                 f"{GEN_JOB_DEADLINE // 60} minutes")
+
+
+def fetch_supadata_generate(video_id: str, key: str,
+                            duration_s: float | None = None) -> tuple[list[dict], str, str]:
+    """Transcribe a talk's audio on Supadata. Returns (segments, lang, timing).
+
+    `lang` is not sent: the docs say generate ignores it and transcribes in
+    the video's own language, which the response then names. A content list
+    whose every segment carries an offset was measured on the audio, so its
+    timing is exact; anything less is spread over the talk's runtime by word
+    position and labelled estimated. Account, quota and network failures keep
+    their classes; only a verdict on the video becomes a LookupError, and
+    every one of those says it came from generate.
+    """
+    job = _gen_job_get(video_id)
+    if job == "":
+        # An earlier run's 202 came without a job id: it was charged, and a
+        # new request would buy the talk again. Paying again is a choice.
+        raise TransientError(f"supadata generate: an earlier request was accepted (202) "
+                             f"without a job id and charged; remove {video_id} from "
+                             f"{GEN_JOBS} to pay again")
+    if job:
+        print(f"   ({video_id}: resuming generate job {job}, nothing charged again)")
+        status, data = 202, {"jobId": job}
+    else:
+        status, data = _gen_submit(video_id, key)
+        if status == 202 and data.get("jobId"):
+            job = str(data["jobId"])
+            _gen_job_try(video_id, job)
+        elif status == 202:
+            # Accepted (and so counted as charged by _gen_submit) but with no
+            # job to poll: there is no result yet, so no verdict either. The
+            # cache keeps an empty id so a rerun does not buy it again.
+            _gen_job_try(video_id, "")
+            raise TransientError("supadata generate: accepted (202) without a job id; "
+                                 "counted as charged, not resent")
+    if status == 202 and job:
+        try:
+            data = _gen_poll(job, key)
+        except TransientError as e:
+            if "is gone" in str(e):
+                _gen_job_try(video_id, None)
+            raise
+        # The id stays cached until the outcome is on disk (run_generate's
+        # _gen_jobs_prune): a save that fails or a run interrupted now must
+        # be able to fetch this result again rather than buy it twice.
+        if data.get("status") == "failed":
+            err = data.get("error")
+            if isinstance(err, dict):
+                err = err.get("details") or err.get("message") or err.get("error")
+            raise LookupError(f"{GENERATE_FAILED}job failed ({str(err)[:120]})")
+
+    content = data.get("content")
+    if isinstance(content, list):
+        content = [c for c in content if isinstance(c, dict)]    # a null item is no text
+    first = content[0] if isinstance(content, list) and content and isinstance(content[0], dict) else {}
+    lang = named_lang(data.get("lang") or first.get("lang"))
+    total = float(duration_s if duration_s is not None else _gen_durations.get(video_id) or 0)
+    if isinstance(content, list) and content and not all(
+            isinstance(c, dict) and type(c.get("offset")) in (int, float) and c["offset"] >= 0
+            for c in content):
+        # A list without a real offset (a number, not a bool, not negative)
+        # on every segment has no measured timing to give: keep the words,
+        # estimate the starts.
+        content = " ".join(str(c.get("text") or "") if isinstance(c, dict) else str(c)
+                           for c in content)
+    if isinstance(content, str) and content.strip():
+        # segment_plain_text never splits inside a line, and a plain-text
+        # answer is often one line, which would make one talk-long segment.
+        # 25-word pieces keep every word and give it something to chunk.
+        words = content.split()
+        lines = [" ".join(words[i:i + 25]) for i in range(0, len(words), 25)]
+        segments = atu.segment_plain_text(lines, total)
+        if segments:
+            return segments, lang, "estimated"
+    if not isinstance(content, list) or not content:
+        # 206, a body without content, or an empty list: Supadata's way of
+        # saying it found no speech. Charged or not, it is about the video.
+        why = data.get("message") or data.get("error") or "no speech detected"
+        raise LookupError(f"{GENERATE_FAILED}{str(why)[:120]}")
+    segments = []
+    for c in content:
+        text = " ".join(str(c.get("text") or "").split())
+        if not text:
+            continue
+        segments.append({"start": round(float(c["offset"]) / 1000.0, 2),
+                         "duration": round(max(float(c.get("duration") or 0) / 1000.0,
+                                               0.5), 2),
+                         "text": text})
+    if not segments:
+        raise LookupError(f"{GENERATE_FAILED}empty transcript")
+    # Generate answers carry seam fragments whose offset is earlier than the
+    # segment before them (9 of the first 11 talks, up to 24 s back). A stable
+    # sort puts each where it was spoken and drops no words.
+    segments.sort(key=lambda s: s["start"])
+    return segments, lang, "exact"
 
 
 # --- route 2: yt-dlp ---------------------------------------------------------
@@ -722,11 +1126,17 @@ def _route_kome(vid: str):
     return segments, lang, True, "estimated"
 
 
+def _route_supadata_generate(key: str, vid: str):
+    segments, lang, timing = fetch_supadata_generate(vid, key)
+    return segments, lang, True, timing
+
+
 def uses_our_ip(source: str) -> bool:
     """Could any route this source allows egress from this machine at all?
 
-    `supadata` and `kome` fetch from somebody else's infrastructure, so a run
-    restricted to them has no IP allowance to ration and nothing to lease.
+    `supadata`, `supadata-generate` and `kome` fetch from somebody else's
+    infrastructure, so a run restricted to them has no IP allowance to ration
+    and nothing to lease.
     """
     return source in ("auto", "exact", "youtube", "ytdlp")
 
@@ -735,7 +1145,7 @@ def off_ip_sources(source: str, key: str | None) -> bool:
     """Is any route available that does not spend this machine's IP allowance?"""
     if source in ("auto", "kome"):
         return True
-    return bool(key) and not _supadata_off and source in ("auto", "exact", "supadata")
+    return bool(key) and not _supadata_off and source in ("auto", "exact", "supadata", GENERATE)
 
 
 def fetch_one(eg: Egress | None, vid: str, source: str, key: str | None = None):
@@ -750,6 +1160,15 @@ def fetch_one(eg: Egress | None, vid: str, source: str, key: str | None = None):
     recoverable, a mislabelled transcript is not.
     """
     plan = []   # (name, uses_our_ip, thunk)
+    if source == GENERATE:
+        # Paid by the minute: never a rung of the ladder, only ever asked for
+        # by name, and then the only route.
+        if key and not _supadata_off:
+            plan.append((GEN_ROUTE, False, lambda: _route_supadata_generate(key, vid)))
+        else:
+            raise AccountError(f"supadata generate: "
+                               f"{_supadata_off[0] if _supadata_off else 'no API key'}")
+        return _run_plan(plan, eg)
     if eg is not None and source in ("auto", "exact", "youtube"):
         if not (source == "auto" and eg.strikes >= 3):
             plan.append(("yt", True, lambda: _route_yta(eg, vid)))
@@ -761,7 +1180,10 @@ def fetch_one(eg: Egress | None, vid: str, source: str, key: str | None = None):
         plan.append(("kome", False, lambda: _route_kome(vid)))
     if not plan:
         raise BlockedError("every egress is blocked and no off-IP route is configured")
+    return _run_plan(plan, eg)
 
+
+def _run_plan(plan, eg: Egress | None):
     blocked = last = None
     last_ours = True
     for name, ours, run in plan:
@@ -812,6 +1234,15 @@ def save_misses(misses: dict, fresh: dict) -> None:
     is on disk (a retried miss that now has captions), never because this run
     did not look at it. Both dicts are updated in place.
     """
+    for vid, new in fresh.items():
+        # A caption route's verdict on a retried talk replaces the entry, but
+        # must not wipe the record that a paid generate already failed on it:
+        # without it select_generate() would buy the same verdict again.
+        old = misses.get(vid) or {}
+        mark = old.get("generate_failed") or (
+            old.get("detail") if str(old.get("detail") or "").startswith(GENERATE_FAILED) else None)
+        if mark and not str(new.get("detail") or "").startswith(GENERATE_FAILED):
+            new["generate_failed"] = mark
     misses.update(fresh)
     for vid in [v for v in misses if atu.transcript_path(v).exists()]:
         del misses[vid]
@@ -860,11 +1291,23 @@ def save(t: dict, segments, lang, generated, timing, source) -> int:
     return words
 
 
+def video_wanted(vid: str, args) -> bool:
+    """--video narrows a run to the named videos; it never widens one.
+
+    Every other rule of select() and select_generate() still applies, so a
+    named members-only video or a talk that is not a miss is still not bought.
+    """
+    videos = getattr(args, "videos", None)
+    return not videos or vid in videos
+
+
 def select(talks: list[dict], args, misses: dict) -> list[dict]:
     out = []
     for t in talks:
         if not atu.is_youtube_id(t["id"]):
             continue                      # an InfoQ-only talk: no video to fetch from
+        if not video_wanted(t["id"], args):
+            continue
         if args.only and t["conference"] not in args.only:
             continue
         if args.priority and t["priority"] > args.priority:
@@ -879,6 +1322,46 @@ def select(talks: list[dict], args, misses: dict) -> list[dict]:
     # Highest-priority conferences first, then longest talks: a 45-minute
     # session carries more of what this corpus exists to find than a 6-minute
     # product spot, and the quota is the scarce thing.
+    out.sort(key=lambda t: (t["priority"], -(t["duration_s"] or 0)))
+    return out
+
+
+def select_generate(talks: list[dict], args, misses: dict) -> list[dict]:
+    """The talks a `supadata-generate` run may spend on.
+
+    Only known misses: a talk the caption routes never tried may well have
+    captions, at one credit rather than two a minute. Never a members-only
+    video (Supadata cannot reach it either), and never one whose generate
+    already failed, unless --retry-misses asks for it: paying twice for the
+    same verdict is the quiet way this route could waste money. Never a talk
+    whose runtime is unknown either, since its price is unknown.
+    """
+    out = []
+    for t in talks:
+        miss = misses.get(t["id"])
+        if miss is None or not atu.is_youtube_id(t["id"]):
+            continue
+        if not video_wanted(t["id"], args):
+            continue
+        detail = str(miss.get("detail") or "")
+        if MEMBERS_ONLY in detail:
+            continue
+        if ((detail.startswith(GENERATE_FAILED) or miss.get("generate_failed"))
+                and not getattr(args, "retry_misses", False)):
+            continue
+        if args.only and t["conference"] not in args.only:
+            continue
+        if args.priority and t["priority"] > args.priority:
+            continue
+        if args.min_duration and (t["duration_min"] or 0) < args.min_duration:
+            continue
+        if not atu.year_wanted(t.get("year"), args):
+            continue
+        if atu.transcript_path(t["id"]).exists():
+            continue
+        if not t.get("duration_s"):
+            continue          # an unknown runtime is an unknown price
+        out.append(t)
     out.sort(key=lambda t: (t["priority"], -(t["duration_s"] or 0)))
     return out
 
@@ -944,7 +1427,14 @@ def attempt(pool: Pool, t: dict, args, key: str | None, tries: int | None = None
                 raise
             if eg is not None and source in ("yt", "ytdlp"):
                 eg.fetched += 1
-            return save(t, segments, lang, generated, timing, source), timing, source
+            try:
+                words = save(t, segments, lang, generated, timing, source)
+            except OSError as e:
+                # This machine failed to write, which says nothing about the
+                # video: the talk stays retryable (a paid generate job is
+                # still cached and is fetched again, not bought again).
+                raise TransientError(f"could not save the transcript: {e}") from e
+            return words, timing, source
         finally:
             if eg is not None:
                 pool.release(eg)
@@ -1015,16 +1505,22 @@ def build_pool(args) -> Pool:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--source",
-                    choices=("auto", "exact", "youtube", "ytdlp", "supadata", "kome"),
+                    choices=("auto", "exact", "youtube", "ytdlp", "supadata", GENERATE, "kome"),
                     default="auto",
                     help="auto: exact timings if YouTube allows it, else kome.ai. "
-                         "exact: never fall back to estimates")
+                         "exact: never fall back to estimates. "
+                         f"{GENERATE}: paid AI transcription from the audio "
+                         f"({GEN_CREDITS_PER_MIN} credits a minute) for known misses "
+                         "only; needs --limit, never runs under auto/exact or CI")
     ap.add_argument("-c", "--conference", action="append", dest="only", default=[])
     ap.add_argument("--priority", type=int,
                     help="only conferences at or above this registry priority")
     ap.add_argument("--min-duration", type=int, default=0, metavar="MINUTES")
     atu.add_year_args(ap)
     ap.add_argument("--limit", type=int, help="only attempt the first N talks")
+    ap.add_argument("--video", action="append", dest="videos", default=[], metavar="ID",
+                    help="only this video id; repeatable. An id not in the catalogue "
+                         "is an error. Narrows the other filters, never widens them")
     ap.add_argument("--workers", type=int, default=None,
                     help="parallel fetches (default: one per egress identity, min 2, "
                          f"max 8; {OFF_IP_WORKERS} for --source supadata/kome, which "
@@ -1053,6 +1549,11 @@ def main() -> None:
     args = ap.parse_args()
 
     talks = atu.load_talks()
+    if args.videos:
+        known = {t["id"] for t in talks}
+        unknown = [v for v in args.videos if v not in known]
+        if unknown:
+            sys.exit(f"--video: not in the catalogue: {', '.join(unknown)}")
     atu.TRANSCRIPTS.mkdir(parents=True, exist_ok=True)
     # `misses` is what _misses.json holds and is always loaded whole, so every
     # write keeps the entries this run never touched. `--retry-misses` changes
@@ -1070,8 +1571,19 @@ def main() -> None:
         args.workers = (OFF_IP_WORKERS if not uses_our_ip(args.source)
                         else max(2, min(len(pool.entries), 8)))
 
-    if args.source == "supadata" and not key:
-        sys.exit("--source supadata needs SUPADATA_API_KEY in the environment")
+    if args.source in ("supadata", GENERATE) and not key:
+        sys.exit(f"--source {args.source} needs SUPADATA_API_KEY in the environment")
+    if args.source == GENERATE:
+        # Every refusal here comes before the first request: this route is
+        # paid by the minute, so a run without a cap, a probe, or a run from a
+        # schedule must never get as far as spending.
+        if not args.limit or args.limit < 1:
+            sys.exit(f"--source {GENERATE} needs --limit N: it costs "
+                     f"{GEN_CREDITS_PER_MIN} credits per minute of audio")
+        if args.probe:
+            sys.exit(f"--probe never spends on {GENERATE}; probe with --source supadata")
+        if "CI" in os.environ:
+            sys.exit(f"--source {GENERATE} never runs in CI")
     if args.limit and args.retry_after:
         print("note: --limit caps the run at one round, so --retry-after will not resume it")
     print(f"egress: {', '.join(e.label for e in pool.entries)}"
@@ -1082,6 +1594,10 @@ def main() -> None:
         # talk, and once a scope is complete that is a known no-captions
         # video, which reported a healthy IP as "failed: LookupError".
         sys.exit(probe(pool, select(talks, args, misses), args.source, key))
+
+    if args.source == GENERATE:
+        run_generate(talks, misses, fresh, pool, args, key)
+        return
 
     total_ok = total_fail = 0
     for rnd in range(1, args.max_rounds + 1):
@@ -1125,6 +1641,53 @@ def main() -> None:
     save_misses(misses, fresh)
     print(f"\ndone: {total_ok} fetched, {total_fail} missed. Misses recorded in {MISSES.name}")
     if total_ok:
+        print("Next:  python3 sync_catalog.py && python3 build_index.py")
+
+
+def run_generate(talks, misses, fresh, pool, args, key) -> None:
+    """One capped round of paid transcription; the spend goes in the ledger.
+
+    The ledger line is written in `finally`, so an interrupt or an account
+    error mid-run still records what Supadata has already charged.
+    """
+    todo = select_generate(talks, args, misses)
+    durations = {t["id"]: t.get("duration_s") for t in talks}
+    print(f"{len(todo)} known misses this route may transcribe · "
+          f"running {min(len(todo), args.limit)} (--limit {args.limit})\n")
+    todo = todo[: args.limit]
+    print(f"about {sum(generate_credits(t.get('duration_s')) for t in todo):,} credits "
+          f"at {GEN_CREDITS_PER_MIN} a minute, from the catalogue's runtimes (a resumed "
+          f"job costs nothing again)\n")
+    _generate_charged.clear()
+    _gen_header_only.clear()
+    _gen_durations.clear()
+    _gen_durations.update({t["id"]: t.get("duration_s") or 0 for t in todo})
+    ok = fail = 0
+    try:
+        if todo:
+            # One talk at a time, whatever --workers says: a paid job is
+            # minutes of waiting either way, and a serial run keeps every
+            # verdict reached before a Ctrl-C and cannot race a retired route.
+            if args.workers > 1:
+                print(f"(--source {GENERATE} runs one talk at a time; --workers ignored)")
+            ok, fail, _blocked = run_serial(pool, todo, fresh, args, key)
+    finally:
+        # The ledger first: the money is already spent, and a failure to write
+        # the repo's _misses.json must not lose the record of it.
+        credits = sum(billed if v in _gen_header_only
+                      else max(generate_credits(durations.get(v)), billed)
+                      for v, billed in _generate_charged.items())
+        try:
+            where = record_spend(credits)
+            print(f"\ncredits: {credits} charged by {len(_generate_charged)} accepted "
+                  f"request(s)" + (f", recorded in {where}" if where else ""))
+        finally:
+            # A ledger that cannot be written must not cost the verdicts: a
+            # failed generate left unrecorded would be bought again.
+            save_misses(misses, fresh)
+            print(f"done: {ok} fetched, {fail} missed. Misses recorded in {MISSES.name}")
+            _gen_jobs_prune(fresh)
+    if ok:
         print("Next:  python3 sync_catalog.py && python3 build_index.py")
 
 

@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Kevork Sulahian"]
 channel: "PyData"
 duration_min: 22
 published_at: 2026-08-23T07:00:37Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Recursive Language Models: Architectural Fragilities and the Path Toward Robust Agentic Intelligence
 
-**Speaker not identified**
+**Kevork Sulahian**
 
 `PyData` · `PyData` · `2026` · `22 min`
 

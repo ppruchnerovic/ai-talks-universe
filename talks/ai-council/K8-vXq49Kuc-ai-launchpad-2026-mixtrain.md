@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Dharmesh Kakadia"]
 channel: "AI Council"
 duration_min: 12
 published_at: 2026-06-23T22:57:04Z
@@ -21,7 +21,7 @@ transcript: true
 
 # AI Launchpad 2026: Mixtrain
 
-**Speaker not identified**
+**Dharmesh Kakadia**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `12 min`
 

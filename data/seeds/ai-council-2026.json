@@ -1,0 +1,795 @@
+{
+  "conference": "ai-council",
+  "channel": "AI Council",
+  "label": "Data Council / AI Council",
+  "year": 2026,
+  "source": "https://www.aicouncil.com/past-events/2026",
+  "generated_at": "2026-12-09T00:30:31+00:00",
+  "count": 76,
+  "videos": [
+    {
+      "video_id": "-EEYh1Twefs",
+      "title": "Lessons From RL Systems That Looked Fine Until They Didn't | Aethon",
+      "duration_s": 1637,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Ezi Ozoani"
+      ],
+      "session_title": "Lessons From RL Systems That Looked Fine Until They Didn't"
+    },
+    {
+      "video_id": "0FNoeIvx1K4",
+      "title": "Agents will need trillions of databases. Let's give it to them! | Turso",
+      "duration_s": 2017,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Glauber Costa"
+      ],
+      "session_title": "Agents will need trillions of databases. Let's give it to them!"
+    },
+    {
+      "video_id": "0FacVWoVKkw",
+      "title": "AI Attribution: Measuring What AI Actually Did | Shopify",
+      "duration_s": 1288,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Jill Cates"
+      ],
+      "session_title": "AI Attribution: Measuring What AI Actually Did"
+    },
+    {
+      "video_id": "1EGh_ShqWHc",
+      "title": "Systematic LLM Prompt Optimization with DSPy and Databricks",
+      "duration_s": 2464,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Robert Martin-Short"
+      ],
+      "session_title": "Systematic LLM Prompt Optimization with DSPy and Databricks"
+    },
+    {
+      "video_id": "2qeEal55TEw",
+      "title": "Making Neural Networks Smaller: Quantization and Pruning | PrismML",
+      "duration_s": 1328,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Omead Pooladzandi"
+      ],
+      "session_title": "Making Neural Networks Smaller: Quantization and Pruning"
+    },
+    {
+      "video_id": "4Sakcqb3s0g",
+      "title": "Powering Agents with Context Graphs & Ontologies | Datalinks",
+      "duration_s": 2462,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Francisco Ferreira"
+      ],
+      "session_title": "Powering agents with Context Graphs & Ontologies"
+    },
+    {
+      "video_id": "5XFRr4xkMQk",
+      "title": "From Spans to Trajectories: Observability for Long-Running Agents | HoneyHive",
+      "duration_s": 1613,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Sunny Bakhda"
+      ],
+      "session_title": "From Spans to Trajectories: Observability for Long-Running Agents"
+    },
+    {
+      "video_id": "6t29UHJQpvA",
+      "title": "Let’s Teach Claude Code Semantic Code Search With turbopuffer",
+      "duration_s": 916,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Kuba Rogut"
+      ],
+      "session_title": "Let’s Teach Claude Code Semantic Code Search With turbopuffer"
+    },
+    {
+      "video_id": "8DAVx8urNn8",
+      "title": "Designing Memory Systems for AI Agents | MongoDB",
+      "duration_s": 2454,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Apoorva Joshi"
+      ],
+      "session_title": "Designing Memory Systems for AI Agents"
+    },
+    {
+      "video_id": "9Z_FGK6lDxE",
+      "title": "AI Launchpad 2026: Sutro",
+      "duration_s": 545,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Seth Kimmel",
+        "Colin Parsons"
+      ],
+      "session_title": "AI Launchpad 2026: Sutro"
+    },
+    {
+      "video_id": "A2M6gWYBuYU",
+      "title": "From Postgres to ClickHouse and Back: Building a Unified OLTP + OLAP Database for AI Workloads",
+      "duration_s": 908,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Kaushik Iska"
+      ],
+      "session_title": "From Postgres to ClickHouse and Back: Building a Unified OLTP + OLAP Database for AI Workloads"
+    },
+    {
+      "video_id": "Abh6CW0jvLQ",
+      "title": "Agents Break Data Security — And Here's What You Do About It | Skyflow",
+      "duration_s": 1775,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Amruta Moktali"
+      ],
+      "session_title": "Agents Break Data Security — And Here's What You Do About It"
+    },
+    {
+      "video_id": "AhKFNkgl760",
+      "title": "Context Engineering 2.0: Unifying MCP, Agentic RAG, and Memory | Redis",
+      "duration_s": 1780,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Simba Khadder"
+      ],
+      "session_title": "Context Engineering 2.0: Unifying MCP, Agentic RAG, and Memory"
+    },
+    {
+      "video_id": "Bh9O20Q1dkE",
+      "title": "The Deconstructed Database at Datadog",
+      "duration_s": 2158,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Julien Le Dem",
+        "Pierre Lacave"
+      ],
+      "session_title": "The deconstructed database at Datadog"
+    },
+    {
+      "video_id": "Dn3_H2zcvPI",
+      "title": "Evals 101: Intro to Evals for Engineers | Braintrust",
+      "duration_s": 2359,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Curtis Galione"
+      ],
+      "session_title": "Evals 101: Intro to Evals for Engineers"
+    },
+    {
+      "video_id": "EcYB5qraEZc",
+      "title": "Scaling CDC to Trillions of Rows: What Broke, What We Rebuilt, and What AI Demands Next | Artie",
+      "duration_s": 1113,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Robin Tang"
+      ],
+      "session_title": "Scaling CDC to Trillions of Rows: What Broke, What We Rebuilt, and What AI Demands Next"
+    },
+    {
+      "video_id": "Eqqd7kGD1BM",
+      "title": "How Action Bias Breaks Autonomous Software Maintenance | LogicStar.ai",
+      "duration_s": 667,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Mark Niklas Mueller"
+      ],
+      "session_title": "How Action Bias Breaks Autonomous Software Maintenance"
+    },
+    {
+      "video_id": "FWyWFzUmNOA",
+      "title": "Do the Boring Stuff to Make Open Source AI Win | Mozilla.ai",
+      "duration_s": 1524,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "John Dickerson"
+      ],
+      "session_title": "Do the Boring Stuff to Make Open Source AI Win"
+    },
+    {
+      "video_id": "Fpu0JqVZfj0",
+      "title": "Forgiveness, Not Permission: Running Agents On Production Data | Bauplan",
+      "duration_s": 1952,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Jacopo Tagliabue"
+      ],
+      "session_title": "Forgiveness, Not Permission: Running Agents On Production Data"
+    },
+    {
+      "video_id": "Gpjr-PlehnQ",
+      "title": "Great Infra for Background Agents | Sail",
+      "duration_s": 1328,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Neil Movva"
+      ],
+      "session_title": "Great Infra for Background Agents"
+    },
+    {
+      "video_id": "HBlShxKwLCc",
+      "title": "AI Launchpad 2026: LogicStar AI",
+      "duration_s": 536,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Mark Niklas Mueller"
+      ],
+      "session_title": "AI Launchpad 2026: LogicStar AI"
+    },
+    {
+      "video_id": "HSzRTLSCU94",
+      "title": "Pricing AI Agents | Orb",
+      "duration_s": 2015,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Kshitij Grover",
+        "Ellen Perfect",
+        "Eduardo Olivares"
+      ],
+      "session_title": "Pricing AI Agents"
+    },
+    {
+      "video_id": "HUrHMyb_D84",
+      "title": "What Happens to BI in an AI-First World? | Evidence",
+      "duration_s": 1824,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Sean Hughes"
+      ],
+      "session_title": "What Happens to BI in an AI-First World?"
+    },
+    {
+      "video_id": "H_1bo-vM1vc",
+      "title": "Make Vibe Coding Safe: How to Test with Playwright | Amazon AGI Lab",
+      "duration_s": 794,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Max Schmitt"
+      ],
+      "session_title": "Make Vibe Coding Safe: How to Test with Playwright?"
+    },
+    {
+      "video_id": "HotbjSIgLOM",
+      "title": "Democratizing Analytics via Self Service",
+      "duration_s": 2318,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Bhargavi Reddy Dokuru"
+      ],
+      "session_title": "Democratizing Analytics via Self Service"
+    },
+    {
+      "video_id": "I69W6cuBKzM",
+      "title": "Identity Is the Bottleneck: Why Agents Force a New Security Model | Keycard",
+      "duration_s": 1238,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Jared Hanson"
+      ],
+      "session_title": "Identity Is the Bottleneck: Why Agents Force a New Security Model"
+    },
+    {
+      "video_id": "K8-vXq49Kuc",
+      "title": "AI Launchpad 2026: Mixtrain",
+      "duration_s": 717,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Dharmesh Kakadia"
+      ],
+      "session_title": "AI Launchpad 2026: Mixtrain"
+    },
+    {
+      "video_id": "Kr76S8inySQ",
+      "title": "Building the Blueprint for Scalable Data Products in Public Sector | City of San Francisco",
+      "duration_s": 562,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Soumya Kalra"
+      ],
+      "session_title": "Building the Blueprint for Scalable Data Products in Public Sector"
+    },
+    {
+      "video_id": "LtH4QIKXroo",
+      "title": "Born Different: How AI Natives Build Startups",
+      "duration_s": 2509,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Nikhil Benesch",
+        "Alex Mashrabov",
+        "Silas Alberti",
+        "Brie Wolfson"
+      ],
+      "session_title": "Born Different: How AI Natives Build Startups"
+    },
+    {
+      "video_id": "LthkAkIQhgc",
+      "title": "Running Enterprise Agents in Production: Architecture and Secure Execution Models | Salesforce",
+      "duration_s": 2818,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Vasundra Srinivasan"
+      ],
+      "session_title": "Running Enterprise Agents in Production: Architecture and Secure Execution Models"
+    },
+    {
+      "video_id": "ODZPMB97DD8",
+      "title": "Context Engineering for Video Intelligence: Beyond Model Scale to Real-World Impact | TwelveLabs",
+      "duration_s": 836,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "James Le"
+      ],
+      "session_title": "Context Engineering for Video Intelligence: Beyond Model Scale to Real-World Impact"
+    },
+    {
+      "video_id": "OWL-PZvQjPI",
+      "title": "Prompt to Production: Building from Traditional SaaS to True AI-Native SaaS | Webflow",
+      "duration_s": 2291,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Utkarsh Sengar"
+      ],
+      "session_title": "Prompt to Production: Building from Traditional SaaS to True AI-Native SaaS"
+    },
+    {
+      "video_id": "O_tzHeDpjrE",
+      "title": "Super-Secret Next Big Thing for DuckDB",
+      "duration_s": 1858,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Hannes Mühleisen"
+      ],
+      "session_title": "Super-Secret Next Big Thing for DuckDB"
+    },
+    {
+      "video_id": "S_RIbZU5seE",
+      "title": "After the Lakehouse: Building Data Infra for the AI Era",
+      "duration_s": 2712,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Yury Izrailevsky",
+        "Nikita Shamgunov",
+        "Jamin Ball",
+        "Carl Perry"
+      ],
+      "session_title": "After the Lakehouse: Building Data Infra for the AI Era"
+    },
+    {
+      "video_id": "Sm5x2ItO5os",
+      "title": "Agents Are Eating the Semantic Layer | Zenlytic",
+      "duration_s": 1278,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Paul Blankley"
+      ],
+      "session_title": "Agents Are Eating the Semantic Layer"
+    },
+    {
+      "video_id": "UKDE2_IBk7A",
+      "title": "When Your AI Agent Runs for 16 Days Straight | Factory",
+      "duration_s": 2308,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Eno Reyes"
+      ],
+      "session_title": "When Your AI Agent Runs for 16 Days Straight"
+    },
+    {
+      "video_id": "USe4fZk1mag",
+      "title": "What It Takes to Build Reliable AI Systems for Production Operations | Resolve AI",
+      "duration_s": 2417,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Steven Karis"
+      ],
+      "session_title": "What It Takes to Build Reliable AI Systems for Production Operations"
+    },
+    {
+      "video_id": "UwqyN-6tPKo",
+      "title": "Welcome to Our Data Benchmark, Where Everything's Made Up and the Points Don't Matter",
+      "duration_s": 2038,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Izzy Miller"
+      ],
+      "session_title": "Welcome to Our Data Benchmark, Where Everything's Made Up and the Points Don't Matter"
+    },
+    {
+      "video_id": "VrwJqbysoUU",
+      "title": "From Prediction to Uplift: Causal Modeling for Better Decisions | Intuit",
+      "duration_s": 1948,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Avik Basu"
+      ],
+      "session_title": "From Prediction to Uplift: Causal Modeling for Better Decisions"
+    },
+    {
+      "video_id": "WDDwOsY9rw8",
+      "title": "The World Is Not Enough: RL’s Environment Problem",
+      "duration_s": 2744,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Thais Castello Branco",
+        "Vincent Weisser",
+        "Nic Ouporov",
+        "Sarah Catanzaro"
+      ],
+      "session_title": "The World Is Not Enough: RL’s Environment Problem"
+    },
+    {
+      "video_id": "Wkpt2MDCaxI",
+      "title": "Breaking the Proof-of-Concept Cycle: Stop Prototyping and Get Into Production | GitLab",
+      "duration_s": 1614,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Naheil McAvinue"
+      ],
+      "session_title": "Breaking the Proof-of-Concept Cycle: Stop Prototyping and Get Into Production"
+    },
+    {
+      "video_id": "XZwbeuwZxSk",
+      "title": "Build Trustworthy LLM Apps Powered by Agentic Evals | Meta",
+      "duration_s": 1130,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Rushabh Mehta"
+      ],
+      "session_title": "Build Trustworthy LLM Apps Powered by Agentic evals"
+    },
+    {
+      "video_id": "XnP3td72tng",
+      "title": "The Agent Attack Surface: Why AI Is Breaking Software Security As We Know It | Socket",
+      "duration_s": 2516,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Feross Aboukhadijeh"
+      ],
+      "session_title": "The Agent Attack Surface: Why AI Is Breaking Software Security As We Know It"
+    },
+    {
+      "video_id": "XsEBpU1lrhs",
+      "title": "Data Lake CDC: Are we there yet? | ClickHouse",
+      "duration_s": 943,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Marta Paes"
+      ],
+      "session_title": "Data Lake CDC: are we there yet?"
+    },
+    {
+      "video_id": "YCRE3yRvazg",
+      "title": "The End of the Internet As We Know It",
+      "duration_s": 2176,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Raffi Krikorian",
+        "Pete Soderling"
+      ],
+      "session_title": "The End of the Internet As We Know It"
+    },
+    {
+      "video_id": "YQrsuZgPJ8g",
+      "title": "The Mythical Agent-Month | Posit",
+      "duration_s": 2274,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Wes McKinney"
+      ],
+      "session_title": "The Mythical Agent-Month"
+    },
+    {
+      "video_id": "ZTYxdekag-k",
+      "title": "No Dropped Frames: designing a VLM around a latency budget | Moondream",
+      "duration_s": 1360,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Vik Korrapati"
+      ],
+      "session_title": "No Dropped Frames: Designing a VLM around a Latency Budget"
+    },
+    {
+      "video_id": "_GXUlM5DCL4",
+      "title": "Trinity: Training a 400B MoE from Scratch Without Losing Your Mind | Arcee",
+      "duration_s": 1979,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Lucas Atkins"
+      ],
+      "session_title": "Trinity: Training a 400B MoE from Scratch Without Losing Your Mind"
+    },
+    {
+      "video_id": "_pk8IhWq9zw",
+      "title": "How to Unlock Enterprise Value by Training Your Own Language Models | Snowflake",
+      "duration_s": 1552,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Gaurav Nuti"
+      ],
+      "session_title": "How to Unlock Enterprise Value by Training Your Own Language Models"
+    },
+    {
+      "video_id": "a9S0SoXFXcQ",
+      "title": "Five years of OpenLineage: How we built an industry standard and why agents need it | Datadog",
+      "duration_s": 479,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Harel Shein"
+      ],
+      "session_title": "Five years of OpenLineage: How we built an industry standard and why agents need it"
+    },
+    {
+      "video_id": "b1ND5zxrmWU",
+      "title": "AI Needs a New Kind of OLTP: Lakebase & Serverless Postgres in the Agent Era | Databricks",
+      "duration_s": 893,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Stas Kelvich"
+      ],
+      "session_title": "AI Needs a New Kind of OLTP: Lakebase & Serverless Postgres in the Agent Era"
+    },
+    {
+      "video_id": "c0TUB9uez8k",
+      "title": "Your Database Wasn't Built for This | CockroachDB",
+      "duration_s": 1965,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Andy Kimball"
+      ],
+      "session_title": "Your Database Wasn't Built for This"
+    },
+    {
+      "video_id": "e8uqeCtoSFw",
+      "title": "We Solved Agent Building | Vercel",
+      "duration_s": 722,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Andrew Qu"
+      ],
+      "session_title": "We Solved Agent Building"
+    },
+    {
+      "video_id": "gGgZiThcGyw",
+      "title": "Building the Database for Trillion-Scale AI Search | turbopuffer",
+      "duration_s": 2193,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Nikhil Benesch"
+      ],
+      "session_title": "Building the Database for Trillion-Scale AI Search"
+    },
+    {
+      "video_id": "jGy_GBkBj20",
+      "title": "What comes after Deep Learning? | Incept Labs",
+      "duration_s": 2219,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Yaroslav Bulatov"
+      ],
+      "session_title": "What comes after Deep Learning?"
+    },
+    {
+      "video_id": "jXyDdSTg7Qo",
+      "title": "The Open Layer: How Open Models, Routing, and Inference Are Reshaping Agentic Engineering",
+      "duration_s": 1993,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Scott Breitenother",
+        "Lucas Atkins",
+        "Chris Clark",
+        "Dima Dzhulgakov"
+      ],
+      "session_title": "The Open Layer: How Open Models, Routing, and Inference Are Reshaping Agentic Engineering"
+    },
+    {
+      "video_id": "kVVqs1zqV3U",
+      "title": "AI Launchpad 2026: Pavo",
+      "duration_s": 633,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Rishabh Mehrotra"
+      ],
+      "session_title": "AI Launchpad 2026: Pavo"
+    },
+    {
+      "video_id": "kfn0khygHYQ",
+      "title": "Inference for Async Agents in Production | Doubleword",
+      "duration_s": 1447,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Meryem Arik"
+      ],
+      "session_title": "Inference for Async Agents in Production"
+    },
+    {
+      "video_id": "l6aHWUfzk7E",
+      "title": "Enabling Highly Autonomous Trusted Agents",
+      "duration_s": 2511,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Diana Kelley",
+        "Feross Aboukhadijeh",
+        "Heather Ceylan",
+        "Allie Howe"
+      ],
+      "session_title": "Enabling Highly Autonomous Trusted Agents"
+    },
+    {
+      "video_id": "m0VyJ4v-jrA",
+      "title": "Recursively Self-Improving Agents as Autonomous Software Engineering | Factory",
+      "duration_s": 935,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Abhay Singhal"
+      ],
+      "session_title": "Recursively Self-Improving Agents as Autonomous Software Engineering"
+    },
+    {
+      "video_id": "mkuwepBWKsU",
+      "title": "5 Lessons from the Classroom for Evaluating Agents | Dev Interrupted",
+      "duration_s": 2453,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Andrew Zigler"
+      ],
+      "session_title": "5 Lessons from the Classroom for Evaluating Agents"
+    },
+    {
+      "video_id": "pV3hybzf31A",
+      "title": "Building a Data Native Agent: Cortex Code | Snowflake",
+      "duration_s": 2851,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Umesh Unnikrishnan"
+      ],
+      "session_title": "Building a Data Native Agent: Cortex Code"
+    },
+    {
+      "video_id": "q-ntX4DLW_c",
+      "title": "Calvin French-Owen on the Future of Agentic Coding",
+      "duration_s": 2249,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Calvin French-Owen"
+      ],
+      "session_title": "Calvin French-Owen on the Future of Agentic Coding"
+    },
+    {
+      "video_id": "rM32jnj7Wjk",
+      "title": "Beyond the AI Pilot: A Framework for Building Systems That Actually Deliver | InterSystems",
+      "duration_s": 1257,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Kanishk Mittal"
+      ],
+      "session_title": "Beyond the AI Pilot: A Framework for Building Systems That Actually Deliver"
+    },
+    {
+      "video_id": "s-yB8C0wd78",
+      "title": "Building Agentic RAG Systems with ClickHouse",
+      "duration_s": 2380,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Dustin Healy"
+      ],
+      "session_title": "Building Agentic RAG Systems with ClickHouse"
+    },
+    {
+      "video_id": "s3P2d6DfHxA",
+      "title": "Towards Reliable Financial Agents: How a 4B Model Outsmarted a 235B Giant | Snorkel AI",
+      "duration_s": 2084,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Charles Dickens"
+      ],
+      "session_title": "Towards Reliable Financial Agents: How a 4B Model Outsmarted a 235B Giant"
+    },
+    {
+      "video_id": "sPCdZO8-vNc",
+      "title": "From Spans to Trajectories: Observability for Long-Running Agents | HoneyHive",
+      "duration_s": 1634,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Sunny Bakhda"
+      ],
+      "session_title": "From Spans to Trajectories: Observability for Long-Running Agents"
+    },
+    {
+      "video_id": "sVyZVtnygD8",
+      "title": "RLVR in Practice: From Synthetic Data to GRPO | NVIDIA",
+      "duration_s": 2705,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Chris Alexiuk"
+      ],
+      "session_title": "RLVR in Practice: From Synthetic Data to GRPO"
+    },
+    {
+      "video_id": "shrWlWvZfBY",
+      "title": "AI Launchpad 2026: Golden Analytics",
+      "duration_s": 663,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Francois Ajenstat"
+      ],
+      "session_title": "AI Launchpad 2026: Golden Analytics"
+    },
+    {
+      "video_id": "uo_C7rh01GY",
+      "title": "Agentic AI: From Risk Awareness to Practical Control | Noma Security",
+      "duration_s": 2410,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Diana Kelley"
+      ],
+      "session_title": "Agentic AI: From Risk Awareness to Practical Control"
+    },
+    {
+      "video_id": "v8G8vWbD_bs",
+      "title": "Should agents be durable? | Render",
+      "duration_s": 1340,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Joey Baker"
+      ],
+      "session_title": "Should Agents Be Durable?"
+    },
+    {
+      "video_id": "wLZLmGcGQZs",
+      "title": "Benchmarking AI Agents Against Realistic Analytical Tasks with ADE-bench",
+      "duration_s": 1709,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Benn Stancil",
+        "Jason Ganz"
+      ],
+      "session_title": "Benchmarking AI Agents Against Realistic Analytical Tasks with ADE-bench"
+    },
+    {
+      "video_id": "xp1wC3nx94Q",
+      "title": "The Modern Data Stack Lost the War: Stop Building more DataFrame APIs | OpenAI",
+      "duration_s": 660,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Leonhard Spiegelberg"
+      ],
+      "session_title": "The Modern Data Stack Lost the War: Stop Building more DataFrame APIs"
+    },
+    {
+      "video_id": "z01r8DYsY0I",
+      "title": "Trillion is the New Billion: Managing Really Large Multimodal Datasets for AI | LanceDB",
+      "duration_s": 848,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Chang She",
+        "Lei Xu"
+      ],
+      "session_title": "Trillion is the New Billion: Managing Really Large Multimodal Datasets for AI"
+    },
+    {
+      "video_id": "zFrf7YWqWYM",
+      "title": "How Product and Research Build Together at the Frontier | Hex",
+      "duration_s": 3158,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Izzy Miller",
+        "Olivia Koshy"
+      ],
+      "session_title": "How Product and Research Build Together at the Frontier"
+    },
+    {
+      "video_id": "zoxzbIOuWmk",
+      "title": "AI Launchpad 2026: CocoIndex",
+      "duration_s": 650,
+      "label": "Data Council / AI Council",
+      "speakers": [
+        "Linghua Jin",
+        "George He"
+      ],
+      "session_title": "AI Launchpad 2026: CocoIndex"
+    }
+  ]
+}

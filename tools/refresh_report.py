@@ -25,6 +25,13 @@ downstream can tell a field that was never collected from one that was lost.
 Exit codes are meant for CI: 0 clean, 1 could not read a baseline, 2 a field
 regressed past --tolerance. The report is written either way — the point is to
 make a 4,000-file diff reviewable, not to hide it.
+
+Below the field table comes a second one that gates nothing: for the year
+collection is scoped to, how many talks each conference has without speakers
+and without a transcript, and why the transcript is missing. It is there so a
+gap is seen the day it opens rather than at the next audit. A gap is not a
+regression — new talks arrive without captions every day — so it never
+changes the exit code.
 """
 
 from __future__ import annotations
@@ -45,6 +52,17 @@ FIELDS = ("channel", "description", "year", "speakers", "tags", "published_at", 
 # regression. Small non-zero: re-enumeration does drop the occasional video
 # whose uploader deleted it, and that legitimately takes its fields with it.
 TOLERANCE = 0.02
+
+# The year the coverage table is about: the one collection is scoped to
+# (specs/ARCHITECTURE.md). A constant, not the clock, so the same tree gives
+# the same report on any day.
+COVERAGE_YEAR = 2026
+
+# What a miss must say to count as members-only. Supadata answers several
+# kinds of locked video with HTTP 403 — age-restricted ones too, and one
+# detail reads "age-restricted or members-only" without saying which — so the
+# status code alone proves nothing. Only this sentence states it outright.
+MEMBERS_ONLY = "requires channel membership"
 
 
 def committed_talks(ref: str) -> list[dict] | None:
@@ -139,6 +157,89 @@ def report(base: list[dict], now: list[dict], tolerance: float) -> tuple[str, bo
     return "\n".join(out) + "\n", bool(regressed)
 
 
+def gap_reason(miss: dict | None) -> str:
+    """Why a talk has no transcript, from its `_misses.json` entry (or None).
+
+    `pending`: nothing has been recorded, so the fetcher has not tried yet or
+    only ever failed for reasons that are not about the video. `members-only`:
+    the video is behind a channel membership and cannot be fetched at all.
+    `miss`: every other recorded verdict (no captions, age-restricted, …).
+    """
+    if miss is None:
+        return "pending"
+    if MEMBERS_ONLY in (miss.get("detail") or ""):
+        return "members-only"
+    return "miss"
+
+
+def coverage_rows(talks: list[dict], misses: dict, have: set[str],
+                  year: int = COVERAGE_YEAR) -> list[dict]:
+    """One row per conference with a talk in `year`, largest speaker gap first.
+
+    `have` is the ids with a transcript file. A talk in it is never a gap,
+    whatever `misses` still says about it.
+    """
+    by_conf: dict[str, dict] = {}
+    for t in talks:
+        if t.get("year") != year:
+            continue
+        r = by_conf.setdefault(t["conference"], {
+            "conference": t["conference"], "talks": 0, "no_speakers": 0,
+            "no_transcript": 0, "miss": 0, "members_only": 0, "pending": 0,
+        })
+        r["talks"] += 1
+        if not t.get("speakers"):
+            r["no_speakers"] += 1
+        vid = t.get("id") or t.get("video_id")
+        if vid not in have:
+            r["no_transcript"] += 1
+            r[gap_reason(misses.get(vid)).replace("-", "_")] += 1
+    return sorted(by_conf.values(), key=lambda r: (
+        -r["no_speakers"], -r["no_transcript"], r["conference"]))
+
+
+COVERAGE_COLS = ("talks", "no_speakers", "no_transcript", "miss", "members_only", "pending")
+
+
+def coverage(talks: list[dict], misses: dict, have: set[str],
+             year: int = COVERAGE_YEAR) -> str:
+    """The markdown table of `coverage_rows`, with a totals row."""
+    rows = coverage_rows(talks, misses, have, year)
+    cells = lambda r: " | ".join(f"{r[c]:,}" for c in COVERAGE_COLS)  # noqa: E731
+    total = {c: sum(r[c] for r in rows) for c in COVERAGE_COLS}
+    out = [
+        f"### {year} coverage by conference",
+        "",
+        "Gaps, not regressions: this table never fails a run. `miss` is a "
+        "recorded verdict on the video (no captions), `members-only` cannot be "
+        "fetched at all, `pending` has not been tried yet.",
+        "",
+        "| Conference | Talks | No speakers | No transcript | miss | members-only | pending |",
+        "|---|---:|---:|---:|---:|---:|---:|",
+        *(f"| `{r['conference']}` | {cells(r)} |" for r in rows),
+        f"| **Total** | {cells(total)} |",
+    ]
+    return "\n".join(out) + "\n"
+
+
+def load_misses() -> dict:
+    """`_misses.json` as it is on disk; no file means no recorded miss."""
+    p = atu.TRANSCRIPTS / "_misses.json"
+    if not p.exists():
+        return {}
+    with p.open(encoding="utf-8") as f:
+        return json.load(f)
+
+
+def transcript_ids() -> set[str]:
+    """Ids with a transcript file. `_misses.json` is the one file that is not
+    a transcript; a leading underscore proves nothing, video ids start with one.
+    """
+    if not atu.TRANSCRIPTS.is_dir():
+        return set()
+    return {p.stem for p in atu.TRANSCRIPTS.glob("*.json")} - {"_misses"}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--base", default="HEAD",
@@ -155,7 +256,10 @@ def main() -> None:
               file=sys.stderr)
         sys.exit(1)
 
-    text, regressed = report(base, atu.load_talks(), args.tolerance)
+    now = atu.load_talks()
+    text, regressed = report(base, now, args.tolerance)
+    # Appended, never weighed: `regressed` alone decides the exit code.
+    text += "\n" + coverage(now, load_misses(), transcript_ids())
     print(text, end="")
     if args.out:
         args.out.write_text(text, encoding="utf-8")

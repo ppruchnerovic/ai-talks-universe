@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Luca Berton"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 23
 published_at: 2026-04-09T05:27:21Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Lessons Learned Orchestrating Multi-Tenant GPUs on OpenShift AI with NVIDIA KAI (G/H2... Luca Berton
 
-**Speaker not identified**
+**Luca Berton**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `23 min`
 

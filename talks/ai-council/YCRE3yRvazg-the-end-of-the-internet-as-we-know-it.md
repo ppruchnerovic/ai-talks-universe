@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Raffi Krikorian", "Pete Soderling"]
 channel: "AI Council"
 duration_min: 36
 published_at: 2026-06-16T17:00:27Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The End of the Internet As We Know It
 
-**Speaker not identified**
+**Raffi Krikorian, Pete Soderling**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `36 min`
 

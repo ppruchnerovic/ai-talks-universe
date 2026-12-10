@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Harel Shein"]
 channel: "AI Council"
 duration_min: 8
 published_at: 2026-06-18T22:16:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Five years of OpenLineage: How we built an industry standard and why agents need it | Datadog
 
-**Speaker not identified**
+**Harel Shein**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `8 min`
 

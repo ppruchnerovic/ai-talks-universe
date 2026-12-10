@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Daniel Hodges"]
 channel: "Agentic AI Foundation"
 duration_min: 30
 published_at: 2026-04-13T23:19:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Bridging Kernel Space and AI: Building an MCP Server for Linux Scheduler Observabil... Daniel Hodges
 
-**Speaker not identified**
+**Daniel Hodges**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `30 min`
 

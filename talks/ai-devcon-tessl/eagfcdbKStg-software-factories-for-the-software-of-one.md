@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Matthias Luebken"]
 channel: "AI Native Dev"
 duration_min: 32
 published_at: 2026-11-06T20:56:04Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Software Factories for the Software of One
 
-**Speaker not identified**
+**Matthias Luebken**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `32 min`
 

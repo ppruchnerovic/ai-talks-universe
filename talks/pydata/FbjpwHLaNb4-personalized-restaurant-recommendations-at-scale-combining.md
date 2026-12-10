@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Marcel Kurovski"]
+speakers: ["Marcel Kurovski", "Steffen Klempau"]
 channel: "PyData"
 duration_min: 49
 published_at: 2026-08-04T22:20:36Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Personalized Restaurant Recommendations at Scale combining Transformer with Gradient-Boosted Ranking
 
-**Marcel Kurovski**
+**Marcel Kurovski, Steffen Klempau**
 
 `PyData` · `PyData` · `2026` · `49 min`
 

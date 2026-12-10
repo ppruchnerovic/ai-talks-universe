@@ -1,0 +1,83 @@
+{
+ "schedule": {
+  "version": "fixture",
+  "conference": {
+   "acronym": "pydata-pycon-2026",
+   "title": "PyData & PyCon Yerevan 2026",
+   "start": "2026-07-24",
+   "end": "2026-07-25",
+   "days": [
+    {
+     "index": 1,
+     "date": "2026-07-24",
+     "rooms": {
+      "Manoogian Hall": [
+       {
+        "code": "9JGA8K",
+        "date": "2026-07-24T10:00:00+04:00",
+        "start": "10:00",
+        "duration": "00:50",
+        "room": "Manoogian Hall",
+        "title": "Build-to-own AI: Agentic Development for Humans",
+        "track": "Data Science",
+        "type": "Talk",
+        "persons": [
+         {
+          "code": "KPJF9P",
+          "public_name": "Ines Montani"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "index": 2,
+     "date": "2026-07-25",
+     "rooms": {
+      "Room 2": [
+       {
+        "code": "9MH8SU",
+        "date": "2026-07-25T14:00:00+04:00",
+        "start": "14:00",
+        "duration": "00:25",
+        "room": "Room 2",
+        "title": "AI Colearner Platform for Adaptive Self-Learning",
+        "track": "Software Engineering",
+        "type": "Short Talk",
+        "persons": [
+         {
+          "code": "99J373",
+          "public_name": "Ani Baghdasaryan"
+         },
+         {
+          "code": "RRQ3DB",
+          "public_name": "Thomas Auger"
+         }
+        ]
+       }
+      ],
+      "Room X": [
+       {
+        "code": "YPFBTB",
+        "date": "2026-06-07T09:00:00+01:00",
+        "start": "09:00",
+        "duration": "00:45",
+        "room": "Grand Hall 1",
+        "title": "Lightning Talks",
+        "track": null,
+        "type": "Talk",
+        "persons": [
+         {
+          "code": "88WGFJ",
+          "public_name": "NumFOCUS"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

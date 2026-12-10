@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Ahmed Radwan"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 29
 published_at: 2026-08-11T13:09:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # SONIC-O1: A Real-World Benchmark for Evaluating Multimodal LLMs on Audio-Video Understanding
 
-**Speaker not identified**
+**Ahmed Radwan**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `29 min`
 

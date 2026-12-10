@@ -7,7 +7,7 @@ conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Ankit Jain"]
 channel: "AI Native Dev"
 duration_min: 30
 published_at: 2026-11-07T19:04:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # We Stopped Reading Diffs and Started Verifying Intent
 
-**Speaker not identified**
+**Ankit Jain**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `30 min`
 

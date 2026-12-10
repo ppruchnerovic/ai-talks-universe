@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Meryem Arik"]
 channel: "AI Council"
 duration_min: 24
 published_at: 2026-06-22T20:10:06Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Inference for Async Agents in Production | Doubleword
 
-**Speaker not identified**
+**Meryem Arik**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `24 min`
 

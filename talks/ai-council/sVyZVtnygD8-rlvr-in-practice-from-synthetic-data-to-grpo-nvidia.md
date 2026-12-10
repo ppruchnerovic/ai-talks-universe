@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Chris Alexiuk"]
 channel: "AI Council"
 duration_min: 45
 published_at: 2026-06-16T19:14:12Z
@@ -21,7 +21,7 @@ transcript: true
 
 # RLVR in Practice: From Synthetic Data to GRPO | NVIDIA
 
-**Speaker not identified**
+**Chris Alexiuk**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `45 min`
 

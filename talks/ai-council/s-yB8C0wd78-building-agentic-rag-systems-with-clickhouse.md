@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Dustin Healy"]
 channel: "AI Council"
 duration_min: 40
 published_at: 2026-06-16T18:45:24Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Building Agentic RAG Systems with ClickHouse
 
-**Speaker not identified**
+**Dustin Healy**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `40 min`
 

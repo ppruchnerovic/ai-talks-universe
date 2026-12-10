@@ -7,7 +7,7 @@ conference_name: "AI Council (formerly Data Council)"
 category: "Practitioner AI conferences"
 edition: "Data Council / AI Council"
 year: 2026
-speakers: []
+speakers: ["Rishabh Mehrotra"]
 channel: "AI Council"
 duration_min: 11
 published_at: 2026-06-23T22:57:04Z
@@ -21,7 +21,7 @@ transcript: true
 
 # AI Launchpad 2026: Pavo
 
-**Speaker not identified**
+**Rishabh Mehrotra**
 
 `AI Council (formerly Data Council)` · `Data Council / AI Council` · `2026` · `11 min`
 

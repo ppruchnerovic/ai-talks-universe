@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Alexander Buck", "Tomas Aschan"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 36
 published_at: 2026-04-09T05:25:44Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Moving Spotify’s Infrastructure Management Up the Stack from Kubebu... Alexander Buck & Tomas Aschan
 
-**Speaker not identified**
+**Alexander Buck, Tomas Aschan**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `36 min`
 

@@ -7,7 +7,7 @@ conference_name: "The AI Conference"
 category: "Practitioner AI conferences"
 edition: "The AI Conference"
 year: 2026
-speakers: []
+speakers: ["Parth Sareen", "Zain Hasan"]
 channel: "The AI Conference™"
 duration_min: 26
 published_at: 2026-10-07T22:54:44Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Parth Sareen & Zain Hasan: Evaluating Open Models on Production Traffic
 
-**Speaker not identified**
+**Parth Sareen, Zain Hasan**
 
 `The AI Conference` · `The AI Conference` · `2026` · `26 min`
 

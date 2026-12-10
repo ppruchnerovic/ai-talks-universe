@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Sos Agaian"]
 channel: "PyData"
 duration_min: 22
 published_at: 2026-08-23T07:00:22Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Bio-Inspired Image Quality Assessment: Challenges and Solutions.
 
-**Speaker not identified**
+**Sos Agaian**
 
 `PyData` · `PyData` · `2026` · `22 min`
 

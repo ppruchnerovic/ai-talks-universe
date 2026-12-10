@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Jacob Tomlinson"]
 channel: "PyData"
 duration_min: 37
 published_at: 2026-06-15T15:54:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Jacob Tomlinson- Documenting your open source projects for machines | Pydata London 26
 
-**Speaker not identified**
+**Jacob Tomlinson**
 
 `PyData` · `PyData` · `2026` · `37 min`
 
