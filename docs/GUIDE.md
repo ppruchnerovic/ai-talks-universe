@@ -661,7 +661,9 @@ API key*. Restrict it to that one API afterwards, since an unrestricted key that
 leaks works against every API the project has enabled; leave the *application*
 restriction unset, because this runs from a script rather than a browser. If the
 export lives in `~/.bash_profile` it will not reach a non-login shell — put it
-in `~/.bashrc`, or source it explicitly.
+in `~/.bashrc`, or source it explicitly. The daily refresh
+(`tools/refresh_local.sh` and its timer) does not read either: it takes the
+keys from `~/.config/ai-talks-universe/env` (mode 600).
 
 `videos.list` bills one unit per call and takes 50 video ids at a time, so the
 corpus costs about 196 units and `--all` over the full 17,943-video catalogue

@@ -38,8 +38,9 @@ tools/install_semantic.sh                    # optional embedding layer, see spe
 
 Optional keys, both free tiers: `YOUTUBE_API_KEY` for descriptions and dates
 (`docs/GUIDE.md` has the console recipe), `SUPADATA_API_KEY` for transcripts
-from any network. Export them in your shell; nothing in the repo reads a file
-for them.
+from any network. The Python tools read only the environment, so export them
+in your shell; `tools/refresh_local.sh` and its timer read
+`~/.config/ai-talks-universe/env` instead (see Ground rules).
 
 ## Adding a conference
 
@@ -73,7 +74,7 @@ If the recordings are unlisted on YouTube, enumeration cannot see them; read
    ruff`). In this order, stopping at the
    first failure: `ruff check .`, `check_registry.py`, `check_specs.py`, every
    `tools/test_*.py` (found by glob, so a new suite needs no list), a
-   `talks.db` determinism check on a four-talk fixture, `refresh_docs.py
+   `talks.db` determinism check on a small fixture, `refresh_docs.py
    --check`, and, on a clean tree only, `sync_catalog.py` and
    `build_index.py` once each, after which `git status --porcelain` must be
    empty: that catches a hand edit to `data/talks.json` or `talks/` and a
