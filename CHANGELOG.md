@@ -101,6 +101,10 @@ session-by-session record with numbers and provenance is
   a pull request with the coverage report.
 
 ### Changed
+- One short `AGENTS.md` is the only agent entry point: the skill pointer
+  first, then the task-to-spec routing table and the repo-wide rules, both
+  moved in from `specs/README.md`. The separate Claude Code pointer file is
+  gone; Claude Code loads `AGENTS.md` itself.
 - `tools/refresh_local.sh` runs all ten offline suites, as CI does (it
   skipped `test_agenda.py`); checks the `gh` login for `github.com` only, so a
   `GH_TOKEN` next to a keyring login no longer stops the run; and titles its

@@ -1,12 +1,12 @@
 # Spec map
 
-The entry point for a model working on this repo. Read this file, then the
-one spec that covers the domain you are touching, then do the task. Specs
+Which spec covers which files. [`AGENTS.md`](../AGENTS.md) is the entry
+point and routes a task to a spec; read that one spec, then do the task. Specs
 are the source of truth: trust them over re-reading the code, and if you
 find a spec is wrong, fix the spec in the same change.
 
-Specs define current behavior and rules for changing it. This entry point
-provides brief orientation and routing; [ARCHITECTURE.md](ARCHITECTURE.md)
+Specs define current behavior and rules for changing it. This map
+provides brief orientation; [ARCHITECTURE.md](ARCHITECTURE.md)
 maps system boundaries, artifact ownership and cross-domain contracts.
 Domain specs own detailed behavior and their local diagrams. Docs explain
 tradeoffs and rationale (`docs/ARCHITECTURE.md`), operation (`docs/GUIDE.md`),
@@ -43,27 +43,12 @@ domain below.
 | [skill.md](skill.md) | The retrieval sequence and shared agent skill: its retrieval ladder, citation rules, and every CLI flag and output string it depends on | `.claude/skills/ai-conference-talks/SKILL.md`, `.agents/skills/ai-conference-talks` |
 | [publishing.md](publishing.md) | Publish/refresh diagrams, GitHub Pages publish, the daily local refresh, what is committed vs. ignored, local setup, the verification checklist, which doc holds which numbers, git conventions | `.github/workflows/*.yml`, `tools/check_specs.py`, `tools/refresh_local.sh`, `tools/refresh_docs.py`, `tools/systemd/`, `tools/install_refresh_timer.sh`, `.gitignore`, `tools/refresh_report.py`, `tools/test_refresh_report.py`, `tools/requirements.txt`, `README.md`, `docs/`, `CONTRIBUTING.md` |
 
-## Routing by task
-
-* Change a system boundary or a flow across domains → ARCHITECTURE.md, then the linked contract owner.
-* Change what counts as a talk, who spoke, or what it is about → data-model.md, then catalog-sync.md for the rerun.
-* Add or fix a conference → data-model.md (registry schema) and catalog-sync.md (recipe).
-* Get more transcripts, or a fetch is failing → transcripts.md. Read its quota section before any run. Paying to transcribe audio (captions turned off) → transcripts-generate.md.
-* Change search results in the terminal or the skill → search-cli.md. If the browser must match, also search-browser.md.
-* Change the page, ranking in the browser, or a UI test → search-browser.md.
-* Change a CLI flag or output field → search-cli.md, then skill.md for what must be updated in `SKILL.md`.
-* Touch embeddings or hybrid ranking → semantic.md.
-* CI, publishing, docs numbers, or "how do I verify this change" → publishing.md.
-
 ## Cross-cutting rules
 
-* Derive and index-build must stay offline and byte-identical: run
-  `sync_catalog.py` (no `--refresh`) and `build_index.py` twice and diff.
-  publishing.md has the full checklist.
+The repo-wide agent rules (offline byte-identical rebuilds, counts from
+`query.py --stats`, what is never committed, secrets) live in
+[`AGENTS.md`](../AGENTS.md). Spec-map rules:
+
 * Edit `conferences.json` and `ai-conferences.md` together; `check_registry.py` verifies they agree.
-* Never quote corpus counts from memory. Compute them with `query.py --stats`, and update the docs listed in publishing.md when they change.
-* Secrets are env vars: `~/.bash_profile` exports them for interactive shells
-  (a non-login shell must `source` it), and `refresh_local.sh` and its timer read
-  `~/.config/ai-talks-universe/env` (mode 600). Never write values into the repo.
 * Keep each spec 50–500 lines. Split before it grows past that.
 * `tools/check_specs.py` verifies that every file the table above maps exists and that every script in `tools/` is named by some spec. Run it after adding, moving or deleting a tool.

@@ -58,7 +58,7 @@ Responsible for:
   route), `CONTRIBUTING.md` (the verification order below, distilled),
   `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CHANGELOG.md` (dated, Keep a
   Changelog; user-visible changes only, `docs/HISTORY.md` keeps the detail),
-  `AGENTS.md` and `CLAUDE.md` (both point at `specs/README.md`),
+  `AGENTS.md` (the one agent entry point),
   `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md`,
   `.github/dependabot.yml`. When the verification order changes, change
   `CONTRIBUTING.md` and the PR template in the same commit as this spec.
@@ -125,7 +125,7 @@ in `.gitignore` cite Pages.
 |---|---|---|
 | `README.md` | the landing page: the headline numbers, the browse link, a terminal quick start, the docs index, licence |
 | `docs/GUIDE.md` | user prose: what the corpus is, how to search (browser, CLI, skill, semantic, excerpt), how to rebuild, what gets published, how to test | session narrative, open items |
-| `specs/README.md` | brief orientation and task routing | detailed diagrams or rationale |
+| `specs/README.md` | brief orientation and the file-to-spec map | detailed diagrams or rationale |
 | `specs/ARCHITECTURE.md` | system boundary and artifact-flow diagrams, ownership and cross-domain contract directory | local algorithms, historical measurements, duplicate contract definitions |
 | Domain specs | detailed behavior, local diagrams, files, invariants and verification; authoritative for their domain | copies of another spec’s diagrams or contracts |
 | `docs/ARCHITECTURE.md` | explanation, tradeoffs, historical measurements and links to canonical spec diagrams | implementation rules; define them in the owning spec and link there |
