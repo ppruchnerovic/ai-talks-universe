@@ -301,6 +301,46 @@ with tempfile.TemporaryDirectory() as tmp:
     kept2, claimed2 = S.claim_for_infoq(vids, found)
     check("running it again changes nothing", claimed2 == 1 and len(kept2) == 1
           and vids["ddddddddddd"] == yt)
+
+    # A talk InfoQ retitled for YouTube: no title match, only a hand-checked alias.
+    saved_alias = dict(I.YOUTUBE_ALIASES)
+    I.YOUTUBE_ALIASES.clear()
+    I.YOUTUBE_ALIASES.update({"retitled": "eeeeeeeeeee", "gone-from-channel": "fffffffffff"})
+    atu.write_json(atu.transcript_path("iq-retitled"),
+                   {"video_id": "iq-retitled", "timing": "estimated", "word_count": 2,
+                    "segments": [{"start": 0, "duration": 1, "text": "hello there"}]}, compact=True)
+    vids = {"eeeeeeeeeee": {"video_id": "eeeeeeeeeee", "source_url": SRC["url"],
+                            "title": "A Catchy New Name For The Upload", "year": None}}
+    found = [{"video_id": "iq-retitled", "title": "Beyond Prompting: The Page's Own Title",
+              "speakers": ["Some Speaker"], "label": "QCon AI New York 2025", "year": 2025,
+              "source_url": isrc["url"], "details_at": "2026-09-01T00:00:00+00:00"},
+             {"video_id": "iq-gone-from-channel", "title": "Another Page Title",
+              "label": "QCon AI New York 2025", "year": 2025, "source_url": isrc["url"]},
+             {"video_id": "iq-no-alias", "title": "A Third Page Title",
+              "label": "QCon AI New York 2025", "year": 2025, "source_url": isrc["url"]}]
+    by_key = I.catalog_index({"videos": vids})
+    check("titles that share nothing do not match without an alias",
+          I.match_existing(I.title_key(found[0]["title"]), by_key) is None)
+    check("match_presentation takes the alias when its YouTube id is in the catalogue",
+          I.match_presentation("retitled", I.title_key(found[0]["title"]), by_key, vids) == "eeeeeeeeeee")
+    check("an alias whose YouTube id is not in the catalogue matches nothing",
+          I.match_presentation("gone-from-channel", I.title_key(found[1]["title"]), by_key, vids) is None)
+    kept, claimed = S.claim_for_infoq(vids, found)
+    check("claim_for_infoq folds an aliased iq- record onto its YouTube id",
+          claimed == 1 and [r["video_id"] for r in kept] == ["iq-gone-from-channel", "iq-no-alias"], kept)
+    check("which takes the edition's year and the page's speakers, and the transcript",
+          vids["eeeeeeeeeee"].get("year") == 2025 and vids["eeeeeeeeeee"].get("speakers") == ["Some Speaker"]
+          and atu.transcript_path("eeeeeeeeeee").exists(), vids["eeeeeeeeeee"])
+    twins = {"ggggggggggg": {"video_id": "ggggggggggg", "title": "Same Upload Title"},
+             "hhhhhhhhhhh": {"video_id": "hhhhhhhhhhh", "title": "Same Upload Title"}}
+    I.YOUTUBE_ALIASES["twin-target"] = "hhhhhhhhhhh"
+    check("an alias to the second of two uploads sharing a title still matches",
+          I.match_presentation("twin-target", I.title_key("Unrelated Page Title"),
+                               I.catalog_index({"videos": twins}), twins) == "hhhhhhhhhhh")
+    check("the shipped alias table names YouTube ids only",
+          all(atu.is_youtube_id(v) for v in saved_alias.values()), saved_alias)
+    I.YOUTUBE_ALIASES.clear()
+    I.YOUTUBE_ALIASES.update(saved_alias)
     atu.TRANSCRIPTS = saved_tr
 
 

@@ -9,6 +9,34 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- `fetch_transcripts.py --video ID` (repeatable): only the named videos are
+  candidates, on every source. It narrows the other filters and never widens
+  them; an id not in the catalogue stops the run before any request. A paid
+  `supadata-generate` run uses it to buy exactly the talks the maintainer
+  approved.
+- `fetch_transcripts.py --source supadata-generate`: an opt-in, paid route
+  that has Supadata transcribe the audio of a talk whose uploader turned
+  captions off (`mode=generate`, 2 credits a minute). Files say
+  `source: "supa-gen"`, `auto_generated: true`, and `timing: "exact"` when
+  every segment of the answer has an offset, else `"estimated"`. It runs only
+  when named, only with `--limit`, never under CI or `refresh_local.sh`, and
+  only on talks `_misses.json` already lists with a known runtime (never
+  members-only ones; a talk whose generate already failed only with
+  `--retry-misses`, which pays again). A failure on the video becomes a miss
+  "supadata generate failed: …"; a paid request is never resent after an
+  unclear failure, an accepted job is cached and resumed rather than bought
+  twice, and each run's spend (the larger of Supadata's billing header and
+  the runtime estimate; a 206 only its header) is appended to the monthly
+  credit ledger. A generate run takes one talk at a time. No credits were
+  spent adding it.
+- 2026 transcript misses retried on the free YouTube route: six talks now
+  have captions (Devoxx 2, NDC, Open Source Summit, MCP Dev Summit, USENIX
+  Enigma). The other 53 have captions turned off by the uploader; 52 of them
+  stay in `_misses.json` with that detail, and the 53rd is the QCon AI talk
+  below. No official site except InfoQ publishes
+  transcripts an anonymous client may fetch; `ai-conferences.md` records what
+  each one offers. A QCon AI talk that InfoQ retitled for YouTube is now one
+  talk with InfoQ's transcript, through a hand-checked alias in `infoq.py`.
 - Three more agenda adapters in `agenda.py`, all by exact title: the TMLS 2026
   speaker cards for MLOps World / TMLS (50 talks seeded), any pretalx event for
   PyData's 2026 schedules (the channel's " | Pydata London 26" tag, which keeps
@@ -73,6 +101,11 @@ session-by-session record with numbers and provenance is
   a pull request with the coverage report.
 
 ### Changed
+- Eleven 2026 talks whose uploaders turned captions off now have
+  transcripts, bought with `--source supadata-generate` on 2026-12-10 (622
+  credits, the maintainer's choice of 11 of 52; exact timings, `source:
+  "supa-gen"`). The 2026 transcript gap is 59: 41 misses left unbought, 18
+  members-only.
 - Refresh the catalog on 2026-10-19: 466 new talks and 431 new transcripts;
   rebuild the search indexes for **10,473 talks and 4,042 transcripts**.
   `docs/STATS.md` is regenerated on the new corpus. Every 2026 talk again has
@@ -90,6 +123,11 @@ session-by-session record with numbers and provenance is
   `HISTORY`.
 
 ### Fixed
+- `supadata-generate` saves an exact answer's segments in time order
+  (seam fragments came back up to 24 s early in 9 of the first 11 talks; the
+  11 files were re-sorted offline). HTTP 407/408 are transport failures, not
+  misses, and keep a polled job's id; a 202 without a job id is transient,
+  not "no speech", and a rerun does not buy that talk again.
 - `fetch_transcripts.py --retry-misses` no longer rewrites `_misses.json`
   with only the run's own misses: a narrow `-c` retry wiped every other
   conference's recorded misses. The file is now always loaded and written

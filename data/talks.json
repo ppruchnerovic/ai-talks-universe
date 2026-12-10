@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:20:44+00:00",
+  "generated_at": "2026-12-09T15:32:09+00:00",
   "source": "YouTube playlists and channels listed in conferences.json, plus InfoQ's own presentation pages",
   "ai_filter": true,
   "min_year": 2023,
@@ -270,7 +270,7 @@
       "category": "Business & industry events"
     }
   ],
-  "count": 10726,
+  "count": 10725,
   "talks": [
     {
       "id": "-CnA2lGfymY",
@@ -60969,50 +60969,6 @@
       "has_details": true
     },
     {
-      "id": "0kZC1o4ttAQ",
-      "video_id": "0kZC1o4ttAQ",
-      "slug": "why-prompting-isnt-enough-building-stateful-ai-architecture",
-      "title": "Why Prompting Isn’t Enough: Building Stateful AI Architecture",
-      "description": "Most developers treat LLMs as stateless applications - sending a prompt, getting a response, and forgetting the rest. But building truly resilient, production-ready AI agents requires moving past prompt engineering and into the realm of Context Engineering and distributed state management.\n\nIn this InfoQ talk, Adi Polak breaks down how to leverage proven real-time streaming architectures like Apache Kafka and Apache Flink to build state-aware, low-latency AI agent systems.\n\nLearn how to overcome the critical limitations of modern LLMs - such as token caps, cost spikes, and \"lost in the middle\" context degradation - by treating AI infrastructure as a stateful distributed system.\n\nDiscover how to implement multi-tiered memory structures (from ultra-fast SSD caching to long-term object storage) and see real-world implementations, including invoking LLMs via Model Context Protocol (MCP) using standard SQL and real-time anomaly detection workflows.\n\n⏱️ Video Timestamps (For Navigation)\n00:00 — The \"Men in Black\" Lesson: Why LLMs Need Real Context\n01:45 — Prompt Engineering vs. Context Engineering\n03:10 — The Paradigm Shift: Moving from Stateless to Stateful AI\n04:55 — Core Architecture Bottlenecks: Latency, Tokens, & Cost Spikes\n06:40 — Deep Dive: Scaling Streaming Agents with Apache Flink & Kafka\n08:50 — Designing Memory Tiers: Short-Term SSD Caching to Long-Term Storage\n10:35 — Code Walkthrough: Integrating LLMs & MCP inside SQL Queries\n12:15 — Real-World Case Study: E*TRADE Volume Anomaly Detection\n13:50 — Audience Q&A: Open-Source Availability & Managing Context Lengths\n\n🔗 Transcript available on InfoQ:  https://bit.ly/4gXCEZW",
-      "speakers": [],
-      "conference": "qcon-infoq",
-      "conference_name": "QCon / InfoQ Dev Summit",
-      "category": "General software conferences",
-      "edition": "InfoQ",
-      "year": 2026,
-      "channel": "InfoQ",
-      "duration_min": 53,
-      "duration_s": 3156,
-      "published_at": "2026-07-06T09:44:57Z",
-      "tags": [
-        "QCon AI",
-        "InfoQ",
-        "Transcript",
-        "Context Engineering",
-        "Prompt Engineering",
-        "Software Architecture",
-        "Stateful AI",
-        "Apache Flink",
-        "Apache Kafka",
-        "Distributed Systems",
-        "AI Agents"
-      ],
-      "topics": [
-        "Agents & orchestration",
-        "Data engineering & MLOps",
-        "Inference, serving & GPU infra",
-        "Prompting & context engineering"
-      ],
-      "youtube_url": "https://www.youtube.com/watch?v=0kZC1o4ttAQ",
-      "url": "https://www.youtube.com/watch?v=0kZC1o4ttAQ",
-      "page_url": null,
-      "conference_site": "https://qconferences.com/",
-      "availability": "partial",
-      "priority": 2,
-      "source_url": "https://www.youtube.com/@infoq/videos",
-      "has_details": true
-    },
-    {
       "id": "MdzYm84LPBo",
       "video_id": "MdzYm84LPBo",
       "slug": "why-we-forked-redis-madelyn-olson-on-the-future-of-valkey",
@@ -62379,40 +62335,6 @@
       "youtube_url": null,
       "url": "https://www.infoq.com/presentations/telemetry-data/",
       "page_url": "https://www.infoq.com/presentations/telemetry-data/",
-      "conference_site": "https://qconferences.com/",
-      "availability": "partial",
-      "priority": 2,
-      "source_url": "https://www.infoq.com/presentations/",
-      "has_details": true
-    },
-    {
-      "id": "iq-context-engineering-data",
-      "video_id": "iq-context-engineering-data",
-      "slug": "beyond-prompting-context-engineering-and-memory-management",
-      "title": "Beyond Prompting: Context Engineering and Memory Management for AI Systems at Scale",
-      "description": "Adi Polak discusses the architecture required to transition from stateless prompts to state-aware, context-rich AI agents. Drawing on 15 years in distributed systems, she shares how engineering leaders can leverage Apache Kafka and Flink for real-time stream processing, dynamic memory tiering, and tool orchestration via MCP to solve token limits, cost spikes, and latency bottlenecks.\n\nAdi Polak is an experienced Software Engineer and people manager. She has worked with data and machine learning for operations and analytics for over a decade. As a manager, Adi builds high-performance teams focused on trust, excellence, and ownership.",
-      "speakers": [
-        "Adi Polak"
-      ],
-      "conference": "qcon-infoq",
-      "conference_name": "QCon / InfoQ Dev Summit",
-      "category": "General software conferences",
-      "edition": "QCon AI New York 2025",
-      "year": 2025,
-      "channel": "InfoQ",
-      "duration_min": 53,
-      "duration_s": 3155,
-      "published_at": "2026-06-10T12:03:00+0000",
-      "tags": [],
-      "topics": [
-        "Agents & orchestration",
-        "Classic ML & data science",
-        "Data engineering & MLOps",
-        "Prompting & context engineering"
-      ],
-      "youtube_url": null,
-      "url": "https://www.infoq.com/presentations/context-engineering-data/",
-      "page_url": "https://www.infoq.com/presentations/context-engineering-data/",
       "conference_site": "https://qconferences.com/",
       "availability": "partial",
       "priority": 2,
@@ -71931,6 +71853,52 @@
       "youtube_url": "https://www.youtube.com/watch?v=KjFFpjKSNHM",
       "url": "https://www.youtube.com/watch?v=KjFFpjKSNHM",
       "page_url": "https://www.infoq.com/presentations/observability-llm/",
+      "conference_site": "https://qconferences.com/",
+      "availability": "partial",
+      "priority": 2,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "has_details": true
+    },
+    {
+      "id": "0kZC1o4ttAQ",
+      "video_id": "0kZC1o4ttAQ",
+      "slug": "why-prompting-isnt-enough-building-stateful-ai-architecture",
+      "title": "Why Prompting Isn’t Enough: Building Stateful AI Architecture",
+      "description": "Adi Polak discusses the architecture required to transition from stateless prompts to state-aware, context-rich AI agents. Drawing on 15 years in distributed systems, she shares how engineering leaders can leverage Apache Kafka and Flink for real-time stream processing, dynamic memory tiering, and tool orchestration via MCP to solve token limits, cost spikes, and latency bottlenecks.\n\nAdi Polak is an experienced Software Engineer and people manager. She has worked with data and machine learning for operations and analytics for over a decade. As a manager, Adi builds high-performance teams focused on trust, excellence, and ownership.",
+      "speakers": [
+        "Adi Polak"
+      ],
+      "conference": "qcon-infoq",
+      "conference_name": "QCon / InfoQ Dev Summit",
+      "category": "General software conferences",
+      "edition": "QCon AI New York 2025",
+      "year": 2025,
+      "channel": "InfoQ",
+      "duration_min": 53,
+      "duration_s": 3155,
+      "published_at": "2026-06-10T12:03:00+0000",
+      "tags": [
+        "QCon AI",
+        "InfoQ",
+        "Transcript",
+        "Context Engineering",
+        "Prompt Engineering",
+        "Software Architecture",
+        "Stateful AI",
+        "Apache Flink",
+        "Apache Kafka",
+        "Distributed Systems",
+        "AI Agents"
+      ],
+      "topics": [
+        "Agents & orchestration",
+        "Classic ML & data science",
+        "Data engineering & MLOps",
+        "Prompting & context engineering"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=0kZC1o4ttAQ",
+      "url": "https://www.youtube.com/watch?v=0kZC1o4ttAQ",
+      "page_url": "https://www.infoq.com/presentations/context-engineering-data/",
       "conference_site": "https://qconferences.com/",
       "availability": "partial",
       "priority": 2,

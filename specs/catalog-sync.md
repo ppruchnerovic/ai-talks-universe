@@ -44,16 +44,16 @@ comes from", §"Rebuilding". Rationale: `docs/ARCHITECTURE.md` §"Design
 decisions" (enumeration is flat; a source that returns nothing keeps its
 cached videos; a seed is a source).
 
-### `tools/sync_catalog.py` (1138 lines)
+### `tools/sync_catalog.py` (1158 lines)
 
 | Symbol | Line | Purpose |
 |---|---|---|
 | `enumerate_source(src)` | 69 | `yt-dlp --flat-playlist --dump-json` on one URL; `src.first` becomes `--playlist-end`. Keeps only 11-char ids, drops nested playlist entries. Returns records with `video_id,title,duration_s,channel,label,year,source_url`. Empty result on timeout (600 s) or throttle. |
 | `enumerate_seed(src, conf)` | 127 | Reads `data/seeds/<src.seed>`; copies `SEED_FIELDS` (`description,speakers,tags,published_at,session_page`) and stamps `details_at` = seed `generated_at` so enrich.py skips these. |
 | `enumerate_infoq(src)` | 179 | Reads every `data/infoq/*.json`; emits only talks with `matched_youtube: false` (the `iq-` ids), `channel: "InfoQ"`, `details_at` from the cache. Copies `INFOQ_FIELDS` (`description,speakers,published_at,page_url,video_url`). |
-| `claim_for_infoq(videos, found)` | 219 | An `iq-` talk whose title now matches a YouTube record in the catalog is folded onto it (metadata via `infoq.enrich_existing`, transcript copied and re-keyed) and not emitted. Idempotent. |
-| `merge_source(videos, src, found)` | 301 | Deletes videos this `source_url` no longer lists — unless the source has a `first` cap and the listing came back full, in which case an absent video has fallen past the recency window and is kept; carries `description,published_at,tags,details_at` from the previous record when the listing lacks them, and `channel` too (a new video with none takes the source's commonest cached channel); if `infoq_at` is set, carries all of `INFOQ_CLAIMED` (line 175) over the listing's values. |
-| `sync_seeds(reg)` / `sync_infoq(reg)` | 330 / 262 | Fold `videos` / `infoq` sources into their catalogs on every run. Write only if the catalog changed. A missing/empty InfoQ cache keeps the previous iq- records and marks the source `stale: true`. |
+| `claim_for_infoq(videos, found)` | 219 | An `iq-` talk whose title now matches a YouTube record in the catalog (or that `infoq.YOUTUBE_ALIASES` pairs with one) is folded onto it (metadata via `infoq.enrich_existing`, transcript copied and re-keyed) and not emitted. Idempotent. |
+| `merge_source(videos, src, found)` | 302 | Deletes videos this `source_url` no longer lists — unless the source has a `first` cap and the listing came back full, in which case an absent video has fallen past the recency window and is kept; carries `description,published_at,tags,details_at` from the previous record when the listing lacks them, and `channel` too (a new video with none takes the source's commonest cached channel); if `infoq_at` is set, carries all of `INFOQ_CLAIMED` (line 175) over the listing's values. |
+| `sync_seeds(reg)` / `sync_infoq(reg)` | 350 / 263 | Fold `videos` / `infoq` sources into their catalogs on every run. Write only if the catalog changed. A missing/empty InfoQ cache keeps the previous iq- records and marks the source `stale: true`. |
 | `refresh_conference(conf, pace)` | 358 | `--refresh` per conference: enumerate each non-offline source, merge, write catalog with `enumerated_at`. A source returning nothing keeps its cached videos and is marked `stale`. |
 | `speakers_from_title` / `speakers_from_description` / `name_like` | 488 / 511 / 443 | The speaker heuristics; `blocked_words(conf)` (554) blocks the conference's own name words. Tested by `tools/test_speakers.py`. |
 | `clean_description` / `clean_tags` | 572 / 601 | Strip link-only lines, hashtag walls, "Subscribe…" lines; fold whitespace inside tags (self-healing on every derive). |
@@ -91,29 +91,31 @@ only, default 2), `--min-delay`/`--max-delay`, `--api-key` (default
 Cost: key is free, 10,000 units/day. Corpus ≈ 190 units, `--all` over the
 whole catalog ≈ 354. The key does nothing for transcripts.
 
-### `tools/infoq.py` (544 lines)
+### `tools/infoq.py` (568 lines)
 
 | Symbol | Line | Purpose |
 |---|---|---|
 | `CONF = "qcon-infoq"`, `PACE = 3.0`, `CACHE = data/infoq` | 68–80 | Hard-wired: this route feeds one registry entry; robots.txt asks for `Crawl-delay: 3`. |
 | `editions()` | 150 | Parses the edition filter tags off `/presentations/`; an edition slug must end in `-20YY` (that year is every talk's year). InfoQ exposes only recent editions. |
 | `enumerate_edition(slug, pace)` | 169 | Pages `/<edition>/presentations/<offset>/` 12 at a time until a page adds nothing; `has_transcript` from `data-transcript`. |
-| `parse_talk(page, rec)` | 260 | Title (`og:title`), speakers (ld+json `author`), description = `og:description` + bio, `duration_s` (ISO 8601), `published_at` (`datePublished`), `video_url`, `transcript_lines`. |
-| `parse_transcript(page)` | 234 | `div#presentationNotes`, nested-div aware (`div_inner`, 111); keeps h2/h3 headings, drops InfoQ furniture (`FURNITURE_RE`), splits paragraphs into sentences (`SENTENCE_RE`). |
-| `title_key` / `match_existing` / `catalog_index` | 297 / 318 / 331 | Match onto YouTube records by full-length slug; exact match wins; prefix match only if the shared part is ≥ `MIN_PREFIX` (30) chars and exactly one candidate. iq- records are never match targets. |
-| `save_transcript(vid, talk)` | 353 | `atu.segment_plain_text` interpolates starts across `duration_s`; writes `source: "infoq"`, `timing: "estimated"`, `auto_generated: false`. |
-| `enrich_existing(rec, talk, edition, stamp)` | 384 | What a match writes onto the YouTube record: `description, speakers, label, year, page_url, infoq_url, published_at, duration_s, details_at, infoq_at`. |
-| `run_edition(...)` | 419 | Per edition: enumerate, skip cached talks (re-fetch only if flagged `has_transcript` and the transcript file is missing), fetch, match, write transcript, update cache. Catalog written after every edition. |
+| `parse_talk(page, rec)` | 266 | Title (`og:title`), speakers (ld+json `author`), description = `og:description` + bio, `duration_s` (ISO 8601), `published_at` (`datePublished`), `video_url`, `transcript_lines`. |
+| `parse_transcript(page)` | 244 | `div#presentationNotes`, nested-div aware (`div_inner`, 112); keeps h2/h3 headings, drops InfoQ furniture (`FURNITURE_RE`), splits paragraphs into sentences (`SENTENCE_RE`). |
+| `title_key` / `match_existing` / `catalog_index` | 296 / 314 / 350 | Match onto YouTube records by full-length slug; exact match wins; prefix match only if the shared part is ≥ `MIN_PREFIX` (30) chars and exactly one candidate. iq- records are never match targets. |
+| `YOUTUBE_ALIASES` / `match_presentation(slug, key, by_key, ids)` | 331 / 340 | Hand-checked pairs `{infoq slug: youtube id}` for a talk InfoQ retitled on YouTube, where no title can match; an alias wins when its id is among the catalogue's video ids (`ids`, not `by_key`, which keeps one id per title), else the title match. Used by `run_edition` and `sync_catalog.claim_for_infoq`. One pair (2026-12-09): `context-engineering-data` → `0kZC1o4ttAQ`. Add one only with evidence beyond the title (speaker in the upload's description, runtime within seconds); the reason goes in a comment beside it. |
+| `save_transcript(vid, talk)` | 363 | `atu.segment_plain_text` interpolates starts across `duration_s`; writes `source: "infoq"`, `timing: "estimated"`, `auto_generated: false`. |
+| `enrich_existing(rec, talk, edition, stamp)` | 392 | What a match writes onto the YouTube record: `description, speakers, label, year, page_url, infoq_url, published_at, duration_s, details_at, infoq_at`. |
+| `run_edition(...)` | 424 | Per edition: enumerate, skip cached talks (re-fetch only if flagged `has_transcript` and the transcript file is missing), fetch, match, write transcript, update cache. Catalog written after every edition. |
 
 CLI: `--year YYYY` (repeatable; edition year, not publish date), `--edition SLUG`,
 `--list`, `--limit N` (per edition), `--refetch`, `--dry-run`, `--pace`.
 
-Tests: `tools/test_infoq.py` — `cd tools && python3 test_infoq.py`, ~48 offline
+Tests: `tools/test_infoq.py` — `cd tools && python3 test_infoq.py`, 61 offline
 checks: the matcher (ambiguity → no match, short prefix → no match, exact beats
 prefix), page parsing on an inline fixture (nested div, furniture, headings,
 sentence split), segment interpolation, id/url helpers, edition parsing, and
 the sync_catalog fold-in (`merge_source` keeps `INFOQ_CLAIMED`, missing cache
-keeps iq- records, `claim_for_infoq` is idempotent).
+keeps iq- records, `claim_for_infoq` is idempotent and folds an aliased
+retitled talk).
 
 ### `tools/import_kb.py` (212 lines)
 
