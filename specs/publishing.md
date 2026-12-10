@@ -31,15 +31,18 @@ Responsible for:
   → `sync_catalog.py` → `build_index.py` → `refresh_docs.py` (rewrites the
   corpus counts in `README.md`, `docs/GUIDE.md` and `docs/STATE.md`)
   → `refresh_report.py -o logs/…` (rc 2 aborts; the per-conference gap table
-  at its end never changes rc) → the nine offline suites →
-  commit on `refresh-YYYY-MM-DD`, push, `gh pr create` with the report as
-  body. **Never** commits to `main`; merging the PR is the gate and triggers
+  at its end never changes rc) → the ten offline suites (the same as
+  `tests.yml`) → commit on `refresh-YYYY-MM-DD`, push, `gh pr create` with the
+  report as body; commit and PR title are
+  `chore(refresh): refresh the catalogue YYYY-MM-DD`. **Never** commits to `main`; merging the PR is the gate and triggers
   `pages.yml`. On abort it restores tracked files and deletes untracked ones
   *except* `data/transcripts/`, so bought transcripts survive and the next
   run folds them in; the dirty-tree check ignores untracked transcripts for
   the same reason. Keys come from `~/.config/ai-talks-universe/env` (mode
   600), never the shell profile; `GH_TOKEN` lives there too because a timer
-  inherits no `gh` login. An open `refresh-*` PR blocks the next run because
+  inherits no `gh` login. The login check is scoped to `github.com`
+  (`gh auth status --hostname github.com`): unscoped, it failed when `GH_TOKEN`
+  and a keyring login coexisted. An open `refresh-*` PR blocks the next run because
   its transcripts exist only on that branch: merge or close it first, or the
   same videos are bought again. `install_refresh_timer.sh` enables
   `loginctl` lingering so the timer fires without a login session. Logs to `logs/refresh-<date>.log`.
@@ -48,8 +51,7 @@ Responsible for:
   2026-09-11; its design notes are in "The refresh branch" below.
 - `tests.yml` — every push to `main` and every pull request: `ruff check .`
   (Pyflakes only, configured in `pyproject.toml`), `check_registry.py`, then
-  the ten offline suites in one chain (the refresh above runs nine of them:
-  `test_agenda.py` is not in `refresh_local.sh`). No network, no `talks.db`; the
+  the ten offline suites in one chain (the refresh above runs the same ten). No network, no `talks.db`; the
   browser suites are not run here. This is the badge at the top of `README.md`.
 - The open-source set at the root: `LICENSE` (MIT, code), `DATA-NOTICE.md`
   (CC BY 4.0 for the curated data, no claim over transcripts, takedown
@@ -279,7 +281,7 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-    TIMER["Daily local systemd timer or manual run"] --> PRE["refresh_local.sh<br/>clean main, keys, gh login, no open refresh PR, lock, fast-forward pull; upgrade yt-dlp"]
+    TIMER["Daily local systemd timer or manual run"] --> PRE["refresh_local.sh<br/>clean main, keys, gh login for github.com, no open refresh PR, lock, fast-forward pull; upgrade yt-dlp"]
     PRE --> ENUM["check_registry.py; sync_catalog.py --refresh"]
     ENUM --> ENR["enrich.py for current year, including unknown years; derive"]
     ENR --> FETCH["fetch_transcripts.py via Supadata<br/>current year plus unknown, per-run cap and monthly ledger; optional --no-transcripts"]
@@ -288,7 +290,7 @@ flowchart TD
     CH -- no --> END["nothing to propose"]
     CH -- yes --> REP["refresh_report.py: field coverage vs HEAD"]
     REP -- regression or error --> ABORT["abort; preserve purchased transcripts"]
-    REP -- pass --> TEST["nine offline suites"]
+    REP -- pass --> TEST["ten offline suites"]
     TEST -- fail --> ABORT
     TEST -- pass --> PR["commit and push refresh-YYYY-MM-DD; open or update PR"]
     PR --> HUMAN{"human review"}

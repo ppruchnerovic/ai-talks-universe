@@ -861,12 +861,13 @@ talks it already has. To redo one, delete its file first. Afterwards rerun
 `sync_catalog.py` (to inline transcripts into the markdown) and
 `build_index.py`, and commit.
 
-The `Refresh the catalogue` workflow re-enumerates weekly and **opens a pull
-request** rather than committing to `main`. It deliberately does not attempt
-transcripts, because YouTube blocks GitHub's IP ranges outright. `--source
-supadata` is the one route that would work from CI, since it never touches the
-runner's IP — it is not wired into the workflow because that would spend
-credits on a schedule.
+The daily refresh (`tools/refresh_local.sh`, run by a systemd timer on the
+maintainer's machine) **opens a pull request** titled `chore(refresh): refresh
+the catalogue YYYY-MM-DD` rather than committing to `main`. It runs there, not
+in GitHub Actions, because YouTube blocks GitHub's IP ranges outright and the
+keys live on that machine; its transcript spend is capped by `--limit` and a
+monthly credit budget. The weekly Actions workflow that preceded it was
+removed on 2026-09-11.
 
 The review gate exists because enumeration from a runner degrades rather than
 fails: a throttled listing returns titles and durations with no uploader, and

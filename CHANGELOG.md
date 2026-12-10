@@ -101,6 +101,10 @@ session-by-session record with numbers and provenance is
   a pull request with the coverage report.
 
 ### Changed
+- `tools/refresh_local.sh` runs all ten offline suites, as CI does (it
+  skipped `test_agenda.py`); checks the `gh` login for `github.com` only, so a
+  `GH_TOKEN` next to a keyring login no longer stops the run; and titles its
+  commit and pull request `chore(refresh): refresh the catalogue <date>`.
 - Eleven 2026 talks whose uploaders turned captions off now have
   transcripts, bought with `--source supadata-generate` on 2026-12-10 (622
   credits, the maintainer's choice of 11 of 52; exact timings, `source:
