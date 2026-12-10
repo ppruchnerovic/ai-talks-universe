@@ -32,6 +32,13 @@
       "label": "Open Source Summit EU 2025",
       "year": 2025,
       "count": 287
+    },
+    {
+      "url": "https://osselcna2026.sched.com/list/descriptions/",
+      "label": "Open Source Summit + ELC NA 2026",
+      "year": 2026,
+      "count": 64,
+      "type": "videos"
     }
   ],
   "count": 711,
@@ -43,11 +50,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Lin Sun"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nCrawl, Walk, Run With Your MCP Servers - Lin Sun, solo.io\n\nYou have built your first MCP server and tested it with the MCP inspector, but it only uses stdio or streamable HTTP without HTTPS. Do you rewrite your server to add authentication and authorization, or is there a smarter way? What if you have multiple MCP servers? Can you unify them under a single virtual server without touching any of the originals? How do you deploy all of this to Kubernetes securely and reliably?\n\nIn this demo-driven session, Lin takes you from building a simple MCP server and securing it the hard way. Then she offloads authentication, authorization, and tool multiplexing to an MCP gateway. She will show how to deploy a virtual MCP server in Kubernetes and program an AI agent to call its tools, making complex setups feel effortless. By the end, you will have practical techniques to run, secure, and scale your MCP servers with confidence.",
       "published_at": "2026-06-03T18:22:26Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "-VzTB1FxMUQ": {
       "video_id": "-VzTB1FxMUQ",
@@ -134,11 +144,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Evan Rusackas"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nHow Apache Superset Reinvented (and Re-engineered) Its World of Documentation - Evan Rusackas, Preset, Inc\n\nLearn how Apache Superset, the top open-source project in Business Intelligence, re-tooled their entire world of user/admin/developer documentation.\n\nOur new Extensions architecture gave us the chance to re-imagine how we WANT our docs to work. This isn't AI-generated docs... it's using AI to re-engineer how our docs build themselves.\n\nLearn how we managed to:\n• Federate scattered readmes/wikis/etc. under one roof\n• Independently version areas for different release cycles and intents\n• Automate screenshots and content to \"keep up\" with the codebase\n• Bring API docs, React Story book, and more into a centralized interactive portal\n• Leverage AI to maintain docs... for people AND for humans\n• Syndicate content from third party sources to be the end-all-be-all of Superset documentation\n• Adding AI tools (for free!) to provide chat-based support AND learn where our docs are falling short from the result\n• Use the codebase itself to build and maintain long-tail aspects of the docs\n\nWe've learned a lot of hard lessons over the years, and we're happy to share the process, ideas, and tools we've used to take things to the next level.",
       "published_at": "2026-06-03T18:22:27Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "-oL6gQopTg8": {
       "video_id": "-oL6gQopTg8",
@@ -329,11 +342,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Mukesh Aurangabadkar",
+        "Udit Misra"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nKubernetes 2026: The New Operating System for AI & Apps - Mukesh Aurangabadkar, Spectrum & Udit Misra, Salesforce\n\nIn 2026, Kubernetes is the engine behind every modern app and AI model you use. This beginner-friendly session breaks down \"K8s\" into simple concepts, showing you how it automatically runs, scales, and repairs your software so you don’t have to. We’ll explore the 2026 essentials—from how it manages AI workloads to its role in saving companies millions in cloud costs. Whether you're a developer or just curious, you'll leave knowing exactly why Kubernetes is the most important skill to have in the cloud-native era.",
       "published_at": "2026-06-03T18:23:57Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "0zez_tv7wj8": {
       "video_id": "0zez_tv7wj8",
@@ -394,11 +411,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Henrik Rexed"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nWho You Gonna Call? Taming OpenClaw's Rogue AI Agents With OpenTelemetry and Tetragon - Henrik Rexed, Dynatrace\n\nThere's something strange in your infrastructure. Who you gonna call?\nOpenClaw , the open source AI agent formerly known as Clawdbot, then Moltbot exploded past 150,000 GitHub stars in weeks. It connects LLMs to your messaging platforms, terminal, and file system, giving AI full autonomous control. But like a Ghostbusters ghost, it wreaks havoc: $20 in tokens burned overnight to check the time, a one-click RCE (CVE-2026-25253), 21,000 exposed instances, and 341 malicious skills in the marketplace.\n\nI will straps on my proton pack to bust these ghosts with open source tools. First, the OpenClaw Observability Plugin:\n\n- an OpenTelemetry-based plugin capturing full agent lifecycle traces: request → agent turn → tool calls, with per-tool timing, token breakdowns, and error tracking. Your PKE meter for rogue AI.\n- Then, Tetragon , eBPF-powered kernel-level policies restricting file access, network connections, and process execution. The containment unit no prompt injection can escape. A live demo ties it all together: OpenClaw + observability plugin + Tetragon, with traces and security events flowing into one dashboard.\n\nWe came, we saw, we traced it.",
       "published_at": "2026-06-03T18:23:09Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "1RMloSttqUY": {
       "video_id": "1RMloSttqUY",
@@ -667,11 +687,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Andrei Pokhilko"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nWhen Your Budget Laptop Needs a Custom Kernel: A Linux Troubleshooting Adventure - Andrei Pokhilko, Komodor\n\nThis talk chronicles my journey of troubleshooting a Linux kernel issue on a budget Intel GeminiLake-based Chinese mini-laptop. What began as a simple hardware purchase escalated into a two-month deep dive into the i915 GPU driver when the display mysteriously went blank during initialization.\n\nI'll walk through the systematic troubleshooting approach: isolating the issue to the i915 driver, identifying the kernel configuration options triggering the problem, and developing a practical patch that bypasses problematic GPIO pin activation sequences. Along the way, I'll share surprising discoveries about hardware compatibility, kernel development complexity, and the limitations of AI tools when facing real-world Linux challenges.\n\nThis presentation is designed for Linux enthusiasts and IT professionals curious about kernel troubleshooting. Attendees will leave with practical knowledge about GPU driver internals, confidence that such issues are solvable without specialized expertise, and inspiration to tackle their own hardware compatibility challenges.",
       "published_at": "2026-06-03T18:23:09Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "3POvMjEEOj0": {
       "video_id": "3POvMjEEOj0",
@@ -693,11 +716,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Jennifer Mulford"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nKeynote: AI in CI/CD Without the Hype: Practical Patterns for Platform Engineers - Jennifer Mulford, Okta\n\nAI is being discussed as the next evolution of CI/CD, but much of that conversation skips over the realities faced by platform and infrastructure teams responsible for reliability, security, and trust. In practice, introducing AI into pipelines requires restraint, clear boundaries, and a strong understanding of where AI use helps and where it creates risk.\n\nThis talk focuses on practical, open-source approaches to using AI in CI/CD pipelines today. We’ll explore patterns where AI acts as a copilot: summarizing pull requests, generating test suggestions, helping engineers interpret CI failures, and enriching security signals while keeping humans firmly in control of decisions.\n\nThe session will also cover security concerns, prompt injection risks, secrets exposure, and the importance of treating AI output as untrusted input. We’ll discuss guardrails that help teams experiment safely, such as read-only workflows, explicit review steps, and self-hosted or open-source tooling that avoids sending proprietary code to third-party services.\nAttendees will leave with a clear mental model for evaluating AI use cases in their own pipelines and an understanding of the tradeoffs involved.",
       "published_at": "2026-06-03T18:23:09Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "3_40IMrnNeY": {
       "video_id": "3_40IMrnNeY",
@@ -719,11 +745,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Cameron Khorsandi",
+        "Derek Bowdle"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nThe $300 Enterprise Lab: Democratizing Infrastructure Skills With Raspberry Pis & AI Agents - Derek Bowdle, RTX & Cameron Khorsandi, SAP\n\nLearning to architect robust cloud infrastructure often comes with high barriers: expensive monthly cloud bills and a lack of access to senior mentorship. How can we train the next generation of SREs and Platform Engineers without financial gatekeeping? This session explores a novel pedagogical approach: combining the physicality of a Raspberry Pi \"Micro-Data Center\" with the instructional power of AI coding assistants.\n\nWe will demonstrate how to use low-cost edge hardware to make abstract concepts (clustering, database sharding, and network security) physically tangible. We will then show how to utilize LLM-based chatbots to act as real-time \"Senior Architects,\" guiding learners through complex configuration and troubleshooting tasks that usually require years of experience to master.\n\nAttendees will leave with:\n\n- A blueprint for building a low-cost, enterprise-grade learning lab.\n\n- Strategies for using AI agents to accelerate learning in Kubernetes, networking, and security.\n\n- A method to simulate \"Catastrophic Failure\" (e.g., pulling a plug) to learn resilience safely.",
       "published_at": "2026-06-03T18:23:57Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "3iFB1bJLqjA": {
       "video_id": "3iFB1bJLqjA",
@@ -745,11 +775,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Deborah Dahl"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nNext Steps in Multi-agent Systems - Deborah Dahl, Conversational Technologies\n\nSpecial-purpose agentic systems can access proprietary enterprise information or private user information, such as financial, health, or employment data, that isn’t available to large public LLMs. But, by their nature, specialized agents are limited to specialized knowledge. However, more complex applications can be composed of several collaborating agents, each with a specific expertise.\n\nManual integration of information from several agents by users is possible, but time-consuming and clumsy, and the agents wouldn’t benefit from each other’s knowledge. A better approach would be for agents to converse directly with each other. A standard messaging protocol would enable independent agents to converse and collaborate on tasks.\n\nThis presentation will outline two protocols that enable multi-agent systems to collaborate. The first is the Linux Foundation’s Agent-to-Agent protocol, and the second is the Linux Foundation AI & Data Open Voice Interoperability Initiative’s Open Floor Protocol. We will describe each protocol and explain how they complement one another with demonstrations of collaborating agents.",
       "published_at": "2026-06-03T18:24:51Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "3wj_wKaFzRc": {
       "video_id": "3wj_wKaFzRc",
@@ -823,11 +856,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Andrew Brahim"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nLeveraging GPU-accelerated Stereo Visual Inertial Odometry in PX4 Using ROS2 - Andrew Brahim, Ascend Engineering\n\nThis quick tutorial walks through the camera calibration/configuration, uxrce dds service, Isaac ROS setup, and PX4 parameters required to fuse stereo VIO in EKF2. The platform is a quadcopter with an Ark Jetson computer.",
       "published_at": "2026-06-03T18:24:51Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "4NC3gd9W1CM": {
       "video_id": "4NC3gd9W1CM",
@@ -849,11 +885,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Ezequiel Lanza"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nFrom Image To Itinerary: Multimodal Agentic Travel Planning With MCP, A2A, and BeeAI - Ezequiel Lanza, Intel\n\nPlanning a trip is a deceptively complex problem for AI, especially when the journey starts from visual context rather than text. In this session, we present a multimodal-first, local-first agentic architecture where a user uploads an image (e.g. “where is this place?”), and the system builds a travel plan from that visual input using Model Context Protocol (MCP), A2A (Agent-to-Agent), and BeeAI — all running fully locally without cloud dependencies.\n\nThe system employs a router and specialist agent pattern, where dedicated agents handle image understanding, hotel search, and flight search, each backed by MCP servers. A multimodal model extracts meaning from the image, after which the router decomposes the task and delegates work through A2A to the appropriate specialists.\n\nWe will walk-through how BeeAI manages agent lifecycles, how A2A enables explicit agent collaboration, and how MCP acts as a stable contract layer between reasoning and real-world capabilities. The focus is on practical architecture, configuration, and lessons learned, showing how to build MCP-centric, multimodal systems that remain extensible, reproducible, and maintainable as new agents and tools are added.",
       "published_at": "2026-06-03T18:23:09Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "4UfndcKtEno": {
       "video_id": "4UfndcKtEno",
@@ -1096,11 +1135,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Ashley Wolf"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nScaling Your OSPO With Agents and Automation: Lessons From GitHub's Open Source Program - Ashley Wolf, GitHub\n\nAs open source adoption grows, the role of the OSPO expands with it. At GitHub, we saw an opportunity to scale our capabilities by automating the repetitive work—like checklists, scans, reports, and audits—that every program office handles.\n\nIn this session, I’ll outline how we evaluated AI agents to handle the heavy lifting of data gathering and analysis. We’ll look at practical use cases for automating OSPO activities like review, compliance, reporting, including dependency analysis and license detection, using data from sources like ClearlyDefined and OpenSSF Scorecard.\n\nJoin me as we explore the patterns that worked, the surprises we encountered, and how these workflows provide a comprehensive view of project health for OSPOs. You’ll leave with a framework for applying AI, agents, agentic workflows to your own OSPO’s challenges, helping you scale your operations efficiently across the entire open source lifecycle.",
       "published_at": "2026-06-03T18:24:51Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "6L36RkL8EhI": {
       "video_id": "6L36RkL8EhI",
@@ -1239,11 +1281,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Socheat Sou",
+        "Prajakta Kashalkar-Joshi"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nLightning Talk: Artifacts That Explain Themselves: Build Metadata in Practice - Socheat Sou & Prajakta Kashalkar-Joshi, IBM\n\nIt's common practice to include the Git commit hash in a container image label to serve as a reference, but are you using container labels (and artifact metadata) to their full potential? By embedding metadata into your artifacts you expand your GitOps capabilities. Implement a simple build-cache-like mechanism when building your artifacts, generate robust changelogs across your multi-repo product, or provide better transparency to your security team for their audits and reports. It's even possible to perform Git Bisect-like problem determination between built images. While this talk will explore real-world examples using container images as portable sources of truth, these concepts can be applied anywhere it's possible to add additional metadata to built artifacts.",
       "published_at": "2026-06-03T18:23:57Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:16+00:00"
+      "tags": []
     },
     "75t6M-SVWxo": {
       "video_id": "75t6M-SVWxo",
@@ -1343,11 +1389,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Saravanan Sekar"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nTurning the Ignition on Safety: Zephyr RTOS in Automotive Compliance - Saravanan Sekar, Linumiz\n\nEmbedded Automotive RTOS (Real-Time Operating Systems) must meet stringent requirements for safety, reliability, and security, primarily governed by the ISO 26262 standard, which details ASIL (Automotive Safety Integrity Level) requirements.\n\nThis talk covers the Zephyr RTOS complies with key functional needs, including minimal latency, high determinism, efficient memory management, and robust multitasking capabilities to handle critical tasks. Currently, the project is actively moving toward greater alignment with the needs of the automotive industry, with specific plans outlined.",
       "published_at": "2026-06-03T18:24:51Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "7qlGQReMCoQ": {
       "video_id": "7qlGQReMCoQ",
@@ -1395,11 +1444,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Kevin Hannon"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nBeing a Maintainer in the Age of LLM Mania - Kevin Hannon, Red Hat\n\nAI is all around us. In this talk, I will discuss ways maintainers can also leverage AI to combat AI slop, improve maintainer experience and avoid burnout. I will mention my experience on using AI to aide in development of Kubernetes features, maintaining testing environments and providing a good experience for users of AI assistants.\n\nAI, for better or worse, is here to stay and maintainers should embrace the tools to aide development. In this talk, I will highlight using AI pull request review tools, creating AGENTS.md to streamline dev experience of using tools, leveraging the tools to do those cleanups you know are needed but nobody wants to do and mention ways your project can better support AI tooling.",
       "published_at": "2026-06-03T18:23:57Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "89PYKDVYHzk": {
       "video_id": "89PYKDVYHzk",
@@ -1616,11 +1668,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Mihir Vora"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nThe Probabilistic Pipeline: From Green To Safe - Mihir Vora, Capital One\n\nCI/CD has trained us to trust one signal: green means go. But modern systems don't fail in binary. A one-line UI tweak can trigger a 45-minute test marathon, while a risky change can go green and still take production down. The issue isn't \"bad pipelines\" - it's that pass/fail is no longer a reliable proxy for safe.\n\nIn this talk I introduce the Probabilistic Pipeline: shipping as risk management, not static gating. The pipeline produces a per-change risk/confidence score from signals you already have: diff blast radius, service criticality, incident hotspots, flaky tests, dependency/config deltas, and real-time system health (delivery events + telemetry). That score routes changes through adaptive lanes - Fast, Standard, Hardened - so low-risk work gets lightweight checks + automated canaries, while higher-risk work earns deeper validation, safer rollout, and tighter oversight.\n\nYou'll leave with a reference architecture, a concrete example and guardrails that keep trust: explainable scores, deterministic security/compliance hard floors, and a feedback loop that learns from outcomes. No ML background required - this is about practical delivery design.",
       "published_at": "2026-06-03T18:23:09Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "APtgFyU1mYA": {
       "video_id": "APtgFyU1mYA",
@@ -1837,11 +1892,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Chloe Zhu"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nUsing Embedded Linux for Autonomous Robot Control - Chloe Zhu, The Admissions Authority\n\nThe NAO robotics platform has been around for some time, originally developed by Aldebaran and SoftBank, and now by Maxtronics. Its OpenNAO operating system is based on the Gentoo embedded Linux OS, and uses the NAOqi API for autonomous robot control. We also used the OpenCV computer vision library as part of our open source software stack to program our NAO humanoid robot.\n\nIn this talk, I will present our work to engineer an autonomous behavior system that fuses real-time vision detection with motion planning and closed-loop control. We implemented a perception-to-action pipeline using NAOqi, OpenCV, and camera and motion calibration to detect targets, estimate relative pose, and drive head movement, walking, and task actions through a finite-state controller. We designed the system for robust target search, alignment, and approach under real hardware constraints. I will present a summary of our work, our results from participation in a robot golf tournament, and some thoughts on using open source to develop next-generation robotics platforms.",
       "published_at": "2026-06-03T18:15:08Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "C4mqN_ByOA8": {
       "video_id": "C4mqN_ByOA8",
@@ -2071,11 +2129,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Brian Proffitt"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nSponsored Session: Building Community in the Age of AI - Brian Proffitt, Red Hat\n\nThe pervasive presence  of generative AI presents a paradigm shift for open source development and community building. Tools like Copilot, Claude Code, and other large language models (LLMs) are fundamentally changing how code is created, documentation is generated, and, to some extent, how contributions are onboarded and managed. In this presentation, Red Hat’s Brian Proffitt will explore the challenges and opportunities for cultivating vibrant, sustainable open source communities in this new technological landscape.\n\nBrian will examine the core questions facing maintainers and contributors: How do we foster human connection and mentorship when AI can start handling routine coding tasks? What ethical and legal frameworks must be established regarding AI-generated code contributions, licensing compliance, and attribution? Using real-world examples such as the Fedora Project, this session will delve into practical strategies for leveraging GenAI as an enabler rather than a disruptor.\nKey Takeaways:\nUse AI to accelerate developers, not replace them. Human judgment, review, and accountability remain essential.\nStay committed to open source and transparency. Transparency, collaboration, and trust matter even more in an AI world.\nKeep humans accountable for quality and compliance. AI-generated code must be reviewed for quality, security, and licensing.\nThis session is designed for open source maintainers, community managers, developers, and anyone interested in the future of collaborative software development, offering a roadmap for thriving in an AI-integrated ecosystem where the emphasis shifts from code production to collective innovation.",
       "published_at": "2026-06-03T18:23:57Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "D5v30jMUv_c": {
       "video_id": "D5v30jMUv_c",
@@ -2136,11 +2197,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Hayden Blauzvern"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nThe Architecture of Accountability: Transparency in Software - Hayden Blauzvern, Google\n\nIn the context of secure systems, \"transparency\" is often a loaded term. We will propose a precise definition: the guarantee of discoverability and auditability. Transparency is the difference between a system that merely claims to be secure and a system that provides proof of its security claims.\n\nThis session offers a high-level primer on the principles of cryptographic transparency. We will discuss how to design transparent applications and explore the tooling available to create tamper-evident systems. We will examine how this pattern has already been used, from Certificate Transparency providing auditability for web PKI, Binary Transparency securing software delivery, and Key Transparency hardening messaging applications. We will demonstrate how transparency can be applied for emerging frontiers as well, such as AI model provenance and news authenticity.\n\nFinally, we will discuss the ongoing specifications work to standardize transparency primitives and highlight opportunities to participate. Attendees will leave with a clear mental model for transparency by design, ready to build systems where accountability is a default feature, not an afterthought.",
       "published_at": "2026-06-03T18:23:10Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "DJ_bRgwu9UE": {
       "video_id": "DJ_bRgwu9UE",
@@ -2279,11 +2343,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Yihua Cheng",
+        "Ziwen Ning"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nScaling LLM Inference With Tiered Caching: Extending LMCache With Amazon SageMaker HyperPod - Yihua Cheng, Tensormesh, Inc. & Ziwen Ning\n\nLMCache supports tiered KV caching with CPU memory offloading, extending inference beyond GPU memory limits. But what happens when local CPU memory isn't enough? This session introduces the next tier: offloading KV cache to Amazon SageMaker HyperPod managed storage, expanding cache capacity for large-scale LLM inference.\n\nWe'll cover the technical design of the SageMaker HyperPod connector contribution to LMCache. Hot entries stay in GPU memory, warm entries spill to CPU memory, and cold entries persist to HyperPod's managed storage. This three-tier architecture lets organizations cache far more context than local resources allow, reducing redundant computation for repeated prompts and long-context scenarios.\n\nThe session demonstrates the integration in action, showing cache hit rates, latency across tiers, and how the connector handles transitions between local and remote storage. We'll discuss key engineering decisions, including async prefetching and failure handling.\n\nAttendees will leave with practical knowledge of how managed cloud storage can extend open source caching frameworks for LLM inference infrastructure.",
       "published_at": "2026-06-03T18:23:10Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "FJJLBTa8KSs": {
       "video_id": "FJJLBTa8KSs",
@@ -2396,11 +2464,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Anurag Sinha"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nKeynote: UCP: The Evolution of an Open Standard for Agentic Commerce - Anurag Sinha, Senior Staff Software Engineer & Manager, Google\n\nThe commerce landscape is undergoing a fundamental shift from a \"click-to-buy\" web to an \"intent-to-execute\" agentic ecosystem. At the center of this transformation is the Universal Commerce Protocol (UCP), an open-source standard designed to eliminate fragmentation between AI surfaces and merchant platforms.\n\nThis session provides a deep dive into UCP's foundational architecture, exploring its core primitives and its unique capability-based system that allows AI agents to interact seamlessly with diverse retail backends. We will trace the journey of the protocol from its initial launch to its current state, highlighting key milestones in its technical evolution—including expanded support for diverse transport layers and its integration into major AI-native environments.Beyond the technical specifications, the talk will examine the real-world impact of UCP: how it is lowering the barrier to entry for smaller retailers, decentralizing commerce, and enabling a more fluid, secure, and interoperable future for global trade.\n\nAttendees will gain a clear understanding of how this evolving standard is becoming the connective tissue for the next generation of digital transactions.",
       "published_at": "2026-06-03T18:24:51Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "FqHQFzt3uNY": {
       "video_id": "FqHQFzt3uNY",
@@ -2708,11 +2779,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Tracy Ragan"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/CDF Town Hall - Moderated by Tracy Ragan, DeployHub, Inc.\n\nCDF Town Hall - Moderated by Tracy Ragan, DeployHub, Inc.\n\nGrab your lunch and join the Continuous Delivery Foundation community for an open Town Hall discussion focused on the future of software delivery, AI-enabled automation, DevSecOps, and software supply chain security. This interactive session brings together maintainers, end users, platform engineers, security leaders, and open-source contributors to discuss emerging challenges and opportunities shaping the modern software factory. Your voice matters. Come and be heard.",
       "published_at": "2026-06-03T18:23:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "I6DGtBOcy-U": {
       "video_id": "I6DGtBOcy-U",
@@ -2799,11 +2873,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Sachin Garg",
+        "Sameeksha Garg"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nLightning Talk: Simple Yet Scalable MLOps: Bridging the Gap Between Data Science and CI/CD - Sachin Garg, NavankurIT; Sameeksha Garg, Carnegie Mellon University\n\nThe transition of Machine Learning (ML) models from experimental notebooks to reliable production environments often reveals a significant disconnect between Data Scientists and Infrastructure/Operations teams. While traditional DevOps has mastered code delivery, the unique \"state\" of ML—comprising both code and massive datasets—requires a specialized evolution: MLOps. This session provides a practical roadmap for building a simple yet highly scalable CI/CD pipeline using a purely open-source stack.\n\nWe begin by addressing the critical challenge of Model Reproducibility. Standard version control systems like Git excel at managing algorithms but fail when handling the 500MB weights or multi-gigabyte training sets typical of modern ML. Our proposed architecture integrates DVC (Data Version Control) to version-control data alongside source code, ensuring that every deployment is fully traceable and repeatable.",
       "published_at": "2026-06-03T18:22:26Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "IOt2l_VkjC8": {
       "video_id": "IOt2l_VkjC8",
@@ -3044,11 +3122,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Rohit John Varghese"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nKeynote: Where AI Meets the Physical World: The Robot MCP Ecosystem as an Open Bridge Between AI and Robotics - Rohit John Varghese, Director of Systems Engineering and Product, Contoro Robotics",
       "published_at": "2026-06-03T18:22:28Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "Ktby6XR3xII": {
       "video_id": "Ktby6XR3xII",
@@ -3369,11 +3450,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Clyde Seepersad",
+        "Anna Hermansen"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nThe Technical Talent Market in 2026: How Decision-makers Are (really) Hiring and Training for AI - Anna Hermansen & Clyde Seepersad, The Linux Foundation\n\nIn its fourth year, the State of Tech Talent report is now a landmark in the Linux Foundation’s research program. The report provides key insights for employers and practitioners to gain a realistic understanding of the talent landscape as it flexes to meet technical priorities for the current and upcoming years. The 2026 study, which will go live at Open Source Summit North America, examines the survey’s findings on which skills are truly influencing hiring decisions, what current hiring and skilling expectations are, and how AI and emerging technologies are impacting roles and career paths.\n\nIn this fireside chat, Anna Hermansen from LF Research and Clyde Seepersad from LF Education will discuss the survey findings from the wider perspective of their work and communities. Anna will review how recent LF research on AI, cloud native, and the Cyber Resiliency Act provides added insight into the tech talent market, and Clyde will lend his training expertise as SVP and general manager of the Linux Foundation’s education program. Both aim to provide wider context to frame the survey findings and distill for audience members the key takeaways to prepare for talent needs this year.",
       "published_at": "2026-06-03T18:24:51Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "NJ-Ju7aFScg": {
       "video_id": "NJ-Ju7aFScg",
@@ -3720,11 +3805,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Arnaud Le Hors"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nMOT: A Tool To Fight Open-washing in AI - Arnaud Le Hors, IBM\n\nMany models referred to as \"open source\" are distributed under restrictive licenses and fail to include the necessary information to actually qualify as open source. Just because a model is on HuggingFace does not mean it is open source.\n\nSeveral attempts have been made to provide a definition of what \"open source AI\" ought to be but we now have a tool that can help: the Model Openness Tool (MOT).\n\nThe MOT was developed by the Generative AI Commons as an implementation of the Model Openness Framework (MOF) to provide model producers and consumers with a practical way to assess how open a model really is. This session will introduce attendees to the MOT and include a demo showing how it can be used along with Hugging Face and GitHub to provide greater understanding of which models are really open.",
       "published_at": "2026-06-03T18:23:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:17+00:00"
+      "tags": []
     },
     "PNZmegl63hM": {
       "video_id": "PNZmegl63hM",
@@ -3993,11 +4081,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Madelyn Olson",
+        "Jacob Murphy"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nWhen Similar Is Good Enough: Rethinking Caching for AI - Madelyn Olson, Valkey & Jacob Murphy, Google Cloud\n\nCaching has traditionally relied on exact matches: the same input produces the same cached output. AI systems challenge this assumption by introducing semantic similarity — requests that are different on the surface but equivalent in meaning. This talk explores how caching is evolving to support AI workloads, from classical key-value strategies to semantic caching using vector search. We'll walk through a practical architecture that layers exact and semantic caches in front of an expensive model and demonstrate how hybrid caching can reduce cost and latency. This talk will explore multiple open-source systems, such as OpenSearch and Valkey, and discuss the tradeoffs that they provide and when they matter.",
       "published_at": "2026-06-03T18:15:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "SE--M33HmZU": {
       "video_id": "SE--M33HmZU",
@@ -4032,11 +4124,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Robin Bender Ginn"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nKeynote: Free to Use, Not Free to Run: Reinventing Package Registries - Robin Bender Ginn, Executive Director, OpenJS Foundation\n\nThe package registries that distribute software across every major open source language ecosystem, from Python and Rust to JavaScript, Java, PHP, and beyond, will collectively serve over 10 trillion downloads in 2026, all of them free. But the infrastructure behind those downloads has never been free, and the small number of donors and volunteers quietly absorbing those costs can no longer keep pace with AI-driven demand and machine-scale supply chain attacks. In response, registry leaders have formally convened under the Linux Foundation to reinvent the model through the newly formed Sustaining Package Registries Working Group. This keynote explains what's breaking, what's changing, and what it means for every organization that builds on open source.",
       "published_at": "2026-06-03T18:16:02Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "SXBUv_I_Bfc": {
       "video_id": "SXBUv_I_Bfc",
@@ -4201,11 +4296,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Angelina Vu",
+        "Karissa Sanchez"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nIntroduction To the Linux Boot Process - Angelina Vu & Karissa Sanchez, Microsoft\n\nFrom the moment you press the power button to the instant the login prompt appears, a complex sequence of events happens behind the scenes to get your Linux system up and running. This talk aims to demystify the Linux boot process through a deep dive into each stage.\nStarting from the role of system firmware, we compare legacy BIOS with modern UEFI and see why there has been a shift to UEFI. From there, we move on to the bootloader stage, discussing its function in loading the kernel and passing control over to it. Using GRUB as an example, we show how to view and customize bootloader configurations. Next, we explore the kernel initialization stage, including the role of initrd/initramfs, how the real root filesystem is mounted, and how the kernel initializes essential system components and launches the first userspace process. From there, control transitions to the init system. We examine SysVinit and its more modern alternative, systemd, and their roles in bringing the rest of the system online.\nFinally, we cover practical debugging techniques, such as viewing boot logs, analyzing boot performance, optimizing boot up time, and improving security with features like Secure Boot.",
       "published_at": "2026-06-03T18:15:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "ULNpaeLJjvY": {
       "video_id": "ULNpaeLJjvY",
@@ -4227,11 +4326,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Tejas Chopra"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nHeadroom: A Context Optimization Layer for LLM Applications - Tejas Chopra, Netflix, Inc.\n\nLLM tokens are expensive. With context windows expanding to 200K+ tokens, a single API call can cost several dollars & in production systems handling thousands of requests, these costs compound quickly.\nMost optimization efforts focus on model selection or prompt engineering, but the context itself often contains massive redundancy.\n\nHeadroom is an open-source Python library (https://github.com/chopratejas/headroom) that sits between your application and your LLM provider, transparently optimizing context before it reaches the model.\nThe core insight is simple: LLM contexts—especially in agentic workflows—are filled with repetitive tool outputs, verbose JSON arrays, and boilerplate that consumes tokens without adding proportional value\n\nHeadroom introduces novel concepts such as reversible compression, cache aligners, compression routers, and even persistent memory\n\nReal-world results:\n- 50-90% token reduction on typical agentic workloads\n- Drop-in integrations for LangChain, OpenAI, Anthropic, and any OpenAI-compatible provider\n- Zero code changes required when using the proxy server",
       "published_at": "2026-06-03T18:16:03Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "UeenlJq3nXY": {
       "video_id": "UeenlJq3nXY",
@@ -4318,11 +4420,16 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Bohyun Choi",
+        "Woobin Hwang",
+        "TaeJi Kim"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nTroubleshooting Like a Senior on Day 1: ReAct Agents With Real-Time Cluster Evidence - Bohyun Choi, UCLIX; Woobin Hwang, NEOWIZ Partners; TaeJi Kim, Bungaejangter Inc\n\nIf a production incident hits on your first day, can you debug it? Or if you are a senior engineer, do you find it impossible to download your years of debugging intuition into a new hire’s head?\nKubernetes troubleshooting often depends on undocumented decision paths: where to look first, which signals to trust, and how to turn a sea of logs into a testable hypothesis.\n\nIn this talk, we introduce KUBE-RCA, an open-source incident assistant that plugs into your preferred external LLM and provides real-time cluster evidence (metrics, logs, events) as structured context. Using a ReAct loop, the agent proposes hypotheses, runs an allowlisted set of read-only commands/queries, ties each claim back to evidence, and publishes a concise RCA draft directly to your team channel.\n\nWe’ll share the design decisions behind our guardrailed execution loop and how we encode SRE intuition into prompts and checks. You’ll walk away with an understanding of how to make incident response more systematic. So engineers of any tenure can resolve issues faster, with less senior interruption.",
       "published_at": "2026-06-03T18:23:58Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "V-B8CIvgtNg": {
       "video_id": "V-B8CIvgtNg",
@@ -4370,11 +4477,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Akihiro Suda"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nLightning Talk: Alcoholless: Lightweight Security Sandbox for Homebrew, AI Agents, Etc. - Akihiro Suda, NTT\n\nThis presentation introduces \"Alcoholless\" Homebrew, which protects macOS hosts from potential malicious Homebrew packages by running Homebrew with a separate user account. A command running with this tool is only allowed to read and write its current directory.\n\nWhile Alcoholless puts focus on Homebrew, it is also applicable to other package managers such as `pip install`, `npm install`, and `go install`. Aside from package management, it is even useful for running AI coding agents that may potentially execute harmful commands.\n\nAlcoholless is also an attempt to reexamine the necessity of Linux-style containers that emerged in this century. It just utilizes 1990s' commands (`su`, `sudo`, `rsync`) and the macOS equivalent of `useradd` to implement container-like environments, without extending the XNU kernel to support Linux-style container syscalls.\n\nRepository: https://github.com/AkihiroSuda/alcless",
       "published_at": "2026-06-03T18:23:58Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "VJL7Hf1ROkc": {
       "video_id": "VJL7Hf1ROkc",
@@ -4396,11 +4506,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Navid Emamdoost"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nHardening QEMU With Self-Correcting Fuzzing Pipelines - Navid Emamdoost, Google\n\nThis session explores a dual-phase strategy for hardening the QEMU Virtual Machine Monitor (VMM) through advanced fuzzing and AI-driven automation. We begin by detailing a manual hardening effort that expanded QEMU’s testing surface from 18 to 60 active targets, increasing device line coverage by more than 30%. While effective, manual target creation is a resource-intensive process that struggles to scale across the hundreds of virtualized devices supported by QEMU.\n\nTo address these scaling challenges, we introduce an AI-driven agentic pipeline designed to automate the generation and validation of fuzzing targets. This system leverages Large Language Models (LLMs) to analyze device source code and memory regions, generating candidate C++ targets for the QEMU fuzzing engine.\n\nWe will discuss the implementation of a self-correcting feedback loop where the agent captures compilation and runtime errors to iteratively refine its output until a stable target is produced. Attendees will see how this approach aims to reach 80% device line coverage by automating the remaining hardware targets that currently lack dedicated fuzzing.",
       "published_at": "2026-06-03T18:19:26Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "VMTjNRlpINA": {
       "video_id": "VMTjNRlpINA",
@@ -4461,11 +4574,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Stephen Chin"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nConnecting the Dots With Context Graphs - Stephen Chin, Neo4j\n\nAI systems need more than intelligence; they need context that persists. Without it, even strong models can misinterpret information, lose decision rationale, or repeat the same mistakes. Context Graphs have emerged as a practical pattern for agentic AI: a living graph that captures not only what was retrieved or known, but how context led to actions through tool calls, constraints, policies, and outcomes, stitched across entities and time so precedent becomes searchable.\n\nThis talk explores context engineering as the discipline of designing that context layer, and shows how context graphs complement retrieval by enabling multi-hop, structured context assembly (building on GraphRAG-style hierarchical summaries) while improving explainability and evaluation. Attendees will leave with a practical understanding of how to build context pipelines that combine contextual retrieval with persistent memory and provenance, and why context graphs are becoming central to trustworthy, enterprise-ready AI systems.",
       "published_at": "2026-06-03T18:16:03Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "Vptz9iBQohA": {
       "video_id": "Vptz9iBQohA",
@@ -4487,11 +4603,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Chris Arges"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nAutomating Linux Kernel Crash Analysis With LLMs - Chris Arges, Cloudflare\n\nThis talk explores using Large Language Models (LLMs) to automate Linux kernel crashdump analysis at scale. At Cloudflare, we operate Linux across hundreds of thousands of servers. At this scale, kernel crashes are inevitable.\n\nTypical crash analysis requires deep kernel expertise and significant time investment, slowing down time to resolution.\nI'll share our journey building an LLM-powered agent that performs initial crash analysis autonomously. First, I'll cover our infrastructure for collecting and managing crashdumps across our fleet. Then I'll explain crashdump analysis fundamentals: using the crash utility, interpreting stack traces, identifying common failure patterns, and correlating crashes with kernel subsystems.\n\nThis talk focuses on teaching an LLM agent to replicate expert analysis workflows. I'll show how we structured prompts and created skills. I'll show examples of the agent analyzing real crashes.",
       "published_at": "2026-06-03T18:19:29Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "W8Ww_i8wj7I": {
       "video_id": "W8Ww_i8wj7I",
@@ -4552,11 +4671,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Alireza Rahmani"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nQuantum Computing for AI Engineers: Foundations, Limits, and Future Possibilities - Alireza Rahmani, Red Hat\n\nQuantum computing is often described as the next frontier of computation, but for most engineers, it remains abstract and disconnected from practical systems such as AI and distributed infrastructure.\n\nThis session introduces the fundamentals of quantum computing in clear, accessible terms. We will explain core concepts such as qubits, superposition, and entanglement without heavy mathematics, and compare them to classical computing models used in today’s AI workloads.\n\nWe will then explore realistic intersections between quantum computing and AI, including optimization problems, simulation, and potential long-term impacts on edge and cloud architectures. The session will also briefly review open source quantum development toolkits and how engineers can begin experimenting today.\n\nAttendees will leave with a grounded understanding of what quantum computing can and cannot do, and how it may influence the future of AI systems.",
       "published_at": "2026-06-03T18:23:59Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "WQm_JLhUsqM": {
       "video_id": "WQm_JLhUsqM",
@@ -4643,11 +4765,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Nicky Pike"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nSponsored Session: When Your AI Agent Has Keys to Production: Governance Patterns for Autonomous Development - Nicky Pike, Coder\n\nYour AI agents can read your code, call external APIs, and hold credentials to production. Your security controls assume they're either a human or a deterministic app. They're neither.\n\nI'll walk through the patterns enterprise teams are actually using to deploy coding agents without getting burned: workspace isolation, network egress controls, model gateways, and credentials that die when the workspace dies.\nReal incidents. Real deployments. No hand-waving about what might work someday.",
       "published_at": "2026-06-03T18:23:58Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "XHzaThp-i38": {
       "video_id": "XHzaThp-i38",
@@ -4734,11 +4859,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Ryo Sugahara"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nLightning Talk: Why Don't AI Technologies and CI/CD Pipelines Get Along? - Ryo Sugahara, NTT DATA GROUP Corporation\n\nAI technologies are fundamentally transforming the landscape of IT system development. While they are increasingly applied across a wide range of development tasks, their potential remains largely untapped within CI/CD pipelines.\n\nI have personally experimented with applying AI technologies to CI/CD pipelines in an effort to build more effective and intelligent workflows. However, these attempts did not lead to the expected results. This experience raises an important question: why is the integration of AI technologies into CI/CD pipelines so challenging?\n\nIn this session, I will explore the practical and conceptual barriers encountered when applying AI technologies to CI/CD pipelines, and examine the underlying reasons behind their apparent lack of compatibility, drawing on firsthand experience. This exploration is still a work in progress. Rather than presenting a success story, this session aims to frame the problem clearly and honestly.\n\nAlso, by raising key questions and sharing lessons learned from failed attempts, this session seeks to encourage broader discussion and invite more practitioners to engage with this challenge and collaboratively explore possible paths forward.",
       "published_at": "2026-06-03T18:23:14Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "XgOPYzj1sIo": {
       "video_id": "XgOPYzj1sIo",
@@ -4786,11 +4914,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Madelyn Olson",
+        "Jacob Murphy"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nKeynote: How Maintainers Can Build Their Way Through the AI Flood - Madelyn Olson, Valkey Project Maintainer and Principal Engineer, AWS & Jacob Murphy, Valkey Project Maintainer and Software Engineer, Google\n\nAs the cost of generating code continues to decline, open source projects face a transformative shift in the nature of maintainership. The sheer volume of AI contributions – often characterized as \"slop\" – can easily overwhelm human reviewers. This keynote addresses the current state of development workflows by moving past AI hype toward a pragmatic, optimistic path for project sustainability. Developers need AI implementations that raise engineering standards now while projects anticipate advanced, industry-wide AI agents. \n\nAI enables maintainers to become more dogmatic about contribution quality. While asking a contributor for a complete refactor or exhaustive testing might have historically been viewed as an unreasonable barrier to entry, it is now a baseline expectation that AI can assist a contributor in meeting within minutes. High-validation requirements are framed not as hurdles, but as necessary filters to maintain a neat, efficient, and microsecond-optimized keyspace.\n\nDrawing from two real-world implementations within the Valkey project for both security and backporting, this keynote will outline how AI agents are being used to combat maintainer burnout by automating tedious, time-intensive tasks now. The keynote will demo use cases for these intelligent bots that handle both 1) “provenance guard” security functions and 2) complex backporting and Continuous Integration (CI) testing across the project. These AI tools save engineers significant hours of manual labor each week while keeping humans in the loop for final sign-offs.\n\nAn important point that will be emphasized in the keynote: while AI excels at offloading labor, it cannot produce clarity or define a project's vision. The community remains the sole entity responsible for the strategic direction and soul of a project. Strategic thinking must not be externalized to models; instead, human-led governance must remain the primary source of long-term project trajectory.\n\nKey Takeaways:\nRaising the Bar: The lower cost of code necessitates higher standards for tests and validation to prevent the influx of low-quality submissions.\nAgents as Guards and Guardrails: AI tools serve as the first line of defense in PR reviews, automating the routine labor of version maintenance and standard enforcement.\nIntentional Governance: AI acts as a tool for execution, but clarity and project vision must remain entirely human-led and community-driven.",
       "published_at": "2026-06-03T18:16:03Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "XkpJsAAgNZI": {
       "video_id": "XkpJsAAgNZI",
@@ -4903,11 +5035,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Jake Pineda"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nSponsored Session: Cloud Native AI: From Conformance to Production - Jake Pineda, CNCF\n\nImplementing a cloud-native AI stack often leads to operational and security issues. This session will provide attendees with an analysis of production-ready Cloud Native AI stacks, integrating community insights and the latest Cloud Native AI Conformance guidelines. We will showcase practical implementation methods through reference architectures and key projects, and define key metrics for benchmarking Cloud Native AI environments against established community standards.",
       "published_at": "2026-06-03T18:19:28Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "YbeoS9Nsm34": {
       "video_id": "YbeoS9Nsm34",
@@ -5137,11 +5272,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Bas Alberts"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nHow GitHub Secures Open Source - Bas Alberts, GitHub\n\nUncover valuable insights into how GitHub secures the open-source software we all depend on, with real-world examples from the GitHub Security Lab, which uncovered 1,000+ vulnerabilities and was credited with 700+ CVEs over four years. Securing open-source software is critical because it underpins much of today’s digital infrastructure, and vulnerabilities in widely used components can create significant risks across entire software ecosystems.\n\nThis session will provide the latest updates on how GitHub enhances various elements of the Secure Software Development Life Cycle (SSDLC), leveraging the driving forces of Artificial Intelligence (AI), Developer Experience (DevEx), and community collaboration to secure open source. We will explore best practices in software security, including code scanning, secrets hygiene, dependency management, automation, and enhancing security awareness through gamification. The audience will gain a deep understanding of industry-leading initiatives and lessons learned from our experience in today's rapidly changing landscape.",
       "published_at": "2026-06-03T18:15:11Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "ZrCNQjRpIGw": {
       "video_id": "ZrCNQjRpIGw",
@@ -5358,11 +5496,18 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Stephen Chin",
+        "Libby Clark",
+        "Lin Sun",
+        "Jakub Kuderski",
+        "Deepyaman Datta"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nKeynote Panel: From Repo to Rocketship: How Open Source Foundations Supercharge AI Ecosystems - Deepyaman Datta, Open Source Maintainer; Jakub Kuderski, AMD; Libby Clark, AWS; Lin Sun, Solo.io; Stephen Chin, Neo4j\n\nAI infrastructure is moving faster than any single company can sustainably steward: data formats, vector search, orchestration, inference, evaluation, and agent interoperability all need to evolve in the open to win broad adoption. This panel explores why neutral open source foundations matter for the next decade of AI, and how foundation-backed governance turns promising projects into durable ecosystems.\n\nTopics include how open governance reduces fragmentation and vendor lock-in, why trademarks and clear contribution rules accelerate enterprise adoption, how graduated lifecycle models signal maturity, and how interoperability standards unlock composability across tools and platforms. Panelists will share practical lessons on scaling contributor communities, balancing commercial incentives with community trust, and using foundation structures to create long-term technical roadmaps that outlive any single hype cycle. The audience will leave with concrete patterns for launching, donating, or growing AI projects under a foundation, and for building ecosystems that are both innovative and production-ready.",
       "published_at": "2026-06-03T18:22:28Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "aioAmZHOCWA": {
       "video_id": "aioAmZHOCWA",
@@ -5774,11 +5919,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Cong Wang",
+        "Yusheng Zheng"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nFork, Explore, Commit: Linux Primitives for AI Agents Exploration - Cong Wang, Multikernel Technologies & Yusheng Zheng, eunomia-bpf\n\nAI agents don’t execute a single path, they explore many. They try different code changes, commands, or configurations in parallel, then keep the one that works. Today, running this safely on Linux requires fragile combinations of temp directories, git tricks, containers, or VM snapshots.\n\nThis talk introduces branch contexts, a new Linux execution model built for AI agents. A branch context gives each exploration path an isolated, copy-on-write filesystem and coordinated process group, with a simple lifecycle: fork, explore, commit or abort. The first successful branch commits atomically; all others are automatically invalidated.\n\nWe present two Linux implementations: BranchFS, a FUSE-based branching filesystem with O(1) branch creation and atomic commit without root privileges, and branch(), a proposed Linux syscall that composes filesystem branching, namespaces, and process lifecycle management into a single atomic operation.\n\nWe’ll explain why existing Linux mechanisms fall short for agent workloads and how fork/explore/commit semantics fit naturally into the future of Linux process and filesystem design.",
       "published_at": "2026-06-03T18:19:28Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "dermEhoAu1I": {
       "video_id": "dermEhoAu1I",
@@ -5930,11 +6079,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Mithil Patel"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nZero Trust AI Agents: Securing MCP in Private Kubernetes Networks - Mithil Patel, Equinix\n\nThe transition from passive RAG to autonomous agentic workflows forces a dangerous trade-off: to be useful, agents need access; to be safe, they need restrictions. Giving a non-deterministic LLM distinct permissions to your Kubernetes cluster is a security nightmare, yet agentic tool execution demands real-world access to be effective.\n\nThis session introduces a battle-tested architecture for Zero Trust Agents. We will demonstrate how to secure Model Context Protocol (MCP) servers within private networks, replacing risky static credentials with a dynamic control plane that enforces strict safety guardrails.\n\nAttendees will learn:\n\nIdentity for Autonomy: How to integrate OpenBao (OpenSSF) to issue Just-In-Time (JIT) credentials, ensuring agents only hold permissions during active tool use.\n\nBounding Agency: Implementing \"Read/Write Separation\" at the protocol level, preventing stochastic errors or misinterpretations from causing deterministic outages.\n\nSecure Orchestration: A blueprint for deploying MCP servers as secure bridges between AI reasoning and internal infrastructure.\n\nStop building toys. Learn how to deploy autonomous systems that your security team will actually approve.",
       "published_at": "2026-06-03T18:15:12Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "fbHPsQ6voIA": {
       "video_id": "fbHPsQ6voIA",
@@ -5943,11 +6095,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Shubhang Kaushik"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nThe Hidden Cost of Sleep: How Scheduler Wakeup Latency Impacts High-Throughput AI Inference - Shubhang Kaushik, Ampere Computing\n\nAs a Linux Kernel Developer at Ampere Computing, I focus on optimizing the scheduler for high-density ARM64 systems. My work culminates in a patch merged for the Linux 7.0 release that refines avg_idle tracking a critical metric the scheduler uses to decide how long to search for an idle CPU before giving up. In my session \"The Hidden Cost of Sleep\", I will break down the try_to_wake_up() path to show how even minor inaccuracies in idle-time accounting lead to poor CPU selection and increased cache misses. \n\nI’ll explain how my Linux 7.0 optimizations [commit\n36ae1c45b2cede] specifically reduce the 'search cost' during wakeups, directly improving the responsiveness of AI inference workloads. By sharing raw performance data and trace analysis, I’ll demonstrate why getting the wakeup path right is the only way to achieve the deterministic performance needed for autonomous AI agents and scalable trust infrastructure.",
       "published_at": "2026-06-03T18:19:28Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "fcVUfrq3L0s": {
       "video_id": "fcVUfrq3L0s",
@@ -6151,11 +6306,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Martin Hickey"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nKV-Cache Centric Inference: Building an Open Source LLM Serving Platform Around State - Martin Hickey, IBM Research\n\nWe optimize LLM inference around compute—faster kernels, better batching, smarter parallelism. But in production, the real bottleneck is state. The KV‑cache holds precomputed attention data that turns a multi‑second prefill into a sub‑second cache hit. Lose it to eviction, isolate it on one node, or route away from it, and you pay the full compute cost again for work you already did.\n\nllm-d is an open-source distributed inference platform, co-founded by Google, IBM Research, Red Hat, NVIDIA, and CoreWeave, that treats the KV‑cache as the core of the system rather than a byproduct. That enables tiered memory management—offloading KV blocks from GPU to CPU to shared storage—cross‑replica reuse so cached state computed anywhere is usable everywhere, and cache‑aware scheduling that routes requests to the replica most likely to hold their prefix.\n\nThis session walks through how llm-d and vLLM implement each layer of this stack, how they combine into a production system, and what the open‑source community can build on top. We’ll share benchmarks, Kubernetes deployment patterns, and practical guidance for operators running LLM workloads at scale.",
       "published_at": "2026-06-03T18:15:12Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "gesAdD0dqnE": {
       "video_id": "gesAdD0dqnE",
@@ -6255,11 +6413,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Alexander Shcherbakov"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nBuilding Trust in the AI Era: Agent-to-Agent Communication With DIDs and VCs - Alexander Shcherbakov, DSR Corporation\n\nAs AI moves from isolated chatbots to autonomous agent ecosystems, the \"identity problem\" becomes a critical security bottleneck. How does an agent verify the legitimacy of a requestor before executing a sensitive task? Traditional API keys are insufficient for dynamic, decentralized agent interactions.\n\nThis session explores a cutting-edge extension to the Linux Foundation A2A protocol that leverages Decentralized Identifiers (DIDs) and Verifiable Credentials (VCs) to establish high-assurance trust and bridges the gap between Decentralized Identity standards and AI, creating a secure backbone for the next generation of agent interoperability.\n\nWe will dive into the technical design of integrating OpenID for Verifiable Presentations (OID4VP) into agent communication flows. Attendees will learn how this proposed extension moves beyond static credentials to enable granular, verifiable Authentication (AuthN) and Authorization (AuthZ) for autonomous tasks. Beyond the protocol basics, we will analyze different patterns for VC presentation—comparing interactive vs. automated flows—and evaluate diverse wallet options, ranging from cloud-based agent wallets to secure edge implementations.",
       "published_at": "2026-06-03T18:24:53Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "h5libNJ2_e0": {
       "video_id": "h5libNJ2_e0",
@@ -6294,11 +6455,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Corey McGalliard",
+        "Julien Semaan"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nGitOps Gone Wild: Hardening Delivery Pipelines for the AI Era - Julien Semaan, Kubex & Corey McGalliard, Akamai\n\nGitOps promises safety and automation, but it will faithfully ship your mistakes at scale. With AI-assisted coding and emerging autonomous agents in the loop, those mistakes now move faster than humans can fully reason about their impact.\n\nThis talk dissects real-world GitOps failures where tiny configuration changes triggered outages, overly trusted pipelines amplified risk, and AI-generated patches were merged without understanding their consequences. None of these incidents were tooling failures. They were safety failures.\n\nWe’ll show how teams put guardrails back in place by enforcing policy before merge, using progressive rollouts to contain blast radius, applying Crossplane constraints to keep infrastructure changes reversible, and adding automated verification gates that catch problems before they reach production.",
       "published_at": "2026-06-03T18:16:05Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "hJOcpm-eZRQ": {
       "video_id": "hJOcpm-eZRQ",
@@ -6372,11 +6537,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Manfred Moser"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nSponsored Session: Driftless: An Open Source Agentic Reconciliation Framework Proven At Scale - Manfred Moser, Chainguard\n\nOur new software factory framework adopts the reconciliation pattern and includes numerous bots that use traditional and agentic AI eval approaches. And since we are open sourcing the framework, reliable use of your own agentic reconciliation automation at massive scale could be your future too.\n\nAt Chainguard we build and maintain over 2000 unique containers, hundreds of thousands of package versions, and hundreds of CVE patch backports. Our old event-driven architecture was complex and brittle. We drowned in event notifications, brittle queues, duplicate build failures, work item conflicts and losses, and other problems. We had to rethink our approach.\n\nIn this session Manfred, open source veteran and author, shares details about a new specification-driven system called “Driftless” that increases efficiency and reliability at scale. A work queue is fed by events and tackled by a large number of bots. They constantly reconcile the discovered state changes from code repositories, security feeds, and other sources to the desired state - up to date containers with zero known CVEs. Manfred talks about our hard-earned lessons and how you can make the bots work for you as well.",
       "published_at": "2026-06-03T18:19:28Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "i-olkOcP8WQ": {
       "video_id": "i-olkOcP8WQ",
@@ -6411,11 +6579,18 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Ashley Wolf",
+        "Karolyn Maynard",
+        "Natali Vlatko",
+        "Paulette Avolio",
+        "Rashida Toliver"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nPanel Discussion: OSPOs at Scale: Doing More With Less in 2026 - Ashley Wolf, GitHub; Karolyn Maynard, Comcast; Natali Vlatko, Cisco; Paulette Avolio, Ford; Rashida Toliver, Violane LLC\n\nOpen Source Program Offices are maturing. What started as license compliance and governance functions have evolved into strategic enablers of security, AI adoption, developer productivity, and ecosystem engagement. At the same time, budgets are tighter and expectations are higher.\n\nIn this moderated panel, OSPO leaders from Ford, GEICO, Comcast, Cisco and GitHub will discuss how modern OSPOs are scaling impact. We’ll explore practical approaches to automation, policy design, internal enablement, and cross-functional alignment. We’ll share how OSPOs are using metrics to demonstrate value, navigating AI-era contribution models, and leveraging communities like the TODO Group to accelerate learning.\n\nAttendees will leave with concrete examples of how enterprise OSPOs are evolving beyond compliance, how to prioritize when resources are constrained, and how to build influence across engineering, security, and leadership teams.\n\nWhether you're starting an OSPO or leading a mature one, this session offers candid lessons from practitioners operating at scale.",
       "published_at": "2026-06-03T18:24:53Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "iDpAaNxLcCQ": {
       "video_id": "iDpAaNxLcCQ",
@@ -6541,11 +6716,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Abdel Fane"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nIdentity Management for AI Agents - Abdel Fane, OpenA2A\n\nEvery enterprise has identity management for humans—SSO, MFA, RBAC, audit logs. But AI agents? They run with API keys, no verified identity, no behavioral tracking, no audit trail.\n\nThis talk bridges the gap between traditional IAM and the emerging world of autonomous AI agents:\n\nWhat we learned from human IAM:\n\n- Why identity must be cryptographic, not just credentials\n\n- How least-privilege access control prevents lateral movement\n\n- Why audit trails matter for compliance and incident response\n\nApplying it to AI agents:\n\n- Agent identity: Ed25519 keypairs vs API keys\n\n- Capability-based access: what tools can this agent call?\n\n- Behavioral trust scoring: detecting compromised agents\n\n- MCP server attestation: verifying the tools agents connect to\n\nWe'll examine real attack scenarios—agent impersonation, tool injection, privilege escalation—and show how identity-first security prevents them.\n\nLive demo using AIM (Agent Identity Management), an Apache-2.0 open-source platform. All patterns are framework-agnostic and applicable to LangChain, CrewAI, AutoGen, or raw MCP implementations.\n\nAttendees leave with actionable security patterns for their AI agent deployments.",
       "published_at": "2026-06-03T18:16:05Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "j5OqhlvZGTE": {
       "video_id": "j5OqhlvZGTE",
@@ -7009,11 +7187,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Jeffrey Borek",
+        "Olivia Buzek"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nTaming MCP Server Sprawl: Securing and Scaling the Model Context Protocol in Production - Jeffrey Borek & Olivia Buzek, IBM\n\nAs AI agents transition from pilots to production systems, enterprises are rapidly adopting the open source Model Context Protocol (MCP) to connect models with tools, data, and services. But this flexibility introduces a new challenge: MCP server sprawl. Proliferating endpoints, inconsistent trust models, weak identity controls, and unclear governance can quickly create operational and security risk. This session explains what MCP is, why its adoption is accelerating, and where architectural pitfalls emerge at scale. Developers will learn key design principles for secure deployment, including authentication patterns, authorization boundaries, observability, lifecycle management, and policy enforcement. Attendees will leave with a practical mental model for building MCP integrations that remain composable, governable, and production-ready as ecosystems evolve.",
       "published_at": "2026-06-03T18:24:53Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "l69IQGuycUs": {
       "video_id": "l69IQGuycUs",
@@ -7022,11 +7204,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Machiko Shinozuka",
+        "Kouki Hama"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nFrom Guidance To Guardrails: Cost & Carbon Policy-as-Code With OPA in CI - Machiko Shinozuka & Kouki Hama, NTT, Inc\n\nSeveral guidelines such as FinOps Framework and Green Software Patterns provide principles for cloud optimization, but they include both abstract ideas and practical details with multiple concerns like cost and sustainability. This makes human reviews inconsistent. In this talk, we show how such guidance can be evaluated consistently in CI using Open Policy Agent (OPA).\n\nWe present a two-layer policy design: evaluation logic stays small and readable in Rego, while policy rules such as thresholds and exceptions are defined in structured JSON. This separation makes policies easier to maintain by contributors without Rego expertise. CI checks consume an input schema derived from configuration or IaC artifacts and return review-ready decisions—allow, warn, or block—along with a rule identifier, rationale, and a suggested follow-up.\n\nWhat you will learn:\n・How to extract checkable criteria from abstract guidance\n・How to design a stable input schema\n・How to structure a rules catalog so that policy evaluation remains possible even when multiple concerns interact\n・How to run a policy change process that does not depend on a small set of Rego experts",
       "published_at": "2026-06-03T18:22:30Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "lIGTGvL8I2U": {
       "video_id": "lIGTGvL8I2U",
@@ -7165,11 +7351,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Bobby Mohammed"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nSponsored Session: Open Source Search and Observability in the Agentic Era - Bobby Mohammed, AWS\n\nFor many users, open source tools have provided a dependable-yet-innovative foundation for a wide array of search and observability applications. To get the most out AI agents, these tools must evolve, with new approaches to development and deployment and new ways for users to interact. With the right foundation, agentic search and observability can accelerate innovation, supercharge applications, and achieve faster time-to-results.\n\nIn this talk, Bobby Mohammed, OpenSearch Principal Product Manager for Amazon Web Services, will demonstrate how open source, agent-powered tools can empower developers to build production-ready applications in minutes, democratize the complex work of designing and provisioning workloads, and deliver the next generation of search and observability applications.",
       "published_at": "2026-06-03T18:24:01Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "mKY5Nz2YFKY": {
       "video_id": "mKY5Nz2YFKY",
@@ -7178,11 +7367,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Nasi Chaudhari",
+        "Faeka Ansari"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nOpen Source Is Not the Same Anymore - Faeka Ansari, Akuity Inc. & Nasi Chaudhari, Yugabyte\n\nOpen source used to mean something simple: the code is open, the community builds it, and everyone benefits. That world is gone. Today, billion-dollar companies release model weights and call it \"open source\"\n\nProjects launch with permissive licenses but lock their APIs behind paywalls. Foundations host projects where one vendor controls 95% of the commits. And a new generation of developers is entering open source through AI-generated pull requests they barely understand.\n\nI've spent 7 consecutive Kubernetes release cycles on the release team, helped build and maintain Kargo - a OSS project for GitOps continuous delivery and worked as a CNCF Ambassador helping new contributors navigate this ecosystem\n\nI've watched the definition of \"open source\" stretch, bend & sometimes break in real time.\n\nThis talk is about the real problems developers face today when they try to contribute to, depend on, or build careers around open source projects that don't play by the old rules. I'll share what I've learned about spotting \"open-washing\" evaluating project health beyond the GitHub star count, and building genuine community in an era where the incentives have fundamentally shifted.",
       "published_at": "2026-06-03T18:19:33Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:18+00:00"
+      "tags": []
     },
     "mNgNy9-mH2A": {
       "video_id": "mNgNy9-mH2A",
@@ -7282,11 +7475,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Godfrey Nolan"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nTalking To Drones: Natural Language Control of PX4 Using a Phone, MCP, and ChatGPT Realtime API - Godfrey Nolan, RIIS LLC\n\nPX4-based drones are powerful, but interacting with them typically requires specialized ground control software and trained operators. This talk presents a new interaction model: controlling and querying a PX4 drone using natural language from a standard mobile phone.\n\nThe system combines a Model Context Protocol (MCP)–style interface (inspired by ROS 2 MCP implementations) to expose PX4 capabilities as structured, machine-readable commands, with OpenAI’s real-time ChatGPT API to interpret user intent. A phone call or voice interaction—handled via Twilio—becomes the primary user interface, allowing operators to issue commands such as “take off to 10 meters,” “orbit that location,” or “what’s your battery state?” and receive immediate spoken feedback.\n\nThe talk will cover:\n\n* How PX4 commands, telemetry, and state are exposed through an MCP-like abstraction\n* Real-time bidirectional communication between phone, AI model, and drone using Twilio and RealTime API\n* Safety considerations, command validation, and constraints when using AI-mediated control\n* Practical use cases, fly missions, object detection all using hands free control\n* Lessons learned, what worked and didn't work",
       "published_at": "2026-06-03T18:22:30Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "msM4BTwExDI": {
       "video_id": "msM4BTwExDI",
@@ -7321,11 +7517,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Neethu Elizabeth Simon"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nAutomating MCP Server Testing: Engineering Reliability for Agentic Systems - Neethu Elizabeth Simon, Arm\n\nAI agents don’t fail like traditional software. They don’t just throw exceptions, they drift. They misinterpret tools, invoke the wrong functions or behave differently across environments. When deploying Arm’s Open Source custom MCP server to power AI assistants for architecture development, migration, and optimization, we faced a critical question: how do we test a system built for nondeterministic interaction? In this talk, I’ll share how we moved from manual validation to a repeatable, CI-enforced testing strategy using Pytest and Testcontainers. We spin up real MCP server in Docker during tests, validating tool discovery, invocation, and protocol compliance end-to-end.\nThis isn’t about mocking LLM output. It’s about testing the contract between agents and tools. The key insight: treat your MCP server like production infrastructure, not experimental glue code. Because “it worked on my machine” is not a deployment strategy.\nSession takeaways:\n• A demo of Arm’s Open Source MCP server(github.com/arm/mcp)\n• Why unit tests are insufficient for agent-facing systems\n• How we run MCP server inside containerized test environments\n• How GitHub Actions automate CI integration testing",
       "published_at": "2026-06-03T18:24:53Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "mxwirgwY8VA": {
       "video_id": "mxwirgwY8VA",
@@ -7412,11 +7611,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Guangya Liu"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nFrom Tools To Platforms: MCP Patterns for Building Open Agent Ecosystems - Guangya Liu, JPMC\n\nModel Context Protocol (MCP) is quickly becoming a foundational interface for agent–tool interaction, but most implementations today stop at simple, single-server tool exposure. This session explores practical MCP design patterns that move beyond “one server, one agent” toward scalable, interoperable, and ecosystem-friendly architectures.\n\nBased on real-world experimentation and open-source implementations, we will walk through a set of MCP patterns, including:\n1. Single MCP Server patterns for tool and data exposure\n2. Multi-Server composition and routing patterns\n3. MCP Host / Gateway patterns for aggregation and policy control\n4. Plugin-style extension patterns that allow third-party MCP servers to integrate without code changes\n5. Read vs. write MCP patterns for observability, automation, and feedback loops\n\nThe talk focuses on when and why to apply each pattern, common pitfalls, and architectural trade-offs. Attendees will leave with a mental model for designing MCP-based systems that scale from local experiments to ecosystem-level platforms, enabling agents, tools, and platforms to evolve independently while remaining interoperable.",
       "published_at": "2026-06-03T18:16:05Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "nSSuHY2rRb4": {
       "video_id": "nSSuHY2rRb4",
@@ -7815,11 +8017,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Yahav Biran"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nBoF: DRA for AI Workloads: Where Does the Spec Need To Go Next? - Yahav Biran, Amazon\n\nKubernetes Dynamic Resource Allocation is now being adopted by hardware vendors implementing drivers for accelerators and high-speed networking. But as real-world AI workloads hit the spec—disaggregated inference across multiple nodes, topology-aware co-location of compute and network devices, per-workload hardware configuration—gaps are emerging. This Birds of a Feather session invites platform engineers, infrastructure teams, and Kubernetes contributors to compare notes on where DRA works well and where the spec leaves teams filling in the blanks themselves. We will use the AWS Trainium Neuron DRA driver as a concrete reference point to ground the discussion, then open the floor: What attributes should be standardized across vendors? How should multi-device atomic allocation be handled? What does the community need to build so that DRA delivers on its promise across all accelerator hardware?",
       "published_at": "2026-06-03T18:24:01Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "q10gjGUshEk": {
       "video_id": "q10gjGUshEk",
@@ -8439,11 +8644,15 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Sundeep Bobba",
+        "Naga Sujitha Vummaneni"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nLightning Talk: When Pipelines Decide: Governing Speed, Trust, and Accountability in AI-Driven CI/CD - Sundeep Bobba, Southwest Airlines & Naga Sujitha Vummaneni, Ripple\n\nAI and autonomous agents are now coming into CI/CD pipelines more and more. Earlier they only followed instructions. Now they help in testing, deciding releases, approving deployments, and sometimes fixing problems on their own. This is a big change. Because of this, we need to think again about speed, security, and who is responsible when something goes wrong.\n\nThis session talks about few important things, in simple way:\n\n• Moving from only making pipelines faster to also adding control. DevOps is not just optimization now, it also needs governance and good system design.\n• Practical patterns from real work. Architecture and team setups that people can actually use and scale.\n• Rules for bots that do not slow humans. Policy driven guardrails for autonomous pipelines.\n• Clear decision points. Who decides what, and when humans must step in.\n• Human oversight at scale. Reviews that still matter but do not block delivery.\n• Security from the beginning. Audit logs, policy enforcement, and safe handling when signals are not very clear.",
       "published_at": "2026-06-03T18:23:14Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "uPNxfkMJNHI": {
       "video_id": "uPNxfkMJNHI",
@@ -8595,11 +8804,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Rob Landley"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nBuilding the Simplest Possible Linux System - Rob Landley, Hobbyist\n\nOnce you've done enough of them, putting together a simple Linux system is easy. The hard part is working out what \"simple\" means in each new context.\n\nWe'll start by building and booting an example minimal Linux system to a shell prompt, first under QEMU and again on real hardware. Then we'll explain the theory: build environment (dependency management, reproducibility), native vs cross compiling (toolchain selection, libc selection, static vs dynamic), board bringup theory, kernel configuration, initramfs creation (and other root filesystem options), installing and booting, the init process and system bringup, hardware resource management and I/O categories, and running \"your app\" on its own dedicated device.\n\nIf there's time we'll go into software dependencies AGAIN (on target this time), add an example server (sshd), add a native toolchain to compile \"hello world\" on the target (build vs development environment), and some perspective on the online book \"Linux From Scratch\" for further reading (plus \"what is a container\".",
       "published_at": "2026-06-03T18:14:22Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "vNsEAmNPwH0": {
       "video_id": "vNsEAmNPwH0",
@@ -8790,11 +9002,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Torsten Boettjer"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nBeyond Vector Search: Building Knowledge Graphs for Autonomous Infrastructure - Torsten Boettjer, Rescile\n\nModern platform engineering has a 'context' problem. As infrastructure scales across Kubernetes, hybrid clouds, and internal developer platforms (IDPs) like Backstage, traditional RAG systems struggle to answer multi-hop queries like 'Which services depend on this failing database?' or 'What is the blast radius of this IAM change?'\nIn this session, we explore how GraphRAG—a combination of Knowledge Graphs and LLMs—solves the reasoning gap that vector-only search leaves behind. We will demonstrate how to index infrastructure as a graph of entities and relationships, allowing AI agents to perform complex root-cause analysis and automate documentation. Attendees will leave with a blueprint for building an open-source GraphRAG pipeline to turn platform data into actionable intelligence.\"",
       "published_at": "2026-06-03T18:23:14Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "wuZmsv7hyiM": {
       "video_id": "wuZmsv7hyiM",
@@ -8829,11 +9044,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Lahari Chowtoori"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nLightning Talk: AI Can Contribute. It Can't Lead - Lahari Chowtoori, AWS\n\nAI is doing real work in open source. Answering questions, reviewing PRs, writing patches. Some communities ban it, others label it. Most will accept it because policing AI is exhausting and the tooling is useful.\n\nHere's what bothers me. Everyone argues about allowing AI contributions. Nobody talks about what we lose when humans stop doing the work. AI can write code. But it can't show up to community calls for two years. It can't help someone push their first PR. It can't convince a burned-out maintainer to stay. Leadership isn't a pull request. It's a relationship.\n\nWe have a leadership problem. Projects lose maintainers faster than they grow new ones. AI makes it worse by paving over entry-level work that used to get people involved.\n\nThe policy landscape is messy. Apache requires disclosure. OpenTelemetry treats AI as a tool. Linux Kernel won't accept patches without a human behind them. These policies reveal how communities define contribution, accountability, and belonging.\n\nMy argument is simple. Stop fighting AI. Start investing in what it can't do. Mentoring. Building trust. Growing leaders. That's what's at risk.",
       "published_at": "2026-06-03T18:19:32Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "xCYLJpCDlOE": {
       "video_id": "xCYLJpCDlOE",
@@ -9063,11 +9281,17 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Sundeep Bobba",
+        "Brett Smith",
+        "Steve Taylor",
+        "Jothsna Praveena Pendyala"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nPanel Discussion: Building an Enterprise Platform for Production-Ready AI Agents - Jothsna Praveena Pendyala, Infosys Ltd; Brett Smith, SAS; Steve Taylor, DeployHub; Sundeep Bobba, Southwest Airlines",
       "published_at": "2026-06-03T18:16:05Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "yjcglgZJmCc": {
       "video_id": "yjcglgZJmCc",
@@ -9154,11 +9378,14 @@
       "channel": "The Linux Foundation",
       "label": "Open Source Summit + ELC NA 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi",
+      "source_url": "https://osselcna2026.sched.com/list/descriptions/",
+      "details_at": "2026-12-09T08:52:53+00:00",
+      "speakers": [
+        "Brendan Burns"
+      ],
       "description": "Join us at the premier vendor-neutral open source conference, where developers and technologists come together to collaborate, share knowledge, and explore the latest innovations and advancements in open source technology. Learn more at https://events.linuxfoundation.org/\n\nKeynote: From Open Source to Agentic Systems: Building the AI Native Era - Brendan Burns, Technical Fellow and Corporate Vice President, Azure Cloud Native and Management Platform & Co-Founder, Kubernetes Open Source Project",
       "published_at": "2026-06-03T18:24:55Z",
-      "tags": [],
-      "details_at": "2026-09-01T10:17:19+00:00"
+      "tags": []
     },
     "zIk821ybWsY": {
       "video_id": "zIk821ybWsY",

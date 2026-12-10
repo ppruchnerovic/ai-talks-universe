@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Jackie Maertens", "Nili Guy"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 26
 published_at: 2026-04-09T05:13:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Cloud Native Theater | Istio Day: Running State of the Art Inference... Jackie Maertens and Nili Guy
 
-**Speaker not identified**
+**Jackie Maertens, Nili Guy**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `26 min`
 

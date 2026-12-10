@@ -1,0 +1,679 @@
+{
+  "conference": "lf-ai-dev",
+  "channel": "The Linux Foundation",
+  "label": "Open Source Summit + ELC NA 2026",
+  "year": 2026,
+  "source": "https://osselcna2026.sched.com/list/descriptions/",
+  "generated_at": "2026-12-09T08:52:53+00:00",
+  "count": 64,
+  "videos": [
+    {
+      "video_id": "-DYGwVM53fI",
+      "title": "Crawl, Walk, Run With Your MCP Servers - Lin Sun, solo.io",
+      "duration_s": 2791,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Lin Sun"
+      ],
+      "session_title": "Crawl, Walk, Run With Your MCP Servers"
+    },
+    {
+      "video_id": "-mvemWQdrMY",
+      "title": "How Apache Superset Reinvented (and Re-engineered) Its World of Documentation - Evan Rusackas",
+      "duration_s": 1389,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Evan Rusackas"
+      ],
+      "session_title": "How Apache Superset Reinvented (and Re-engineered) Its World of Documentation"
+    },
+    {
+      "video_id": "0yWBCQvvKA8",
+      "title": "Kubernetes 2026: The New Operating System for AI & Apps - Mukesh Aurangabadkar & Udit Misra",
+      "duration_s": 2251,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Mukesh Aurangabadkar",
+        "Udit Misra"
+      ],
+      "session_title": "Kubernetes 2026: The New Operating System for AI & Apps"
+    },
+    {
+      "video_id": "1PBAepPS7xo",
+      "title": "Who You Gonna Call? Taming OpenClaw's Rogue AI Agents With OpenTelemetry and Tetragon - Henrik Rexed",
+      "duration_s": 2706,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Henrik Rexed"
+      ],
+      "session_title": "Who You Gonna Call? Taming OpenClaw's Rogue AI Agents With OpenTelemetry and Tetragon"
+    },
+    {
+      "video_id": "3FQ5ZXcN9-Q",
+      "title": "When Your Budget Laptop Needs a Custom Kernel: A Linux Troubleshooting Adventure - Andrei Pokhilko",
+      "duration_s": 2690,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Andrei Pokhilko"
+      ],
+      "session_title": "When Your Budget Laptop Needs a Custom Kernel: A Linux Troubleshooting Adventure"
+    },
+    {
+      "video_id": "3WM28MuCOtU",
+      "title": "Keynote: AI in CI/CD Without the Hype: Practical Patterns for Platform Engineers - Jennifer Mulford",
+      "duration_s": 2148,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Jennifer Mulford"
+      ],
+      "session_title": "Keynote: AI in CI/CD Without the Hype: Practical Patterns for Platform Engineers"
+    },
+    {
+      "video_id": "3e2TCedi9ts",
+      "title": "The $300 Enterprise Lab: Democratizing Infrastructure Skills Wit... Derek Bowdle & Cameron Khorsandi",
+      "duration_s": 1430,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Cameron Khorsandi",
+        "Derek Bowdle"
+      ],
+      "session_title": "The $300 Enterprise Lab: Democratizing Infrastructure Skills With Raspberry Pis & AI Agents"
+    },
+    {
+      "video_id": "3pzGWnJB-vc",
+      "title": "Next Steps in Multi-agent Systems - Deborah Dahl, Conversational Technologies",
+      "duration_s": 2295,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Deborah Dahl"
+      ],
+      "session_title": "Next Steps in Multi-agent Systems"
+    },
+    {
+      "video_id": "4JzbY_j-qBM",
+      "title": "Leveraging GPU-accelerated Stereo Visual Inertial Odometry in PX4 Using ROS2 - Andrew Brahim",
+      "duration_s": 1030,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Andrew Brahim"
+      ],
+      "session_title": "Leveraging GPU-accelerated Stereo Visual Inertial Odometry in PX4 Using ROS2"
+    },
+    {
+      "video_id": "4SMNfH3GqOw",
+      "title": "From Image To Itinerary: Multimodal Agentic Travel Planning With MCP, A2A, and Bee... Ezequiel Lanza",
+      "duration_s": 1937,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Ezequiel Lanza"
+      ],
+      "session_title": "From Image To Itinerary: Multimodal Agentic Travel Planning With MCP, A2A, and BeeAI"
+    },
+    {
+      "video_id": "6GDp_u4MYp0",
+      "title": "Scaling Your OSPO With Agents and Automation: Lessons From GitHub's Open Source Progr... Ashley Wolf",
+      "duration_s": 2250,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Ashley Wolf"
+      ],
+      "session_title": "Scaling Your OSPO With Agents and Automation: Lessons From GitHub's Open Source Program"
+    },
+    {
+      "video_id": "72O7yOkpoco",
+      "title": "Lightning Talk: Artifacts That Explain Themselves: Build M... Socheat Sou & Prajakta Kashalkar-Joshi",
+      "duration_s": 484,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Socheat Sou",
+        "Prajakta Kashalkar-Joshi"
+      ],
+      "session_title": "Lightning Talk: Artifacts That Explain Themselves: Build Metadata in Practice"
+    },
+    {
+      "video_id": "7qj0OM0Ak24",
+      "title": "Turning the Ignition on Safety: Zephyr RTOS in Automotive Compliance - Saravanan Sekar, Linumiz",
+      "duration_s": 2478,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Saravanan Sekar"
+      ],
+      "session_title": "Turning the Ignition on Safety: Zephyr RTOS in Automotive Compliance"
+    },
+    {
+      "video_id": "7zJ08MJ24r4",
+      "title": "Being a Maintainer in the Age of LLM Mania - Kevin Hannon, Red Hat",
+      "duration_s": 2557,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Kevin Hannon"
+      ],
+      "session_title": "Being a Maintainer in the Age of LLM Mania"
+    },
+    {
+      "video_id": "ANUUlAlXtO4",
+      "title": "The Probabilistic Pipeline: From Green To Safe - Mihir Vora, Capital One",
+      "duration_s": 1406,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Mihir Vora"
+      ],
+      "session_title": "The Probabilistic Pipeline: From Green To Safe"
+    },
+    {
+      "video_id": "C3tkIVft6ns",
+      "title": "Using Embedded Linux for Autonomous Robot Control - Chloe Zhu, The Admissions Authority",
+      "duration_s": 1887,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Chloe Zhu"
+      ],
+      "session_title": "Using Embedded Linux for Autonomous Robot Control"
+    },
+    {
+      "video_id": "D2tJ8iOI4R4",
+      "title": "Sponsored Session: Building Community in the Age of AI - Brian Proffitt, Red Hat",
+      "duration_s": 2550,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Brian Proffitt"
+      ],
+      "session_title": "Sponsored Session: Building Community in the Age of AI"
+    },
+    {
+      "video_id": "DJRmKtokhJ8",
+      "title": "The Architecture of Accountability: Transparency in Software - Hayden Blauzvern, Google",
+      "duration_s": 2173,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Hayden Blauzvern"
+      ],
+      "session_title": "The Architecture of Accountability: Transparency in Software"
+    },
+    {
+      "video_id": "ExXmZBlu8KA",
+      "title": "Scaling LLM Inference With Tiered Caching: Extending LMCache With Amazon... Yihua Cheng & Ziwen Ning",
+      "duration_s": 2464,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Yihua Cheng",
+        "Ziwen Ning"
+      ],
+      "session_title": "Scaling LLM Inference With Tiered Caching: Extending LMCache With Amazon SageMaker HyperPod"
+    },
+    {
+      "video_id": "FmrJNTqRTVM",
+      "title": "Keynote: UCP: The Evolution of an Open Standard for Agentic Commerce - Anurag Sinha",
+      "duration_s": 636,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Anurag Sinha"
+      ],
+      "session_title": "Keynote: UCP: The Evolution of an Open Standard for Agentic Commerce"
+    },
+    {
+      "video_id": "I4SOp7fBqI4",
+      "title": "CDF Town Hall - Moderated by Tracy Ragan, DeployHub, Inc.",
+      "duration_s": 4028,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Tracy Ragan"
+      ],
+      "session_title": "CDF Town Hall - Moderated by Tracy Ragan, DeployHub, Inc."
+    },
+    {
+      "video_id": "IMdjfViF0QQ",
+      "title": "Lightning Talk: Simple Yet Scalable MLOps: Bridging the Gap Between... Sachin Garg & Sameeksha Garg",
+      "duration_s": 974,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Sachin Garg",
+        "Sameeksha Garg"
+      ],
+      "session_title": "Lightning Talk: Simple Yet Scalable MLOps: Bridging the Gap Between Data Science and CI/CD"
+    },
+    {
+      "video_id": "KiJCHbzS3BM",
+      "title": "Keynote: Where AI Meets the Physical World: The Robot MCP Ecosystem as an Ope... Rohit John Varghese",
+      "duration_s": 927,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Rohit John Varghese"
+      ],
+      "session_title": "Keynote: Where AI Meets the Physical World: The Robot MCP Ecosystem as an Open Bridge Between AI and Robotics"
+    },
+    {
+      "video_id": "NCwhMeAERMY",
+      "title": "The Technical Talent Market in 2026: How Decision-makers Are... Anna Hermansen & Clyde Seepersad",
+      "duration_s": 2821,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Clyde Seepersad",
+        "Anna Hermansen"
+      ],
+      "session_title": "The Technical Talent Market in 2026: How Decision-makers Are (really) Hiring and Training for AI"
+    },
+    {
+      "video_id": "P0wSrINMhjo",
+      "title": "MOT: A Tool To Fight Open-washing in AI - Arnaud Le Hors, IBM",
+      "duration_s": 2436,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Arnaud Le Hors"
+      ],
+      "session_title": "MOT: A Tool To Fight Open-washing in AI"
+    },
+    {
+      "video_id": "SBHzLTpGGLA",
+      "title": "When Similar Is Good Enough: Rethinking Caching for AI - Madelyn Olson & Jacob Murphy",
+      "duration_s": 2006,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Madelyn Olson",
+        "Jacob Murphy"
+      ],
+      "session_title": "When Similar Is Good Enough: Rethinking Caching for AI"
+    },
+    {
+      "video_id": "SHMp1h0VXBg",
+      "title": "Keynote: Free to Use, Not Free to Run: Reinventing Package Registries - Robin Bender Ginn",
+      "duration_s": 725,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Robin Bender Ginn"
+      ],
+      "session_title": "Keynote: Free to Use, Not Free to Run: Reinventing Package Registries"
+    },
+    {
+      "video_id": "UKTyqp4gdUQ",
+      "title": "Introduction To the Linux Boot Process - Angelina Vu & Karissa Sanchez, Microsoft",
+      "duration_s": 2239,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Angelina Vu",
+        "Karissa Sanchez"
+      ],
+      "session_title": "Introduction To the Linux Boot Process"
+    },
+    {
+      "video_id": "UOWSHg18cL0",
+      "title": "Headroom: A Context Optimization Layer for LLM Applications - Tejas Chopra, Netflix, Inc.",
+      "duration_s": 2471,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Tejas Chopra"
+      ],
+      "session_title": "Headroom: A Context Optimization Layer for LLM Applications"
+    },
+    {
+      "video_id": "UzUPqU9FCaw",
+      "title": "Troubleshooting Like a Senior on Day 1: ReAct Agents With... Bohyun Choi, Woobin Hwang & TaeJi Kim",
+      "duration_s": 2487,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Bohyun Choi",
+        "Woobin Hwang",
+        "TaeJi Kim"
+      ],
+      "session_title": "Troubleshooting Like a Senior on Day 1: ReAct Agents With Real-Time Cluster Evidence"
+    },
+    {
+      "video_id": "VE496fhRapw",
+      "title": "Lightning Talk: Alcoholless: Lightweight Security Sandbox for Homebrew, AI Agents, E... Akihiro Suda",
+      "duration_s": 559,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Akihiro Suda"
+      ],
+      "session_title": "Lightning Talk: Alcoholless: Lightweight Security Sandbox for Homebrew, AI Agents, Etc."
+    },
+    {
+      "video_id": "VLvkYoMAa6o",
+      "title": "Hardening QEMU With Self-Correcting Fuzzing Pipelines - Navid Emamdoost, Google",
+      "duration_s": 1596,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Navid Emamdoost"
+      ],
+      "session_title": "Hardening QEMU With Self-Correcting Fuzzing Pipelines"
+    },
+    {
+      "video_id": "VbBYW2blwcQ",
+      "title": "Connecting the Dots With Context Graphs - Stephen Chin, Neo4j",
+      "duration_s": 2510,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Stephen Chin"
+      ],
+      "session_title": "Connecting the Dots With Context Graphs"
+    },
+    {
+      "video_id": "VvLeW5XAbUg",
+      "title": "Automating Linux Kernel Crash Analysis With LLMs - Chris Arges, Cloudflare",
+      "duration_s": 2531,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Chris Arges"
+      ],
+      "session_title": "Automating Linux Kernel Crash Analysis With LLMs"
+    },
+    {
+      "video_id": "WLeR2P8fXiI",
+      "title": "Quantum Computing for AI Engineers: Foundations, Limits, and Future Possibilities - Alireza Rahmani",
+      "duration_s": 2390,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Alireza Rahmani"
+      ],
+      "session_title": "Quantum Computing for AI Engineers: Foundations, Limits, and Future Possibilities"
+    },
+    {
+      "video_id": "XGxjGPa35XI",
+      "title": "Sponsored Session: When Your AI Agent Has Keys to Production: Governance Patterns for... Nicky Pike",
+      "duration_s": 2929,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Nicky Pike"
+      ],
+      "session_title": "Sponsored Session: When Your AI Agent Has Keys to Production: Governance Patterns for Autonomous Development"
+    },
+    {
+      "video_id": "XWNfBM5VFcU",
+      "title": "Lightning Talk: Why Don't AI Technologies and CI/CD Pipelines Get Along? - Ryo Sugahara",
+      "duration_s": 916,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Ryo Sugahara"
+      ],
+      "session_title": "Lightning Talk: Why Don't AI Technologies and CI/CD Pipelines Get Along?"
+    },
+    {
+      "video_id": "XkWFud0uGOc",
+      "title": "Keynote: How Maintainers Can Build Their Way Through the AI Flood - Madelyn Olson & Jacob Murphy",
+      "duration_s": 692,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Madelyn Olson",
+        "Jacob Murphy"
+      ],
+      "session_title": "Keynote: How Maintainers Can Build Their Way Through the AI Flood"
+    },
+    {
+      "video_id": "YTL5aFjfj08",
+      "title": "Sponsored Session: Cloud Native AI: From Conformance to Production - Jake Pineda, CNCF",
+      "duration_s": 1275,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Jake Pineda"
+      ],
+      "session_title": "Sponsored Session: Cloud Native AI: From Conformance to Production"
+    },
+    {
+      "video_id": "ZquMucBZnaQ",
+      "title": "How GitHub Secures Open Source - Bas Alberts, GitHub",
+      "duration_s": 2720,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Bas Alberts"
+      ],
+      "session_title": "How GitHub Secures Open Source"
+    },
+    {
+      "video_id": "a_ld5BWsttI",
+      "title": "Keynote Panel: From Repo to Rocketship... Deepyaman D, Jakub K, Libby C, Lin S, Stephen C",
+      "duration_s": 1863,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Stephen Chin",
+        "Libby Clark",
+        "Lin Sun",
+        "Jakub Kuderski",
+        "Deepyaman Datta"
+      ],
+      "session_title": "Keynote Panel: From Repo to Rocketship: How Open Source Foundations Supercharge AI Ecosystems"
+    },
+    {
+      "video_id": "dWCg3dlDjoA",
+      "title": "Fork, Explore, Commit: Linux Primitives for AI Agents Exploration - Cong Wang & Yusheng Zheng",
+      "duration_s": 2527,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Cong Wang",
+        "Yusheng Zheng"
+      ],
+      "session_title": "Fork, Explore, Commit: Linux Primitives for AI Agents Exploration"
+    },
+    {
+      "video_id": "fL_wod4MVuw",
+      "title": "Zero Trust AI Agents: Securing MCP in Private Kubernetes Networks - Mithil Patel, Equinix",
+      "duration_s": 2343,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Mithil Patel"
+      ],
+      "session_title": "Zero Trust AI Agents: Securing MCP in Private Kubernetes Networks"
+    },
+    {
+      "video_id": "fbHPsQ6voIA",
+      "title": "The Hidden Cost of Sleep: How Scheduler Wakeup Latency Impacts High-Throughput... Shubhang Kaushik",
+      "duration_s": 2392,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Shubhang Kaushik"
+      ],
+      "session_title": "The Hidden Cost of Sleep: How Scheduler Wakeup Latency Impacts High-Throughput AI Inference"
+    },
+    {
+      "video_id": "gbSXqf5DWXo",
+      "title": "KV-Cache Centric Inference: Building an Open Source LLM Serving Platform Around Sta... Martin Hickey",
+      "duration_s": 3009,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Martin Hickey"
+      ],
+      "session_title": "KV-Cache Centric Inference: Building an Open Source LLM Serving Platform Around State"
+    },
+    {
+      "video_id": "h4N_Nj1DMG4",
+      "title": "Building Trust in the AI Era: Agent-to-Agent Communication With DIDs and VCs - Alexander Shcherbakov",
+      "duration_s": 1932,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Alexander Shcherbakov"
+      ],
+      "session_title": "Building Trust in the AI Era: Agent-to-Agent Communication With DIDs and VCs"
+    },
+    {
+      "video_id": "hFVKJBTc7o4",
+      "title": "GitOps Gone Wild: Hardening Delivery Pipelines for the AI Era - Julien Semaan & Corey McGalliard",
+      "duration_s": 1155,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Corey McGalliard",
+        "Julien Semaan"
+      ],
+      "session_title": "GitOps Gone Wild: Hardening Delivery Pipelines for the AI Era"
+    },
+    {
+      "video_id": "hqyIGEWTL_U",
+      "title": "Sponsored Session: Driftless: An Open Source Agentic Reconciliation Framework Prove... Manfred Moser",
+      "duration_s": 1950,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Manfred Moser"
+      ],
+      "session_title": "Sponsored Session: Driftless: An Open Source Agentic Reconciliation Framework Proven At Scale"
+    },
+    {
+      "video_id": "i0Pvf6T9mYA",
+      "title": "Panel Discussion: OSPOs at Scale: Doing More... Ashley W, Karolyn M, Natali V, Paulette A, Rashida T",
+      "duration_s": 2501,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Ashley Wolf",
+        "Karolyn Maynard",
+        "Natali Vlatko",
+        "Paulette Avolio",
+        "Rashida Toliver"
+      ],
+      "session_title": "Panel Discussion: OSPOs at Scale: Doing More With Less in 2026"
+    },
+    {
+      "video_id": "im1ywQ3UCSQ",
+      "title": "Identity Management for AI Agents - Abdel Fane, OpenA2A",
+      "duration_s": 3269,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Abdel Fane"
+      ],
+      "session_title": "Identity Management for AI Agents"
+    },
+    {
+      "video_id": "l3S5avEUjfM",
+      "title": "Taming MCP Server Sprawl: Securing and Scaling the Model Context Pro... Jeffrey Borek & Olivia Buzek",
+      "duration_s": 2577,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Jeffrey Borek",
+        "Olivia Buzek"
+      ],
+      "session_title": "Taming MCP Server Sprawl: Securing and Scaling the Model Context Protocol in Production"
+    },
+    {
+      "video_id": "l69IQGuycUs",
+      "title": "From Guidance To Guardrails: Cost & Carbon Policy-as-Code With OPA... Machiko Shinozuka & Kouki Hama",
+      "duration_s": 2323,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Machiko Shinozuka",
+        "Kouki Hama"
+      ],
+      "session_title": "From Guidance To Guardrails: Cost & Carbon Policy-as-Code With OPA in CI"
+    },
+    {
+      "video_id": "mAlob9B1Vmw",
+      "title": "Sponsored Session: Open Source Search and Observability in the Agentic Era - Bobby Mohammed, AWS",
+      "duration_s": 2066,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Bobby Mohammed"
+      ],
+      "session_title": "Sponsored Session: Open Source Search and Observability in the Agentic Era"
+    },
+    {
+      "video_id": "mKY5Nz2YFKY",
+      "title": "Open Source Is Not the Same Anymore - Faeka Ansari, Akuity Inc. & Nasi Chaudhari, Yugabyte",
+      "duration_s": 2109,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Nasi Chaudhari",
+        "Faeka Ansari"
+      ],
+      "session_title": "Open Source Is Not the Same Anymore"
+    },
+    {
+      "video_id": "mqBYtaGLbMQ",
+      "title": "Talking To Drones: Natural Language Control of PX4 Using a Phone, MCP, and ChatGPT... Godfrey Nolan",
+      "duration_s": 2110,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Godfrey Nolan"
+      ],
+      "session_title": "Talking To Drones: Natural Language Control of PX4 Using a Phone, MCP, and ChatGPT Realtime API"
+    },
+    {
+      "video_id": "mvUpxQoTlWA",
+      "title": "Automating MCP Server Testing: Engineering Reliability for Agentic Systems - Neethu Elizabeth Simon",
+      "duration_s": 1392,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Neethu Elizabeth Simon"
+      ],
+      "session_title": "Automating MCP Server Testing: Engineering Reliability for Agentic Systems"
+    },
+    {
+      "video_id": "nNO8kD6pfM0",
+      "title": "From Tools To Platforms: MCP Patterns for Building Open Agent Ecosystems - Guangya Liu, JPMC",
+      "duration_s": 1922,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Guangya Liu"
+      ],
+      "session_title": "From Tools To Platforms: MCP Patterns for Building Open Agent Ecosystems"
+    },
+    {
+      "video_id": "pxvEvdMK_RA",
+      "title": "BoF: DRA for AI Workloads: Where Does the Spec Need To Go Next? - Yahav Biran, Amazon",
+      "duration_s": 2928,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Yahav Biran"
+      ],
+      "session_title": "BoF: DRA for AI Workloads: Where Does the Spec Need To Go Next?"
+    },
+    {
+      "video_id": "uOLEoabdzS4",
+      "title": "Lightning Talk: When Pipelines Decide: Governing Speed... Sundeep Bobba & Naga Sujitha Vummaneni",
+      "duration_s": 1234,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Sundeep Bobba",
+        "Naga Sujitha Vummaneni"
+      ],
+      "session_title": "Lightning Talk: When Pipelines Decide: Governing Speed, Trust, and Accountability in AI-Driven CI/CD"
+    },
+    {
+      "video_id": "vM_Gbx-c2Qs",
+      "title": "Building the Simplest Possible Linux System - Rob Landley, Hobbyist",
+      "duration_s": 3158,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Rob Landley"
+      ],
+      "session_title": "Building the Simplest Possible Linux System"
+    },
+    {
+      "video_id": "wfcGVGZKNoE",
+      "title": "Beyond Vector Search: Building Knowledge Graphs for Autonomous Infrastructure - Torsten Boettjer",
+      "duration_s": 2440,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Torsten Boettjer"
+      ],
+      "session_title": "Beyond Vector Search: Building Knowledge Graphs for Autonomous Infrastructure"
+    },
+    {
+      "video_id": "x62gUpvvwJY",
+      "title": "Lightning Talk: AI Can Contribute. It Can't Lead - Lahari Chowtoori, AWS",
+      "duration_s": 1205,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Lahari Chowtoori"
+      ],
+      "session_title": "Lightning Talk: AI Can Contribute. It Can't Lead"
+    },
+    {
+      "video_id": "y_3plQ9j0tk",
+      "title": "Panel Discussion: Building an Enterprise Platform for Pro... Jothsna P, Brett S, Steve T & Sundeep B",
+      "duration_s": 1802,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Sundeep Bobba",
+        "Brett Smith",
+        "Steve Taylor",
+        "Jothsna Praveena Pendyala"
+      ],
+      "session_title": "Panel Discussion: Building an Enterprise Platform for Production-Ready AI Agents"
+    },
+    {
+      "video_id": "z7nPinEjKYo",
+      "title": "Keynote: From Open Source to Agentic Systems: Building the AI Native Era - Brendan Burns",
+      "duration_s": 722,
+      "label": "Open Source Summit + ELC NA 2026",
+      "speakers": [
+        "Brendan Burns"
+      ],
+      "session_title": "Keynote: From Open Source to Agentic Systems: Building the AI Native Era"
+    }
+  ]
+}

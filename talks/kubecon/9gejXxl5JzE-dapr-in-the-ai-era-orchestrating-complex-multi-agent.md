@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Yaron Schneider"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 28
 published_at: 2026-04-09T05:31:15Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Dapr in the AI Era: Orchestrating Complex Multi-agent Workflows With Automatic... Yaron Schneider
 
-**Speaker not identified**
+**Yaron Schneider**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `28 min`
 

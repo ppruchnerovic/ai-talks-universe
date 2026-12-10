@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Armando Benitez", "Ozge Yeloglu"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 32
 published_at: 2026-08-11T13:09:30Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Panel: Agents in Production: What It Actually Takes in Regulated Environments
 
-**Speaker not identified**
+**Armando Benitez, Ozge Yeloglu**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `32 min`
 

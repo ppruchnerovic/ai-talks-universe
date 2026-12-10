@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Alvaro Saurin", "Jose M Navarro"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 26
 published_at: 2026-04-09T05:27:19Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Enterprise-Scale Migrations Using Agentic Workflows with Human-in... Alvaro Saurin & Jose M Navarro
 
-**Speaker not identified**
+**Alvaro Saurin, Jose M Navarro**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `26 min`
 

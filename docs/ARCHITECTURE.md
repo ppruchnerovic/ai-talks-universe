@@ -331,7 +331,7 @@ having written a test at all.
 
 | Suite | Runs in | Protects against |
 |---|---|---|
-| `test_fetch_transcripts.py` | ~1 s, faked HTTP and egresses | a block recorded as a miss; an estimate returned under `--source exact`; a talk dropped when its proxy was benched; the lease rule; both 429 paths |
+| `test_fetch_transcripts.py` | ~1 s, faked HTTP and egresses | a block recorded as a miss; an estimate returned under `--source exact`; a talk dropped when its proxy was benched; the lease rule; both 429 paths; the paid `supadata-generate` route reachable from `auto`/`exact`, without `--limit` or under CI, or its spend missing from the ledger |
 | `test_excerpt.py` | 0.1 s, pure functions | the excerpt that is the whole transcript |
 | `test_query.py` | 0.1 s, a throwaway database | OR chains with hyphens; ids that cut short at a hyphen; `--topic` resolving one word of a label, and refusing an ambiguous one |
 | `test_speakers.py` | 0.1 s | every speaker shape, and the brand or job title that would rank under every talk carrying it |

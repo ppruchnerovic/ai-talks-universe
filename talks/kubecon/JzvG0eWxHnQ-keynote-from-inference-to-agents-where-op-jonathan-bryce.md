@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Brian Stevens", "Lin Sun", "Jonathan Bryce", "Mark Collier"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 10
 published_at: 2026-03-27T06:13:25Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Keynote: From Inference to Agents: Where Op... Jonathan Bryce, Brian Stevens, Mark Collier & Lin Sun
 
-**Speaker not identified**
+**Brian Stevens, Lin Sun, Jonathan Bryce, Mark Collier**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `10 min`
 

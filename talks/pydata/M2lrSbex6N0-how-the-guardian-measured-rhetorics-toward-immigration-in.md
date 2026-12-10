@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Anna Vissens"]
 channel: "PyData"
 duration_min: 47
 published_at: 2026-08-23T07:00:32Z
@@ -21,7 +21,7 @@ transcript: true
 
 # How the Guardian measured rhetorics toward immigration in Parliament
 
-**Speaker not identified**
+**Anna Vissens**
 
 `PyData` · `PyData` · `2026` · `47 min`
 

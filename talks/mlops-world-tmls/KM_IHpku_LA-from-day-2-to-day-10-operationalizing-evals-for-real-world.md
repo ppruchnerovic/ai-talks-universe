@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Korede Adegboye", "Mefta Sadat"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 19
 published_at: 2026-08-11T13:09:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # From Day 2 to Day 10: Operationalizing Evals for Real-World LLM Systems
 
-**Speaker not identified**
+**Korede Adegboye, Mefta Sadat**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `19 min`
 

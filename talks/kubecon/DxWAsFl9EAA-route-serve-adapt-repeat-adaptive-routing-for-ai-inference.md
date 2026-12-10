@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Kellen Swain", "Nir Rozenbaum"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 20
 published_at: 2026-04-09T05:10:51Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Route, Serve, Adapt, Repeat: Adaptive Routing for AI Inference Workl... Nir Rozenbaum & Kellen Swain
 
-**Speaker not identified**
+**Kellen Swain, Nir Rozenbaum**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `20 min`
 

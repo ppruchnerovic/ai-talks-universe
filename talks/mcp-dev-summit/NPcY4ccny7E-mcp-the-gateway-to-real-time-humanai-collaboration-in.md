@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Jake Diamond-Reivich"]
 channel: "Agentic AI Foundation"
 duration_min: 22
 published_at: 2026-04-13T23:19:11Z
@@ -21,7 +21,7 @@ transcript: true
 
 # MCP: The Gateway to Real-Time Human–AI Collaboration in Jupyter at Scale - Jake Diamond-Reivich
 
-**Speaker not identified**
+**Jake Diamond-Reivich**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `22 min`
 

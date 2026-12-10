@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Antonio Berben"]
+speakers: ["Felipe Vicens", "Antonio Berben"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 34
 published_at: 2026-04-09T05:29:40Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Intelligent Routing for Optimized Inference - Antonio Berben, Solo.io & Felipe Vicens, Telefonica
 
-**Antonio Berben**
+**Felipe Vicens, Antonio Berben**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `34 min`
 

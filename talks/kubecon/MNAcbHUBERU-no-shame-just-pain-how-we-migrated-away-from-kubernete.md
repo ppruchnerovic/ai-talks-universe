@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Jannis Relakis", "Michael Seiwald-McCarty"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 35
 published_at: 2026-04-09T05:27:19Z
@@ -21,7 +21,7 @@ transcript: true
 
 # No Shame, Just Pain: How We Migrated Away From Kubernete... Jannis Relakis & Michael Seiwald-McCarty
 
-**Speaker not identified**
+**Jannis Relakis, Michael Seiwald-McCarty**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `35 min`
 

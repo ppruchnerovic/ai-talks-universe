@@ -33,8 +33,8 @@ registry schema and talk-record semantics (see `data-model.md`), CI workflows
 (see `publishing.md`).
 
 Numbers in the code's docstrings lag: `sync_catalog.py:4` says "46
-conferences"; the registry today has 53 conferences and 87 sources (84
-YouTube listings, two `videos` seeds, one `infoq` source).
+conferences"; the registry today has 53 conferences and 96 sources (84
+YouTube listings, eleven `videos` seeds, one `infoq` source).
 
 ## Where
 
@@ -44,16 +44,16 @@ comes from", §"Rebuilding". Rationale: `docs/ARCHITECTURE.md` §"Design
 decisions" (enumeration is flat; a source that returns nothing keeps its
 cached videos; a seed is a source).
 
-### `tools/sync_catalog.py` (1138 lines)
+### `tools/sync_catalog.py` (1158 lines)
 
 | Symbol | Line | Purpose |
 |---|---|---|
 | `enumerate_source(src)` | 69 | `yt-dlp --flat-playlist --dump-json` on one URL; `src.first` becomes `--playlist-end`. Keeps only 11-char ids, drops nested playlist entries. Returns records with `video_id,title,duration_s,channel,label,year,source_url`. Empty result on timeout (600 s) or throttle. |
 | `enumerate_seed(src, conf)` | 127 | Reads `data/seeds/<src.seed>`; copies `SEED_FIELDS` (`description,speakers,tags,published_at,session_page`) and stamps `details_at` = seed `generated_at` so enrich.py skips these. |
 | `enumerate_infoq(src)` | 179 | Reads every `data/infoq/*.json`; emits only talks with `matched_youtube: false` (the `iq-` ids), `channel: "InfoQ"`, `details_at` from the cache. Copies `INFOQ_FIELDS` (`description,speakers,published_at,page_url,video_url`). |
-| `claim_for_infoq(videos, found)` | 219 | An `iq-` talk whose title now matches a YouTube record in the catalog is folded onto it (metadata via `infoq.enrich_existing`, transcript copied and re-keyed) and not emitted. Idempotent. |
-| `merge_source(videos, src, found)` | 301 | Deletes videos this `source_url` no longer lists — unless the source has a `first` cap and the listing came back full, in which case an absent video has fallen past the recency window and is kept; carries `description,published_at,tags,details_at` from the previous record when the listing lacks them, and `channel` too (a new video with none takes the source's commonest cached channel); if `infoq_at` is set, carries all of `INFOQ_CLAIMED` (line 175) over the listing's values. |
-| `sync_seeds(reg)` / `sync_infoq(reg)` | 330 / 262 | Fold `videos` / `infoq` sources into their catalogs on every run. Write only if the catalog changed. A missing/empty InfoQ cache keeps the previous iq- records and marks the source `stale: true`. |
+| `claim_for_infoq(videos, found)` | 219 | An `iq-` talk whose title now matches a YouTube record in the catalog (or that `infoq.YOUTUBE_ALIASES` pairs with one) is folded onto it (metadata via `infoq.enrich_existing`, transcript copied and re-keyed) and not emitted. Idempotent. |
+| `merge_source(videos, src, found)` | 302 | Deletes videos this `source_url` no longer lists — unless the source has a `first` cap and the listing came back full, in which case an absent video has fallen past the recency window and is kept; carries `description,published_at,tags,details_at` from the previous record when the listing lacks them, and `channel` too (a new video with none takes the source's commonest cached channel); if `infoq_at` is set, carries all of `INFOQ_CLAIMED` (line 175) over the listing's values. |
+| `sync_seeds(reg)` / `sync_infoq(reg)` | 350 / 263 | Fold `videos` / `infoq` sources into their catalogs on every run. Write only if the catalog changed. A missing/empty InfoQ cache keeps the previous iq- records and marks the source `stale: true`. |
 | `refresh_conference(conf, pace)` | 358 | `--refresh` per conference: enumerate each non-offline source, merge, write catalog with `enumerated_at`. A source returning nothing keeps its cached videos and is marked `stale`. |
 | `speakers_from_title` / `speakers_from_description` / `name_like` | 488 / 511 / 443 | The speaker heuristics; `blocked_words(conf)` (554) blocks the conference's own name words. Tested by `tools/test_speakers.py`. |
 | `clean_description` / `clean_tags` | 572 / 601 | Strip link-only lines, hashtag walls, "Subscribe…" lines; fold whitespace inside tags (self-healing on every derive). |
@@ -91,29 +91,31 @@ only, default 2), `--min-delay`/`--max-delay`, `--api-key` (default
 Cost: key is free, 10,000 units/day. Corpus ≈ 190 units, `--all` over the
 whole catalog ≈ 354. The key does nothing for transcripts.
 
-### `tools/infoq.py` (544 lines)
+### `tools/infoq.py` (568 lines)
 
 | Symbol | Line | Purpose |
 |---|---|---|
 | `CONF = "qcon-infoq"`, `PACE = 3.0`, `CACHE = data/infoq` | 68–80 | Hard-wired: this route feeds one registry entry; robots.txt asks for `Crawl-delay: 3`. |
 | `editions()` | 150 | Parses the edition filter tags off `/presentations/`; an edition slug must end in `-20YY` (that year is every talk's year). InfoQ exposes only recent editions. |
 | `enumerate_edition(slug, pace)` | 169 | Pages `/<edition>/presentations/<offset>/` 12 at a time until a page adds nothing; `has_transcript` from `data-transcript`. |
-| `parse_talk(page, rec)` | 260 | Title (`og:title`), speakers (ld+json `author`), description = `og:description` + bio, `duration_s` (ISO 8601), `published_at` (`datePublished`), `video_url`, `transcript_lines`. |
-| `parse_transcript(page)` | 234 | `div#presentationNotes`, nested-div aware (`div_inner`, 111); keeps h2/h3 headings, drops InfoQ furniture (`FURNITURE_RE`), splits paragraphs into sentences (`SENTENCE_RE`). |
-| `title_key` / `match_existing` / `catalog_index` | 297 / 318 / 331 | Match onto YouTube records by full-length slug; exact match wins; prefix match only if the shared part is ≥ `MIN_PREFIX` (30) chars and exactly one candidate. iq- records are never match targets. |
-| `save_transcript(vid, talk)` | 353 | `atu.segment_plain_text` interpolates starts across `duration_s`; writes `source: "infoq"`, `timing: "estimated"`, `auto_generated: false`. |
-| `enrich_existing(rec, talk, edition, stamp)` | 384 | What a match writes onto the YouTube record: `description, speakers, label, year, page_url, infoq_url, published_at, duration_s, details_at, infoq_at`. |
-| `run_edition(...)` | 419 | Per edition: enumerate, skip cached talks (re-fetch only if flagged `has_transcript` and the transcript file is missing), fetch, match, write transcript, update cache. Catalog written after every edition. |
+| `parse_talk(page, rec)` | 266 | Title (`og:title`), speakers (ld+json `author`), description = `og:description` + bio, `duration_s` (ISO 8601), `published_at` (`datePublished`), `video_url`, `transcript_lines`. |
+| `parse_transcript(page)` | 244 | `div#presentationNotes`, nested-div aware (`div_inner`, 112); keeps h2/h3 headings, drops InfoQ furniture (`FURNITURE_RE`), splits paragraphs into sentences (`SENTENCE_RE`). |
+| `title_key` / `match_existing` / `catalog_index` | 296 / 314 / 350 | Match onto YouTube records by full-length slug; exact match wins; prefix match only if the shared part is ≥ `MIN_PREFIX` (30) chars and exactly one candidate. iq- records are never match targets. |
+| `YOUTUBE_ALIASES` / `match_presentation(slug, key, by_key, ids)` | 331 / 340 | Hand-checked pairs `{infoq slug: youtube id}` for a talk InfoQ retitled on YouTube, where no title can match; an alias wins when its id is among the catalogue's video ids (`ids`, not `by_key`, which keeps one id per title), else the title match. Used by `run_edition` and `sync_catalog.claim_for_infoq`. One pair (2026-12-09): `context-engineering-data` → `0kZC1o4ttAQ`. Add one only with evidence beyond the title (speaker in the upload's description, runtime within seconds); the reason goes in a comment beside it. |
+| `save_transcript(vid, talk)` | 363 | `atu.segment_plain_text` interpolates starts across `duration_s`; writes `source: "infoq"`, `timing: "estimated"`, `auto_generated: false`. |
+| `enrich_existing(rec, talk, edition, stamp)` | 392 | What a match writes onto the YouTube record: `description, speakers, label, year, page_url, infoq_url, published_at, duration_s, details_at, infoq_at`. |
+| `run_edition(...)` | 424 | Per edition: enumerate, skip cached talks (re-fetch only if flagged `has_transcript` and the transcript file is missing), fetch, match, write transcript, update cache. Catalog written after every edition. |
 
 CLI: `--year YYYY` (repeatable; edition year, not publish date), `--edition SLUG`,
 `--list`, `--limit N` (per edition), `--refetch`, `--dry-run`, `--pace`.
 
-Tests: `tools/test_infoq.py` — `cd tools && python3 test_infoq.py`, ~48 offline
+Tests: `tools/test_infoq.py` — `cd tools && python3 test_infoq.py`, 61 offline
 checks: the matcher (ambiguity → no match, short prefix → no match, exact beats
 prefix), page parsing on an inline fixture (nested div, furniture, headings,
 sentence split), segment interpolation, id/url helpers, edition parsing, and
 the sync_catalog fold-in (`merge_source` keeps `INFOQ_CLAIMED`, missing cache
-keeps iq- records, `claim_for_infoq` is idempotent).
+keeps iq- records, `claim_for_infoq` is idempotent and folds an aliased
+retitled talk).
 
 ### `tools/import_kb.py` (212 lines)
 
@@ -130,7 +132,7 @@ that is not part of this repository).
 | `convert_transcript(...)` | 104 | Re-keys a kb transcript to the YouTube id, adds `imported_from`. Never overwrites an existing transcript file. |
 | `main` | 120 | `--kb PATH`, `--conference SLUG`, `--name` (seed file), `--label`, `--year`, `--channel` (default: most common channel in the catalog), `--origin`, `--dry-run`. |
 
-### `tools/agenda.py` (837 lines)
+### `tools/agenda.py` (1301 lines)
 
 Speakers from a conference's own agenda, for talks the corpus already has.
 One run reads one agenda, matches its sessions onto that conference's talks
@@ -153,7 +155,11 @@ guess a match** — `speakers` is weighted 4x in both rankers
 | `parse_sessionize(page)` / `tessl_variants(title)` | Any Sessionize event's public `/api/v2/<id>/view/All` JSON: `sessions[].speakers` are ids into `speakers[].fullName`, the date is the day of `startsAt`, service sessions are skipped. `ai-devcon-tessl` reads its London and NYC 2026 events this way and never tessl.io (D6). Its variants undo "Speaker[s] - Title - AI Native DevCon June 2026" (also "AI DevCon 2026", "DevCon26", "AI DevCon '26", no year), with the speaker prefix checked like any other; another year's suffix is not stripped. Three more shapes, each only with a checked speaker prefix (the maintainer's answer of 2026-12-09): "Speaker[s]: Title"; a title of 95 to 100 characters whose edition suffix YouTube's 100-character limit cut short ("… -", "… - AI N": the tail must start one of `TESSL_SUFFIXES`, the spellings written out) or off altogether, whose byline (dash or colon) is then stripped; and, only when no cut suffix is left in it, the same title offered as a `"start"` candidate for rule 9 (a recognised cut suffix shows that the talk title ended before it, so that title matches exactly or not at all). |
 | `parse_aicouncil(page)` / `aicouncil_variants(title)` | aicouncil.com/past-events/2026: the `{"talks": [...]}` element of the page's joined `self.__next_f.push` chunks; per talk the speakers' `name` and `company` and the YouTube `videoId` (`"$undefined"` = none); the date is `conferenceStartDate`, as the page gives no day per talk. Talks of another `year` are skipped. Variant: "Title \| Company" with a company claim. |
 | `parse_vllm_conference(page)` / `parse_raysummit_speakers(page)` / `raysummit_variants(title)` | Ray Summit has no full agenda left: the vLLM track's static schedule (`<h3>Weekday, Month D</h3>` per day, one `<article>` per session, "Name (Company), …") and the summit page's `__NEXT_DATA__` speaker cards (`name`, `affiliation`, the talk as rich text; "Presenting Keynote" cards name no talk and are skipped; the first summit day stands in for the date). Variants: "Title \| Company \| Ray Summit 2026" with a company claim, and "Title \| Ray Summit 2026"; other years stay whole. |
-| `ADAPTERS` / `agenda_sources(ad)` | `slug → {year, url, cache, parse, variants}`, or `sources` of `(url, cache[, parse])` for a conference read from several pages (two editions, two partial agendas); `url` is then the seed's `source`. One `parse`/`variants` pair per platform, shared by every site on it. |
+| `parse_sched(page)` / `sched_variants(title)` / `_byline_names(byline, session)` | Any Sched event's static `/list/descriptions/` page (no JS, no JSON; robots.txt disallows only `/api` and query strings): one `div.sched-container` per session, `span.session-title`, the date in `div.list-single__date` ("Wednesday April  1, 2026"), each speaker in `.sched-person-session h2 a`; breaks and sponsor slots list nobody. Sched appends " - Names, Company" to the title: `_split_sched_title` cuts it off only when it names one of the session's speakers and keeps its other parts (split on `&`, `,`, `;`, `+`, "and"; a trailing `[…]` note dropped) as the session's `companies`: the companies, and any name the byline spells otherwise than the speaker blocks (KubeCon's "Gabriel Saba" for the block's "Gabe Saba"), so an upload that repeats the agenda's own printed byline is vouched for by it. The exact title makes such a pair; the byline only rejects; `sched_title` keeps the page's own title. Used by `kubecon`, `lf-ai-dev` and `mcp-dev-summit`. The variant strips an upload's last " - Names[, Company]" (also "Title- Names") as a `"byline"` claim (rule 5), and offers a title the uploader cut with "..." before the names as a `"cut"` claim (rule 10). |
+| `parse_tmls_speakers(page)` | `mlops-world-tmls`: the speaker cards of torontomachinelearning.com/speakers/ (TMLS 2026; static WordPress/Elementor HTML, no JSON): each card is an `elementor-action` link holding the name (`h5`) and three text blocks, role, company and talk title; cards with one title (compared normalised, so a difference in case does not split a session; the first card's title is kept) are one session with all their names and companies (a "A, B" company is two). The page gives no day, so every session carries the first summit day, 16 June 2026; the URL has no year, so a page whose `h1` is not "Meet 2026 TMLS Speakers" is another edition and yields nothing. Never the Whova agenda embeds (D6). No variants: exact title only. |
+| `parse_pretalx(page)` / `pydata_variants(title)` | Any pretalx event's `/<event>/schedule/export/schedule.json`: `schedule.conference.days[].rooms` → talks with `title`, ISO `date` and `persons[].public_name`. A lightning-talk block (the whole title is "Lightning Talks", maybe numbered: "Lightning Talks 2") keeps no speakers: its pretalx person is the host (NumFOCUS), not the people who speak; a talk whose title only contains the phrase keeps its speakers. `pydata` reads the 2026 events of Yerevan, London, PyCon DE and Global. Variants: the 2026 edition tag (" \| Pydata London 26", " [PyCon DE & PyData 2026]") and a leading "Keynote - " dropped with no claim; "Names - Title" and "Names-Title" (the first spaced dash and the first dash, so "Oriol Abril-Pla - …" and "Build-to-own" both work) offer the title with the names as a speaker prefix (rule 5). Another year's tag stays. A tag also restricts the upload to its event's sessions: the variant carries the event as a fifth element, and `match_sessions` binds every candidate of that upload to it, the raw title included, skipping a session whose `event` (the adapter's `events`, stamped by `run()`) differs. An untagged title in two events' agendas stays `ambiguous`. |
+| `parse_aie_sessions(page)` / `parse_aie_companies(page)` / `with_companies(sessions, companies)` / `aie_variants(title)` | ai.engineer's static `/<event>/2026/sessions.json` (listed in its `/llms.txt`; Europe, World's Fair and Code Summit; the other 2026 events have HTML schedules only): `title`, `speakers` (names); the day as an ISO `date`, as "April 8" / "Nov 10" (the year from the event's `dates`), or as "Day N — …" counted from the first day of `dates`; an unreadable day stays empty and never matches. The companies come from the event's `speakers.json` (`name` → `company`), attached through the adapter's `companies`. Variant: the channel's "Title — Names[, Company]" (em or en dash, the last one) as a `"byline"` claim (rule 5): every part a session speaker or one of its speakers' companies, at least one a speaker; a company alone ("— Anthropic") rejects, and so does a bracketed part (it would be dropped unchecked). `_byline_names` first takes a company the session lists whole ("Renaissance Geek, Inc.", "Cmd+Ctrl", in any case) off the byline's end, so its own comma or plus never splits it and a fragment of it ("Ctrl") is no company. |
+| `ADAPTERS` / `agenda_sources(ad)` | `slug → {year, url, cache, parse, variants}`, or `sources` of `(url, cache[, parse])` for a conference read from several pages (two editions, two partial agendas); `url` is then the seed's `source`. `editions` maps a page to the playlist label (`edition`) of its recordings; `run()` stamps it on the page's sessions (rule 4). `companies` maps a page to `(url, cache, parse)` of the page that gives its speakers' companies (`{name: company}`, AI Engineer's `speakers.json`); `run()` attaches them with `with_companies`. One `parse`/`variants` pair per platform, shared by every site on it. |
 | `fetch(slug, url, name, refresh)` | The page from `~/.cache/ai-talks-universe/<slug>/<name>` (outside the repo); only a missing file or `--refresh` goes to the network, with `UA` (the same honest client string as `fetch_transcripts.py`) and `PACE` = 1 s before the request. |
 | `run(slug, refresh, dry_run)` / `main` | CLI: `python3 agenda.py <slug> [--refresh] [--dry-run] [--report FILE]`. Reads the existing seed, passes the new entries through `carry_forward`, writes the result (the `channel` and `label` of the file are the most common ones over all its entries, carried ones included). Prints the unmatched report followed by the withheld matches and the entries kept from the previous seed. |
 
@@ -166,14 +172,21 @@ Matching rules, in order (decision D3 of the 2026 coverage plan):
    talk — the title, or what the adapter's `variants()` strips it to —
    normalises to exactly the session's title. A dropped word, a shortened
    subtitle or a prefix match is no match (`no-talk` / `no-session`); the
-   one exception is rule 9.
-4. A talk published before the session's date is not its recording.
+   two exceptions are rules 9 and 10.
+4. A talk published before the session's date is not its recording. A
+   session that carries an `edition` (the adapter's `editions`) pairs only
+   with talks of that edition: one KubeCon event's session never takes
+   another event's upload.
 5. A variant that removed a speaker prefix counts only if everybody the
    prefix names (split on `&`, `,`, `+`, "and") is one of the session's
    speakers: the full name equal, honorific aside, or a surname alone
    ("Dr. Roe" for John Roe). A shared first name, an extra co-speaker or a
    company the agenda does not list is `speaker-conflict`. The speaker can
-   reject a pair; it can never make one.
+   reject a pair; it can never make one. A `"byline"` claim (Sched's
+   "Title - Names, Company") is checked part by part (`_byline_names`):
+   each part must be a session speaker by the same test or one of the
+   companies the agenda prints in its own title, and at least one part a
+   speaker; anything else is `speaker-conflict`.
 6. A variant may also strip a suffix that claims the speaker's company
    ("Title \| Microsoft AI"). It counts only if the company is one of the
    session speakers' companies, compared by `_same_company`: equal, or one
@@ -202,12 +215,31 @@ Matching rules, in order (decision D3 of the 2026 coverage plan):
    second session); otherwise the talk is `ambiguous`. Such
    a pair is never decided by rule 8's tie-breaker. A reworded title still
    never matches.
+10. The second D3 exception, for titles the Linux Foundation channels cut
+   with "..." before the speakers (decided by the maintainer on 2026-12-09
+   for kubecon, lf-ai-dev and mcp-dev-summit; `_cut_hits`): `sched_variants`
+   offers an upload "Head... Names" (split at the last "...") as a `"cut"`
+   claim, and its Head may match the *start* of a session's bare agenda title
+   when all of these hold: the normalised Head is at least 30 characters
+   (`START_MIN`); every name after "..." is one of that session's speakers,
+   each a different one (`_cut_names`: the full name, or "First L" with the
+   first name equal and the surname starting with the initial, "Ajay K" for
+   Ajay Sundar Karuppasamy, a hyphenated given name kept whole so "Jan G" is
+   not Jan-Philip Gehrcke; nothing after "..." is dropped, a bracketed tail
+   included; only the last name of a title of 95 characters or
+   more may be cut off, and then counts only as the start of a speaker's
+   first name, "Leona" for Leonardo); rules 4 and 7 hold, and an upload
+   without a publication date never qualifies. As in rule 9 it
+   counts only if exactly one session qualifies and no other upload is a
+   candidate for that session, and rule 8 never decides it; otherwise
+   `ambiguous`. The names only reject, the Head makes the pair. No "..." or
+   no names after it means no start match.
 
 Tests: `tools/test_agenda.py` — `cd tools && python3 test_agenda.py`, 0.1 s,
 offline: the normaliser, each matching rule and reason, the seed writer, the
 report, the adapters on trimmed copies of the real pages in `tools/fixtures/agenda/`
 (`the-ai-conference-2026.html`, `ai-devcon-tessl-2026-sessionize.json`, `ai-council-2026.html`,
-`ray-summit-2026-vllm.html`, `ray-summit-2026-anyscale.html`), the company and video-id guards, the three tessl title rules and the start-of-title exception, the seed override below through the
+`ray-summit-2026-vllm.html`, `ray-summit-2026-anyscale.html`, `sched-2026.html`, `tmls-2026-speakers.html`, `pretalx-2026.json`, `aie-2026-sessions.json` with `aie-2026-speakers.json`), the TMLS cards grouped by title (also when the case differs), the TMLS edition heading, the pretalx lightning block without speakers (and a talk with the phrase in its title keeping them) and the PyData title shapes (a wrong name, another year's tag, another event's session for a tagged upload and an untagged title in two events rejected), the AI Engineer day forms and its byline (another company, another person, a company alone, a bracketed part and a company without `speakers.json` rejected; a company with a comma or a plus accepted), the company and video-id guards, the three tessl title rules and the start-of-title exception, the "..." rule of the Sched adapter (full and short names accepted; a wrong name, a Head under 30 characters, two qualifying sessions, two uploads for one session, another edition, a hyphenated first name cut to its first half, a bracketed tail and a missing upload date rejected), the seed override below through the
 real `enumerate_seed` / `merge_source`, and a rerun through `run()` after
 the agenda changed (a dropped speaker, a renamed session, a talk gone from
 the corpus): the entries stay in the seed and the talks in the catalogue.
@@ -386,9 +418,13 @@ Invariants and caveats:
   hand is lost.
 - An agenda seed never lowers the bar to raise the yield. The-ai-conference
   matched 82 of 134 sessions on 2026-11-10 (all 82 seeded); most of the rest are
-  titles the channel shortened, and they stay in the unmatched report. Do not add prefix,
-  fuzzy or speaker-only matching to `match_sessions`; fix a title *format*
-  in the adapter's `variants()` instead.
+  titles the channel shortened, and they stay in the unmatched report. The only
+  start-of-title matches are the two the maintainer approved (D3 exceptions,
+  2026-12-09): rule 9, an upload title YouTube cut at 100 characters, for
+  ai-devcon-tessl only; rule 10, a Sched "Head... Names" title, for kubecon,
+  lf-ai-dev and mcp-dev-summit only. Do not add any other prefix, fuzzy or
+  speaker-only matching to `match_sessions`; fix a title *format* in the
+  adapter's `variants()` instead.
 - An agenda seed never removes a speaker; a match that would is withheld as
   `would-remove-speakers` until a person decides. When the speaker in the way
   is a wrong guess, fix the guess, not the guard: `bwcDajorABo` ("Startup

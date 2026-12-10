@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Sundeep Bobba", "Brett Smith", "Steve Taylor", "Jothsna Praveena Pendyala"]
 channel: "The Linux Foundation"
 duration_min: 30
 published_at: 2026-06-03T18:16:05Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Panel Discussion: Building an Enterprise Platform for Pro... Jothsna P, Brett S, Steve T & Sundeep B
 
-**Speaker not identified**
+**Sundeep Bobba, Brett Smith, Steve Taylor, Jothsna Praveena Pendyala**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `30 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Cameron Khorsandi", "Derek Bowdle"]
 channel: "The Linux Foundation"
 duration_min: 24
 published_at: 2026-06-03T18:23:57Z
@@ -21,7 +21,7 @@ transcript: true
 
 # The $300 Enterprise Lab: Democratizing Infrastructure Skills Wit... Derek Bowdle & Cameron Khorsandi
 
-**Speaker not identified**
+**Cameron Khorsandi, Derek Bowdle**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `24 min`
 

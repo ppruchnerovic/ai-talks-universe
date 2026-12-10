@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Vathy Kamulete", "Javeria Ahmed"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 27
 published_at: 2026-08-11T13:09:26Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Model-Agnostic Feature Importance with Dependent Features: A Conditional Subgroup Approach
 
-**Speaker not identified**
+**Vathy Kamulete, Javeria Ahmed**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `27 min`
 

@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: ["Claudia Comito"]
+speakers: ["Claudia Comito", "Thomas Saupe"]
 channel: "PyData"
 duration_min: 30
 published_at: 2026-08-04T22:21:05Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Heat: scaling the Python scientific stack to HPC systems [PyCon DE & PyData 2026]
 
-**Claudia Comito**
+**Claudia Comito, Thomas Saupe**
 
 `PyData` · `PyData` · `2026` · `30 min`
 

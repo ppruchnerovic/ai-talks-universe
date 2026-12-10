@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: []
+speakers: ["Boteng Yao", "Erica Hughberg"]
 channel: "Agentic AI Foundation"
 duration_min: 23
 published_at: 2026-04-13T23:18:17Z
@@ -21,7 +21,7 @@ transcript: true
 
 # MCP Traffic Handling at Scale: Stateless Design, Proxies, and the Roa... Erica Hughberg & Boteng Yao
 
-**Speaker not identified**
+**Boteng Yao, Erica Hughberg**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `23 min`
 

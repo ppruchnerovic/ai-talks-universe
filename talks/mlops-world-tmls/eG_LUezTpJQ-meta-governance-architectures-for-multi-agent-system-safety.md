@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Himanshu Joshi", "Sunita Kumari"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 61
 published_at: 2026-08-11T13:09:26Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Meta-Governance Architectures for Multi-Agent System Safety, Alignment, Governance, and Security
 
-**Speaker not identified**
+**Himanshu Joshi, Sunita Kumari**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `61 min`
 

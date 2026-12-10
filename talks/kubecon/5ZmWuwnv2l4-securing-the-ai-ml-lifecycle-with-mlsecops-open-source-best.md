@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Andrey Shorov", "Bahaulddin Shammary"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 29
 published_at: 2026-04-09T05:25:42Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Securing the AI/ML Lifecycle With MLSecOps: Open Source Best... Bahaulddin Shammary & Andrey Shorov
 
-**Speaker not identified**
+**Andrey Shorov, Bahaulddin Shammary**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `29 min`
 

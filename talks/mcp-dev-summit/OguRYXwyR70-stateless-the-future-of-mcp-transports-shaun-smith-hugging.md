@@ -7,7 +7,7 @@ conference_name: "MCP Dev Summit"
 category: "Practitioner AI conferences"
 edition: "MCP Dev Summit NA 2026"
 year: 2026
-speakers: ["Shaun Smith"]
+speakers: ["Shaun Smith", "Kurtis Van Gent"]
 channel: "Agentic AI Foundation"
 duration_min: 27
 published_at: 2026-04-13T23:19:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Stateless: The Future of MCP Transports - Shaun Smith, Hugging Face & Kurtis Van Gent, Google
 
-**Shaun Smith**
+**Shaun Smith, Kurtis Van Gent**
 
 `MCP Dev Summit` · `MCP Dev Summit NA 2026` · `2026` · `27 min`
 

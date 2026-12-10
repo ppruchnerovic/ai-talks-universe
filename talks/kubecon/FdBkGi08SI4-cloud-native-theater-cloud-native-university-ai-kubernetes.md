@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: []
+speakers: ["Michael Forrester"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 16
 published_at: 2026-04-09T05:15:13Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Cloud Native Theater | Cloud Native University: AI + Kubernetes: What Beginners... Michael Forrester
 
-**Speaker not identified**
+**Michael Forrester**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `16 min`
 

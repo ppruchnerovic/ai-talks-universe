@@ -7,7 +7,7 @@ conference_name: "KubeCon + CloudNativeCon"
 category: "General software conferences"
 edition: "KubeCon EU 2026"
 year: 2026
-speakers: ["Sreeja Varnam", "Luboslav Pivarc"]
+speakers: ["Luboslav Pivarc", "Sreeja Varnam"]
 channel: "CNCF [Cloud Native Computing Foundation]"
 duration_min: 31
 published_at: 2026-04-09T05:20:35Z
@@ -21,7 +21,7 @@ transcript: true
 
 # KubeVirt's Evolution: Governance, Features, and Community Growth - Sreeja Varnam & Luboslav Pivarc
 
-**Sreeja Varnam, Luboslav Pivarc**
+**Luboslav Pivarc, Sreeja Varnam**
 
 `KubeCon + CloudNativeCon` · `KubeCon EU 2026` · `2026` · `31 min`
 

@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Jeffrey Borek", "Olivia Buzek"]
 channel: "The Linux Foundation"
 duration_min: 43
 published_at: 2026-06-03T18:24:53Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Taming MCP Server Sprawl: Securing and Scaling the Model Context Pro... Jeffrey Borek & Olivia Buzek
 
-**Speaker not identified**
+**Jeffrey Borek, Olivia Buzek**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `43 min`
 

@@ -7,7 +7,7 @@ conference_name: "PyData"
 category: "Practitioner AI conferences"
 edition: "PyData"
 year: 2026
-speakers: []
+speakers: ["Vadim Patsev"]
 channel: "PyData"
 duration_min: 49
 published_at: 2026-08-23T07:00:36Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Python Takes Root in Robotics: ROS 2, Simulation, and Reinforcement Learning
 
-**Speaker not identified**
+**Vadim Patsev**
 
 `PyData` · `PyData` · `2026` · `49 min`
 

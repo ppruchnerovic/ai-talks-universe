@@ -7,7 +7,7 @@ conference_name: "AI_dev / Open Source Summit (Linux Foundation)"
 category: "General software conferences"
 edition: "Open Source Summit + ELC NA 2026"
 year: 2026
-speakers: []
+speakers: ["Corey McGalliard", "Julien Semaan"]
 channel: "The Linux Foundation"
 duration_min: 19
 published_at: 2026-06-03T18:16:05Z
@@ -21,7 +21,7 @@ transcript: true
 
 # GitOps Gone Wild: Hardening Delivery Pipelines for the AI Era - Julien Semaan & Corey McGalliard
 
-**Speaker not identified**
+**Corey McGalliard, Julien Semaan**
 
 `AI_dev / Open Source Summit (Linux Foundation)` · `Open Source Summit + ELC NA 2026` · `2026` · `19 min`
 

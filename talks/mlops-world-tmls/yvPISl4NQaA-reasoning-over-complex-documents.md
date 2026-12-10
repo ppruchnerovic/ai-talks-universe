@@ -7,7 +7,7 @@ conference_name: "MLOps World / Toronto Machine Learning Summit"
 category: "Practitioner AI conferences"
 edition: "MLOps World / TMLS"
 year: 2026
-speakers: []
+speakers: ["Denys Linkov", "Afseen Syeda"]
 channel: "Toronto Machine Learning Society (TMLS)"
 duration_min: 23
 published_at: 2026-08-11T13:09:28Z
@@ -21,7 +21,7 @@ transcript: true
 
 # Reasoning Over Complex Documents
 
-**Speaker not identified**
+**Denys Linkov, Afseen Syeda**
 
 `MLOps World / Toronto Machine Learning Summit` · `MLOps World / TMLS` · `2026` · `23 min`
 
