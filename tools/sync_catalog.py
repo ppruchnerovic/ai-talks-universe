@@ -298,7 +298,16 @@ def sync_infoq(reg: dict) -> None:
             print(f"  infoq {conf['slug']}: {cat['count']} videos cached")
 
 
-def merge_source(videos: dict, src: dict, found: list[dict]) -> None:
+# A --refresh listing that would delete this many of its source's cached videos,
+# and more than this share of them, is held: the videos stay and the source is
+# marked stale. 2026-12-10: W&B moved its back catalogue to @CoreWeave, its
+# channel then listed 8 of 288, and the listing read as "the whole channel was
+# seen" (8 < first: 300) deleted 49 talks, three with transcripts.
+SHRINK_MIN = 10
+SHRINK_SHARE = 0.5
+
+
+def merge_source(videos: dict, src: dict, found: list[dict], hold_shrink: bool = False) -> int:
     """Fold one source's listing into the cached catalogue, in place.
 
     Everything this source used to hold that it no longer lists is gone —
@@ -318,12 +327,25 @@ def merge_source(videos: dict, src: dict, found: list[dict]) -> None:
     once emptied the field on ~4,600 records. A listing without a channel
     keeps the cached one, and a video new to the catalogue takes the channel
     the rest of its source already has.
+
+    A listing can also shrink because the source moved: a channel that hands
+    its back catalogue to another channel still answers, with a few videos.
+    With `hold_shrink` (the --refresh path; seeds are the maintainer's own edit
+    and are believed), removals of at least SHRINK_MIN videos that are more
+    than SHRINK_SHARE of what the source holds are not made. Returns how many
+    were held back, 0 when the removals happened or there were none; the
+    listing's videos are merged either way.
     """
     ids = {f["video_id"] for f in found}
     window_full = bool(src.get("first")) and len(found) >= src["first"]
+    held = 0
     if not window_full:
-        for vid, v in list(videos.items()):
-            if v.get("source_url") == src["url"] and vid not in ids:
+        mine = [vid for vid, v in videos.items() if v.get("source_url") == src["url"]]
+        gone = [vid for vid in mine if vid not in ids]
+        if hold_shrink and len(gone) >= SHRINK_MIN and len(gone) > SHRINK_SHARE * len(mine):
+            held = len(gone)
+        else:
+            for vid in gone:
                 del videos[vid]
     source_channel = collections.Counter(v["channel"] for v in videos.values()
                              if v.get("source_url") == src["url"] and v.get("channel"))
@@ -344,6 +366,7 @@ def merge_source(videos: dict, src: dict, found: list[dict]) -> None:
             # re-applied.
             carried.update({k: prev[k] for k in INFOQ_CLAIMED if k in prev})
         videos[f["video_id"]] = {**f, **carried}
+    return held
 
 
 def sync_seeds(reg: dict) -> None:
@@ -397,7 +420,16 @@ def refresh_conference(conf: dict, pace: float) -> dict:
             sources_meta.append({"url": src["url"], "label": src.get("label"),
                                  "year": src.get("year"), "count": kept, "stale": True})
             continue
-        merge_source(videos, src, found)
+        held = merge_source(videos, src, found, hold_shrink=True)
+        if held:
+            kept = sum(1 for v in videos.values() if v.get("source_url") == src["url"])
+            print(f"    !!  {src.get('label') or src['url']}: listed {len(found)}, "
+                  f"would drop {held} of its cached videos; kept them and marked the "
+                  f"source stale (moved channel? check it and fix the registry)")
+            sources_meta.append({"url": src["url"], "label": src.get("label"),
+                                 "year": src.get("year"), "count": kept, "listed": len(found),
+                                 "stale": True})
+            continue
         sources_meta.append({"url": src["url"], "label": src.get("label"),
                              "year": src.get("year"), "count": len(found)})
 

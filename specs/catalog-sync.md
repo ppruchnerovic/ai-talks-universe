@@ -51,9 +51,9 @@ cached videos; a seed is a source).
 | `enumerate_seed(src, conf)` | 127 | Reads `data/seeds/<src.seed>`; copies `SEED_FIELDS` (`description,speakers,tags,published_at,session_page`) and stamps `details_at` = seed `generated_at` so enrich.py skips these. |
 | `enumerate_infoq(src)` | 179 | Reads every `data/infoq/*.json`; emits only talks with `matched_youtube: false` (the `iq-` ids), `channel: "InfoQ"`, `details_at` from the cache. Copies `INFOQ_FIELDS` (`description,speakers,published_at,page_url,video_url`). |
 | `claim_for_infoq(videos, found)` | 219 | An `iq-` talk whose title now matches a YouTube record in the catalog is folded onto it (metadata via `infoq.enrich_existing`, transcript copied and re-keyed) and not emitted. Idempotent. |
-| `merge_source(videos, src, found)` | 301 | Deletes videos this `source_url` no longer lists — unless the source has a `first` cap and the listing came back full, in which case an absent video has fallen past the recency window and is kept; carries `description,published_at,tags,details_at` from the previous record when the listing lacks them, and `channel` too (a new video with none takes the source's commonest cached channel); if `infoq_at` is set, carries all of `INFOQ_CLAIMED` (line 175) over the listing's values. |
-| `sync_seeds(reg)` / `sync_infoq(reg)` | 330 / 262 | Fold `videos` / `infoq` sources into their catalogs on every run. Write only if the catalog changed. A missing/empty InfoQ cache keeps the previous iq- records and marks the source `stale: true`. |
-| `refresh_conference(conf, pace)` | 358 | `--refresh` per conference: enumerate each non-offline source, merge, write catalog with `enumerated_at`. A source returning nothing keeps its cached videos and is marked `stale`. |
+| `merge_source(videos, src, found, hold_shrink=False)` | 310 | Deletes videos this `source_url` no longer lists — unless the source has a `first` cap and the listing came back full, in which case an absent video has fallen past the recency window and is kept, or `hold_shrink` is set (the `--refresh` path) and the removals are at least `SHRINK_MIN` (10) and more than `SHRINK_SHARE` (half) of what the source holds, in which case none are made; returns how many it held back; carries `description,published_at,tags,details_at` from the previous record when the listing lacks them, and `channel` too (a new video with none takes the source's commonest cached channel); if `infoq_at` is set, carries all of `INFOQ_CLAIMED` (line 175) over the listing's values. |
+| `sync_seeds(reg)` / `sync_infoq(reg)` | 372 / 262 | Fold `videos` / `infoq` sources into their catalogs on every run. Write only if the catalog changed. A missing/empty InfoQ cache keeps the previous iq- records and marks the source `stale: true`. |
+| `refresh_conference(conf, pace)` | 400 | `--refresh` per conference: enumerate each non-offline source, merge with `hold_shrink`, write catalog with `enumerated_at`. A source returning nothing keeps its cached videos and is marked `stale`; so does one whose listing `merge_source` held (its meta also records `listed`, what the listing returned), with a `!!` line in the log. |
 | `speakers_from_title` / `speakers_from_description` / `name_like` | 488 / 511 / 443 | The speaker heuristics; `blocked_words(conf)` (554) blocks the conference's own name words. Tested by `tools/test_speakers.py`. |
 | `clean_description` / `clean_tags` | 572 / 601 | Strip link-only lines, hashtag walls, "Subscribe…" lines; fold whitespace inside tags (self-healing on every derive). |
 | `keep_video(v, conf, ai_filter, src, floor)` | 626 | The filter: untitled → `min_duration` (unknown duration fails) → `match`/`exclude` regex → `scope == "ai"` AI test → year floor (unknown year passes). Source rules override conference rules; `min_year: null` means no floor. Returns `(keep, reason)`. |
@@ -252,6 +252,15 @@ Invariants and caveats:
   talks, two with transcripts, were about to be deleted for having been
   pushed past `first: 900` by 15 new uploads). Only a listing shorter than
   the cap can vouch that a video is gone.
+- A shorter listing is not proof either: a channel that moved its back
+  catalogue still answers. 2026-12-10: W&B moved its talks to @CoreWeave,
+  `@WeightsBiases/videos` listed 8 of the 288 cached, and a `--refresh` would
+  have deleted 49 fully-connected-wandb talks (three with transcripts). A
+  `--refresh` now holds removals of 10 or more that are over half the source
+  and marks it `stale` with `listed`; a `!!` line in the refresh log says so.
+  The fix is a registry edit (point the source at the new channel), not
+  `--allow-shrink`. Seeds are not held: removing seed entries is the
+  maintainer's own edit.
 - yt-dlp's flat channel listing returns `channel: null` since 2026.08.19
   (title and duration intact, so nothing reads as throttled). `merge_source`
   keeps the cached channel; `refresh_report.py`'s channel row is the alarm if
