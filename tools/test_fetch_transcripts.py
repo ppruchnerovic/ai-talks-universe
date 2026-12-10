@@ -2487,6 +2487,65 @@ def _s26_next():
 _sec("S26 guard 4", _s26_next)
 
 
+print("\n-- M21: the hardening added after the S26 red commit --")
+def _m21_hardening():
+    talk = {"id": "m21aaaaaaaa", "conference": "x"}
+
+    def refused(exc):
+        try:
+            F.Miss.of(talk, exc)
+        except F.NotAMiss:
+            return True
+        return False
+
+    # A Supadata segment with a non-numeric timing: retryable, never a miss.
+    answer = {"content": [{"text": "hello", "offset": "soon", "duration": 1000}], "lang": "en"}
+    saved = F._supadata_get
+    F._supadata_get = lambda url, key: (200, answer)
+    try:
+        F._supadata_once("m21aaaaaaaa", "K", "en")
+        exc = None
+    except Exception as e:  # noqa: BLE001
+        exc = e
+    finally:
+        F._supadata_get = saved
+    check("M21: a non-numeric Supadata offset raises TransientError",
+          isinstance(exc, F.TransientError), repr(exc))
+    check("M21: ... and Miss.of refuses it", exc is not None and refused(exc), repr(exc))
+    wrapped = LookupError("supadata: bad answer")
+    wrapped.__cause__ = exc
+    check("M21: that TransientError under a LookupError is still refused", refused(wrapped))
+    check("M21: an http.client.IncompleteRead is not a miss",
+          refused(_httpc.IncompleteRead(b"par")))
+    try:
+        None.get("content")
+    except AttributeError as e:
+        check("M21: an AttributeError from a `null` answer is not a miss", refused(e), repr(e))
+    m = F.Miss.of(talk, LookupError("no captions"))
+    dict.update(m, reason="relabelled")
+    try:
+        F.save_misses({}, {"m21aaaaaaaa": m})
+        ok = False
+    except F.NotAMiss:
+        ok = True
+    check("M21: save_misses refuses a Miss changed with dict.update", ok)
+    try:
+        F.Miss(conference="x", reason="LookupError", detail="")
+        ok = False
+    except F.NotAMiss:
+        ok = True
+    check("M21: Miss(...) called directly raises NotAMiss", ok)
+    saved_rel = F.os.path.relpath
+    F.os.path.relpath = lambda p, *a: "my dir/tools"
+    try:
+        line = F.follow_up()
+    finally:
+        F.os.path.relpath = saved_rel
+    check("M21: follow_up quotes a path with a space",
+          line.startswith("Next:  cd 'my dir/tools' && "), line)
+_sec("M21 hardening", _m21_hardening)
+
+
 for _k, _v in _saved_env.items():
     if _v is None:
         os.environ.pop(_k, None)

@@ -166,6 +166,11 @@ session-by-session record with numbers and provenance is
   `HISTORY`.
 
 ### Fixed
+- `fetch_transcripts.py`: a Supadata segment with a non-numeric timing is a
+  retryable error, no longer a permanent entry in `_misses.json`; the
+  follow-up `cd` is shell-quoted. `test_contracts.py` compares every
+  `search-meta.json` field with `talks.json` (category, edition, tags,
+  published date, site, link and the clipped description too).
 - Docs: the secrets location is stated correctly everywhere (`~/.bash_profile`
   for interactive shells, `~/.config/ai-talks-universe/env` for
   `refresh_local.sh` and its timer); commits follow Conventional Commits

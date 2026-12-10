@@ -84,6 +84,7 @@ import math
 import os
 import random
 import re
+import shlex
 import shutil
 import socket
 import subprocess
@@ -131,7 +132,7 @@ def follow_up() -> str:
         where = os.path.relpath(tools)
     except ValueError:
         where = str(tools)
-    return "Next:  " + ("" if where == "." else f"cd {where} && ") + FOLLOW_UP
+    return "Next:  " + ("" if where == "." else f"cd {shlex.quote(where)} && ") + FOLLOW_UP
 
 # Preference order. `en` variants first, then the majors these conferences use.
 LANGUAGES = ["en", "en-US", "en-GB", "de", "es", "fr", "pt", "it", "nl", "ja", "pl", "uk"]
@@ -650,9 +651,16 @@ def _supadata_once(video_id: str, key: str,
         text = " ".join(str(c.get("text") or "").split())
         if not text:
             continue
-        segments.append({"start": round(float(c.get("offset") or 0) / 1000.0, 2),
-                         "duration": round(max(float(c.get("duration") or 0) / 1000.0,
-                                               0.5), 2),
+        try:
+            start = float(c.get("offset") or 0) / 1000.0
+            length = float(c.get("duration") or 0) / 1000.0
+        except (TypeError, ValueError) as e:
+            # A non-numeric timing is the supplier misbehaving, not a verdict
+            # on the video's captions: keep the talk retryable.
+            raise TransientError(f"supadata: malformed segment timing "
+                                 f"({str(e)[:80]})") from e
+        segments.append({"start": round(start, 2),
+                         "duration": round(max(length, 0.5), 2),
                          "text": text})
     if not segments:
         raise LookupError("supadata returned an empty transcript")
