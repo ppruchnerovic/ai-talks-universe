@@ -253,6 +253,7 @@ together can ask either.
     ├── test_refresh_report.py     offline checks for the coverage table
     ├── agenda.py                  a conference agenda -> speakers in seeds/ (exact-title match)
     ├── test_agenda.py             offline checks for the agenda matcher, on fixtures/agenda/
+    ├── test_build_index.py        build_index.py --no-sqlite vs a full build, on a temp corpus
     ├── test_fetch_transcripts.py  offline checks for the quota bookkeeping
     ├── test_excerpt.py            offline checks for the excerpt budget
     ├── test_query.py              offline checks for the query parser and id resolution
@@ -920,6 +921,7 @@ cd tools && python3 test_stem.py                  # ~6s; reads the corpus, runs 
 cd tools && python3 test_semantic.py              # ~0.2s; skips its end-to-end block when the layer is absent
 cd tools && python3 test_refresh_report.py        # ~0.1s, no corpus
 cd tools && python3 test_agenda.py                # ~0.1s, fixtures only, no network
+cd tools && python3 test_build_index.py           # ~0.5s; a four-talk corpus in a temp dir
 ```
 
 `test_query.py` holds the OR chains the skill recommends, the ids that once

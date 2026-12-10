@@ -31,7 +31,7 @@ Responsible for:
   → `sync_catalog.py` → `build_index.py` → `refresh_docs.py` (rewrites the
   corpus counts in `README.md`, `docs/GUIDE.md` and `docs/STATE.md`)
   → `refresh_report.py -o logs/…` (rc 2 aborts; the per-conference gap table
-  at its end never changes rc) → the ten offline suites (the same as
+  at its end never changes rc) → the eleven offline suites (the same as
   `tests.yml`) → commit on `refresh-YYYY-MM-DD`, push, `gh pr create` with the
   report as body; commit and PR title are
   `chore(refresh): refresh the catalogue YYYY-MM-DD`. **Never** commits to `main`; merging the PR is the gate and triggers
@@ -51,7 +51,7 @@ Responsible for:
   2026-09-11; its design notes are in "The refresh branch" below.
 - `tests.yml` — every push to `main` and every pull request: `ruff check .`
   (Pyflakes only, configured in `pyproject.toml`), `check_registry.py`, then
-  the ten offline suites in one chain (the refresh above runs the same ten). No network, no `talks.db`; the
+  the eleven offline suites in one chain (the refresh above runs the same eleven). No network, no `talks.db`; the
   browser suites are not run here. This is the badge at the top of `README.md`.
 - The open-source set at the root: `LICENSE` (MIT, code), `DATA-NOTICE.md`
   (CC BY 4.0 for the curated data, no claim over transcripts, takedown
@@ -189,7 +189,7 @@ creates that file empty.
    `python3 tools/check_specs.py` — instant; fails if the spec map names a
    path that is gone, or a script in `tools/` that no spec names.
 2. Offline suites, in one chain so a failure stops the run:
-   `python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && python3 test_stem.py && python3 test_fetch_transcripts.py && python3 test_refresh_report.py && python3 test_agenda.py`
+   `python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && python3 test_stem.py && python3 test_fetch_transcripts.py && python3 test_refresh_report.py && python3 test_agenda.py && python3 test_build_index.py`
    (all ~0.1–1 s except `test_stem.py` ~6 s, which reads the corpus and runs
    node; `test_semantic.py` skips its end-to-end block when the layer is absent).
    `docs/STATE.md`'s block omits `test_semantic.py`; `docs/GUIDE.md` includes it. Run it.
@@ -290,7 +290,7 @@ flowchart TD
     CH -- no --> END["nothing to propose"]
     CH -- yes --> REP["refresh_report.py: field coverage vs HEAD"]
     REP -- regression or error --> ABORT["abort; preserve purchased transcripts"]
-    REP -- pass --> TEST["ten offline suites"]
+    REP -- pass --> TEST["eleven offline suites"]
     TEST -- fail --> ABORT
     TEST -- pass --> PR["commit and push refresh-YYYY-MM-DD; open or update PR"]
     PR --> HUMAN{"human review"}

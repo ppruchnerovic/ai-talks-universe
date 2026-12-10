@@ -47,7 +47,7 @@
 #      enumeration signature) aborts the run and resets the tree. The same
 #      report ends with the per-conference coverage table for this year's
 #      talks (no speakers, no transcript and why); that part only informs
-#   7. the offline test suites (the same ten as tests.yml)
+#   7. the offline test suites (the same eleven as tests.yml)
 #   8. commit to refresh-YYYY-MM-DD, push, open a pull request with the
 #      report as its body; commit and PR title are
 #      "chore(refresh): refresh the catalogue YYYY-MM-DD". Merging is the human gate; it triggers pages.yml.
@@ -228,7 +228,7 @@ esac
 # ---- 7. tests ---------------------------------------------------------------
 for t in test_query test_excerpt test_infoq test_speakers test_topics \
          test_semantic test_fetch_transcripts test_refresh_report test_agenda \
-         test_stem; do
+         test_build_index test_stem; do
   run python3 "$t.py" >/dev/null || abort "$t.py"
 done
 echo "+ offline suites: all passed"

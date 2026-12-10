@@ -9,6 +9,12 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- `build_index.py --no-sqlite`: builds only the browser half,
+  `search-meta.json` and `tindex/`, byte-identical to a full build's, and no
+  `talks.db`; a `talks.db` already in the output directory is deleted, since
+  it came from another build. For CI, which never builds the database.
+  `tools/test_build_index.py` checks it against a full build on a four-talk
+  corpus and runs in `tests.yml` and `refresh_local.sh`.
 - `fetch_transcripts.py --video ID` (repeatable): only the named videos are
   candidates, on every source. It narrows the other filters and never widens
   them; an id not in the catalogue stops the run before any request. A paid
