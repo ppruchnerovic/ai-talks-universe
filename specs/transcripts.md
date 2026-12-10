@@ -104,7 +104,7 @@ then `de es fr pt it nl ja pl uk`), `YTDLP_SUB_LANGS`.
 | `attempt(pool, t, args, key)` | 1392 | One talk: lease → pace (`--min-delay`..`--max-delay`) → `fetch_one` → on block, bench and retry on the next identity (budget `min(len(pool)+1, 8)`; 1 and no lease for off-IP-only sources) → `save` (an `OSError` there is a `TransientError`: a local disk says nothing about the video). `eg.fetched` counts only `yt`/`ytdlp` successes. |
 | `probe` | 1443 | One talk per identity through the *exact* routes only (never kome, so a spent IP cannot read as usable), plus one Supadata call if a key is present (1 credit). Exit 1 if nothing works. |
 | `build_pool` | 1484 | `--proxy` + `--proxy-file` lines, deduped. Direct IP is included only when there are no proxies or `--with-direct`. |
-| `main` | 1505 | CLI, round loop, `--retry-after` parking. Calls `refuse_ci` and `reexec_into_venv` first and prints `follow_up()` after a run that wrote a transcript. Exits before any request when a `--video` id is not in the catalogue. Refuses `supadata-generate` without key or `--limit`, or with `--probe`, before any request. |
+| `main` | 1505 | CLI, round loop, `--retry-after` parking. Calls `refuse_ci` and `reexec_into_venv` first, `follow_up()` last. Exits before any request when a `--video` id is not in the catalogue. Refuses `supadata-generate` without key or `--limit`, or with `--probe`, before any request. |
 | `run_generate` | 1647 | One capped generate round, always through `run_serial`; prints the selection and the estimated credits, sets `_gen_durations`, and in a `finally` writes the ledger line first, then `_misses.json`, then prunes the job cache of this run's outcomes (`_gen_jobs_prune(fresh)`). |
 | `spent(pool, args, key)` | 1694 | "Nothing left to fetch with": all identities benched and no off-IP route; for off-IP-only sources, just "no off-IP route". |
 | `run_parallel`, `run_serial` | 1706-1796 | Thread pool / serial round. Write misses only through `Miss.of`. |
@@ -159,7 +159,7 @@ ledger. Specified in [transcripts-generate.md](transcripts-generate.md).
 | `BlockedError` / `IpBlocked` / `TooManyRequests` / `RequestBlocked` — YouTube 429 or "Sign in to confirm you're not a bot", incl. yt-dlp stderr | Verdict on **our IP** | yes, `--proxy-cooldown` min (default 45) | only when `spent()` | **never** |
 | `AccountError` — Supadata 401 (bad key) / 402 (no credits) | Verdict on **our account** | no | retires the route; ends round if nothing else off-IP | **never** |
 | `TransientError` (incl. `RateLimited`) — 5xx ×4, timeouts, DNS/proxy death, HTML-at-200, stalled job (15 min), Supadata 429 that outlasts backoff | No verdict | no | no; printed as `LEFT`, picked up by a rerun | **never** |
-| `LookupError` and anything else — no tracks, empty track, 206, 404, members-only 403, `job failed`, kome `hasMore`, yt-dlp "no subtitles for the requested languages", every "supadata generate failed: …" | Verdict on **the video** | no | no | **yes** (`MISS` in log) |
+| `LookupError` and other errors `about_the_video` does not reject (it rejects transport failures and malformed answers too) — no tracks, empty track, 206, 404, members-only 403, `job failed`, kome `hasMore`, yt-dlp "no subtitles for the requested languages", every "supadata generate failed: …" | Verdict on **the video** | no | no | **yes** (`MISS` in log) |
 
 Log line vocabulary: `ok`, `MISS`, `LEFT` (transient/account in parallel),
 `BLOCKED`/`REFUSED`/`LEFT` (serial), plus the once-per-round `BLOCK_ADVICE` or

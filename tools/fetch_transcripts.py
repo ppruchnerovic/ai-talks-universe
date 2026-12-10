@@ -260,6 +260,10 @@ def _chain(e: BaseException):
 # is judged by its status above, not here, though it is an OSError too.)
 TRANSPORT_ERRORS = (OSError, http.client.HTTPException, json.JSONDecodeError,
                     UnicodeDecodeError)
+# An answer of the wrong shape (`null` where an object was due, a missing key)
+# trips one of these in the parsing code. That is the supplier misbehaving, or
+# a bug here, not a verdict on the video, so the talk stays retryable.
+MALFORMED_ANSWER = (AttributeError, TypeError, KeyError, IndexError)
 
 
 def about_the_video(e: Exception) -> bool:
@@ -281,7 +285,7 @@ def about_the_video(e: Exception) -> bool:
             if code in NOT_ABOUT_THE_VIDEO_HTTP or code >= 500:
                 return False
             continue
-        if isinstance(x, TRANSPORT_ERRORS):
+        if isinstance(x, TRANSPORT_ERRORS + MALFORMED_ANSWER):
             return False
     return True
 
@@ -309,6 +313,12 @@ class Miss(dict):
         if _token is not _MISS_TOKEN:
             raise NotAMiss("build a Miss with Miss.of(talk, exc)")
         super().__init__(*a, **k)
+        self._sealed = tuple(sorted(self.items()))
+
+    def intact(self) -> bool:
+        """Still what Miss.of checked: dict.update(miss, ...) gets past the
+        read-only methods, not past this, which save_misses() asks."""
+        return tuple(sorted(self.items())) == getattr(self, "_sealed", None)
 
     def _read_only(self, *a, **k):
         raise TypeError("a Miss is read-only; save_misses() copies it into the file's map")
@@ -476,6 +486,8 @@ def fetch_kome(video_id: str) -> tuple[list[dict], str, float]:
         # _misses.json as "this video has no captions" — permanently.
         raise TransientError(f"kome: {type(last).__name__} after 4 attempts ({str(last)[:120]})")
 
+    if not isinstance(data, dict):
+        raise TransientError(f"kome: answer is {type(data).__name__}, not an object")
     text = (data.get("transcript") or "").strip()
     if not text:
         raise LookupError("kome returned an empty transcript")
@@ -1351,9 +1363,9 @@ def save_misses(misses: dict, fresh: dict) -> None:
     the file is touched.
     """
     for vid, new in fresh.items():
-        if not isinstance(new, Miss):
-            raise NotAMiss(f"_misses.json takes only Miss values; {vid} has "
-                           f"{type(new).__name__} {new!r:.120}")
+        if not isinstance(new, Miss) or not new.intact():
+            raise NotAMiss(f"_misses.json takes only Miss values as Miss.of built "
+                           f"them; {vid} has {type(new).__name__} {new!r:.120}")
     for vid, new in fresh.items():
         # A caption route's verdict on a retried talk replaces the entry, but
         # must not wipe the record that a paid generate already failed on it:
