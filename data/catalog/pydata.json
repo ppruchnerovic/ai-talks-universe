@@ -1,7 +1,7 @@
 {
   "slug": "pydata",
   "name": "PyData",
-  "enumerated_at": "2026-11-09T19:15:26+00:00",
+  "enumerated_at": "2026-12-10T13:28:05+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/playlist?list=PLGVZCDnMOq0qmerwB1eITnr5AfYRGm0DF",
@@ -23,7 +23,7 @@
       "type": "videos"
     }
   ],
-  "count": 626,
+  "count": 675,
   "videos": {
     "-2iBKx2O9ls": {
       "video_id": "-2iBKx2O9ls",
@@ -1238,6 +1238,15 @@
       ],
       "details_at": "2026-09-06T13:24:01+00:00"
     },
+    "2ziq49bGDA8": {
+      "video_id": "2ziq49bGDA8",
+      "title": "Dror A. Guldin - Practical Lessons in Measuring Network Effects",
+      "duration_s": 2015,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "36G3GZ05yBY": {
       "video_id": "36G3GZ05yBY",
       "title": "Give Me 5: Episode 1 | John Carney",
@@ -1265,6 +1274,34 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
+    },
+    "3MhDpU6bP-I": {
+      "video_id": "3MhDpU6bP-I",
+      "title": "B. Martos - Agent-Friendly Data Platforms: Semantic Layers, Tool APIs, and Guardrails for Agentic",
+      "duration_s": 2096,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "As Large Language Models evolve from passive chatbots to autonomous agents, the way they consume data is fundamentally changing. Traditional data platforms are built for human analysts—optimized for static dashboards, batch processing, and ad‑hoc read-only queries. But what happens when your primary data consumer is an autonomous agent that needs real-time context, semantic understanding, and the ability to take action?\n\nThis talk bridges traditional data engineering and the emerging needs of agentic AI. We’ll explore the architectural shifts required to build agent-friendly data platforms: robust semantic layers, data access via deterministic tool/function-calling interfaces, and strict guardrails so agents interact with data safely and predictably.\n\nKey takeaways:\nThe fundamental differences between analytical and agentic data consumption\nHow to build semantic layers and tool-calling interfaces for autonomous agents\nBest practices for auditing, rate-limiting, and securing agentic database interactions\n\nWhile the AI ecosystem has hyper-focused on model capabilities, the data infrastructure required to support autonomous agents in production is often an afterthought. This talk provides a practical, vendor-neutral blueprint for data engineers supporting internal AI agents.\n\nThe technical depth focuses on the shift from SQL-centric, batch-oriented warehouses to API-driven, semantically rich data layers designed for tool-using agents. We’ll address core engineering challenges in agentic use cases:\n\nSemantic translation: agents struggle with raw, normalized schemas. We’ll cover how semantic layers (metrics/dimensions/contracts) give agents deterministic business definitions instead of “best guess” SQL.\nTooling & APIs: moving from direct SQL access to scoped tools (REST/GraphQL, stored procedures, or function-calling endpoints) that agents can use reliably without hallucinating table names or join paths.\nState & memory: combining OLAP (analytics) with vector search (context retrieval) and lightweight OLTP/state stores (work tracking, approvals) so agents have both short-term context and durable memory.\nGovernance (the blast radius): enforcing RBAC for agent service accounts, query/endpoint allowlists, rate limits and budgets, and audit logs that let you answer “what happened, who/what asked, and why?”\n\nThis talk avoids AI hype by focusing strictly on the backend engineering and infrastructure required to make agents reliable, safe, and performant.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-23T20:22:41Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "3ORQEaMIpf4": {
       "video_id": "3ORQEaMIpf4",
@@ -1321,6 +1358,34 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
+    },
+    "3UJiWMKw660": {
+      "video_id": "3UJiWMKw660",
+      "title": "Oleh Kostromin, Iryna Kondrashchenko - ML Experimentation with Coding Agents",
+      "duration_s": 2185,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "LLM-based coding agents can navigate codebases, edit files, run tests, and iterate with little supervision. Teams have started applying them to ML projects, where the volume of repetitive experimental work makes automation appealing.\n\nHowever, coding execution and ML optimization are not the same problem. In software engineering, success is usually local and binary. In ML, code correctness is only a prerequisite: progress is measured across repeated experiments, and getting there requires exploration over many trajectories rather than a single one. Coding agents, by contrast, are built to push one trajectory to completion. Over long horizons they drift. Changes get bundled into one step, so results cannot be attributed. Context is lost between sessions, and hypotheses that were already tested come back in slightly different wording.\n\nAdding a higher-level LLM agent on top to orchestrate the others does not fix the problem. The orchestrating agent drifts too. Karpathy's autoresearch is a recent illustration: a coding agent given an .md prompt spins up its own worktrees and logs experiments to a CSV, but the trajectory it explores stays single and shallow. Stable behavior across hundreds of experiments requires deterministic code, not better prompts.\n\nThis talk shows how to build such a system. A non-LLM orchestrator runs experimentation as a tree search over hypothesis-constrained modifications, with each branch living in its own git worktree. Different node types separate proposing a change from implementing it and from debugging it. Results flow into a real experiment tracking system through a token-efficient query interface, so an agent's context can be reset between calls without losing history. The orchestrator dispatches to existing coding CLIs (e.g. Claude Code, Codex) without abstracting them away.\n\nOutline:\n\nWhy ML experimentation breaks coding agents (5 min)\nDifferences between Software Development and ML\nautoresearch and its limits\nWhat goes wrong when an LLM orchestrates other LLMs (4 min)\nThe deterministic orchestrator (8 min)\nTree search over hypothesis-constrained modifications\nRole-separated nodes: proposing, implementing, debugging\nImportance of fresh context and narrow scope per node\nSupporting infrastructure (5 min)\nGit worktrees for branch isolation and parallel execution\nAnti-repetition memory\nTocken-efficient agent interface for experiment tracking tools\nAdoption and trade-offs (3 min)\nHuman-in-the-loop\nHarness-agnostic integration with Claude Code, Codex, and similar\nLessons from real work, and when a regular Optuna search is still better\nQ&A (5 min)\n\nTarget audience:\n\nThe talk is aimed at ML engineers, applied researchers, and data scientists who have tried using coding agents to drive experimentation, or are considering it, and at platform engineers who are asked to support such workflows. Familiarity with a standard training and evaluation loop is assumed. No prior experience with multi-agent systems is required.\n\nLearning outcomes:\n\nBy the end of the talk, attendees will have a clear picture of how to build a system for autonomous ML experimentation on top of widely used coding harnesses like Claude Code, Codex (or any other), as well as an understanding of the limitations of such a system.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.",
+      "published_at": "2026-11-20T16:49:26Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "3p11YqelPLs": {
       "video_id": "3p11YqelPLs",
@@ -1574,6 +1639,15 @@
         "data science",
         "machine learning"
       ]
+    },
+    "4u4HQlLEWTw": {
+      "video_id": "4u4HQlLEWTw",
+      "title": "Christophe Blefari - Analytics future",
+      "duration_s": 3110,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "56jM4n8oy5U": {
       "video_id": "56jM4n8oy5U",
@@ -1914,6 +1988,34 @@
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
     },
+    "6gM0KQgm2SM": {
+      "video_id": "6gM0KQgm2SM",
+      "title": "Christiaan Erdbrink - A tour of forgotten Machine Learning algorithms",
+      "duration_s": 2138,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "In an age dominated by generative AI, it’s easy to lose touch with the foundational building blocks of modelling and algorithmic problem solving.\n \n This informal talk is not an introduction to classical Machine Learning (ML), nor a mathematical deep-dive into the details of learning algorithms. Instead, it’s a fun-yet-serious history of science tour honouring the life cycles of lesser known classical ML methods.\n \nThis should be interesting to new generations of **data scientists**, who may not have had the chance to learn about these algorithms yet, and older generations as well. Both are invited to reflect on whether today’s models are in every way better than the oldies.\n \nWe’ll walk through the high-level working of a few selected algorithms. Each will be illustrated with a real-life use case. In addition, valuable, universal modelling insights are highlighted. This then leads to surprising connections and verdicts about these methods.\n \nPython code snippets and simulation results are shown throughout the presentation, and a link to a public Github repo with notebooks and literature references will be shared. The talk itself is not a full demo or tutorial, however.\n \nThe takeaways of this talk flow naturally from the benefits of studying classical ML. It’s not just about understanding how algorithms learn from data, but also about expanding your toolkit and ability to see cross-links. And finally, we might even recognise cases where the original is the better choice.\n \nStructure:\n \nIntroduction — 5 min\n \nAlgorithm 1: Kernel Machines — 5 min\n \nAlgorithm 2: Genetic Programming — 5 min\n \nAlgorithm 3: Orthogonal Matching Pursuit — 5 min\n \nAlgorithm 4: Hierarchical Mixture of Experts — 5 min\n \nFinal insight and Q&A — 5 min\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:47:40Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "6kWpRAr1ic8": {
       "video_id": "6kWpRAr1ic8",
       "title": "Romain Clement - Machine Learning in the Browser: Fast Iteration with ONNX & WebAssembly",
@@ -2022,6 +2124,34 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:01+00:00"
+    },
+    "78zl4PFiNjc": {
+      "video_id": "78zl4PFiNjc",
+      "title": "Kai Jeggle - Embed First, Predict Later_ Energy forecasting from weather embeddings",
+      "duration_s": 3029,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Beyond Text and Images\n \n In computer vision, nobody hand-crafts features anymore. The field went from manual feature engineering to end-to-end CNNs to self-supervised foundation models like DINO that produce reusable representations from unlabeled data. Same story in NLP. The lesson both fields converged on: learning what things *are* and learning what to *predict* from them are better done as two separate steps.\n \n Often people working with high-dimensional real world data beyond text and vision haven't made that jump yet. The default is still: pick some variables that you think represent your input space and relate to your target, flatten them into a dataframe, and feed it to a tree-based model or neural network. It gets you surprisingly far. But when your input space is high-dimensional and complex while targets are low-dimensional - often single numbers - this approach leaves signal on the table and tends not to generalize to related tasks.\n \n This talk is about closing that gap and giving the audience the tools to do it themselves.\n \n ### The Representation Bottleneck\n \n The obvious alternative is to train a larger (transformer) neural network end-to-end on the raw data. But in specialized domains, labeled data is hard to come by. e.g. a model trying to predict energy generation from weather has to figure out what storms and cloud systems look like at the same time as learning how they relate to the target variable, all only guided by a scarcely available loss signal. In practice the results are often disappointing and “deep learning doesn’t work for our use case” becomes the sentiment.\n \n ### Building Blocks of the Pipeline\n \n We walk through three components that together form a reusable recipe:\n \n **1. The backbone.** This can be taking the encoder of a publicly available pre-trained foundation model, in our example we are using the encoder of the Aurora AI weather model by Microsoft Research. Alternatively, a backbone can also be trained e.g. using masked autoencoders. The task of the backbone is to compress raw inputs into dense embeddings that capture abstract patterns, in our example weather regimes, seasonal cycles etc.. The backbone is trained without any task-specific supervision. We discuss how to pick a backbone that fits your domain and what to look for.\n \n **2. The embeddings.** Dense numerical vector representations created by passing raw high-dimensional input (e.g. weather data) through the backbone.\n\n **3. Downstream models.** Small models that map embeddings to a specific target. These models are cheap to train, e.g. using personal hardware or a single GPU. The same set of embeddings can serve many different downstream tasks. Put differently, the downstream model picks relevant representations from all representations extracted by the backbone. In our example this can be wind production forecasting, solar prediction, energy demand estimation, or insurance damage assessment. No need to rerun the backbone for each new task.\n \n ## Outline\n \n The talk introduces a general paradigm, but we spend most of the time on our concrete showcase, always circling back to how each step generalizes and how the audience can apply it to their own use case.\n \n - Introduction and Problem Setting: 5 min\n \n - Building blocks: 5 min\n \n - Energy/Weather data showcase: 15 min\n \n - Examples from other domains, practical tips: 15 min\n \n - Q&A: 5 min\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:46:31Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "7BMEzKhiqpw": {
       "video_id": "7BMEzKhiqpw",
@@ -2288,6 +2418,15 @@
       "year": null,
       "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
+    "7zPS7aIbuW4": {
+      "video_id": "7zPS7aIbuW4",
+      "title": "Auxten Wang - No GIL, Real Gains: Porting a C++ Python Extension to Free-Threaded Python 3.14",
+      "duration_s": 2185,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "82g667Cw_Pw": {
       "video_id": "82g667Cw_Pw",
       "title": "Nour El Mawass & Miklos Erdelyi - Documents Meet LLMs: Tales from the Trenches",
@@ -2549,6 +2688,15 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
+    },
+    "94c3j6Yl6vo": {
+      "video_id": "94c3j6Yl6vo",
+      "title": "Michael Poluektov - Squeezing Intelligence out of a Fixed Compute Budget for ARC-AGI-3 | PyData",
+      "duration_s": 2276,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "97F31Cx7Cyo": {
       "video_id": "97F31Cx7Cyo",
@@ -3228,6 +3376,15 @@
         "scientific programming"
       ]
     },
+    "BM8ouD-yJf4": {
+      "video_id": "BM8ouD-yJf4",
+      "title": "Technology Is Moving Faster Than Society | Dan Katz, Give Me 5 Season 3, Episode 6",
+      "duration_s": 366,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "BUBSXf72yPw": {
       "video_id": "BUBSXf72yPw",
       "title": "Nikolai Semiachkin - Using LLMs to Estimate the Probabilities of Events",
@@ -3398,6 +3555,34 @@
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
     },
+    "C2KzA0nqq1c": {
+      "video_id": "C2KzA0nqq1c",
+      "title": "Rayan Daod - Serving Personalized ML at Scale with Evolving Runtime",
+      "duration_s": 2911,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Most ML systems serve a handful of general models to all users. On the other hand, a growing class of products instead trains a model per user on their own data, which is what the Atinary SDLabs platform does: these per-user models power our Bayesian Optimization algorithms that recommend the next experiments to run. With training code updated roughly every two weeks and an inference latency budget of a few seconds, how can we persist and serve these models in scalable ways while satisfying product requirements?\n \n To build such a system, one could think of deploying a dedicated inference service per user. However this would quickly become operationally infeasible (at least for us). What about a shared inference environment then? Well, at the same time, the training code might be regularly improved, meaning that models trained just weeks apart may depend on incompatible runtimes. This makes shared inference environments risky or even impossible...\n\n In this talk, I'll walk you through a real production system built under these constraints. We will first go through different architectural options and how we evaluated strategies such as enforcing strict backward compatibility, retraining only on breaking changes, or building large monolithic inference images that support every historical model version. For each option, I'll discuss not only technical feasibility, but also operational cost and impact on developer experience.\n \n Finally, I'll explain the solution we ultimately chose for our scalability and latency requirements: a single inference service that dynamically loads models at request time, paired with an overnight post-release retraining job that proactively refreshes models for our most active users. I will then go through the open source tech stack: MLflow for model persistence, MLServer as the serving engine, the Open Inference Protocol as standardized interface, and KServe for Kubernetes-native scaling. The same setup supports both local development and production deployments, enabling fast iteration without compromising reliability.\n \n This talk is aimed at ML engineers, platform engineers, and applied data scientists who are building or operating Python-based ML systems in production and want practical insights on handling evolving runtimes, multi-model serving, and real-world constraints.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:46:17Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "C4vbZrUH0_g": {
       "video_id": "C4vbZrUH0_g",
       "title": "David Brochart - Parallel processing using CRDTs",
@@ -3453,6 +3638,34 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:01+00:00"
+    },
+    "C7HQkQ1dt_E": {
+      "video_id": "C7HQkQ1dt_E",
+      "title": "Sako Arts - Computer Use Beyond the Demo_ Bringing Legacy Systems into the Agentic Era",
+      "duration_s": 2096,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "### Scope and Structure (estimated 30 minutes total):\n \n Wonderful as an Open Agentic Platform (3 minutes) \n \n\n - Headless and multicloud architecture. \n \n - Support for multiple model providers and modalities. \n \n - Connecting agents to enterprise tools, data, and operating environments. The Legacy-System Problem (3 minutes) \n \n - High-value workflows that exist only behind a user interface. \n \n - Why traditional integrations are often unavailable or too expensive. \n \n -Computer Use as the last-mile integration layer. \n \n The Production Architecture (6 minutes) \n \n - Connecting agents to real desktop environments. \n \n - Supporting Windows, remote desktops, VPNs, and customer-managed infrastructure. ● Separating agent execution from the desktop being controlled.\n \n - Designing for restricted enterprise networks. \n \n Capturing the Human Process (4 minutes) \n \n - Recording experienced human workers. \n \n - Using Gemini to divide recordings into phases and draft an initial SOP. ● Human annotation of actions, preconditions, reasons, and expected outcomes. ● Iteratively expanding the SOP when new branches or failures are discovered. \n\n The Siebel Case Study (5 minutes) \n \n - A complex, approximately one-hour back-office workflow. \n \n - Operating a legacy Windows system without a modern API. \n \n - Initial problems with latency, brittleness, and undocumented exceptions. ● Moving from a proof of access toward a reliable production workflow. \n \n Reliability, Auditability, and Human Control (3 minutes) \n \n - Live viewing and session recording. \n \n - Approvals before irreversible actions. \n \n - Human escalation and operational handoff. \n \n - Recovery from unexpected screens and backend failures. \n \n - Using execution data to improve the process over time. \n \n \n \n Conclusion (1 minute) \n \n - Legacy systems do not need to be rebuilt before they can participate in agentic workflows. \n \n - Computer Use can make them accessible, but production success depends on architecture, process knowledge, observability, and control. \n \n - The real opportunity is turning undocumented human operations into reliable and auditable software.\n \n Topic and Relevance \n \n Relevant for teams automating high-frequency processes in legacy systems where APIs are unavailable and operational control, auditability, and recovery are critical.\n \n Audience Takeaways \n \n How to make legacy systems available to AI agents—and how process documentation, hybrid interaction patterns, observability, and human escalation separate a Computer Use demonstration from production automation.\n\n Talk Type and Approach \n \n A technical architecture and production-engineering talk grounded in a real deployment, including its limitations, failures, and lessons learned.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:47:14Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "C7LiRwI9nKE": {
       "video_id": "C7LiRwI9nKE",
@@ -4068,6 +4281,15 @@
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
     },
+    "EUEgTKiytKc": {
+      "video_id": "EUEgTKiytKc",
+      "title": "L. Chanpaibool - Instro: An open-source Python library for interfacing with hardware test equipment",
+      "duration_s": 1987,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "EWWd3kPbIwU": {
       "video_id": "EWWd3kPbIwU",
       "title": "Yuliya Sapega & Joanna Pasiarska - Applying Privacy-Enhancing Technologies | PyData Amsterdam 2025",
@@ -4560,6 +4782,43 @@
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
     },
+    "GWXk2FfGpGc": {
+      "video_id": "GWXk2FfGpGc",
+      "title": "K. Tsoumas - Maybe 3 Minutes, Maybe Chaos. When Conformal Prediction Meets My Commuting Life",
+      "duration_s": 2133,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
+    "G_GGZJem0HY": {
+      "video_id": "G_GGZJem0HY",
+      "title": "Azamat Omuraliev - When RAG is not enough: Architecting for 10M+ context windows",
+      "duration_s": 2101,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "RAG is the accepted paradigm to work with knowledge bases that don't fit into a typical context window. But RAG is good at retrieving only some relevant bits; what do you do if there's 10M tokens of relevant information which your agent needs to act on? In this talk we explore tactics to deal with 1m+ context window and evaluate whether how accuracy and performance degrade at large context volumes.\n\nTopic and Relevance:\nWhile the industry relies on RAG for targeted retrieval, RAG falls apart on tasks requiring dense, cross-document reasoning (e.g., repository-wide codebase migrations, comprehensive financial audits). Furthermore, while 1M-token windows exist, a 10M-token workload is fundamentally out of reach for a single inference call. This talk addresses a critical engineering bottleneck: how do we build agents capable of acting on 10M+ tokens of necessary context using today’s constrained models?\n\nTarget Audience & Required Background:\n\nRoles: AI Engineers, System Architects, Backend Developers.\nExperience Level: Intermediate to Advanced.\nRequired Background: Familiarity with LLM limitations, standard RAG pipelines, and general system design.\nTakeaways:\n\nConcrete strategies for handling 10M+ tokens, including hierarchical summarization, MapReduce-style LLM workflows, and multi-agent routing.\nA framework for deciding when to use standard RAG, when to max out a long-context window, and when to deploy complex chunking and aggregation strategies.\nStructure:\n\nIntroduction (5 min): The 10M token wall. Why standard RAG fails at holistic reasoning, and why we can't just rely on larger context windows.\nEvaluating the Limits (10 min): Benchmarking degradation. Analyzing recall drop-off, \"lost in the middle\" phenomena, and latency spikes as context scales up to 1M+ tokens.\nStrategies for 10M+ Tokens (10 min): Architectural tactics to process impossible volumes. Covering hierarchical processing, iterative graph-based retrieval, and agentic data synthesis.\nLessons Learned and Q&A (5 min): Best practices, cost considerations, and audience questions.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:48:43Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "Gbo_AUztr9k": {
       "video_id": "Gbo_AUztr9k",
       "title": "Matthew Cox-Animating Equity: Python Dashboards 4 Small-Town Housing + Displacement Rise-Global 2025",
@@ -4841,6 +5100,15 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "HcuoRfjS8GA": {
+      "video_id": "HcuoRfjS8GA",
+      "title": "Graziano Montanaro - DuckLake_ The Lakehouse That Finally Embraces the Database",
+      "duration_s": 2133,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "Hfspu0UO2Sc": {
       "video_id": "Hfspu0UO2Sc",
       "title": "Rajesh - Securing Retrieval-Augmented Generation | PyData Seattle 2025",
@@ -5064,6 +5332,43 @@
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
     },
+    "I7MmdQwlJMo": {
+      "video_id": "I7MmdQwlJMo",
+      "title": "Jodie Burchell - Reliable, rigorous, wrong",
+      "duration_s": 2133,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
+    "IC-qy1POwKE": {
+      "video_id": "IC-qy1POwKE",
+      "title": "3er PyData Santander - Autogestión de LLMs",
+      "duration_s": 2480,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\nFull talk by David Iglesias from @Predictia in PyData Santander the 12th of November, 2026.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-13T12:49:18Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "IC1mtUXdXdI": {
       "video_id": "IC1mtUXdXdI",
       "title": "Cheuk Ting Ho - Do you know how well your model is doing? Evaluate your LLMs | Pydata London 26",
@@ -5123,6 +5428,34 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "IXmZU7GHFy4": {
+      "video_id": "IXmZU7GHFy4",
+      "title": "Alex Litvinov - Answers you can question: building a verifiable AI analytics agent",
+      "duration_s": 1987,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "At Manychat, we built an analytics agent on top of Claude Code that lets non-data specialist teammates ask data questions in plain English. You type /ask followed by a question; the agent clarifies it if needed, routes it to the right business domain, queries curated data marts, and returns the numbers plus everything an analyst needs to verify them.\nConnecting an agent to a data warehouse is easy, but without the right context, it can provide answers that seem plausible rather than correct. And a confidently wrong number doesn’t stay in the terminal - it ends up in someone’s all-hands deck.\n\nThis talk covers the layer that closes that gap: how we decide what the agent sees, how we keep that context from going stale, how the agent determines how much confidence to place in its own answer, and how we detect when a change quietly breaks something.\n\nDescription\nAn architecture talk about an AI analytics agent that non-technical people at Manychat use daily, and the design decisions that make its answers checkable instead of merely plausible.\n\nIt covers why raw warehouse access is the wrong default for an LLM agent and what must sit between the question and the data: curated context that stays fresh and is loaded selectively for each question, an explicit way to determine how much an answer can be trusted, and a way to catch regressions when any of it changes. It’s an experience report as much as an architecture talk: what we learned while building it, what we still want to improve, and why we’ve kept it in-house so far.\n\nSolution limitations\n\nConfidently wrong answers are cheaper to catch, not eliminated. The design lowers the cost of verification but does not guarantee correctness.\nContext freshness is enforced only where we built tooling for it, the semantic layer and the BI mirror. Everywhere else it is still manual.\nAnswer validation is still human. Anything that matters gets checked by an analyst.\nAudience takeaways\n\nThe confidence that AI analytics is something a small team can build in-house today and start experimenting with\nWhat an answer has to carry to make it verifyable: the numbers, the views it used, the grain, etc, and the SQL to re-run.\nHow to keep context fresh without relying on anyone remembering to update it: metadata files generated by tooling rather than written by hand, a CI check that blocks a pull request when the SQL changed and the documentation did not.\nWhy less context produces better answers, and the mechanism we use: per-domain metadata that is pulled in only when the question matches it, instead of one large context loaded for every question.\nWays to evaluate a system whose output is never identical twice and detect when changes introduce regressions.\nThe talk is for data engineers, analytics engineers, and analysts who are asked to put an agent in front of a warehouse. Prior knowledge: a rough understanding of how analytics work is organized.\n\nOutline\n\nIntroduction (2 min)\nWhy raw warehouse access fails (3 min)\nThe architecture + demo (4 min)\nContext layers: views metadata, always-on rules, per-question routing, and trust levels (7 min)\nEvaluation and observability: the golden set, analyst notifications, and traces (3 min)\nBuild vs. buy (3 min)\nLearnings, limitations, and open problems (3 min)\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:48:55Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "IaAVC0BDeCU": {
       "video_id": "IaAVC0BDeCU",
@@ -5572,6 +5905,15 @@
         "vector retrieval"
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
+    },
+    "KfE9mmsTxRQ": {
+      "video_id": "KfE9mmsTxRQ",
+      "title": "Martin Iglesias & Raul Soutelo - Building a Foundational Model for Payment Data",
+      "duration_s": 2096,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "KhEgqEE7LDY": {
       "video_id": "KhEgqEE7LDY",
@@ -6084,6 +6426,34 @@
         "machine learning"
       ]
     },
+    "M2b4-K151Ck": {
+      "video_id": "M2b4-K151Ck",
+      "title": "Ricardo Granados - Grounding AI Agents in Your Data Model",
+      "duration_s": 3029,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Every governance tool we already trust (ERDs, semantic layers, data catalogs, etc.) assumes someone already got the data model right before writing it down. That assumption is quietly breaking as AI starts drafting that first pass. This talk shows a citation-grounded pipeline, live: an agent drafts an ontology from a real dbt project, and a validator mechanically checks every claim it can, flagging rather than silently trusting the ones it can't.\n \n Target audience: data engineers, analytics engineers, and ML/AI practitioners working with structured data pipelines. Basic SQL and data-modeling familiarity is assumed; no dbt or formal ontology/semantic-web background is needed. Especially relevant if you're already using AI coding agents in your own data work and have felt the \"it forgot everything from last session\" problem, or if you're evaluating how to bring AI agents into a data platform responsibly.\n \n Audience takeaways:\n \n A concrete, working pattern for citation-grounded AI-assisted documentation, adaptable to your own project\n \n A precise mental model for what can be mechanically verified versus what always requires human judgment\n \n A live demonstration of the pattern actually catching mistakes\n \n An honest map of what this approach solves today, and what it deliberately doesn't\n \n Scope: the approach, in four stages\n \n Extract: pull structural facts from the project (e.g. a dbt manifest), zero AI involvement, deterministic and correct by construction\n \n Draft: an AI agent proposes documentation/ontology claims, citing exactly where each one comes from\n \n Validate: every citable claim is mechanically checked against the extracted facts; claims that can't be mechanically checked are flagged, never silently trusted\n \n Signoff: a human explicitly confirms every flagged item before it counts as settled, tied to the exact claim text so a later edit invalidates a stale approval\n \n Scope: what this does not solve\n \n \n \n It doesn't automate grain or cardinality reasoning; those stay human judgment calls, permanently, by design, not a current limitation waiting to close\n \n It doesn't check live data values at runtime (NULL drift, row-count anomalies, and similar); this operates at the documentation/metadata layer, not as a data-quality or observability tool\n \n It's not a claim that AI can replace the architectural judgment good ontology design requires, only that AI can help draft and citation-check the structural layer faster, with a human still owning the design decisions\n \n Outline (40 min content + 5 min Q&A):\n \n 0–5 min: The claims tools like ERDs and semantic layers make, and why AI complicates them\n \n 5–12 min: What it actually took to get an AI agent to draft a data model worth trusting\n \n 12–20 min: The mechanism: extract, draft, validate, signoff, live\n \n 20–28 min: Running the validator live, against a real project\n \n 28–35 min: Grounding a genuinely ambiguous table, live\n \n 35–40 min: Where this goes next, and what we're not claiming\n \n 40–45 min: Q&A\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:47:34Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "M2lrSbex6N0": {
       "video_id": "M2lrSbex6N0",
       "title": "How the Guardian measured rhetorics toward immigration in Parliament",
@@ -6147,6 +6517,15 @@
         "how to program",
         "scientific programming"
       ]
+    },
+    "MIVaBFq0Daw": {
+      "video_id": "MIVaBFq0Daw",
+      "title": "Nadieh Bremer - Amidst the Visualization and Art of Data",
+      "duration_s": 3529,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "MTyO3W7MYTs": {
       "video_id": "MTyO3W7MYTs",
@@ -7260,6 +7639,15 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "PcHdMbbosr8": {
+      "video_id": "PcHdMbbosr8",
+      "title": "Lightning Talks",
+      "duration_s": 3029,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "PeiqL3--3gc": {
       "video_id": "PeiqL3--3gc",
       "title": "Marie Sacksick - Enhancing Machine Learning Workflows with skore",
@@ -8339,6 +8727,15 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "U-HrNSOatbo": {
+      "video_id": "U-HrNSOatbo",
+      "title": "Leonardo Amorim - Mitigating Censoring Bias with Asymmetric IPW",
+      "duration_s": 2404,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "UG4MpYvgloQ": {
       "video_id": "UG4MpYvgloQ",
       "title": "Beyond Benchmarks: Practical Evaluation Strategies for Compound AI Systems",
@@ -8400,6 +8797,15 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "UZFWCqwaLJA": {
+      "video_id": "UZFWCqwaLJA",
+      "title": "Arda Kaygan - Techie vs Comic Episode 3: Natural Intelligence - Comedy Show",
+      "duration_s": 1147,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "UZIgzplZslI": {
       "video_id": "UZIgzplZslI",
@@ -9667,6 +10073,34 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "ZHYA-v4Vk2g": {
+      "video_id": "ZHYA-v4Vk2g",
+      "title": "Jeroen Janssens - The Modern Tool Builder_ CLIs, Agents, and PEP 723",
+      "duration_s": 2078,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "**script** (_noun_, _Computing_) A sequence of instructions, often single-purpose and context-dependent, that is interpreted by another program.\n\n **tool** (_noun_, _Computing_) A reusable and flexible piece of software designed to solve problems across different contexts or aid in accomplishing diverse tasks.\n \n Being able to write Python scripts is an incredibly useful skill, allowing you to automate nearly any task imaginable. However, with a bit of extra effort, those brittle scripts can be transformed into robust, reusable tools. In particular, tools that you can run from the command line or that can be run by coding agents. Future-you will thank you for making the extra effort.\n \n In this talk, we will explore why you should graduate from writing scripts to building tools, particularly command-line interfaces (CLIs).\n \n CLIs have been around for over 50 years. Thanks to the rise of coding agents, being able to understand and use the command line is now more important than ever. I'd say there are three reasons for this. First, coding agents rely on CLI tools such as find, grep, and git (and maybe yours!). Second, some coding agents, such as Claude Code, are themselves CLI tools that you can incorporate into your scripts. Third, agents are actually really good at helping you to build your own tools, so if you use them there's really no excuse anymore.\n \n The talk first explains why you should consider turning your scripts into flexible, reusable tools. Then, it covers the steps needed in order to do so. Outline:\n \n - Introduction: The CLI Renaissance (5 mins)\n \n - The Unix Philosophy is the AI Tool Philosophy (5 mins)\n \n - Designing for Humans and Agents (10 mins)\n \n - Zero-Setup Execution with PEP 723 (5 mins)\n \n - Polishing the Interface (5 mins)\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:46:54Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "ZSFfv2cckx0": {
       "video_id": "ZSFfv2cckx0",
       "title": "Chris Rackauckas-Why Julia_s GPU-Accelerated ODE Solvers are 20x-100x Faster than Jax and PyTorch",
@@ -10320,6 +10754,15 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "a_RV6bhNzlw": {
+      "video_id": "a_RV6bhNzlw",
+      "title": "PyData Chicago Meet-Up: Nov 19, 2026",
+      "duration_s": 2805,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "ado5EZPAt4E": {
       "video_id": "ado5EZPAt4E",
       "title": "Luca-MMM Open- Source Showdown- A Benchmark of PyMC-Marketing vs. Google Meridian-PyData Boston 2025",
@@ -10347,6 +10790,15 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "aqgPbFQumcE": {
+      "video_id": "aqgPbFQumcE",
+      "title": "Nicoleta Lazar - Snakes, Arrows and Other Curious Games in Apache Fluss | PyData London Meetup 111",
+      "duration_s": 1940,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "azVyCKvOBHs": {
       "video_id": "azVyCKvOBHs",
@@ -10546,6 +10998,34 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "bR8z8xwmkQg": {
+      "video_id": "bR8z8xwmkQg",
+      "title": "KEYNOTE - Maarten Grootendorst & Jay Alammar From LLMs to Agents and from words to actions",
+      "duration_s": 4287,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:48:23Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "bRDtplyhRYw": {
       "video_id": "bRDtplyhRYw",
       "title": "Jacob Tomlinson- Documenting your open source projects for machines | Pydata London 26",
@@ -10605,6 +11085,34 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "bb8vPlPJ4og": {
+      "video_id": "bb8vPlPJ4og",
+      "title": "Giampaolo Casolla, Steven Mi - From Query to Discovery: An AI Agent for Search",
+      "duration_s": 2404,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "This talk presents battle-tested patterns from building and shipping an LLM-powered discovery system to production. The focus is on three practical problems every team faces when moving LLM features from prototype to production: managing latency and cost at scale, building evaluation infrastructure you can trust, and designing for graceful failure.\n\n**Target audience**: ML/AI Engineers and Data Scientists shipping LLM-powered features to production. Intermediate level, familiarity with LLMs and Python assumed.\n\n**Prior knowledge**: Basic understanding of LLM APIs, Python, and pytest.\n\n**Key takeaways**:\n- How to implement a dual-LLM tier strategy to balance cost, latency, and quality\n- A deterministic evaluation approach (pass@k with pytest) that avoids LLM-as-judge flakiness\n- Production hardening patterns: scope gating, graceful degradation, every stage optional\n\n**Outline (30 min)**:\n\n1. The problem: why natural language breaks traditional search (3 min)\n   - Live example: \"sunset tours in Barcelona for a couple under 50 euros\"\n   - Why keyword/semantic search can't handle filters, preferences, exclusions, and serendipity\n   - What's missing: reasoning, orchestration, conversational context\n\n2. Architecture overview (5 min)\n   - Multi-stage LangGraph pipeline: ContextResolver, Interpreter, Parallel Retrieval, NanoFilter, Grading, Synthesizer\n   - Intent interpretation: concrete example of parsing natural language into structured intent\n   - Routing logic: SIMPLE/DEEP/FILTERED paths based on query complexity\n\n3. Dual-LLM tier strategy (5 min)\n   - The problem: one model doesn't fit all stages\n   - Tier mapping: which model for which stage and why\n   - Results: 60% latency reduction, 4x cost savings, nano-tier recall 0.9 / precision 0.7\n\n4. Production hardening (3 min)\n   - Scope gating: reject non-travel queries early\n   - Graceful degradation: partial results are better than no results\n   - Every stage is optional: the pipeline adapts when components fail\n\n5. Evaluation infrastructure (10 min)\n   - Why not LLM-as-judge: non-deterministic evals in CI produce flaky tests, flaky tests kill trust\n   - pass@k approach: run each test case k=3 times via pytest-rerunfailures, pass if any succeeds\n   - 816 tests, 21 custom metrics, 4 datasets, 32 parallel workers, 0 LLM-as-judge calls in CI\n   - Real regression story: date inference change broke text extraction, caught before shipping\n\n6. Key lessons and Q&A (4 min)\n   - Right model per stage, deterministic evals over LLM-as-judge, graceful degradation by design, invest in eval infrastructure early.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:48:29Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "bkJRzF9Lk9Q": {
       "video_id": "bkJRzF9Lk9Q",
@@ -10950,6 +11458,34 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "cc_HBqCf9tM": {
+      "video_id": "cc_HBqCf9tM",
+      "title": "Pauline van Nies - LLMs and Puzzle Agents Solving Cryptic Crosswords",
+      "duration_s": 2138,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Outline\n- 0-5 min: Introduction Language models and Cryptic Crosswords, benchmarking different LLMs    \n- 5 - 10 min:  Is it possible to improve the LLM performance by expert guided few-shot learning using prompt optimization?\n- 10 -15 min:  Is it possible to improve the LLM performance by knowledge distillation using finetuning?\n- 15 - 20 min: LLMs + tools: Agent framework choice and setup\n- 20 -25 min: Showcase Cryptic Crosswords solving by agents & Comparison LLMs\n- 25 - 30 min: Lessons learned and explanation how transferable is the framework to business related tasks and even more complex puzzles (AIVD Christmas puzzle?)\n\nWe are interested in evaluating and optimizing language models on a complex task that requires linguistic insight and creativity. Cryptic crosswords contain clues with misleading surface reading, whose solutions require disambiguation of wordplay. Hence, a language model needs to conduct multi-step (iterative) reasoning by extracting and/or identifying the relevant components of a cryptic clue that lead to the final answer. Our aim is to get a better understanding of the capabilities and bottlenecks of language models, as well as an interesting insight in how language models solve a task that in humans is described as a feeling of ‘the solution just falls in place’. \n\nThus, we set up an evaluation pipeline for language models to test their ability to solve cryptic clues (Dutch and English datasets). In this presentation, we will share the results of comparing different LLMs and optimization approaches on performing this specific task. We apply standard optimization search methods like adjusting the temperature and using Chain-of-thought, adding domain expertise and the few-shot approach. Additionally, we apply automated prompt engineering using the DSPy framework. We will showcase this approach of systematically experimenting, tracking results (mlflow) and optimizing a language model and prompt.\n\nNext, we will show if an LLM can learn to solve a cryptic clue, by either knowledge distillation from expert reasoning traces as a guided few-shot approach for in-context learning or by transferring the behaviour of an LLM teacher to an (initially worse performing) LLM student with finetuning. \n\nFinally, we simulate how LLM agents can solve a cryptic crossword together, using different strategies that humans would do naturally. In the agent framework, tools such as look up of anagrams and synonyms are provided to the react agent to help solving the clues. The implementation of the puzzle agent framework and the choice for its technical framework (LangGraph over Google ADK) is elaborated on and the challenges to overcome. We will show with a demo how the puzzle agent framework (depending on the LLM it is powered by) in real-time solves a cryptic crossword.\n\nWe summarize the conclusions and comment shortly on how these insights relate to business projects. We also give an outlook on the question: how transferable is this puzzle agent framework to even more complex puzzles? In the Netherlands the holy grail of puzzle solving are the AIVD Christmas puzzles which contains a.o. language puzzles. We will comment on the possibility to solve those with the puzzle agent framework and future approaches.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:49:07Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "cj1YVlJu7C0": {
       "video_id": "cj1YVlJu7C0",
@@ -11559,6 +12095,34 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "eWydX3T_-yg": {
+      "video_id": "eWydX3T_-yg",
+      "title": "Lin Jia & Kexin Fei - The A_B Testing Blind Spot_ Solving the Opt-In Paradox with Causal Inference",
+      "duration_s": 2129,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "**Target Audience**\n * **Roles:** Data Scientists, Machine Learning Scientists, Applied Scientists, Economists.\n \n * **Experience Level:** Intermediate.\n  **Required Background Knowledge**\n \nFamiliarity with standard A/B testing, introductory linear regression, and basic causal inference concepts (e.g., confounders, selection bias). Basic knowledge of Python’s scientific stack (e.g., `scikit-learn`).\n \n **Talk Type and Approach**\n \n Simulation-driven and Practical. The session will blend a live-coded Python simulation with mathematical intuition (DAGs) and a real-world product case study.\n \n **Audience Takeaways**\n \n * **Conceptual:** Visually understand why standard observational methods (like Propensity Score Matching or naive Doubly Robust ML) structurally fail for opt-in features due to collider bias.\n \n * **Strategic:** Learn how to disentangle a product's intrinsic value from its marketing reach, preventing the business from abandoning highly effective features simply due to poor adoption UX.\n \n * **Practical:** Gain a Python blueprint for implementing Randomized Encouragement Design (RED) and the Interactive Instrumental Variable Model (`DoubleMLIIVM`) to handle heavy-tailed, highly skewed platform data.\n \n **Technical Depth & Educational Value** \n \n This talk moves beyond theory by using code-driven simulations to visualize causal failures, providing a robust structural solution for each part of the Trilemma:\n \n * **Solving Voluntary Adoption (Simulation & RED):\n * **Solving Heterogeneity \n * **Solving Finite Samples:** \n\nMinutes 0-5: The Business Context & The Trilemma.** Introduce the opt-in paradox across platform ecosystems. Define the \"Trilemma\" preventing us from measuring true ROI: Voluntary Adoption, Extreme Heterogeneity, and Finite Sample Sizes.\n \nMinutes 5-15: The Measurement Trap & RED Framework.** Using a Python simulation, we visualize the failure of standard A/B tests (dilution) and observational models (Collider Bias). We solve this conceptual hurdle by introducing Randomized Encouragement Design (RED) to create a valid instrument.\n \nMinutes 15-20: The Variance Problem & DoubleML.** We explain why standard IV estimation (`2SLS`) isn't enough for highly skewed user data. We walk through the `DoubleML` Python implementation (`DoubleMLIIVM`), highlighting the use of `Tweedie` Regressors to handle zero-inflated data and recover the precise LATE.\n \nMinutes 20-25: Empirical Case Study.** We apply the full RED + `DoubleML` framework to a real-world product decision, demonstrating step-by-step how it recovered the signal from the noise and saved a high-potential feature from being abandoned due to poor UX discovery.\n \n Minutes 25-30: Summary, Learnings & Q&A.** A quick recap of the architectural blueprint (the \"how-to\" for attendees). Open the floor for Q&A.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:45:46Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "eY00nFhlswk": {
       "video_id": "eY00nFhlswk",
       "title": "Gergely Daroczi - SELECT instance FROM cloud WHERE workload = ? ORDER BY cost | Pydata London 26",
@@ -11586,6 +12150,15 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "eYgd7bDg-SQ": {
+      "video_id": "eYgd7bDg-SQ",
+      "title": "Kumar, Mustafina, & Vriends Systems for Scale: Architecting a Nationwide Energy Forecasting Platform",
+      "duration_s": 2101,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "ejAfDijPGfg": {
       "video_id": "ejAfDijPGfg",
@@ -11822,6 +12395,15 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "fxsQjijWMs0": {
+      "video_id": "fxsQjijWMs0",
+      "title": "3er PyData Santander - Visualización Computacional para la Observación del Territorio en Cantabria",
+      "duration_s": 2580,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "g9hvUl0YWTo": {
       "video_id": "g9hvUl0YWTo",
@@ -12099,6 +12681,15 @@
         "data science",
         "machine learning"
       ]
+    },
+    "hB_iHQ14mLM": {
+      "video_id": "hB_iHQ14mLM",
+      "title": "Laura Summers & Andy Kitchen - Mothering the Machine",
+      "duration_s": 3657,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "hEL2EhQi0Rk": {
       "video_id": "hEL2EhQi0Rk",
@@ -13386,6 +13977,15 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "la4ZG9P-sok": {
+      "video_id": "la4ZG9P-sok",
+      "title": "Shehab Amin, Santosh Pingale - Modernizing Spark_ Performance Boost without Rewrite",
+      "duration_s": 2129,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "lpTeJ0WpWyE": {
       "video_id": "lpTeJ0WpWyE",
       "title": "Do you know how well your model is doing? Evaluate your LLMs [PyCon DE & PyData 2026]",
@@ -13650,6 +14250,34 @@
       ],
       "details_at": "2026-11-03T17:46:23+00:00"
     },
+    "mAtSgHGkCEk": {
+      "video_id": "mAtSgHGkCEk",
+      "title": "Nicolai van der Smagt - Architecture patterns for better production agents",
+      "duration_s": 2101,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "This talk is for Python developers moving agents from prototype to production. It explains four architecture patterns for reducing inference cost and task completion time for agents using managed, open-weight models, drawing on real long-context, tool-using workloads.\n \n 1. Model qualification: Build a representative evaluation set, define task-specific quality and latency requirements, and select the serving configuration with the lowest measured cost per successfully completed task. Model size, throughput, generation length, retries, and failure rate are treated as parts of the same decision.\n \n 2. Context design: Separate stable and volatile context, serialize prompts and tool definitions, and structure conversation history to maximize safe prefix-cache reuse. Observed cached tokens are measured, not inferred.\n \n 3. Runtime routing: Route only across models that have passed the quality gate. Use task type, complexity, risk, conversation phase, and generation budget to select the fastest and most economical qualified model, with explicit fallback and escalation policies.\n \n 4. Targeted adaptation: Fine-tune or distill a smaller model when the workload is repeated, measurable, and stable. Compare the fixed cost of data preparation, training, evaluation, and deployment with the recurring savings from lower latency, lower inference cost, shorter prompts, or fewer retries.\n \n The four patterns are connected through a Python reference architecture using OpenAI-compatible endpoints, deterministic prompt construction, task evaluation, routing policies, fallbacks, and request-level telemetry. A common scorecard tracks task success, structured-output validity, latency, cached tokens, retries, and inference cost.\n \n Attendees will learn how to choose between closed APIs, local models, and managed open inference; how to apply the four patterns in a practical order; and how to measure whether an optimization improves the cost and response time of successful task completion without reducing quality. The session is scoped to 25 minutes and uses architecture diagrams, short code examples, and a single running case rather than a live demo.\n \n Outline (25 minutes + 5 minutes Q&A)\n \n 1. Why open weights and managed cloud inference (4 minutes): Compare closed APIs, local models, self-managed serving, and managed open inference.\n \n 2. Pattern 1, model qualification (4 minutes): Define quality gates and identify the optimal balance of quality, cost and latency.\n \n 3. Pattern 2, context design and prefix reuse (4 minutes): Implement stable prefixes, deterministic serialization, prefix caching, and request-level cache measurement.\n \n 4. Pattern 3, runtime routing (4 minutes): Select the fastest and most economical qualified model for each task, with fallback and escalation policies.\n \n 5. Pattern 4, targeted adaptation (4 minutes): Evaluate when adaptation changes the inference economics enough to justify its fixed costs.\n \n 6. Python reference architecture (3 minutes): Connect prompt construction, evaluation, routing, endpoints, fallbacks, and telemetry.\n \n 7. Decision framework and takeaways (1 minute): Apply the patterns in order and select the appropriate deployment model.\n \n 8. Token Factory and invitation (1 minute): Explore Nebius Token Factory as a managed implementation of the architecture and explain how attendees can try it.\n \n 9. Q&A (5 minutes).\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:45:35Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "mCdqcaiWt4Q": {
       "video_id": "mCdqcaiWt4Q",
       "title": "Data science in containers: the good, the bad, and the ugly",
@@ -13714,6 +14342,15 @@
         "how to program",
         "scientific programming"
       ]
+    },
+    "m_cuAhkY-_4": {
+      "video_id": "m_cuAhkY-_4",
+      "title": "Schelto Crone & Joost van 't Schip - The unreasonable effectiveness of DAS",
+      "duration_s": 2015,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "maDtphKHsz8": {
       "video_id": "maDtphKHsz8",
@@ -13809,6 +14446,15 @@
         "web analytics"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "nD3V6kLN6uU": {
+      "video_id": "nD3V6kLN6uU",
+      "title": "Niels van Galen Last - When Context Breaks_ Recursive Language Models with DSPy",
+      "duration_s": 2078,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "nEg8T8doy64": {
       "video_id": "nEg8T8doy64",
@@ -14232,6 +14878,15 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "oyOnp65WutY": {
+      "video_id": "oyOnp65WutY",
+      "title": "Preet Mehta - Data Design Practices for EHR Data - PyData Boston Meetup",
+      "duration_s": 2490,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "p3eQgOexQho": {
       "video_id": "p3eQgOexQho",
       "title": "Andy Terrel - Building Inference Workflows with Tile Languages | PyData Seattle 2025",
@@ -14343,6 +14998,15 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "pejIjRxvyJI": {
+      "video_id": "pejIjRxvyJI",
+      "title": "Csanád Bakos - Real-time vs Batch Features for Fraud Detection at Vinted",
+      "duration_s": 2015,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "poEUYuf83oY": {
       "video_id": "poEUYuf83oY",
@@ -14605,6 +15269,34 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "qQOArNXTK2c": {
+      "video_id": "qQOArNXTK2c",
+      "title": "J. Nelen - A/B Testing Plenary Debates in the Dutch Parliament with Multi-Agent AI using LangGraph",
+      "duration_s": 2078,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Simulating real-world human institutions with LLMs introduces unique technical challenges.\nFor example, how do you enforce strict procedural rules without destroying dynamic debate\nflow? How do you keep agents grounded in distinct political identities without leaning into\ncaricature? And how do you measure the systemic impact of structural changes? These\ntopics will be addressed in this presentation.\n\nOutline:\n1. Introduction & Problem Statement (4 min): Context on parliament simulation,\nproject scope, and the motivation behind modeling democratic reforms.\n2. Architecture & Deterministic State (6 min): Using LangGraph to manage state\ntransitions, turn-taking, and procedural parliamentary rules throughout the debate.\n3. Traceability & Debugging (3 min): Using LangSmith to monitor prompt inputs, tool\ncalls, and token costs for debugging\n4. Grounding Agents & Mitigating Bias (6 min): Combining structured context,\nparty-filtered RAG, and voting histories to ground agent speeches and reduce base\nmodel bias.\n5. A/B Testing Systemic Reforms & Findings (7 min): Evaluates structural\ndemocratic reforms by simulating 238 debate runs to measure their impact on debate\nquality and policy outcomes.\n6. Limitations & Conclusions (4 min): Addressing the inherent limitations of using\nLLMs for simulations and validating transcripts with domain experts.\n7. Q&A\n\nTakeaways:\n- How do you transfer a real-world system such as debates into a full multi-agent\nsimulation\n- How to control next-turn decisions in this multi-agent using custom bidding phases\n- Grounding the agent personas using RAG to make sure the agent doesn’t rely on\ninternal knowledge\n- How to create an A/B experiment to test systemic changes.\nImpact\nThe impact of this project created additional evidence that reforms in the parliament are\nnecessary. The findings have been used in a report by this think tank with advice on how to\nstrengthen democracy and is read by politicians, journalists and policy experts.\nGeneralized applications\nThis multi-agent simulation could be interesting in any team environment where you would\nlike to have multiple agents with distinct opinions, expertise and philosophies. You could\ninstruct them to come to a consensus and see how that plays out. For instance, engineering\nteams, executive boards, focus groups or cross-functional teams could be simulated.\n\nGeneralized applications\n\nThis multi-agent simulation could be interesting in any team environment where you would\nlike to have multiple agents with distinct opinions, expertise and philosophies. You could\ninstruct them to come to a consensus and see how that plays out. For instance, engineering\nteams, executive boards, focus groups or cross-functional teams could be simulated.\nTarget audience\nThis talk is interesting for Machine Learning Engineers, Data Scientists, and Developers who\nwant to start or have experience with building AI agents, RAG and layered prompting.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:48:34Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "qSSdZbkHH1s": {
       "video_id": "qSSdZbkHH1s",
       "title": "CEO of OSS4AI Yujian Tang on Open Source, the AI Hype Gap & What's Actually Coming | Give Me 5 S2",
@@ -14660,6 +15352,15 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "qZVv5WNdvOE": {
+      "video_id": "qZVv5WNdvOE",
+      "title": "Alexander Kern & Guus van der Ham - Fix the Data, Not the Model",
+      "duration_s": 2911,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "q_OduNPFkLg": {
       "video_id": "q_OduNPFkLg",
@@ -15017,6 +15718,15 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "rBxovH4iZ7I": {
+      "video_id": "rBxovH4iZ7I",
+      "title": "Thijs Nieuwdorp - How Polars Tackles Megabyte to Terabyte Workloads",
+      "duration_s": 2129,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "rFLoC7dfxTw": {
       "video_id": "rFLoC7dfxTw",
       "title": "Lior Kupfer:Tabbers - turn every guitar playing video into a guitar lesson(HE)| PyData Tel Aviv 2025",
@@ -15246,6 +15956,15 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "ri2VDRE0QG8": {
+      "video_id": "ri2VDRE0QG8",
+      "title": "Alper Nebi Kanli - Retrieval Explorables (Lightning Talk) | PyData London Meetup 111",
+      "duration_s": 410,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "rpB4DpYXeY0": {
       "video_id": "rpB4DpYXeY0",
       "title": "Roland Kunz - From Experiment to Enterprise: Architecting AI for Stability...- PyData Eindhoven 2025",
@@ -15301,6 +16020,15 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "s3CfRssaIg8": {
+      "video_id": "s3CfRssaIg8",
+      "title": "Engineering in the Age of Coding Agents: Rashad Hassanein | Give Me 5, Season 3, Episode 7",
+      "duration_s": 385,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "s8gOgYTKO5E": {
       "video_id": "s8gOgYTKO5E",
@@ -16243,6 +16971,34 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "vFjlzrCrZo8": {
+      "video_id": "vFjlzrCrZo8",
+      "title": "Thijs Sluijter & Majid Hajiheidari - Rebuilding Picnic’s Recipe Recommender",
+      "duration_s": 2185,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Over the past year, we rebuilt our recipe recommender at Picnic. The project was prompted by a new recipe application UI, which changed our recommendation problem from retrieval to ranking. This forced us to rethink our recommendation pipeline by modularising it to allow personalisation in any context across our app, and rethinking our model choice from a fast, retrieval-optimised two-tower model to an expressive Deep & Cross Network (DCN) ranking model. Running these experiments at scale required rethinking the data pipeline, too. We rebuilt our training data pipeline using Polars and Apache Arrow to process tens of millions of interactions efficiently, construct purchase histories with lower memory overhead, and move features into PyTorch with minimal copying. Finally, we built a constrained Autoresearch loop in which coding agents proposed configurations, ran training, evaluated results, and recorded the next hypothesis, all while data splits, metrics, production constraints, and reproducibility controls remained fixed.\n\nPicnic is a fast-growing online supermarket operating at large scale across Europe, where machine learning is deeply embedded in the customer experience and operational systems. Recipe recommendations are a particularly relevant problem for us: they help customers discover what to cook, connect inspiration directly to their weekly grocery shop, and create a natural setting for personalisation at scale.\n\nA seemingly simple update of the product UI fundamentally changed the underlying recommendation problem. Instead of retrieving a small set of relevant recipes from a large catalogue, we now needed to rank a constrained set of candidates. That forced us to rethink not only the model, but the experimentation stack around it.\n\nIn this talk, we will discuss three main topics:\n\nHow a change in our application UI reframed our recommendation problem from a retrieval problem to a ranking problem, and how that informed our modelling choices.\nHow we applied Sutton’s Bitter Lesson and Representation Learning to create a scalable feature and modelling pipeline with large expressive power across all customer cohorts, including those new to buying recipes.\nHow we used Polars and Autoresearch to speed up our offline experimentation iterations and automate hyperparameter tuning.\nThis talk is aimed at ML engineers, Data Scientists, RecSys and IR practitioners, and Product Owners and Managers working within any of these domains. It combines technical details with real-world modelling choices, leading to tangible business impact.\n\nAttendees will learn how to recognise when a product change has altered the underlying ML problem, how model expressiveness and data-pipeline design interact, and how to automate experimentation without giving up scientific rigour.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:49:19Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "vGvXgpWFS_A": {
       "video_id": "vGvXgpWFS_A",
       "title": "Tracking Knowledge Diversity in LLM-Generated Responses. [PyCon DE & PyData 2026]",
@@ -16477,6 +17233,34 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "wA-Yjhnmlu8": {
+      "video_id": "wA-Yjhnmlu8",
+      "title": "Bauke Brenninkmeijer - Evaluating your agents at scale_ from 50 examples to a production flywheel",
+      "duration_s": 1987,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Why this talk\n \n Building agents is easy; knowing whether they work is not. Most teams shipping LLM agents evaluate with vibes-based spot-checking or reach for academic benchmarks that don't reflect their workload. This talk gives you a different starting point: a methodology that has emerged from working on production agents over the last two years.\n\n Agents break classical ML evaluation in several ways at once. Outputs are non-deterministic across multiple tool calls, trajectories branch, state mutates in external systems that must be checked rather than inferred, and \"correctness\" is judged along multiple axes simultaneously.\n \n What does work is an iterative, human-in-the-loop process that looks a lot like how outsourced annotators used to be validated on Mechanical Turk, applied to LLM judges.\n \n Running example\n \n Throughout the talk we evaluate a data-analysis agent answering questions like \"what's month-over-month revenue growth for EMEA in Q3?\" Failure modes we grade against include wrong queries, right queries with wrong aggregations, hallucinated numbers reported without actually running anything, correct answers reached via invalid paths, and multi-turn context loss.\n \n Outline (30 minutes, including 5 min Q&A)\n \n 1. The evaluation gap (3 min) — why agents break classical evaluation.\n\n 2. Start with humans, not infrastructure (5 min) — bootstrapping from ~50 hand-reviewed examples, binary pass/fail with written critiques, why this beats scored rubrics.\n\n 3. Align an LLM-as-a-judge (7 min) — treat the judge like a model you validate. Dev/test split applied to evaluation itself. Panel-of-judges to mitigate bias. A short live walkthrough.\n \n 4. Agent-specific evaluation (5 min) — three levels (single-step, full-turn, multi-turn) and three dimensions to grade (final response, trajectory, state changes). Handling non-determinism at scale.\n \n 5. Scaling: offline, online, continuous (4 min) — CI integration, error analysis as the dominant time spend, and a brief look at automated prompt optimization via natural-language feedback.\n\n 6. Takeaways and Q&A (6 min)\n \n What you'll take away\n \n A concrete process to bootstrap agent evaluation this week with ~50 examples and no ML infrastructure.\n \n The alignment recipe for an LLM judge you can actually trust at scale.\n \n How to evaluate trajectory and state, not just the final output.\n \n A CI/production pattern for continuous evaluation.\n \n Who this is for\n \n Intermediate Python practitioners building or operating LLM agents in production. Not a \"what is an agent\" introductory talk.\n \n What this talk is not\n \n A product demo. A survey of benchmarks. An academic tour of the LLM-evaluation literature. The patterns work with any LLM SDK and any test runner.\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-11-20T16:47:53Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "wEsmayYvsAY": {
       "video_id": "wEsmayYvsAY",
@@ -16774,6 +17558,15 @@
         "vision language model"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "xd8yFJsAd-A": {
+      "video_id": "xd8yFJsAd-A",
+      "title": "Software for Rockets and Real Hardware | Give Me 5 Season 3, Episode 8 with John Hoehner",
+      "duration_s": 350,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "xelLTUSMdJQ": {
       "video_id": "xelLTUSMdJQ",
@@ -17076,6 +17869,15 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "yTTdvxatHM8": {
+      "video_id": "yTTdvxatHM8",
+      "title": "Dany Sigha - The Shape of the Break: What drives payment gaps in Medicare - Pydata Boston Meetup",
+      "duration_s": 1570,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "yVD6ux9mXcE": {
       "video_id": "yVD6ux9mXcE",

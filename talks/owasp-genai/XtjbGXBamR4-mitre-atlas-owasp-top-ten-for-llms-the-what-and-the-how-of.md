@@ -1,6 +1,6 @@
 ---
 id: XtjbGXBamR4
-title: "MITRE ATLAS + OWASP Top Ten for LLMs: The What and the How of AI Security | EP5"
+title: "MITRE ATLAS + OWASP Top Ten for LLMs: The What and the How of AI Security | Ep 5"
 slug: mitre-atlas-owasp-top-ten-for-llms-the-what-and-the-how-of
 conference: owasp-genai
 conference_name: "OWASP GenAI Security Project"
@@ -19,7 +19,7 @@ topics: ["Governance, ethics & regulation", "RAG, retrieval & knowledge", "Secur
 transcript: true
 ---
 
-# MITRE ATLAS + OWASP Top Ten for LLMs: The What and the How of AI Security | EP5
+# MITRE ATLAS + OWASP Top Ten for LLMs: The What and the How of AI Security | Ep 5
 
 **Speaker not identified**
 

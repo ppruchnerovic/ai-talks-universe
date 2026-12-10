@@ -1,7 +1,7 @@
 {
   "slug": "ai-dev-deeplearning",
   "name": "AI Dev (DeepLearning.AI)",
-  "enumerated_at": "2026-11-09T19:14:09+00:00",
+  "enumerated_at": "2026-12-10T13:26:45+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@Deeplearningai/videos",
@@ -10,7 +10,7 @@
       "count": 400
     }
   ],
-  "count": 409,
+  "count": 412,
   "videos": {
     "-B0zaWoPEFs": {
       "video_id": "-B0zaWoPEFs",
@@ -76,6 +76,15 @@
       "published_at": "2026-03-04T14:34:24Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:06+00:00"
+    },
+    "0NbLVdCZHF0": {
+      "video_id": "0NbLVdCZHF0",
+      "title": "Tabular Foundation Models for Data Science Agents",
+      "duration_s": 131,
+      "channel": "DeepLearningAI",
+      "label": "DeepLearning.AI",
+      "year": null,
+      "source_url": "https://www.youtube.com/@Deeplearningai/videos"
     },
     "0aDhjrs8FMw": {
       "video_id": "0aDhjrs8FMw",
@@ -1585,6 +1594,15 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:07+00:00"
     },
+    "H2tmNDX9FnQ": {
+      "video_id": "H2tmNDX9FnQ",
+      "title": "Full Course: AI Coding Workflows From Cloud to Local",
+      "duration_s": 4701,
+      "channel": "DeepLearningAI",
+      "label": "DeepLearning.AI",
+      "year": null,
+      "source_url": "https://www.youtube.com/@Deeplearningai/videos"
+    },
     "H343JRrncfc": {
       "video_id": "H343JRrncfc",
       "title": "Heroes of NLP: Chris Manning",
@@ -2233,6 +2251,15 @@
       "published_at": "2024-07-24T14:21:26Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:07+00:00"
+    },
+    "P63uTynf5kA": {
+      "video_id": "P63uTynf5kA",
+      "title": "Adapting Web Applications for AI Agents",
+      "duration_s": 120,
+      "channel": "DeepLearningAI",
+      "label": "DeepLearning.AI",
+      "year": null,
+      "source_url": "https://www.youtube.com/@Deeplearningai/videos"
     },
     "PKm61nrqpCA": {
       "video_id": "PKm61nrqpCA",

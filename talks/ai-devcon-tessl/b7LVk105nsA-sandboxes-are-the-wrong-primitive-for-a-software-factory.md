@@ -1,13 +1,13 @@
 ---
 id: b7LVk105nsA
-title: "Sandboxes Are the Wrong Primitive for a Software Factory"
+title: "Sandboxes Are the Wrong Primitive for a Software Factory | Chris Poulter, usenucleus.dev"
 slug: sandboxes-are-the-wrong-primitive-for-a-software-factory
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Chris Poulter"]
 channel: "AI Native Dev"
 duration_min: 27
 published_at: 2026-11-08T09:02:12Z
@@ -19,9 +19,9 @@ topics: ["Agents & orchestration"]
 transcript: true
 ---
 
-# Sandboxes Are the Wrong Primitive for a Software Factory
+# Sandboxes Are the Wrong Primitive for a Software Factory | Chris Poulter, usenucleus.dev
 
-**Speaker not identified**
+**Chris Poulter**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `27 min`
 

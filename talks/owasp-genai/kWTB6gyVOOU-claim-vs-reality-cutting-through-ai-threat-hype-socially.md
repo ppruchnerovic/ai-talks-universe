@@ -1,6 +1,6 @@
 ---
 id: kWTB6gyVOOU
-title: "Claim vs. Reality: Cutting Through AI Threat Hype + Socially Engineered Computers | EP1"
+title: "Claim vs. Reality: Cutting Through AI Threat Hype + Socially Engineered Computers | Ep 1"
 slug: claim-vs-reality-cutting-through-ai-threat-hype-socially
 conference: owasp-genai
 conference_name: "OWASP GenAI Security Project"
@@ -19,7 +19,7 @@ topics: ["Enterprise adoption & strategy", "Security, safety & red teaming"]
 transcript: true
 ---
 
-# Claim vs. Reality: Cutting Through AI Threat Hype + Socially Engineered Computers | EP1
+# Claim vs. Reality: Cutting Through AI Threat Hype + Socially Engineered Computers | Ep 1
 
 **Speaker not identified**
 

@@ -1,13 +1,13 @@
 ---
 id: yJK2L60AcpA
-title: "In the Loop, Not in the Dark: Staying in Control of AI Code"
+title: "In the Loop, Not in the Dark: Staying in Control of AI Code | Alex Gavrilescu, Funstage"
 slug: in-the-loop-not-in-the-dark-staying-in-control-of-ai-code
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Alex Gavrilescu"]
 channel: "AI Native Dev"
 duration_min: 31
 published_at: 2026-11-08T08:43:17Z
@@ -19,9 +19,9 @@ topics: ["Coding assistants & agents"]
 transcript: true
 ---
 
-# In the Loop, Not in the Dark: Staying in Control of AI Code
+# In the Loop, Not in the Dark: Staying in Control of AI Code | Alex Gavrilescu, Funstage
 
-**Speaker not identified**
+**Alex Gavrilescu**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `31 min`
 

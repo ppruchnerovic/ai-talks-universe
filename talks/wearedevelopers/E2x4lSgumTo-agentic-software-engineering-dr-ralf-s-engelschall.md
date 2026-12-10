@@ -15,7 +15,7 @@ video_id: E2x4lSgumTo
 url: https://www.youtube.com/watch?v=E2x4lSgumTo
 youtube_url: https://www.youtube.com/watch?v=E2x4lSgumTo
 tags: ["conference", "congress", "Europe", "tech", "technology", "IT", "people", "code", "future", "coding", "programming", "programmer", "software", "engineer", "developer", "developing", "WeAreDevs", "WeAreDevelopers", "wearedevelopers", "wearedevs", "wearedeveloperslive", "tech talks"]
-topics: ["Agents & orchestration", "Enterprise adoption & strategy"]
+topics: ["Agents & orchestration"]
 transcript: true
 ---
 

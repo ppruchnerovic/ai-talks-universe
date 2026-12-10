@@ -1,7 +1,7 @@
 {
   "slug": "qcon-infoq",
   "name": "QCon / InfoQ Dev Summit",
-  "enumerated_at": "2026-11-09T19:14:16+00:00",
+  "enumerated_at": "2026-12-10T13:26:54+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@infoq/videos",
@@ -17,7 +17,7 @@
       "type": "infoq"
     }
   ],
-  "count": 750,
+  "count": 763,
   "videos": {
     "-1_KvpNDC6k": {
       "video_id": "-1_KvpNDC6k",
@@ -468,6 +468,15 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:31+00:00"
     },
+    "21PGJk50h_Y": {
+      "video_id": "21PGJk50h_Y",
+      "title": "Wait, You're Still Doing PRs?",
+      "duration_s": 3018,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
+    },
     "21nYUG1puyQ": {
       "video_id": "21nYUG1puyQ",
       "title": "Reliable Architectures through Observability",
@@ -585,6 +594,19 @@
         "Transcript"
       ],
       "details_at": "2026-08-31T15:35:31+00:00"
+    },
+    "2m3ALFa71M4": {
+      "video_id": "2m3ALFa71M4",
+      "title": "Simulation Can Tell You What Your Agents are Actually Doing: A Conversation with Zhou Yu",
+      "duration_s": 3157,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "In this podcast, Michael Stiefel spoke to Zhou Yu about using dynamic simulations to evaluate AI agents. One particular focus was conversational agents where actions depend on prior responses, and the non-deterministic nation of LLMs means you cannot rely on static, reference-based benchmarks. You need to test them using dynamic simulations that incorporate different personas, goals, and corner cases. You can simulate how conversations shift based on moods, preferences, accents, or environmental conditions such as factory background noise. Rather than relying on simply binary pass or fail, the rule based task verifiers can measure whether the task was completed as well as threshold metrics for cost, efficiency, safety, and compliance.\n\nSimulations can be used during the entire software lifecycle. Product managers can use them for prototyping and design. Engineers can use them for testing in CI/CD pipelines. They can also be used to test production for model drift or failure of third party tools. They can also be used to test compliance with the laws in different regions. Simulations can also be used with synthetic data to fine-tune models.\n\nRead a transcript of this interview: https://bit.ly/4zoezRK\n\nNewsletter:\nSubscribe to the Software Architects' Newsletter, a monthly roundup of the patterns and technologies senior practitioners are working through, with the news and lessons from people doing the work: https://www.infoq.com/software-architects-newsletter\n\nInfoQ Online Certification Programs:\nInfoQ’s online cohorts put you in a small group of senior engineers and architects from other companies who face the same decisions. You bring a real decision from your job and work through it using approaches from QCon talks. You write up what you learned as an article, which makes you put the trade-offs into words before your next proposal at work. You leave with new approaches, or confirmation that the calls you’re already making are the right ones. See dates:\nhttps://certification.qconferences.com/\n\n\nUpcoming Events:\nQCon San Francisco 2026 (November 16-20, 2026)\nhttps://qconsf.com/\n\nQCon AI New York 2026 - AI Engineering Conference (December 15-16, 2026)\nhttps://newyork.qcon.ai/ \n\nQCon London 2027 (April 13-16, 2027)\nhttps://qconlondon.com/\n\nQCon AI Boston 2027 - AI Engineering Conference (July 8-9, 2027)\nhttps://boston.qcon.ai/\n\n\nThe InfoQ Podcasts:\nWeekly conversations with senior software leaders about how they build systems and teams, including what they'd do differently. Listen to all our podcasts and read interview transcripts:\nThe InfoQ Podcast: https://www.infoq.com/podcasts/\nEngineering Culture Podcast by InfoQ: https://www.infoq.com/podcasts/#engineering_culture\nGenerally AI: https://www.infoq.com/generally-ai-podcast/\nFollow InfoQ:\nMastodon: https://techhub.social/@infoq\nX: https://x.com/InfoQ\nLinkedIn: https://www.linkedin.com/company/infoq/\nFacebook: https://www.facebook.com/InfoQdotcom\nInstagram: https://www.instagram.com/infoqdotcom/\nYouTube: https://www.youtube.com/infoq\nBluesky: https://bsky.app/profile/infoq.com\n\n\nWrite for InfoQ:\nShare what you've learned building software with a community of senior practitioners, and get your work in front of the people who read InfoQ. https://www.infoq.com/write-for-infoq",
+      "published_at": "2026-11-23T10:13:36Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "32LMicc0gRA": {
       "video_id": "32LMicc0gRA",
@@ -1874,6 +1896,15 @@
       "published_at": "2024-10-03T14:16:27Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:31+00:00"
+    },
+    "C4ceqc6t0xw": {
+      "video_id": "C4ceqc6t0xw",
+      "title": "Getting CRA Compliant Hardens the Code and Gets Your Company Closer to Digital Sovereignty",
+      "duration_s": 1624,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
     },
     "CFM7AV35bgA": {
       "video_id": "CFM7AV35bgA",
@@ -3310,6 +3341,19 @@
       "published_at": "2024-10-03T13:55:04Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:32+00:00"
+    },
+    "LwxhUU1CLuI": {
+      "video_id": "LwxhUU1CLuI",
+      "title": "Doing The Right Thing: Accountability In The Age Of AI Coding Summary",
+      "duration_s": 1399,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "In this podcast, Shane Hastie, Lead Editor for Culture & Methods, spoke to Hugo Venturini about who is accountable when AI writes the code, how AI is reshaping code review and traditional engineering roles, and how leaders build a culture of transparency and psychological safety.\n\nRead a transcript of this interview: https://bit.ly/4j8CDmB\n\nNewsletter:\nSubscribe to the Software Architects' Newsletter, a monthly roundup of the patterns and technologies senior practitioners are working through, with the news and lessons from people doing the work: https://www.infoq.com/software-architects-newsletter\n\nInfoQ Online Certification Programs:\nInfoQ’s online cohorts put you in a small group of senior engineers and architects from other companies who face the same decisions. You bring a real decision from your job and work through it using approaches from QCon talks. You write up what you learned as an article, which makes you put the trade-offs into words before your next proposal at work. You leave with new approaches, or confirmation that the calls you’re already making are the right ones. See dates:\nhttps://certification.qconferences.com/\n\n\nUpcoming Events:\nQCon San Francisco 2026 (November 16-20, 2026)\nhttps://qconsf.com/\n\nQCon AI New York 2026 - AI Engineering Conference (December 15-16, 2026)\nhttps://newyork.qcon.ai/ \n\nQCon London 2027 (April 13-16, 2027)\nhttps://qconlondon.com/\n\nQCon AI Boston 2027 - AI Engineering Conference (July 8-9, 2027)\nhttps://boston.qcon.ai/\n\n\n\nThe InfoQ Podcasts:\nWeekly conversations with senior software leaders about how they build systems and teams, including what they'd do differently. Listen to all our podcasts and read interview transcripts:\nThe InfoQ Podcast: https://www.infoq.com/podcasts/\nEngineering Culture Podcast by InfoQ: https://www.infoq.com/podcasts/#engineering_culture\nGenerally AI: https://www.infoq.com/generally-ai-podcast/\nFollow InfoQ:\nMastodon: https://techhub.social/@infoq\nX: https://x.com/InfoQ\nLinkedIn: https://www.linkedin.com/company/infoq/\nFacebook: https://www.facebook.com/InfoQdotcom\nInstagram: https://www.instagram.com/infoqdotcom/\nYouTube: https://www.youtube.com/infoq\nBluesky: https://bsky.app/profile/infoq.com\n\n\nWrite for InfoQ:\nShare what you've learned building software with a community of senior practitioners, and get your work in front of the people who read InfoQ. https://www.infoq.com/write-for-infoq",
+      "published_at": "2026-11-13T08:14:48Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "LxMaxrOfe1M": {
       "video_id": "LxMaxrOfe1M",
@@ -4920,6 +4964,36 @@
         "InfoQ Certified Software Architect in Emerging Technologies"
       ],
       "details_at": "2026-08-31T15:35:32+00:00"
+    },
+    "VUj46D0Y5Yk": {
+      "video_id": "VUj46D0Y5Yk",
+      "title": "APIs in the Age of AI: What Changes, What Remains, and What Comes Next?",
+      "duration_s": 2969,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "In this episode of InfoQ's Domain by Domain podcast, Shweta Vohra speaks with Emmanuel Paraskakis, an API product leader and contributor to Swagger, Apiary, Oracle's cloud-native API gateway, and the OpenAPI Initiative, about how AI agents are changing API design, integration patterns, and enterprise architecture.\n\nThe conversation examines why established API design principles remain relevant, while traditional approaches to documentation, granular CRUD operations, and developer experience need reconsideration. They discuss the shift towards outcome-oriented APIs, the relationship between OpenAPI and the Model Context Protocol (MCP), and the security implications of exposing enterprise capabilities to AI agents.\n\nDrawing on practical examples, they explore how organisations can approach agent readiness in greenfield and brownfield environments, the evolving roles of API gateways and AI gateways, and the importance of continuous evaluations. The discussion also considers agent experience, discoverability, and the organisational changes required to make enterprise systems accessible to agents.\n\nRead a transcript of this interview: https://bit.ly/4jdNs5M\n\nNewsletter:\nSubscribe to the Software Architects' Newsletter, a monthly roundup of the patterns and technologies senior practitioners are working through, with the news and lessons from people doing the work: https://www.infoq.com/software-architects-newsletter\n\nInfoQ Online Certification Programs:\nInfoQ’s online cohorts put you in a small group of senior engineers and architects from other companies who face the same decisions. You bring a real decision from your job and work through it using approaches from QCon talks. You write up what you learned as an article, which makes you put the trade-offs into words before your next proposal at work. You leave with new approaches, or confirmation that the calls you’re already making are the right ones. See dates:\nhttps://certification.qconferences.com/\n\n\nUpcoming Events:\nQCon AI New York 2026 - AI Engineering Conference (December 15-16, 2026)\nhttps://newyork.qcon.ai/ \n\nQCon London 2027 (April 13-16, 2027)\nhttps://qconlondon.com/\n\nQCon AI Boston 2027 - AI Engineering Conference (July 8-9, 2027)\nhttps://boston.qcon.ai/\n\n\nThe InfoQ Podcasts:\nWeekly conversations with senior software leaders about how they build systems and teams, including what they'd do differently. Listen to all our podcasts and read interview transcripts:\nThe InfoQ Podcast: https://www.infoq.com/podcasts/\nEngineering Culture Podcast by InfoQ: https://www.infoq.com/podcasts/#engineering_culture\nGenerally AI: https://www.infoq.com/generally-ai-podcast/\nFollow InfoQ:\nMastodon: https://techhub.social/@infoq\nX: https://x.com/InfoQ\nLinkedIn: https://www.linkedin.com/company/infoq/\nFacebook: https://www.facebook.com/InfoQdotcom\nInstagram: https://www.instagram.com/infoqdotcom/\nYouTube: https://www.youtube.com/infoq\nBluesky: https://bsky.app/profile/infoq.com",
+      "published_at": "2026-12-03T07:29:40Z",
+      "tags": [
+        "API Design",
+        "API Architecture",
+        "Artificial Intelligence",
+        "AI Agents",
+        "Agentic AI",
+        "Model Context Protocol",
+        "OpenAPI",
+        "REST APIs",
+        "API Management",
+        "Enterprise Architecture",
+        "API Gateway",
+        "AI Gateway",
+        "API Security",
+        "Developer Experience",
+        "API Governance",
+        "Agent Experience"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "VYadY2w56rE": {
       "video_id": "VYadY2w56rE",
@@ -6958,6 +7032,36 @@
       "published_at": "2025-11-03T09:17:21Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:32+00:00"
+    },
+    "iF_JsNZSTo4": {
+      "video_id": "iF_JsNZSTo4",
+      "title": "What DORA Found: AI Amplifies Good and Bad Systems Alike",
+      "duration_s": 2922,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "Nearly 5,000 practitioners told DORA how they use AI, and the verdict is clear: AI amplifies the system you already have, good or bad.\n\nNathen Harvey leads DORA, the research program that has spent more than a decade studying how technology teams improve software delivery. In this talk he walks through the 2025 findings on AI adoption. About 90% of respondents use AI at work, with a median of two hours a day, and productivity is up. But delivery instability rose before it improved, and burnout and friction haven't moved.\n\nRecorded at QCon London 2026. QCon conferences are practitioner-driven events where senior engineers share real production experience.\n\n🔗 Transcript & slides available on InfoQ:  https://bit.ly/47C9M3D  \n   \n#DORA #DevOps #SoftwareDelivery #AIEngineering #PlatformEngineering",
+      "published_at": "2026-11-23T08:55:19Z",
+      "tags": [
+        "DORA",
+        "DevOps",
+        "Software Delivery",
+        "AI Engineering",
+        "InfoQ",
+        "Performance",
+        "Productivity",
+        "Artificial Intelligence",
+        "Adoption",
+        "Transcripts",
+        "Continuous Improvement",
+        "QCon London 2026",
+        "Code Quality",
+        "Agile",
+        "Agile Techniques",
+        "Continuous Delivery"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "iXhdlc3kgnk": {
       "video_id": "iXhdlc3kgnk",
@@ -11447,6 +11551,19 @@
       "tags": [],
       "details_at": "2026-10-19T19:58:30+00:00"
     },
+    "l7w1J2mltMo": {
+      "video_id": "l7w1J2mltMo",
+      "title": "Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?",
+      "duration_s": 1701,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "In this episode, Uberto Barbini discusses how clean functional programming can help AI Agents to generate better code. He explains how immutable data and pure functions enhance code quality, maintainability, and testability.\n\nHe emphasises insights on navigating software development in the age of AI agents, emphasising the importance of strong modularity, multi-layered testing strategies, and effective developer mentorship.\n\nRead a transcript of this interview: https://bit.ly/4tjKP6X\n\nNewsletter:\nSubscribe to the Software Architects' Newsletter, a monthly roundup of the patterns and technologies senior practitioners are working through, with the news and lessons from people doing the work: https://www.infoq.com/software-architects-newsletter\n\nInfoQ Online Certification Programs:\nInfoQ’s online cohorts put you in a small group of senior engineers and architects from other companies who face the same decisions. You bring a real decision from your job and work through it using approaches from QCon talks. You write up what you learned as an article, which makes you put the trade-offs into words before your next proposal at work. You leave with new approaches, or confirmation that the calls you’re already making are the right ones. See dates:\nhttps://certification.qconferences.com/\n\n\nUpcoming Events:\n\nQCon AI New York 2026 - AI Engineering Conference (December 15-16, 2026)\nhttps://newyork.qcon.ai/ \n\nQCon London 2027 (April 13-16, 2027)\nhttps://qconlondon.com/\n\nQCon AI Boston 2027 - AI Engineering Conference (July 8-9, 2027)\nhttps://boston.qcon.ai/\n\n\nThe InfoQ Podcasts:\nWeekly conversations with senior software leaders about how they build systems and teams, including what they'd do differently. Listen to all our podcasts and read interview transcripts:\nThe InfoQ Podcast: https://www.infoq.com/podcasts/\nEngineering Culture Podcast by InfoQ: https://www.infoq.com/podcasts/#engineering_culture\nGenerally AI: https://www.infoq.com/generally-ai-podcast/\nFollow InfoQ:\nMastodon: https://techhub.social/@infoq\nX: https://x.com/InfoQ\nLinkedIn: https://www.linkedin.com/company/infoq/\nFacebook: https://www.facebook.com/InfoQdotcom\nInstagram: https://www.instagram.com/infoqdotcom/\nYouTube: https://www.youtube.com/infoq\nBluesky: https://bsky.app/profile/infoq.com\n\n\nWrite for InfoQ:\nShare what you've learned building software with a community of senior practitioners, and get your work in front of the people who read InfoQ. https://www.infoq.com/write-for-infoq",
+      "published_at": "2026-11-30T10:09:22Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "lCg8awbKzCM": {
       "video_id": "lCg8awbKzCM",
       "title": "Making Digital Accessibility More Than Just High Contrast: Building Truly Inclusive Software",
@@ -11868,6 +11985,15 @@
         "Transcript"
       ],
       "details_at": "2026-08-31T15:35:33+00:00"
+    },
+    "n-oer5Cg184": {
+      "video_id": "n-oer5Cg184",
+      "title": "Building a Safe Software Factory",
+      "duration_s": 3122,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
     },
     "nAhluVX6VqI": {
       "video_id": "nAhluVX6VqI",
@@ -12641,6 +12767,25 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:33+00:00"
     },
+    "rANywUG4Yhg": {
+      "video_id": "rANywUG4Yhg",
+      "title": "Your Agents Lack Context: Here's How to Fix \"You're absolutely right!\"",
+      "duration_s": 2613,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "This presentation was recorded in the Sponsored Solutions Track at QCon San Francisco 2026: https://qconsf.com/\n\nEvery AI coding tool can generate code. Very few can generate the right code for your organization, because they’re missing context. They don’t know why your team chose Redis over DynamoDB, what the team decided in a Slack thread from two months ago about the auth migration, or which architectural patterns your principal engineers actually enforce in review. \n\nThis talk is a practitioner’s guide to building a context engine: the reasoning layer that continuously synthesizes organizational knowledge across disparate sources into unified, queryable understanding. I’ll walk through the problems you actually have to solve -  reasoning across systems that don’t agree with each other, searching globally before you can reason, maintaining identity-scoped permissions so every user and agent only sees what they should, and personalizing results based on who’s asking and what they’re working on. \n\nThese are the engineering challenges that make naive RAG fall short, drawn from real lessons building this at scale.\n\n#AICodingAgents #RAG #DeveloperProductivity",
+      "published_at": "2026-11-30T11:58:16Z",
+      "tags": [
+        "AI Coding Agents",
+        "RAG",
+        "Developer Productivity",
+        "QCon San Francisco",
+        "InfoQ"
+      ],
+      "details_at": "2026-12-10T13:33:33+00:00"
+    },
     "rLd7v8G3y0c": {
       "video_id": "rLd7v8G3y0c",
       "title": "Building Effective Engineering Teams and Avoiding Cargo Cult Practices",
@@ -12705,6 +12850,19 @@
         "Software Architecture"
       ],
       "details_at": "2026-08-31T15:35:33+00:00"
+    },
+    "rqXapc6ZfIs": {
+      "video_id": "rqXapc6ZfIs",
+      "title": "APIs in the Age of AI: What Changes, What Remains, and What Comes Next?",
+      "duration_s": 2969,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "In this episode of InfoQ's Domain by Domain podcast, Shweta Vohra speaks with Emmanuel Paraskakis, an API product leader and contributor to Swagger, Apiary, Oracle's cloud-native API gateway, and the OpenAPI Initiative, about how AI agents are changing API design, integration patterns, and enterprise architecture.\n\nThe conversation examines why established API design principles remain relevant, while traditional approaches to documentation, granular CRUD operations, and developer experience need reconsideration. They discuss the shift towards outcome-oriented APIs, the relationship between OpenAPI and the Model Context Protocol (MCP), and the security implications of exposing enterprise capabilities to AI agents.\n\nDrawing on practical examples, they explore how organisations can approach agent readiness in greenfield and brownfield environments, the evolving roles of API gateways and AI gateways, and the importance of continuous evaluations. The discussion also considers agent experience, discoverability, and the organisational changes required to make enterprise systems accessible to agents.\n\nRead a transcript of this interview: https://bit.ly/4jdNs5M\n\nNewsletter:\nSubscribe to the Software Architects' Newsletter, a monthly roundup of the patterns and technologies senior practitioners are working through, with the news and lessons from people doing the work: https://www.infoq.com/software-architects-newsletter\n\nInfoQ Online Certification Programs:\nInfoQ’s online cohorts put you in a small group of senior engineers and architects from other companies who face the same decisions. You bring a real decision from your job and work through it using approaches from QCon talks. You write up what you learned as an article, which makes you put the trade-offs into words before your next proposal at work. You leave with new approaches, or confirmation that the calls you’re already making are the right ones. See dates:\nhttps://certification.qconferences.com/\n\n\nUpcoming Events:\nQCon AI New York 2026 - AI Engineering Conference (December 15-16, 2026)\nhttps://newyork.qcon.ai/ \n\nQCon London 2027 (April 13-16, 2027)\nhttps://qconlondon.com/\n\nQCon AI Boston 2027 - AI Engineering Conference (July 8-9, 2027)\nhttps://boston.qcon.ai/\n\n\nThe InfoQ Podcasts:\nWeekly conversations with senior software leaders about how they build systems and teams, including what they'd do differently. Listen to all our podcasts and read interview transcripts:\nThe InfoQ Podcast: https://www.infoq.com/podcasts/\nEngineering Culture Podcast by InfoQ: https://www.infoq.com/podcasts/#engineering_culture\nGenerally AI: https://www.infoq.com/generally-ai-podcast/\nFollow InfoQ:\nMastodon: https://techhub.social/@infoq\nX: https://x.com/InfoQ\nLinkedIn: https://www.linkedin.com/company/infoq/\nFacebook: https://www.facebook.com/InfoQdotcom\nInstagram: https://www.instagram.com/infoqdotcom/\nYouTube: https://www.youtube.com/infoq\nBluesky: https://bsky.app/profile/infoq.com\n\n\nWrite for InfoQ:\nShare what you've learned building software with a community of senior practitioners, and get your work in front of the people who read InfoQ. https://www.infoq.com/write-for-infoq",
+      "published_at": "2026-12-02T09:12:20Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "rx7FGQK_zl4": {
       "video_id": "rx7FGQK_zl4",
@@ -13128,6 +13286,15 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:33+00:00"
     },
+    "v-0G54nmEtM": {
+      "video_id": "v-0G54nmEtM",
+      "title": "Find Distributed Systems Bugs Before You Write Code",
+      "duration_s": 2653,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
+    },
     "v-PqOD6_FSo": {
       "video_id": "v-PqOD6_FSo",
       "title": "Participatory Leadership and Developing a Culture of Psychological Safety",
@@ -13166,6 +13333,19 @@
       "published_at": "2025-09-08T11:00:42Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:33+00:00"
+    },
+    "vJNrnBdIqfg": {
+      "video_id": "vJNrnBdIqfg",
+      "title": "Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+      "duration_s": 1438,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient permissions. For AI agentic workloads, this mechanism prevents credential leaking (such as OAuth 2 tokens) caused by prompt injection by routing API requests through a local broker that holds the necessary authority on the agent's behalf.\n\nRead a transcript of this interview: https://bit.ly/4B8Quj1\n\nNewsletter:\nSubscribe to the Software Architects' Newsletter, a monthly roundup of the patterns and technologies senior practitioners are working through, with the news and lessons from people doing the work: https://www.infoq.com/software-architects-newsletter\n\nQCon Online Certification Programs:\nQCon’s online cohorts put you in a small group of senior engineers and architects from other companies who face the same decisions. You bring a real decision from your job and work through it using approaches from QCon talks. You write up what you learned as an article, which makes you put the trade-offs into words before your next proposal at work. You leave with new approaches, or confirmation that the calls you’re already making are the right ones. See dates:\nhttps://certification.qconferences.com/\n\n\nUpcoming Events:\nQCon AI New York 2026 - AI Engineering Conference (December 15-16, 2026)\nhttps://newyork.qcon.ai/ \n\nQCon London 2027 (April 13-16, 2027)\nhttps://qconlondon.com/\n\nQCon AI Boston 2027 - AI Engineering Conference (July 8-9, 2027)\nhttps://boston.qcon.ai/\n\n\nThe InfoQ Podcasts:\nWeekly conversations with senior software leaders about how they build systems and teams, including what they'd do differently. Listen to all our podcasts and read interview transcripts:\nThe InfoQ Podcast: https://www.infoq.com/podcasts/\nEngineering Culture Podcast by InfoQ: https://www.infoq.com/podcasts/#engineering_culture\nGenerally AI: https://www.infoq.com/generally-ai-podcast/\nFollow InfoQ:\nMastodon: https://techhub.social/@infoq\nX: https://x.com/InfoQ\nLinkedIn: https://www.linkedin.com/company/infoq/\nFacebook: https://www.facebook.com/InfoQdotcom\nInstagram: https://www.instagram.com/infoqdotcom/\nYouTube: https://www.youtube.com/infoq\nBluesky: https://bsky.app/profile/infoq.com\n\n\nWrite for InfoQ:\nShare what you've learned building software with a community of senior practitioners, and get your work in front of the people who read InfoQ. https://www.infoq.com/write-for-infoq",
+      "published_at": "2026-12-07T10:08:24Z",
+      "tags": [],
+      "details_at": "2026-12-10T13:33:33+00:00"
     },
     "vPKRq_ZhQlM": {
       "video_id": "vPKRq_ZhQlM",
@@ -13464,6 +13644,15 @@
         "Transcript"
       ],
       "details_at": "2026-08-31T15:35:33+00:00"
+    },
+    "xHgg_Vqn1gQ": {
+      "video_id": "xHgg_Vqn1gQ",
+      "title": "What It's Like to Attend a QCon Software Development Conference",
+      "duration_s": 117,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
     },
     "xONKVPClclA": {
       "video_id": "xONKVPClclA",

@@ -1,7 +1,7 @@
 {
   "slug": "slush",
   "name": "Slush",
-  "enumerated_at": "2026-11-09T19:18:56+00:00",
+  "enumerated_at": "2026-12-10T13:31:37+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@slush/videos",
@@ -10,7 +10,7 @@
       "count": 400
     }
   ],
-  "count": 402,
+  "count": 571,
   "videos": {
     "-3QPTopWbhQ": {
       "video_id": "-3QPTopWbhQ",
@@ -82,6 +82,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "-DB3roNFtEM": {
+      "video_id": "-DB3roNFtEM",
+      "title": "Built to Last | Johannes Reck (CEO & Co-Founder, GetYourGuide)",
+      "duration_s": 1691,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "-LEvPZE46S8": {
       "video_id": "-LEvPZE46S8",
       "title": "Slush 100 | Winner Announcement: Diffraqtion | Slush 2025",
@@ -116,6 +125,41 @@
         "Slush 2025"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "-Q___ClwlPs": {
+      "video_id": "-Q___ClwlPs",
+      "title": "Startup Stage: Embodied AI - Stefan Weirich, Co-founder & CBO, mimic robotics | Slush 2026",
+      "duration_s": 638,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Stefan Weirich, co-founder of mimic, presents the company's AI models for robot dexterity. mimic's video-action models predict a robot's next move, so it can handle complex, unstructured tasks in manufacturing and logistics.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-26T12:53:14Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "-X19W8ugcTA": {
       "video_id": "-X19W8ugcTA",
@@ -266,6 +310,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "-mUOD1hyqqg": {
+      "video_id": "-mUOD1hyqqg",
+      "title": "Slush 100 Semifinals 2026 | Ali Parsa, Quadrivia",
+      "duration_s": 478,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "-nlk_c3Wb4g": {
       "video_id": "-nlk_c3Wb4g",
       "title": "Marta Krupinska, Co-founder & CEO @CUR8 | Slush 2024",
@@ -300,6 +353,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "01tHDcelsXA": {
+      "video_id": "01tHDcelsXA",
+      "title": "“Inside an Acquisition\" | Sauraj Gambhir (Co-CEO & Co-founder, Prior Labs) & James Wise (Balderton)",
+      "duration_s": 1658,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "0AMQGeLazDQ": {
       "video_id": "0AMQGeLazDQ",
@@ -405,6 +467,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "0Pg29FsCmeQ": {
+      "video_id": "0Pg29FsCmeQ",
+      "title": "Startup Stage: Consumer Tech - Ellie Baker, Co-founder & CEO, Ember Couples | Slush 2026",
+      "duration_s": 649,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "0aSwrDUqnuk": {
       "video_id": "0aSwrDUqnuk",
@@ -546,6 +617,50 @@
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
     },
+    "19NNsBD8H0w": {
+      "video_id": "19NNsBD8H0w",
+      "title": "Credit Where Credit is Due: Beating the Banks with AI | Victoria van Lennep & Marianne Vikkula",
+      "duration_s": 1498,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "AI has decided who gets credit at Lendable since 2014, long before it was a buzzword. Victoria van Lennep (Co-founder, Lendable) and Marianne Vikkula (Head of Marketplace EMEA, DoorDash) discuss building the UK's largest consumer lending business on proprietary technology: what twelve years of AI underwriting has taught them, how a tech company wins customers from the biggest banks on price, and what happens when AI agents start choosing financial products for us.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-25T13:53:57Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "1GX8VxdRME4": {
+      "video_id": "1GX8VxdRME4",
+      "title": "Same Market, New Rules: Why Software Isn't Dead | Colin Zima (Omni) & Hayley Barna",
+      "duration_s": 1520,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "1H8KCwAKHkA": {
       "video_id": "1H8KCwAKHkA",
       "title": "Salla Uusitalo & Drussila Hollanda from Hive Helsinki: Future-Proofing Tech Talent | Slush 2024",
@@ -581,6 +696,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "1R-n_34E28U": {
+      "video_id": "1R-n_34E28U",
+      "title": "Turns Out We Do Live in a Simulation. Who's Buying It? | Lainie Yallen (Simile) & Alysaa Co (BCV)",
+      "duration_s": 1518,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "1TuPTM2wQjo": {
       "video_id": "1TuPTM2wQjo",
       "title": "Bill Magnuson: Co-founder & CEO @Braze, Balancing Between Profitability and Growth | Slush 2024",
@@ -615,6 +739,41 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "1UfaJJg3_FU": {
+      "video_id": "1UfaJJg3_FU",
+      "title": "Open Source, Closed Deal | Thomas Wolf (Hugging Face) & Jeannette zu Fürstenberg (General Catalyst)",
+      "duration_s": 1476,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "In 2016, Hugging Face was a chatbot for teenagers. Ten years later, it is where the world builds with open AI, it has moved into robotics, and it is joining NVIDIA, the company at the center of global compute, in one of the largest exits ever for a startup with European founders. On the Founder Stage, Thomas Wolf, Co-founder and Chief Science Officer of Hugging Face, sits down with Dr. Jeannette zu Fürstenberg, President of General Catalyst and an early backer of Mistral and Helsing. They trace the calls that shaped the company, ask what open source looks like when progress is gated by compute, look at where physical AI goes next, and discuss what it takes for European founders to build companies the world depends on.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-25T13:54:32Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "1V0gmdPch7g": {
       "video_id": "1V0gmdPch7g",
@@ -756,6 +915,33 @@
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
     },
+    "2B0E6lZh2ng": {
+      "video_id": "2B0E6lZh2ng",
+      "title": "Startup Stage: Quantum & Semiconductors - Scott Dufferwiel, Co-founder & CEO, Aegiq | Slush 2026",
+      "duration_s": 525,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "2DPhrCSlrbo": {
+      "video_id": "2DPhrCSlrbo",
+      "title": "“Building the Application Layer\" |Jacob Lauritzen (Legora), Jakob Buchmayer (Accel)",
+      "duration_s": 1623,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "2Eq06SIqf5A": {
+      "video_id": "2Eq06SIqf5A",
+      "title": "Is the Future of Hiring More Human? | David Paffenholz (Juicebox) & Anna Heim (TechCrunch)",
+      "duration_s": 1581,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "2cIP8xFyq7s": {
       "video_id": "2cIP8xFyq7s",
       "title": "Juha Vartiainen: Co-founder @IQM, Hiring for Deeptech & Building a Team You Trust | Slush 2024",
@@ -790,6 +976,24 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "2plj0rugsvw": {
+      "video_id": "2plj0rugsvw",
+      "title": "Torque of the Town: Legacy Meets Innovation | Benedetto Vigna (Ferrari) & Ilkka Paananen (Supercell)",
+      "duration_s": 1721,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "2seIVtS5C-s": {
+      "video_id": "2seIVtS5C-s",
+      "title": "“Building Lovable Growth\"| Elena Verna (Head of Growth, Lovable)",
+      "duration_s": 1573,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "2t2UnW1NK90": {
       "video_id": "2t2UnW1NK90",
@@ -1071,6 +1275,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "3uXn8HYcIc4": {
+      "video_id": "3uXn8HYcIc4",
+      "title": "Slush 100 Semifinals 2026 | Fabian Eberle, GraceX",
+      "duration_s": 514,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "3ztkb-bfO9Q": {
       "video_id": "3ztkb-bfO9Q",
       "title": "Dr. Gideon Schwich, Co-founder & Co-CEO, Cylib | Slush 2025",
@@ -1105,6 +1318,41 @@
         "Slush 2025"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "43nnDQ8kMis": {
+      "video_id": "43nnDQ8kMis",
+      "title": "Startup Stage: AI Infra - Vasilije Markovic, Co-founder & CEO, Cognee | Slush 2026",
+      "duration_s": 610,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Vasilije Markovic, co-founder and CEO of Cognee, presents an open-source memory platform that turns a company's data into a secure, shared \"company brain\" that AI agents can reason over. He explains how memory lets smaller, cheaper models perform like top-tier ones, without GPUs.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:04:08Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "491sQDEZ94g": {
       "video_id": "491sQDEZ94g",
@@ -1386,6 +1634,41 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "5AUT83YwMRk": {
+      "video_id": "5AUT83YwMRk",
+      "title": "Startup Stage: Institutional AI - Danae Shell, Co-founder & CEO, Valla | Slush 2026",
+      "duration_s": 603,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Danae Shell, co-founder and CEO of Valla, argues that legal AI should replace how legal services work rather than just make law firms faster. Valla helps people work through real legal cases at a fraction of the usual time and cost.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-28T08:00:26Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "5AtEVKkt01s": {
       "video_id": "5AtEVKkt01s",
       "title": "Gleb Chuvpilo, Co-founder & CEO, Thor Dynamics | Slush 2025",
@@ -1631,6 +1914,24 @@
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
     },
+    "6HJIEv0x9lg": {
+      "video_id": "6HJIEv0x9lg",
+      "title": "Core Beliefs: Why the CPU is Back | Nils Cremer (Tendrils) & Nantte Kivinen (FR8)",
+      "duration_s": 1528,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "6NUKMxb7C0o": {
+      "video_id": "6NUKMxb7C0o",
+      "title": "Explaining the Ineffable | David Silver (Ineffable Intelligence) & Sonya Huang (Sequoia)",
+      "duration_s": 1591,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "6S3-jTyPXYE": {
       "video_id": "6S3-jTyPXYE",
       "title": "Medtech Showcase: XUND (CEO & Co-Founder Tamás Petrovics) | Slush 2023",
@@ -1771,6 +2072,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "6eCKVdLxXmM": {
+      "video_id": "6eCKVdLxXmM",
+      "title": "Slush 100 Semifinals 2026 | Jana Tian, Upside Robotics",
+      "duration_s": 553,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "6es08Bg2wGE": {
       "video_id": "6es08Bg2wGE",
       "title": "Biotech Showcase: Biocentis (CEO & Co-Founder Giorgio Rocca) | Slush 2023",
@@ -1841,6 +2151,50 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "74IR9Bcih2M": {
+      "video_id": "74IR9Bcih2M",
+      "title": "Who's Digging? Taking Physical AI to the Jobsite | Dominic Jud (Gravis Robotics) & Cate Lawrence",
+      "duration_s": 1443,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Gravis Robotics spun out of ETH Zurich in 2022 and now retrofits existing excavators to run autonomously, backed by a $200 million Series A from SoftBank in August 2026. In conversation with Tech.eu’s Cate Lawrence, co-founder and CTO Dominic Jud shares what it takes to make robots work on real construction sites, how a startup competes with the giants of heavy machinery, and whether autonomy is filling a labour gap or replacing workers.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-25T13:35:21Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "75vfsmA8dE0": {
+      "video_id": "75vfsmA8dE0",
+      "title": "Startup Stage: Quantum & Semiconductors - Jan Henrik Leisse, Co-founder & CEO, eleQtron | Slush 2026",
+      "duration_s": 397,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "7CUcH-urHI8": {
       "video_id": "7CUcH-urHI8",
       "title": "Slush 100 Semifinal | Roope Marttila, Co-founder & CEO at SEATOM Technologies | Slush 2025",
@@ -1876,6 +2230,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "7D3vTLtDzSg": {
+      "video_id": "7D3vTLtDzSg",
+      "title": "Startup Stage: Bio Engineering - Nathalie Rolland, Co-founder & CEO, Nutropy | Slush 2026",
+      "duration_s": 556,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "7URoV3lSric": {
       "video_id": "7URoV3lSric",
       "title": "Slush 2026: Bet on Europe",
@@ -1910,6 +2273,24 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
+    },
+    "7Up56ipZEDg": {
+      "video_id": "7Up56ipZEDg",
+      "title": "“The Co-founder Playbook\" | Marcelo Lebre (President & Co-founder, Remote)",
+      "duration_s": 819,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "7VeNgY4zXuA": {
+      "video_id": "7VeNgY4zXuA",
+      "title": "Startup Stage: Consumer Tech - Maxime Berthelot, Co-founder & CEO, Lucis | Slush 2026",
+      "duration_s": 533,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "7f1EE_zdrfU": {
       "video_id": "7f1EE_zdrfU",
@@ -2191,6 +2572,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "8ODmGLT61c4": {
+      "video_id": "8ODmGLT61c4",
+      "title": "Startup Stage: Devices & New Hardware - Tomas Harmer, Co-founder & CEO, Atech | Slush 2026",
+      "duration_s": 428,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "8P0X6hIITxo": {
       "video_id": "8P0X6hIITxo",
       "title": "Catch Tickets",
@@ -2226,6 +2616,15 @@
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
     },
+    "8VKmloKodJA": {
+      "video_id": "8VKmloKodJA",
+      "title": "Slush 100 Semifinals 2026 | Zakariea Sharfeddine, InLoop Robotics",
+      "duration_s": 503,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "8X683v-5USs": {
       "video_id": "8X683v-5USs",
       "title": "Slush 100 Semifinal | Marc Vetter, Co-founder & CEO at 4QT | Slush 2025",
@@ -2260,6 +2659,15 @@
         "Slush 2025"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "8c9KI6StvD8": {
+      "video_id": "8c9KI6StvD8",
+      "title": "Slush 100 Semifinals 2026 | Sabrina Scott, CURA",
+      "duration_s": 477,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "8ioTCIWjX9Y": {
       "video_id": "8ioTCIWjX9Y",
@@ -2331,6 +2739,41 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "8osKNpQJkm0": {
+      "video_id": "8osKNpQJkm0",
+      "title": "Startup Stage: Growth - Florian Wenzel, Co-founder & CTO, Mirelo AI | Slush 2026",
+      "duration_s": 586,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Florian Wenzel, co-founder and CTO of Mirelo AI, presents AI audio models that generate film-grade sound perfectly synced to any video. Mirelo aims to put professional sound design within reach for every film, video and game.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-28T08:00:24Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "8tgeXYPSQuc": {
       "video_id": "8tgeXYPSQuc",
       "title": "1% Done: Bolt’s Journey from €0 to €10B | Markus Villig (Bolt) & Staffan Helgesson (Creandum)",
@@ -2401,6 +2844,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "9DzNwZEQ2hY": {
+      "video_id": "9DzNwZEQ2hY",
+      "title": "“Till Exit Do Us Part: The Founder–Investor Relationship\" | Carlos Espinal (Seedcamp)",
+      "duration_s": 1229,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "9HJipSS5MB4": {
       "video_id": "9HJipSS5MB4",
       "title": "Managing Unexpected Setbacks and Overcoming Failure | Zach Rash (Coco)",
@@ -2435,6 +2887,15 @@
         "Business"
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
+    },
+    "9On-GFQJ0tk": {
+      "video_id": "9On-GFQJ0tk",
+      "title": "Slush 100 Semifinals 2026 | Thomas Panton, Morpheus",
+      "duration_s": 509,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "9b4qtesJOzQ": {
       "video_id": "9b4qtesJOzQ",
@@ -2610,6 +3071,103 @@
         "Business"
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
+    },
+    "A1zJH8DUDH4": {
+      "video_id": "A1zJH8DUDH4",
+      "title": "Startup Stage: Agentic Operations - Sergi Argelich, Co-founder & CEO, Orbio AI | Slush 2026",
+      "duration_s": 542,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Sergi Argelich, co-founder and CEO of Orbio, points out that most of the world's workforce works on the frontline and has been largely left out of the software revolution. Orbio's AI agents recruit, onboard and support frontline employees through natural conversation in more than 40 languages.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-28T08:00:26Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "A8YhWtwD0i4": {
+      "video_id": "A8YhWtwD0i4",
+      "title": "Slush 100 Semifinals 2026 | Max Ahrens, Tekton Dynamics",
+      "duration_s": 522,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "ABS_fTs7wbU": {
+      "video_id": "ABS_fTs7wbU",
+      "title": "Startup Stage: Embodied AI - Kier Storey, Co-founder & CTO, Vsim | Slush 2026",
+      "duration_s": 567,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Kier Storey, co-founder and CTO of Vsim and a former NVIDIA Distinguished Engineer who helped create Isaac Gym, explains why simulation-based robot training stopped scaling. Vsim's simulation technology cuts robot training from days to minutes and narrows the gap between simulation and the real world.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-26T12:52:48Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "AHJBmicp074": {
+      "video_id": "AHJBmicp074",
+      "title": "President Alexander Stubb in Conversation with Oliver Crook (Bloomberg)",
+      "duration_s": 1542,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "AL4fKDSIMLQ": {
+      "video_id": "AL4fKDSIMLQ",
+      "title": "Startup Stage: Quantum & Semiconductors - Hannu Kauppinen, Co-founder & CEO, QMill | Slush 2026",
+      "duration_s": 479,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "ATLWN-kGYYI": {
       "video_id": "ATLWN-kGYYI",
@@ -2821,6 +3379,24 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "BRaA29pwUkI": {
+      "video_id": "BRaA29pwUkI",
+      "title": "Devin in the Details: Scaling to $1B and Beyond | Jeff Wang (Cognition)",
+      "duration_s": 1514,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "BYtXFAxha9Y": {
+      "video_id": "BYtXFAxha9Y",
+      "title": "Startup Stage: Orbital Infra - Francho Garcia, Co-founder & CEO, Arkadia Space | Slush 2026",
+      "duration_s": 557,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "BZzR4M_ilIg": {
       "video_id": "BZzR4M_ilIg",
       "title": "Rebekka Mikkola, Co-founder & CEO, Trismik | Slush 2025",
@@ -2891,6 +3467,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "B_JcP2mfyAc": {
+      "video_id": "B_JcP2mfyAc",
+      "title": "Picking Your Battles: What's Worth Spending a Decade Building? | Jagdeep Singh & Juan Pablo Soulier",
+      "duration_s": 1599,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "Bb3ZZRUmQV4": {
       "video_id": "Bb3ZZRUmQV4",
       "title": "Founding the Future: Lessons from Skype, Wise, and Starship | Taavet Hinrikus & Ahti Heinla",
@@ -2925,6 +3510,50 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
+    },
+    "Bb8tfP5Wf7A": {
+      "video_id": "Bb8tfP5Wf7A",
+      "title": "Lights, Camera, Action Models: The Next Frontier of Foundation AI Models | Vincent Micheli",
+      "duration_s": 1472,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "AI now beats humans at chess, Go and maths but still can't change a light bulb, and General Intuition is betting that video games can close that gap. Vincent Micheli (Co-founder, General Intuition) and Laura Modiano (OpenAI) discuss the difference between world models and action models, why gaming data could do for robotics what the internet did for LLMs, what still stands in the way of real-world deployment, and what will separate the companies that define physical AI from those that just play in it.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-24T13:53:36Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "Bd5GvOsFi-g": {
+      "video_id": "Bd5GvOsFi-g",
+      "title": "VC Meets EC: Two Views on Keeping Europe's Best Founders in Europe",
+      "duration_s": 1716,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "Bjwh1bVF1uk": {
       "video_id": "Bjwh1bVF1uk",
@@ -2996,6 +3625,41 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "BrFfWxJfYBk": {
+      "video_id": "BrFfWxJfYBk",
+      "title": "Startup Stage: Applied Gen AI - Alex Kearney, Co-founder, Artificial.Agency | Slush 2026",
+      "duration_s": 620,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Alex Kearney, co-founder of Artificial.Agency, makes the case for \"recursively improving entertainment\": AI agents inside games that learn from every moment of play. She shows the company's Virtual Players, AI teammates and rivals that run on small, cheap, real-time models and debut in Owlchemy Labs' Dimensional Double Shift.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:07:47Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "C-BPyAhPlhE": {
       "video_id": "C-BPyAhPlhE",
       "title": "Enterprise Software Showcase: Twirl (Co-Founder Rebecka Storm) | Slush 2023",
@@ -3030,6 +3694,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "C9Aew2xppMQ": {
+      "video_id": "C9Aew2xppMQ",
+      "title": "Slush 100 Semifinals 2026 | Lyle Xue, Monako",
+      "duration_s": 521,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "C9vZCsIuy9M": {
       "video_id": "C9vZCsIuy9M",
@@ -3066,6 +3739,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "CKUWdvYd-iE": {
+      "video_id": "CKUWdvYd-iE",
+      "title": "Startup Stage: Therapeutics & Diagnostics - David Hardwicke, Co-founder, Aerska | Slush 2026",
+      "duration_s": 577,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "CKYCfrUKwmc": {
       "video_id": "CKYCfrUKwmc",
       "title": "Slush 100 Semifinals | DevAlly | Slush 2024",
@@ -3100,6 +3782,41 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "Cj-kI95wVqo": {
+      "video_id": "Cj-kI95wVqo",
+      "title": "In Silico Veritas: The Case for Strategic Optimism About AI | Reid Hoffman & Marko Ahtisaari",
+      "duration_s": 1419,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "While the conversation about AI has turned dark, Reid Hoffman argues for strategic optimism: a hand on the steering wheel instead of the usual argument of full steam ahead vs. hitting the brakes. Reid Hoffman (Linkedin & Greylock) and Marko Ahtisaari (ICEYE) discuss what AI means for software founders, what recursive self-improvement changes for universities, how AI could shorten drug discovery, and what becomes possible if it is steered towards human benefit.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-24T13:53:01Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "D7FHlvLq_po": {
       "video_id": "D7FHlvLq_po",
@@ -3206,6 +3923,41 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "DglADiwGlHs": {
+      "video_id": "DglADiwGlHs",
+      "title": "Show Don't Tell: How Peregrine Built AI for Government Without the Hype | Nick Noone (Peregrine)",
+      "duration_s": 1482,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Fresh off a $250M Series D valuing the company at $6.8B, Peregrine is the AI infrastructure layer for government, quietly adopted by 500+ cities with no big launch. Nick Noone (Co-founder & CEO, Peregrine) and Alex Konrad (Upstarts Media) discuss Peregrine's origin and contrarian business model, why city-to-city word of mouth beats Silicon Valley launch playbooks, how a company built as the antidote to surveillance earns trust, and what it takes to bring it to the UK and Europe.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-26T09:09:40Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "DiWcq1sHLCI": {
       "video_id": "DiWcq1sHLCI",
       "title": "Paving the Vay for Autonomous Vehicles | Thomas von der Ohe (Vay) & Robert Lacher (Visionaries Club)",
@@ -3275,6 +4027,33 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
+    },
+    "Dsy0IMuiWzE": {
+      "video_id": "Dsy0IMuiWzE",
+      "title": "“Oversubscribed: The First Round Playbook\" | Joshua Browder (CEO & Founder, DoNotPay)",
+      "duration_s": 1495,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "EBR87_RHFJY": {
+      "video_id": "EBR87_RHFJY",
+      "title": "“Solo Founding a Unicorn from My Garage\" | Ruben Bryon (Verda), Magnus Hambleton (byFounders)",
+      "duration_s": 1630,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "ELStjbn1xMw": {
+      "video_id": "ELStjbn1xMw",
+      "title": "Slush 100 Semifinals 2026 | Ayna Arora, MorphoAI",
+      "duration_s": 515,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "EYD8fgHd7aI": {
       "video_id": "EYD8fgHd7aI",
@@ -3381,6 +4160,50 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "F-CRSMQYGnk": {
+      "video_id": "F-CRSMQYGnk",
+      "title": "“How to Build a Decacorn and Leave With Nothing\" | Robbie Falkenthal (CCO, Wordsmith)",
+      "duration_s": 1224,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "F4TzaEHywpw": {
+      "video_id": "F4TzaEHywpw",
+      "title": "“Founder Evolution: Thriving in the AI Era\" | Gaurav Misra (CEO & Co-Founder, Mirage)",
+      "duration_s": 1642,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Mirage co-founder and CEO Gaurav Misra followed the standard advice on scaling a company as he grew Captions to over 20 million users. This year, as AI changed what small teams could accomplish, he began rejecting the rules he’d once followed, and rethinking his own role as CEO.\n\nIn this talk, he rewrites five rules founders hear as their companies grow, including “work 996,” twelve-hour days, six days a week, and “give away your Legos.”\n\nGaurav shows what he does instead: how Mirage now launches three times a week, why he’s building again, and the one weekly meeting every builder attends, including the question he asks each team.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-25T08:49:05Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "F5MoxDHjk78": {
       "video_id": "F5MoxDHjk78",
       "title": "Duncan Clark: Head of Europe @Canva & Alex Ferrara: Partner @Bessemer Venture Partners | Slush 2024",
@@ -3486,6 +4309,15 @@
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
     },
+    "FlBzgcCmBT4": {
+      "video_id": "FlBzgcCmBT4",
+      "title": "Out of Thin Aire: Making Research the Product | Gabriel Synnaeve (Aire) & Alexandre Momeni (GC)",
+      "duration_s": 1410,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "Fo-aeEqKHzM": {
       "video_id": "Fo-aeEqKHzM",
       "title": "Nik Storonsky: Founder & CEO @Revolut, Path to $100B, Building a Global Bank | Slush 2024",
@@ -3520,6 +4352,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "G1odYWA797U": {
+      "video_id": "G1odYWA797U",
+      "title": "2027, According to VCs | Ryan Beiermeister (Founders Fund), Adina Tecklu (Khosla), Iain Martin",
+      "duration_s": 1979,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "G2C-ZQj55NY": {
       "video_id": "G2C-ZQj55NY",
@@ -3731,6 +4572,50 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "GcDxdOt3VG4": {
+      "video_id": "GcDxdOt3VG4",
+      "title": "Startup Stage: AI Infra - Manos Koukoumidis, Co-founder & CEO, Oumi | Slush 2026",
+      "duration_s": 608,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Manos Koukoumidis, co-founder and CEO of Oumi, argues that companies will win by building and owning specialized AI rather than renting generic frontier models. He shows how Oumi's agent automates data curation, training, evaluation and deployment, cutting months of AI engineering work down to hours.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:04:52Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "H2OXZJFxqr0": {
+      "video_id": "H2OXZJFxqr0",
+      "title": "Startup Stage: Sovereign Capabilities - Stefan Frey, Co-founder & CEO, Vyoma | Slush 2026",
+      "duration_s": 562,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "H3OslMcEQ9U": {
       "video_id": "H3OslMcEQ9U",
       "title": "Slush 2025: Ground State",
@@ -3941,6 +4826,24 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "HIFp_6sl99g": {
+      "video_id": "HIFp_6sl99g",
+      "title": "Startup Stage: Therapeutics & Diagnostics - Simon Romanski, Co-founder & CEO, Atlas.bio | Slush 2026",
+      "duration_s": 608,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "HK9hoiRug-0": {
+      "video_id": "HK9hoiRug-0",
+      "title": "Naming, Caching, Pricing: The Three Hard Problems of Open-Source Companies | Alexey Milovidov",
+      "duration_s": 1494,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "HUtS7GHmciw": {
       "video_id": "HUtS7GHmciw",
       "title": "The H Factor | Laurent Sifre (H Company) with Beatrice Nolan (Fortune)",
@@ -3975,6 +4878,15 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
+    },
+    "HhtKFwtPaOQ": {
+      "video_id": "HhtKFwtPaOQ",
+      "title": "Startup Stage: Industrial AI - Alex De Vigan, Co-founder & CEO, Physicl | Slush 2026",
+      "duration_s": 446,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "Hj3Kb5GWFJ0": {
       "video_id": "Hj3Kb5GWFJ0",
@@ -4045,6 +4957,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "HvGCMUFIJjs": {
+      "video_id": "HvGCMUFIJjs",
+      "title": "How the F*** Do You Work With Enterprises? | Steve Basher (SolveAI) & Thomas Ohr (Eu-Startups)",
+      "duration_s": 1506,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "I1lh2XlTlgc": {
       "video_id": "I1lh2XlTlgc",
@@ -4326,6 +5247,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "JgQRK6xUR28": {
+      "video_id": "JgQRK6xUR28",
+      "title": "Startup Stage: Orbital Infra - Dan Terrett, Co-founder & COO, Odin Space | Slush 2026",
+      "duration_s": 577,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "JguTdW8Oaao": {
       "video_id": "JguTdW8Oaao",
       "title": "Operating Across Markets | Marina Farthouat (Oyster)",
@@ -4361,6 +5291,15 @@
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
     },
+    "K6e7X13AZjs": {
+      "video_id": "K6e7X13AZjs",
+      "title": "Startup Stage: Sovereign Capabilities - Sophia Belser, Founder & CEO, Laelaps | Slush 2026",
+      "duration_s": 553,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "K_ACPjm51ao": {
       "video_id": "K_ACPjm51ao",
       "title": "Founder Mental Health | Annu Nieminen (Upright)",
@@ -4395,6 +5334,50 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:58+00:00"
+    },
+    "KdSWruuQMnI": {
+      "video_id": "KdSWruuQMnI",
+      "title": "Startup Stage: Embodied AI - Edward Johns, Co-founder & CEO, Machenta | Slush 2026",
+      "duration_s": 590,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Edward Johns, Imperial College robot learning professor and co-founder & CEO of Machenta, presents \"instant robot learning.\" The London startup, spun out of Imperial, is building an AI model that teaches robots a new task from a single demonstration, and trains it entirely on simulated data rather than footage of people at work.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:03:20Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "Km4EEd1NH3A": {
+      "video_id": "Km4EEd1NH3A",
+      "title": "Niche to Nasdaq: The Rise of Counter Drone Technology | Tuomas Rasila (Sensofusion) & Anne Sraders",
+      "duration_s": 1540,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "KrHoYZPtogw": {
       "video_id": "KrHoYZPtogw",
@@ -4816,6 +5799,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "LxPpVMObXwo": {
+      "video_id": "LxPpVMObXwo",
+      "title": "Startup Stage: Agentic Operations - Maex Ament, Co-founder & CEO, Causa Prima | Slush 2026",
+      "duration_s": 352,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "M2iegk3mQi8": {
       "video_id": "M2iegk3mQi8",
       "title": "Max Henry Xie, Co-founder, Vetnio | Slush 2025",
@@ -5026,6 +6018,24 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "Mc1fhICY_gY": {
+      "video_id": "Mc1fhICY_gY",
+      "title": "“We're Hiring. We're Sorry About That.\" | Tuomas Artman (CTO & Co-founder, Linear)",
+      "duration_s": 1584,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "MeUJkJi6Fdo": {
+      "video_id": "MeUJkJi6Fdo",
+      "title": "Startup Stage: Devices & New Hardware - Antti Immonen & Ivana Istochka, Vire",
+      "duration_s": 715,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "MlMoJCPS0E4": {
       "video_id": "MlMoJCPS0E4",
       "title": "Himadri Majumdar, Co-founder & CEO @SemiQon | Slush 2024",
@@ -5060,6 +6070,24 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "MtDjJu4Wh9I": {
+      "video_id": "MtDjJu4Wh9I",
+      "title": "Slush 100 Semifinals 2026 | Enni Sanmark, Foundation Clinic",
+      "duration_s": 506,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "N-w4w1rrN0A": {
+      "video_id": "N-w4w1rrN0A",
+      "title": "“Going Stealth Mode\" | Jan Philipp Haas (CEO & Co-founder, Conduct)",
+      "duration_s": 1899,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "NDP18PlPdpc": {
       "video_id": "NDP18PlPdpc",
@@ -5201,6 +6229,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "NdLfEF8PLJA": {
+      "video_id": "NdLfEF8PLJA",
+      "title": "Slush 2026 Aftermovie",
+      "duration_s": 101,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "NhLT2712duw": {
       "video_id": "NhLT2712duw",
       "title": "Maija Itkonen, Co-founder & CEO, Onego Bio | Slush 2025",
@@ -5235,6 +6272,24 @@
         "Slush 2025"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "No4FZqTlEXM": {
+      "video_id": "No4FZqTlEXM",
+      "title": "Building the Next Generation of Hit Games | Stephen Bell (Gardens Interactive) & Andrii Degeler",
+      "duration_s": 1786,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "Nu_zq3R91Tg": {
+      "video_id": "Nu_zq3R91Tg",
+      "title": "Startup Stage: Bio Engineering - Anshika Srivastava, Co-founder & COO, Apoha | Slush 2026",
+      "duration_s": 745,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "NwdNtI2LDMo": {
       "video_id": "NwdNtI2LDMo",
@@ -5306,6 +6361,41 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "OANEgu_3yYs": {
+      "video_id": "OANEgu_3yYs",
+      "title": "Startup Stage: AI Infra - Anirudh Oppiliappan, Co-founder & CEO, Tangled | Slush 2026",
+      "duration_s": 482,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Anirudh Oppiliappan, co-founder and CEO of Tangled, argues that the way we write software has changed drastically while collaboration tools have barely moved. Tangled is building the next generation of social coding, for humans and AI agents alike.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:05:41Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "OH-_nVfmllk": {
       "video_id": "OH-_nVfmllk",
       "title": "Eynat Guez: Co-founder & CEO @Papaya Global & Silvija Martincevic: CEO @Deputy | Slush 2024",
@@ -5375,6 +6465,41 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "OVRLfx_SRW8": {
+      "video_id": "OVRLfx_SRW8",
+      "title": "The $8 Trillion AI Opportunity Founders Are Overlooking | Dan Mishin (Manifest OS) & Deedy Das",
+      "duration_s": 1511,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "For decades, investors favored software over services. AI could flip that. Dan Mishin (Founder & CEO, Manifest OS) and Deedy Das (Partner, Menlo Ventures) discuss why the bigger opportunity may be building the firms that replace the incumbents. They'll debate which industries are ripe for disruption, whether services can scale like software, and what it takes to win customers from established firms.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-24T17:40:46Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "Ob2hk-08cyY": {
       "video_id": "Ob2hk-08cyY",
@@ -5446,6 +6571,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "Oi97XAAL_iM": {
+      "video_id": "Oi97XAAL_iM",
+      "title": "Startup Stage: Energy & Climate - Markus Aicheler, Co-founder & CTO, SolidWatts | Slush 2026",
+      "duration_s": 496,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "OtpVTwvui8U": {
       "video_id": "OtpVTwvui8U",
       "title": "Meredith Whittaker: President @Signal Foundation, A New Model for Independent Tech | Slush 2024",
@@ -5480,6 +6614,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "OuOIyFP44-Q": {
+      "video_id": "OuOIyFP44-Q",
+      "title": "Startup Stage: Institutional AI - Kaan Sirin, Co-founder & CEO, Ossus | Slush 2026",
+      "duration_s": 435,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "Ovs1HO2s_8g": {
       "video_id": "Ovs1HO2s_8g",
@@ -5621,6 +6764,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "PNX673eAw5Q": {
+      "video_id": "PNX673eAw5Q",
+      "title": "Inside Corgi: Teaching an Old Industry New Tricks | Emily Yuan (Corgi) & Zechen Ma (Elva)",
+      "duration_s": 1493,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "PQ7genSz8RM": {
       "video_id": "PQ7genSz8RM",
       "title": "Oskar Serrander, Co-Founder & CEO @Wondercraft | Slush 2024",
@@ -5725,6 +6877,50 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "PXQoMPEtg3g": {
+      "video_id": "PXQoMPEtg3g",
+      "title": "What AI Changed in Company-Building | Andrey Khusid (Miro), Mirko Novakovic (Dash0) & Harry Nelis",
+      "duration_s": 1782,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "AI has rewritten the rules of building a company. Andrey Khusid (Miro) and Mirko Novakovic (Dash0) join Accel’s Harry Nelis to compare building before AI with building today, and what founders should rethink as a result.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-24T15:53:36Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "PZ5CRNVnQp0": {
+      "video_id": "PZ5CRNVnQp0",
+      "title": "Startup Stage: Built in Finland - Santtu Koivumäki, Co-founder, Zero | Slush 2026",
+      "duration_s": 716,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "PeCpVK8Fv1s": {
       "video_id": "PeCpVK8Fv1s",
@@ -5831,6 +7027,41 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "PtVZyofAp9Y": {
+      "video_id": "PtVZyofAp9Y",
+      "title": "Startup Stage: Growth - Wiem Gharbi, Co-founder, Ankar AI | Slush 2026",
+      "duration_s": 563,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Wiem Gharbi, co-founder of Ankar, explains that the knowledge behind the next breakthrough is scattered across experiments, documents, literature and experts' heads. Ankar's AI platform brings an organisation's R&D knowledge together so every new project can build on what came before.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-28T08:00:13Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "PzgFMz2BBe0": {
       "video_id": "PzgFMz2BBe0",
       "title": "The Art of GTM | Varun Anand (Clay)",
@@ -5865,6 +7096,50 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "Q0UWx1r5kY4": {
+      "video_id": "Q0UWx1r5kY4",
+      "title": "Escaping Pilot Purgatory: How Enterprises Move AI into Production | Chenyu Zhao & Connie Loizos",
+      "duration_s": 1558,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "The advantage in AI is moving from training the biggest model to running models well. Chenyu Zhao (Co-founder, Fireworks AI) and Connie Loizos (Editor in Chief & GM, TechCrunch) discuss why that advantage sits at the inference and specialisation layer, how enterprises move AI from pilot to production, how to secure compute when capacity is tight, and what it means for founders building in Europe without the US hyperscalers.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-26T09:20:07Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "Q3F91JdSzaA": {
+      "video_id": "Q3F91JdSzaA",
+      "title": "Whatnot Was Never Supposed to Work | Grant LaFontaine (Whatnot) & Connie Chan (a16z)",
+      "duration_s": 1552,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "Q6jaolQbyYA": {
       "video_id": "Q6jaolQbyYA",
@@ -5935,6 +7210,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "QEVAF-UdWKo": {
+      "video_id": "QEVAF-UdWKo",
+      "title": "Slush 100 Semifinals 2026 | Federica Freddi, Sqwish Labs",
+      "duration_s": 499,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "QWZ1qnkrWvI": {
       "video_id": "QWZ1qnkrWvI",
@@ -6181,6 +7465,15 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "Qqnmofv3P-0": {
+      "video_id": "Qqnmofv3P-0",
+      "title": "“Ideas Are Cheap, Execution Isn't\" | Paolo Fois (CEO & Co-Founder, Lexroom)",
+      "duration_s": 1218,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "QtHoWY_HAFI": {
       "video_id": "QtHoWY_HAFI",
       "title": "Diane-Laure Pagès, Co-founder & COO, Orakl Oncology | Slush 2025",
@@ -6390,6 +7683,24 @@
         "Slush 2025"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "Rcpd8-zzMKY": {
+      "video_id": "Rcpd8-zzMKY",
+      "title": "Slush 100 Semifinals 2026 | Moritz Futscher, BTRY",
+      "duration_s": 503,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "RhlQfRlGzYc": {
+      "video_id": "RhlQfRlGzYc",
+      "title": "Dense on Purpose: How to Build a Culture for the Highly Talented | Erik Bernhardsson & Grace Isford",
+      "duration_s": 1397,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "Roh2afpFCTY": {
       "video_id": "Roh2afpFCTY",
@@ -6601,6 +7912,41 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "SXvt3oaN9AE": {
+      "video_id": "SXvt3oaN9AE",
+      "title": "Startup Stage: Institutional AI - Anthonia Eneh, Co-founder & CEO, Elva | Slush 2026",
+      "duration_s": 485,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Antonia Eneh, co-founder and CEO of Elva, presents a fix for the friction of hiring across borders. Elva combines AI with human advice to bring the whole employee relocation process into one digital workflow, making international hiring as easy as local hiring.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-28T08:00:33Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "SXwRTXS7pDk": {
       "video_id": "SXwRTXS7pDk",
       "title": "Katie King, Co-founder & CEO, BioOrbit | Slush 2025",
@@ -6706,6 +8052,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "SrLnA2EjxVY": {
+      "video_id": "SrLnA2EjxVY",
+      "title": "State of European Tech | Tom Wehmeier (Atomico)",
+      "duration_s": 834,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "T7EBMEqQec4": {
       "video_id": "T7EBMEqQec4",
       "title": "Slush Activity Tool: Create Your Event",
@@ -6741,6 +8096,15 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "TAA9UiFv5z0": {
+      "video_id": "TAA9UiFv5z0",
+      "title": "Startup Stage: Energy & Climate - Bjorn Brandtzaeg, Co-founder & CEO, Photoncycle | Slush 2026",
+      "duration_s": 553,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "TAgDcgT9zHA": {
       "video_id": "TAgDcgT9zHA",
       "title": "Building an MVP | Alfonso de los Rios (Nowports)",
@@ -6775,6 +8139,41 @@
         "Business"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "TAhAWE73rSE": {
+      "video_id": "TAhAWE73rSE",
+      "title": "Startup Stage: Applied Gen AI - Ben Warner, Co-founder & CEO, Electric Twin | Slush 2026",
+      "duration_s": 602,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Ben Warner, co-founder of Electric Twin and formerly the UK Prime Minister's Chief Advisor on Digital and Data, presents the company's mission. Electric Twin gives organisations fast, accurate understanding of how their audiences think and behave, at scale.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:11:30Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "TKdyKLLtOK4": {
       "video_id": "TKdyKLLtOK4",
@@ -6951,6 +8350,41 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "UGKNd3miOVg": {
+      "video_id": "UGKNd3miOVg",
+      "title": "Startup Stage: Industrial AI - Nathan Gruber, Co-founder & CEO, Manex AI | Slush 2026",
+      "duration_s": 564,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Nathan Gruber, co-founder and CEO of Manex AI, presents a production system built for autonomous manufacturing. Manex's enterprise AI platform is already used by manufacturers including Audi, BMW, BSH and MAN.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:45:54Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "UNz_qn80kx0": {
       "video_id": "UNz_qn80kx0",
       "title": "Inking Outside the Lines | Greg Jackson (Octopus Energy) & Charlotte Jee (MIT Technology Review)",
@@ -6985,6 +8419,41 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "UPTWewwWy6o": {
+      "video_id": "UPTWewwWy6o",
+      "title": "Startup Stage: Institutional AI - Fabian Wesemann, Co-founder & CEO, Afori | Slush 2026",
+      "duration_s": 632,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Fabian Wesemann, co-founder and CEO of Afori and co-founder of wefox, asks what insurance looks like when your personal AI assistant is the one calling. He demos Afori, an AI-native insurance brokerage that handles simple cases automatically and hands the big decisions to a human broker.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-28T08:00:04Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "URGcbSNg6IE": {
       "video_id": "URGcbSNg6IE",
@@ -7056,6 +8525,15 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "UcPA9_j5-O4": {
+      "video_id": "UcPA9_j5-O4",
+      "title": "“Raising Series A\" | Carla Gómez Cano (CEO & Co-founder, THEKER)",
+      "duration_s": 1381,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "UqIL4DXJw40": {
       "video_id": "UqIL4DXJw40",
       "title": "Leading in a New Era | Marianne Vikkula (Wolt)",
@@ -7125,6 +8603,15 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "V4PW-Wwxi7g": {
+      "video_id": "V4PW-Wwxi7g",
+      "title": "Commissioned to Succeed: Can Europe Turn Quantum Research into Global Companies?",
+      "duration_s": 1732,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "VDVtfM-bbWY": {
       "video_id": "VDVtfM-bbWY",
@@ -7441,6 +8928,24 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "WVXN5ExV7AI": {
+      "video_id": "WVXN5ExV7AI",
+      "title": "Startup Stage: Clinical Ops - Sami Marttinen, Co-founder & CEO, Treat | Slush 2026",
+      "duration_s": 591,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "WkFv-TXbc5Y": {
+      "video_id": "WkFv-TXbc5Y",
+      "title": "The Culture for Scaling at Alan | Jean-Charles Samuelian-Werve (Alan) & Jan Hammer (Index Ventures)",
+      "duration_s": 1406,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "WlJDnCDlJu0": {
       "video_id": "WlJDnCDlJu0",
       "title": "Bernt Øivind Børnich: Founder & CEO @1x, Humanoid Robots, First Principles Approach | Slush 2024",
@@ -7511,6 +9016,50 @@
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
     },
+    "XA4L23XQJuU": {
+      "video_id": "XA4L23XQJuU",
+      "title": "More than Meets the ICEYE | Rafal Modrzewski (ICEYE) & Rohit Sharma (True Ventures)",
+      "duration_s": 1562,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "XiGqdXiQ1tU": {
+      "video_id": "XiGqdXiQ1tU",
+      "title": "Is the Future of AI Open Source? Who Will Lead? | Johan Bergqvist & Christian Vogel-Claussen",
+      "duration_s": 1544,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Open models are changing who gets to compete in AI, and the question of who will lead is far from settled. Johan Bergqvist (CFO, Mistral AI) and Christian Vogel-Claussen (CEO and Founder, Alanda Capital) discuss the thinking behind Mistral, why open models are reshaping competition, what it takes to finance compute at scale, and who stands to lead the next generation of AI.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-26T09:19:32Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "XuEfE56oTEk": {
       "video_id": "XuEfE56oTEk",
       "title": "Johannes B Woehrstein, Co-founder & CEO, mbiomics | Slush 2025",
@@ -7545,6 +9094,24 @@
         "Slush 2025"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "XvFPjdOmfq4": {
+      "video_id": "XvFPjdOmfq4",
+      "title": "Startup Stage: AI Sovereignty - Raoul Ritter, Co-founder & CEO, Reson8 | Slush 2026",
+      "duration_s": 415,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "XyU6cS3uFNI": {
+      "video_id": "XyU6cS3uFNI",
+      "title": "Taking on the Giants: When Frontier Labs Come for You | Grant Lee (Gamma) & Yazhou Sun (Bloomberg)",
+      "duration_s": 1504,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "Xz9Whu8Tnt0": {
       "video_id": "Xz9Whu8Tnt0",
@@ -7686,6 +9253,15 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "Yl4irlwXpcY": {
+      "video_id": "Yl4irlwXpcY",
+      "title": "The Spreadsheet Behind the Star | David Kirtley (Helion) & Leah Hodgson (PitchBook)",
+      "duration_s": 1546,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "YpHpDtVF1T4": {
       "video_id": "YpHpDtVF1T4",
       "title": "Anant Kapoor, Co-founder & CEO @Guided Energy | Slush 2024",
@@ -7720,6 +9296,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:15+00:00"
+    },
+    "YtPDTc8kEEE": {
+      "video_id": "YtPDTc8kEEE",
+      "title": "Well, That Escalated Quickly: On the Path to Recursive Self-Improvement | Richard Socher (Recursive)",
+      "duration_s": 1448,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "YthDwT0KRx4": {
       "video_id": "YthDwT0KRx4",
@@ -7861,6 +9446,41 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "ZL6HdXH-JV4": {
+      "video_id": "ZL6HdXH-JV4",
+      "title": "Startup Stage: Industrial AI - Alexandre Duval, Co-founder & CSO, Entalpic | Slush 2026",
+      "duration_s": 617,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Alexandre Duval, co-founder and CSO of Entalpic, explains why designing new materials is still largely trial and error. Entalpic combines AI, physics simulation and lab chemistry to design atomic-scale materials and manufacturing processes, starting with semiconductors.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:46:23Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "ZM0zzvlOUUM": {
       "video_id": "ZM0zzvlOUUM",
       "title": "Spacetech Showcase: Constellr (CEO & Co-Founder Max Gulde) | Slush 2023",
@@ -7895,6 +9515,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "ZsAkskfxqrY": {
+      "video_id": "ZsAkskfxqrY",
+      "title": "Build the Business, Forget the Trends | Will Ross (Federato) & Lotti Siniscalco (Emergence Capital)",
+      "duration_s": 1410,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "ZvLVJe__Ttw": {
       "video_id": "ZvLVJe__Ttw",
@@ -7966,6 +9595,24 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "ZxynYJGKdiI": {
+      "video_id": "ZxynYJGKdiI",
+      "title": "Startup Stage: Built in Finland - Camilla Komulainen, Co-founder, Stoa | Slush 2026",
+      "duration_s": 716,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "_CEFRTPT_rU": {
+      "video_id": "_CEFRTPT_rU",
+      "title": "Startup Stage: Therapeutics & Diagnostics - Brad Treeby, Founder & CEO, NeuroHarmonics | Slush 2026",
+      "duration_s": 577,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "_FENQZ25wns": {
       "video_id": "_FENQZ25wns",
       "title": "Jack Mardack: Co-founder @Oyster & Annu Nieminen: Founder @The Upright Project | Slush 2024",
@@ -8001,6 +9648,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "_G5bC_Nw8Zg": {
+      "video_id": "_G5bC_Nw8Zg",
+      "title": "Doctor's Notes: How to Crack Healthcare in 2026 | Lukas Saari (Tandem Health) & Robert Lacher",
+      "duration_s": 1526,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "_Hgi98uN6kI": {
       "video_id": "_Hgi98uN6kI",
       "title": "Slush 100 Semifinals | Lendorse | Slush 2024",
@@ -8035,6 +9691,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "_OUYJ21GJ5A": {
+      "video_id": "_OUYJ21GJ5A",
+      "title": "Startup Stage: Quantum & Semiconductors - Seoho Jung, Co-founder & CEO, Chiral | Slush 2026",
+      "duration_s": 250,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "_RBTQ7JpAB8": {
       "video_id": "_RBTQ7JpAB8",
@@ -8106,6 +9771,59 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "_nW1bK8LOxU": {
+      "video_id": "_nW1bK8LOxU",
+      "title": "AI Questions | Benedict Evans",
+      "duration_s": 1064,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Twice a year, Benedict Evans produces a big presentation exploring macro and strategic trends in the tech industry. At Slush 2026, he presents \"AI Questions\" .\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-25T13:51:01Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "_okwHjteykQ": {
+      "video_id": "_okwHjteykQ",
+      "title": "Startup Stage: Therapeutics & Diagnostics - Federico Buersgens, Co-founder, Amplifold | Slush 2026",
+      "duration_s": 605,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "_ooPjXaN6gw": {
+      "video_id": "_ooPjXaN6gw",
+      "title": "Startup Stage: Clinical Ops - Sonia Szamocki, Founder & CEO, 01Health | Slush 2026",
+      "duration_s": 582,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "_pOh5ysAU80": {
       "video_id": "_pOh5ysAU80",
       "title": "Slush 100 Semifinals | FULLY AI | Slush 2024",
@@ -8176,6 +9894,41 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "_zE6VXHUA_w": {
+      "video_id": "_zE6VXHUA_w",
+      "title": "Startup Stage: Built in Finland - Kristo Ovaska & Mikko Kivelä, Taito.ai | Slush 2026",
+      "duration_s": 719,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Kristo Ovaska (Co-founder & CEO) &  Mikko Kivelä (Co-founder & CPO) are building Taito.ai after having previously built and scaled Smartly.io. At Taito, they're launching an HR system rebuilt around AI agents. People and agents work in the same system, HR basics come ready-made, and teams can build their own tools on live HR data.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-28T08:00:33Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "a8skGjk1jgw": {
       "video_id": "a8skGjk1jgw",
       "title": "Day 2 Aftermovie",
@@ -8210,6 +9963,24 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "a9-dEp6_j5w": {
+      "video_id": "a9-dEp6_j5w",
+      "title": "Startup Stage: Orbital Infra - Julie Böhning, Co-founder & CEO, PAVE Space | Slush 2026",
+      "duration_s": 497,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "aDffqH_GV0g": {
+      "video_id": "aDffqH_GV0g",
+      "title": "“The Last Sales Person\" | Aarthi Ramamurthy (General Partner, Schema Ventures)",
+      "duration_s": 1634,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "aIG-vHnHGJc": {
       "video_id": "aIG-vHnHGJc",
@@ -8280,6 +10051,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "aOghabmkTT4": {
+      "video_id": "aOghabmkTT4",
+      "title": "Startup Stage: Quantum & Semiconductors - Sven Otte, Co-founder & CEO, Xavveo | Slush 2026",
+      "duration_s": 618,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "aQjouKuxrkY": {
       "video_id": "aQjouKuxrkY",
@@ -8386,6 +10166,33 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "akB5NFB208U": {
+      "video_id": "akB5NFB208U",
+      "title": "Slush 100 Semifinals 2026 | Haz Hubble, Pally",
+      "duration_s": 493,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "amIrhV-dnyY": {
+      "video_id": "amIrhV-dnyY",
+      "title": "Startup Stage: Clinical Ops - Rachel Finegold, Co-founder & CEO, Frontier Health | Slush 2026",
+      "duration_s": 520,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "ap97DByqX8c": {
+      "video_id": "ap97DByqX8c",
+      "title": "Founding and Funding Moonshots | Philip Johnston (Starcloud) & Finn Murphy (Nebular)",
+      "duration_s": 1436,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "b2p7OiXpQuY": {
       "video_id": "b2p7OiXpQuY",
       "title": "Pia d'Iribarne: Founder @New Wave, Maximizing Investor Relations | Slush 2024",
@@ -8491,6 +10298,24 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "bi066GmBsHc": {
+      "video_id": "bi066GmBsHc",
+      "title": "Startup Stage: Consumer Tech - Fai Nur, Founder & CEO, Status AI | Slush 2026",
+      "duration_s": 429,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "bvNunSrtSHk": {
+      "video_id": "bvNunSrtSHk",
+      "title": "Mind the Gap: A Pulse Check on European VC | Katharina Wilhelm, Nico Wittenborn & Pia d'Iribarne",
+      "duration_s": 1747,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "cTcFWfGVCkM": {
       "video_id": "cTcFWfGVCkM",
       "title": "Carolina Aguilar, Co-founder & CEO @INBRAIN Neuroelectronics ⏐ Slush 2024",
@@ -8526,6 +10351,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "co2oI_j6FvQ": {
+      "video_id": "co2oI_j6FvQ",
+      "title": "Startup Stage: Devices & New Hardware - Mina Fahmi, Co-founder & CEO, Sandbar | Slush 2026",
+      "duration_s": 397,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "ctx_BFVtgKk": {
       "video_id": "ctx_BFVtgKk",
       "title": "Slush 100 Semifinal | Douglas Lagercrantz, Co-founder & CEO at ASPACE | Slush 2025",
@@ -8560,6 +10394,15 @@
         "Slush 2025"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "d9MQ44myqyU": {
+      "video_id": "d9MQ44myqyU",
+      "title": "Startup Stage: Agentic Operations - Mo Elkhidir, Co-founder & CEO, Epiminds | Slush 2026",
+      "duration_s": 477,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "dNgQEL0uWM0": {
       "video_id": "dNgQEL0uWM0",
@@ -8631,6 +10474,15 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "dWqZtSDJS3w": {
+      "video_id": "dWqZtSDJS3w",
+      "title": "Release Notes on EU Inc.: What's In, What's Out and What's Next",
+      "duration_s": 1826,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "dZ0nklszeEk": {
       "video_id": "dZ0nklszeEk",
       "title": "Balancing Product & GTM | Stanley Tang (DoorDash) & Niilo Säämänen (Wolt)",
@@ -8665,6 +10517,94 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "da1fUecAT4w": {
+      "video_id": "da1fUecAT4w",
+      "title": "Startup Stage: Institutional AI - Valentin Neumann, Co-founder & CEO, Cortea | Slush 2026",
+      "duration_s": 577,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Valentin Neumann, co-founder and CEO of Cortea, looks back at a year of rapid change in auditing. He shows how Cortea now automates thousands of audits a month on its way to fully automated audits, and argues that AI is the price of entry while experience is how you win.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-28T08:00:23Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "dirSmvu9cK4": {
+      "video_id": "dirSmvu9cK4",
+      "title": "Not Every Founder Should Scale Their Company | Benoit Lemaignan (Verkor) & Freya Pratty (Sifted)",
+      "duration_s": 1500,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "dmUaisF8nVA": {
+      "video_id": "dmUaisF8nVA",
+      "title": "Building Champions, Then and Now | Peter Sarlin (NestAI, Qutwo) & Neil Rimer (Index Ventures)",
+      "duration_s": 1544,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "dvKXFZAOa4s": {
+      "video_id": "dvKXFZAOa4s",
+      "title": "From Warsaw With Love: Standing Out in the Agent Race | Fryd Wiatrowski (viktor.com), Zhenya Loginov",
+      "duration_s": 1481,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "A year ago, OpenClaw broke the internet and introduced the world to a new kind of interface for AI — omnipresent and omnipotent agents. Since then, dozens of companies, from YC startups to Meta, have launched their take on this form factor. Fryd Wiatrowski will share his take on building Viktor.com in this hypercompetitive space, product differentiation, focusing on revenue ($50M in September, 7 months after launch), and building from Warsaw.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-25T13:36:24Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "dyOdeymK_PY": {
       "video_id": "dyOdeymK_PY",
@@ -8805,6 +10745,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "eQ8gfcDeQFY": {
+      "video_id": "eQ8gfcDeQFY",
+      "title": "Startup Stage: Clinical Ops - Diane-Laure Pagès, Co-founder & COO, Orakl Oncology | Slush 2026",
+      "duration_s": 619,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "eTGnCGTh87s": {
       "video_id": "eTGnCGTh87s",
@@ -9016,6 +10965,33 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "f7Xej9S5Bek": {
+      "video_id": "f7Xej9S5Bek",
+      "title": "When Anyone Can Build, What Comes Next? | Anton Osika (Lovable) & Jessica Livingston (Y Combinator)",
+      "duration_s": 1424,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "fA7CfhrDhKA": {
+      "video_id": "fA7CfhrDhKA",
+      "title": "“Going Global\" | Diana Avila (Chief Banking & Expansion Officer, Wise)",
+      "duration_s": 1680,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "fEit_VYg8Ac": {
+      "video_id": "fEit_VYg8Ac",
+      "title": "“The Full Stack Playbook\" | Artem Sokolov (CEO & Founder, Humanoid)",
+      "duration_s": 1327,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "fPqximWo12A": {
       "video_id": "fPqximWo12A",
       "title": "Let Me Talk to an Agent | Stefan Ostwald (Parloa) with Judith Dada (Visionaries Club)",
@@ -9050,6 +11026,24 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "fa8bQbQ6asU": {
+      "video_id": "fa8bQbQ6asU",
+      "title": "From Token-maxxing to Tokenomics | Jan Oberhauser (n8n) & Ben Fletcher (Accel)",
+      "duration_s": 1165,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "fnByjFavdy4": {
+      "video_id": "fnByjFavdy4",
+      "title": "Slush 100 Semifinals 2026 | Matúš Grieš, Nitroduck",
+      "duration_s": 509,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "gB5MbbOsoug": {
       "video_id": "gB5MbbOsoug",
@@ -9225,6 +11219,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "hEp6JZv7qQA": {
+      "video_id": "hEp6JZv7qQA",
+      "title": "“How to Disrupt Yourself\" | Eoin Hinchy (CEO & Co-founder, Tines)",
+      "duration_s": 1740,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "hF-l0WgpbJA": {
       "video_id": "hF-l0WgpbJA",
@@ -9471,6 +11474,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "hmcjIoANgA0": {
+      "video_id": "hmcjIoANgA0",
+      "title": "\"Selling Into Regulated Industries\" | George Pallis, Antoine Nussenbaum",
+      "duration_s": 1664,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "hrl4XskEHwo": {
       "video_id": "hrl4XskEHwo",
       "title": "How n8n is Connecting the Nodes | Jan Oberhauser (n8n) with Ben Fletcher (Accel)",
@@ -9575,6 +11587,24 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "i-anrIdYUbo": {
+      "video_id": "i-anrIdYUbo",
+      "title": "Europe's Answer to NVIDIA? | Fabrizio del Maffeo (Axelera) & Yazhou Sun (Bloomberg)",
+      "duration_s": 1768,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "i0RdXdBFajc": {
+      "video_id": "i0RdXdBFajc",
+      "title": "Lab to the Future: Building Scientific Superintelligence | Andy Beam (Lila Sciences), Beatrice Nolan",
+      "duration_s": 1442,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "i7p0i95Z3Ko": {
       "video_id": "i7p0i95Z3Ko",
@@ -9856,6 +11886,41 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "ig6qrUzLd1c": {
+      "video_id": "ig6qrUzLd1c",
+      "title": "“Be More Ambitious\" | Felix Rieseberg (Member of Technical Staff, Anthropic)",
+      "duration_s": 1707,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Felix Rieseberg is a Member of Technical Staff at Anthropic, where he has led engineering for Claude.ai, Cowork and Claude Code Desktop. In this keynote, he shows early founders how to get far more out of AI, by asking for outcomes instead of tasks and thinking more ambitiously, and how to apply that to the products we build today.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-25T08:52:49Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "ihEInRj73-M": {
       "video_id": "ihEInRj73-M",
       "title": "Slush 100 2026. Winner Gets €500,000, Equity-Free.",
@@ -9995,6 +12060,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "jE5Btes15Uk": {
+      "video_id": "jE5Btes15Uk",
+      "title": "“Building a Global Team from Day One\" | Gabriel Le Roux (CEO & Co-Founder, Primer)",
+      "duration_s": 1515,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "jEffQwvW8mg": {
       "video_id": "jEffQwvW8mg",
@@ -10521,6 +12595,41 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "kii6mMJrSEI": {
+      "video_id": "kii6mMJrSEI",
+      "title": "Startup Stage: AI Sovereignty - Max Niroomand, Co-founder & CTO, Lyceum | Slush 2026",
+      "duration_s": 623,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Max Niroomand, co-founder and CTO of Lyceum, argues that European AI starts at the compute layer, since less than 1% of AI compute is European-owned. He shows how Lyceum is building that layer, with GPU capacity across Europe and its own stack for AI training and inference.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:18:39Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "kpTHwpaazHk": {
       "video_id": "kpTHwpaazHk",
       "title": "Maria Teresa Perez Zaballos, Founder & CEO @Endogene.bio | Slush 2024",
@@ -10591,6 +12700,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "l6_cg737ElA": {
+      "video_id": "l6_cg737ElA",
+      "title": "Change of Heart: Reinventing the Commercial Airplane | Anders Forslund (Heart Aerospace) Ted Persson",
+      "duration_s": 1468,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "lHknA0Pww8M": {
       "video_id": "lHknA0Pww8M",
       "title": "Slush AgAIn | Cal Henderson (Slack) & Laura Modiano (OpenAI)",
@@ -10660,6 +12778,15 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "lizlBCSfUWs": {
+      "video_id": "lizlBCSfUWs",
+      "title": "Still Delivering | Miki Kuusi (DoorDash) & Scott Sandell (NEA)",
+      "duration_s": 1379,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "lqTPQsXVKzk": {
       "video_id": "lqTPQsXVKzk",
@@ -10941,6 +13068,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "mYVKfJkBvi8": {
+      "video_id": "mYVKfJkBvi8",
+      "title": "MAD About Voice | Neil Zeghidour (Gradium) & Matt Turck (FirstMark)",
+      "duration_s": 1485,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "mbWQAs7ihC4": {
       "video_id": "mbWQAs7ihC4",
       "title": "Chris Malachowsky: Founder & Fellow @NVIDIA, A 30-Year Roadmap to Change the World | Slush 2024",
@@ -11011,6 +13147,24 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "nWI5Z2XTlV8": {
+      "video_id": "nWI5Z2XTlV8",
+      "title": "Who Trains the Robots That Will Run Europe? | Bercan Kilic (microagi) & Ryan Mac (New York Times)",
+      "duration_s": 1484,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "naYnJe8YzEk": {
+      "video_id": "naYnJe8YzEk",
+      "title": "Slush 100 Semifinals 2026 | Milan Kuzmanovic, nextesy",
+      "duration_s": 441,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "na_QRN7YWJE": {
       "video_id": "na_QRN7YWJE",
       "title": "Yishu Miao, Co-Founder & CEO @Haiper | Slush 2024",
@@ -11045,6 +13199,76 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "npdFaUuAD14": {
+      "video_id": "npdFaUuAD14",
+      "title": "VAT's the Plan? The Future of Accountants in an Era of AI | Arthur Waller (Pennylane), Jason Karaian",
+      "duration_s": 1522,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "As AI moves into finance, the harder question is no longer whether it can do the work, but how it changes the work people do. Arthur Waller (Co-founder and CEO, Pennylane) and Jason Karaian (The New York Times) discuss where AI's limits lie in accounting, how Pennylane guards against AI slop internally, how hiring changes when AI is in every role, and what it takes to scale a company from Europe.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-25T13:52:28Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
+    "nv8sNZweAv4": {
+      "video_id": "nv8sNZweAv4",
+      "title": "Startup Stage: Applied Gen AI - Alexandre Pasquiou, Co-founder & CEO, NEURALK | Slush 2026",
+      "duration_s": 634,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Alexandre Pasquiou, co-founder and CEO of NEURALK, explains why LLMs struggle with tabular data and why enterprises need a different kind of foundation model. NEURALK's tabular foundation model makes predictions straight from databases and spreadsheets, replacing slow, expensive custom data science projects.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:06:45Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
     },
     "nyVgeod-zqc": {
       "video_id": "nyVgeod-zqc",
@@ -11151,6 +13375,41 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "oF9eNQxfhuQ": {
+      "video_id": "oF9eNQxfhuQ",
+      "title": "Startup Stage: AI Sovereignty - Jaroslav Beck, Co-founder & CEO, BottleCap AI | Slush 2026",
+      "duration_s": 532,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos",
+      "description": "Jaroslav Beck, co-creator of Beat Saber and now co-founder and CEO of BottleCap AI alongside word2vec creator Tomas Mikolov, presents an efficiency-first approach to language models. BottleCap AI builds smaller, faster LLMs for real-world business uses where speed and cost matter as much as capability.\n\nSlush is the most founder-focused event on Earth, delivering actionable company-building advice while bringing together the who’s who in startups and tech.\n\nSlush will be back on Dec 1–2, 2027 in Helsinki, Finland.\n\nStay in the loop:\nslush.org\nlinkedin.com/company/slush\ninstagram.com/slushhq\nx.com/slushhq",
+      "published_at": "2026-11-27T08:22:31Z",
+      "tags": [
+        "Helsinki",
+        "Finland",
+        "Startup",
+        "Pitching",
+        "Scaleup",
+        "Technology",
+        "Entrepreneur",
+        "VC",
+        "Investor",
+        "Tech",
+        "Festival",
+        "Event",
+        "Conference",
+        "Nordics",
+        "Scandinavia",
+        "Europe",
+        "Venture Capital",
+        "Innovation",
+        "Growth",
+        "Business",
+        "Slush 2026"
+      ],
+      "details_at": "2026-12-10T13:33:34+00:00"
+    },
     "oNV8v-VpnBA": {
       "video_id": "oNV8v-VpnBA",
       "title": "The Spotlight is On",
@@ -11185,6 +13444,15 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "ofLP9g1iof8": {
+      "video_id": "ofLP9g1iof8",
+      "title": "Sovereignty Starts at the Cap Table | Torsten Reil (Helsing) & Khaled Helioui (Plural)",
+      "duration_s": 1463,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "ogKrr5cLpNo": {
       "video_id": "ogKrr5cLpNo",
@@ -11290,6 +13558,15 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "ouqUjp6phQg": {
+      "video_id": "ouqUjp6phQg",
+      "title": "Slush 100 Finals 2026 | Goldfish, Sqwish Labs, TerraSpark",
+      "duration_s": 3480,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "owlM9R_dck0": {
       "video_id": "owlM9R_dck0",
@@ -11501,6 +13778,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "q-fM4PDVFBM": {
+      "video_id": "q-fM4PDVFBM",
+      "title": "“Reinventing a Product at Scale\" | Vrushali Paunikar (CPO, Carta)",
+      "duration_s": 1890,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "q7zITSpvAYM": {
       "video_id": "q7zITSpvAYM",
       "title": "Opening Words | Opening Show at Slush 2024",
@@ -11640,6 +13926,15 @@
         "Slush 2025"
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
+    },
+    "qS8JEPGeXy0": {
+      "video_id": "qS8JEPGeXy0",
+      "title": "“Building Highly Efficient Teams\" | Victoria Weller (Operations, ElevenLabs)",
+      "duration_s": 1652,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "qVYWTs7Xnsw": {
       "video_id": "qVYWTs7Xnsw",
@@ -11956,6 +14251,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "rBFCVmX83bg": {
+      "video_id": "rBFCVmX83bg",
+      "title": "“Picking the First Pricing Model\" | Scott Woody(CEO & Founder, Metronome)",
+      "duration_s": 1633,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "rKX8EQ-lVSs": {
       "video_id": "rKX8EQ-lVSs",
       "title": "Building European Champions | Ilkka Paananen (Supercell) & Neil Rimer (Index)",
@@ -12061,6 +14365,15 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "rWDTzXUhW0c": {
+      "video_id": "rWDTzXUhW0c",
+      "title": "Slush 100 Semifinals 2026 | Jasper Deprez, TerraSpark",
+      "duration_s": 484,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "ris1HCXmzB0": {
       "video_id": "ris1HCXmzB0",
       "title": "Slush 2025 Meeting Tool Is Live",
@@ -12095,6 +14408,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "rwqE8xStJGg": {
+      "video_id": "rwqE8xStJGg",
+      "title": "Slush 100 Semifinals 2026 | Stephan Hotz, Marentis",
+      "duration_s": 509,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "ryGKkRqPeKM": {
       "video_id": "ryGKkRqPeKM",
@@ -12131,6 +14453,15 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "ryPMeRsrn8c": {
+      "video_id": "ryPMeRsrn8c",
+      "title": "“Taking Notes on Product-Market Fit\" | Christopher Pedregal (CEO, Granola)",
+      "duration_s": 1485,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "rzU3zMkjMnA": {
       "video_id": "rzU3zMkjMnA",
       "title": "Otto Gernandt: CFO @Stegra, Large Scale Climate Tech Financing, Sustainability Premium | Slush 2024",
@@ -12165,6 +14496,24 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "sgHeYdmJwA0": {
+      "video_id": "sgHeYdmJwA0",
+      "title": "Lab to Launch: A Physicist-CEO on Building Health Tech People Trust | Elina Berglund Scherwitzl",
+      "duration_s": 1501,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "skQyX1uQKxI": {
+      "video_id": "skQyX1uQKxI",
+      "title": "Startup Stage: Sovereign Capabilities - Alexander Fitzgerald, Founder & CEO, Isembard | Slush 2026",
+      "duration_s": 303,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "sokS1mPGCLI": {
       "video_id": "sokS1mPGCLI",
@@ -12411,6 +14760,15 @@
       ],
       "details_at": "2026-08-31T15:35:59+00:00"
     },
+    "tUeSXPsKyO8": {
+      "video_id": "tUeSXPsKyO8",
+      "title": "Startup Stage: Growth - Andreas Saari, Co-founder & CEO, Paebbl | Slush 2026",
+      "duration_s": 535,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "tYBgXfLWNTc": {
       "video_id": "tYBgXfLWNTc",
       "title": "Cleantech Showcase: Stream Ocean (CEO David Lunsford) | Slush 2023",
@@ -12481,6 +14839,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "trE1RmPsUeM": {
+      "video_id": "trE1RmPsUeM",
+      "title": "Slush 100 Semifinals 2026 | Eva Debette, Allude",
+      "duration_s": 525,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "tyxPOU6uT0A": {
       "video_id": "tyxPOU6uT0A",
       "title": "Slush Team in Berlin",
@@ -12528,6 +14895,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "uAquBS1RuUI": {
+      "video_id": "uAquBS1RuUI",
+      "title": "Startup Stage: Quantum & Semiconductors - Brandon Severin, Co-founder & CEO, Conductor | Slush 2026",
+      "duration_s": 662,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "uGDeqlA4mrg": {
       "video_id": "uGDeqlA4mrg",
@@ -13124,6 +15500,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "vz71k5PPXM8": {
+      "video_id": "vz71k5PPXM8",
+      "title": "Slush 100 Semifinals 2026 | Joel Edholm, Goldfish",
+      "duration_s": 531,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "w-R-BTzAYTY": {
       "video_id": "w-R-BTzAYTY",
       "title": "Ohto Pentikäinen, Co-Founder & CEO @Doublepoint | Slush 2024",
@@ -13263,6 +15648,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "wNbaw_n4jUM": {
+      "video_id": "wNbaw_n4jUM",
+      "title": "“Choosing the Right Tools: Build vs. Buy\" | Jeffrey Wang (Co-Founder, Exa)",
+      "duration_s": 1388,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "wSx3X68CnM4": {
       "video_id": "wSx3X68CnM4",
@@ -13579,6 +15973,15 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "xHo7s43jQQw": {
+      "video_id": "xHo7s43jQQw",
+      "title": "Moonshots, Made in Europe | Francesco Sciortino (Proxima Fusion) & Jacomo Corbo (PhysicsX)",
+      "duration_s": 1526,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "xLAlpjj6ii8": {
       "video_id": "xLAlpjj6ii8",
       "title": "Slush 100 Finals | Slush 2025",
@@ -13833,6 +16236,24 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "yvDiOH1eWCQ": {
+      "video_id": "yvDiOH1eWCQ",
+      "title": "“Marketing Beyond the Slop\" | Madeline Lawrence (CGO & Co-founder, Aikido Security)",
+      "duration_s": 1669,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "z3bH-1VSNuw": {
+      "video_id": "z3bH-1VSNuw",
+      "title": "“GTM 101: Your First Real Strategy\" | Carles Reina (Baobab Ventures)",
+      "duration_s": 1708,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "z7ocLQfKAug": {
       "video_id": "z7ocLQfKAug",
       "title": "Biotech Showcase: Twig (CEO & Co-Founder Russ Tucker) | Slush 2023",
@@ -13868,6 +16289,24 @@
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
     },
+    "zE9lP1H5baQ": {
+      "video_id": "zE9lP1H5baQ",
+      "title": "Europe's Next Act: From Skype to Bolt and Beyond | Niklas Zennström (Atomico) & Markus Villig (Bolt)",
+      "duration_s": 1512,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
+    "zKYmS61J0ps": {
+      "video_id": "zKYmS61J0ps",
+      "title": "“First Days As a Founder\" | Elise de Reus (Co-founder, Cradle)",
+      "duration_s": 1860,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
+    },
     "zUxqVYps3rQ": {
       "video_id": "zUxqVYps3rQ",
       "title": "Trandition Overruled | Max Junestrand (Legora) | Slush 2025",
@@ -13902,6 +16341,15 @@
         "Slush 2025"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "zi5zwn2aefQ": {
+      "video_id": "zi5zwn2aefQ",
+      "title": "Startup Stage: Built in Finland - Dennis Marttinen, Co-founder & CTO, CRACI | Slush 2026",
+      "duration_s": 490,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     },
     "zmrIf_dXbjQ": {
       "video_id": "zmrIf_dXbjQ",
@@ -14007,6 +16455,15 @@
         "Business"
       ],
       "details_at": "2026-09-06T13:24:16+00:00"
+    },
+    "zw-9aRFLpMc": {
+      "video_id": "zw-9aRFLpMc",
+      "title": "The Halo Effect: What Are Angels Actually For? | Cal Henderson (Slack) & Sarah Drinkwater",
+      "duration_s": 1541,
+      "channel": "Slush",
+      "label": "Slush",
+      "year": null,
+      "source_url": "https://www.youtube.com/@slush/videos"
     }
   }
 }

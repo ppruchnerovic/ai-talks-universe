@@ -1,7 +1,7 @@
 {
   "slug": "web-summit",
   "name": "Web Summit",
-  "enumerated_at": "2026-11-09T19:18:50+00:00",
+  "enumerated_at": "2026-12-10T13:31:31+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@WebSummit/videos",
@@ -10,7 +10,7 @@
       "count": 600
     }
   ],
-  "count": 601,
+  "count": 604,
   "videos": {
     "-3JySXqQOSY": {
       "video_id": "-3JySXqQOSY",
@@ -9681,6 +9681,15 @@
       ],
       "details_at": "2026-09-06T13:24:17+00:00"
     },
+    "c4nlV5UByTk": {
+      "video_id": "c4nlV5UByTk",
+      "title": "Is NVIDIA bigger than its founder?",
+      "duration_s": 1745,
+      "channel": "Web Summit",
+      "label": "Web Summit",
+      "year": null,
+      "source_url": "https://www.youtube.com/@WebSummit/videos"
+    },
     "c6j06lIX2LI": {
       "video_id": "c6j06lIX2LI",
       "title": "BMW's Moving Minds with Caspar Lee @ Web Summit",
@@ -10065,6 +10074,15 @@
         "Lisboa"
       ],
       "details_at": "2026-08-31T15:36:05+00:00"
+    },
+    "dMEvephN1mg": {
+      "video_id": "dMEvephN1mg",
+      "title": "Web Summit 2026 | Event Highlights",
+      "duration_s": 31,
+      "channel": "Web Summit",
+      "label": "Web Summit",
+      "year": null,
+      "source_url": "https://www.youtube.com/@WebSummit/videos"
     },
     "dVyaUyt3GDI": {
       "video_id": "dVyaUyt3GDI",
@@ -12384,6 +12402,15 @@
         "PITCH"
       ],
       "details_at": "2026-08-31T15:36:06+00:00"
+    },
+    "kVF4QyqwhGg": {
+      "video_id": "kVF4QyqwhGg",
+      "title": "Night Summit | Lisbon 2026",
+      "duration_s": 22,
+      "channel": "Web Summit",
+      "label": "Web Summit",
+      "year": null,
+      "source_url": "https://www.youtube.com/@WebSummit/videos"
     },
     "kZ2MwePARwE": {
       "video_id": "kZ2MwePARwE",

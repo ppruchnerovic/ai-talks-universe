@@ -1,13 +1,13 @@
 ---
 id: KWDrUyuUSbM
-title: "Minimize Review, Increase Trust: Verifying Agent Code"
+title: "Minimize Review, Increase Trust: Verifying Agent Code | Fernanda Graciolli & Nada Amin, Midspiral"
 slug: minimize-review-increase-trust-verifying-agent-code
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Minimize Review", "Fernanda Graciolli", "Nada Amin"]
 channel: "AI Native Dev"
 duration_min: 28
 published_at: 2026-11-08T08:38:49Z
@@ -19,9 +19,9 @@ topics: ["Agents & orchestration"]
 transcript: true
 ---
 
-# Minimize Review, Increase Trust: Verifying Agent Code
+# Minimize Review, Increase Trust: Verifying Agent Code | Fernanda Graciolli & Nada Amin, Midspiral
 
-**Speaker not identified**
+**Minimize Review, Fernanda Graciolli, Nada Amin**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `28 min`
 

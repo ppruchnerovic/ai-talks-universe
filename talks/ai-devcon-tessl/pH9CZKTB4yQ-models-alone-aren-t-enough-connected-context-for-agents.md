@@ -1,13 +1,13 @@
 ---
 id: pH9CZKTB4yQ
-title: "Models Alone Aren't Enough: Connected Context for Agents"
+title: "Models Alone Aren't Enough: Connected Context for Agents | Alan Braun, Atlassian"
 slug: models-alone-aren-t-enough-connected-context-for-agents
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
-edition: "AI DevCon NYC 2026"
+edition: "Tessl"
 year: 2026
-speakers: []
+speakers: ["Alan Braun"]
 channel: "AI Native Dev"
 duration_min: 30
 published_at: 2026-11-08T08:34:57Z
@@ -19,11 +19,11 @@ topics: ["Agents & orchestration", "Coding assistants & agents"]
 transcript: true
 ---
 
-# Models Alone Aren't Enough: Connected Context for Agents
+# Models Alone Aren't Enough: Connected Context for Agents | Alan Braun, Atlassian
 
-**Speaker not identified**
+**Alan Braun**
 
-`AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `30 min`
+`AI DevCon (Tessl)` · `Tessl` · `2026` · `30 min`
 
 [Watch the recording](https://www.youtube.com/watch?v=pH9CZKTB4yQ) · [Conference site](https://tessl.io/devcon/)
 

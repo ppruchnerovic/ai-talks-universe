@@ -1,7 +1,7 @@
 {
   "slug": "ai-council",
   "name": "AI Council (formerly Data Council)",
-  "enumerated_at": "2026-11-09T19:15:52+00:00",
+  "enumerated_at": "2026-12-10T13:28:30+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/c/DataCouncil/videos",
@@ -17,7 +17,7 @@
       "type": "videos"
     }
   ],
-  "count": 500,
+  "count": 502,
   "videos": {
     "-3U1ekNsCA0": {
       "video_id": "-3U1ekNsCA0",
@@ -1542,6 +1542,21 @@
       ],
       "details_at": "2026-09-01T10:17:13+00:00"
     },
+    "8aI4jmLtKow": {
+      "video_id": "8aI4jmLtKow",
+      "title": "DJ Patil | Why AI Drug Discovery Still Runs on Humans",
+      "duration_s": 1160,
+      "channel": "AI Council",
+      "label": "Data Council / AI Council",
+      "year": null,
+      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "description": "AI models can propose new drug compounds. So why don't we have the new medicines? DJ Patil, Co-founder and COO of Warp Sciences, says the bottleneck is making and testing the molecules.\n\nWarp Sciences came out of stealth in October with $215M to run the chemistry lab for drug developers. Pete Soderling and DJ talk about why AI still needs feedback from experiments in the physical world, why Warp chose to run the whole lab instead of selling a tool, and how to sell to an industry that won't change how it works for you.\n\nChapters\n00:00 Why don't we have AI-discovered medicines yet?\n[03:18] The hard part is making and testing the compound\n[06:00] Where drug chemistry happens today\n[11:40] Why AI needs experiments, not just a world model for biology\n[13:23] Why Warp runs the whole lab (the pizza problem)\n[14:29] How to sell to pharma without asking it to change\n[16:53] How DJ will know it's working\n[19:36] The MVP for an AI-powered wet lab\n\nAbout DJ Patil\nDJ Patil is co-founder and COO of Warp Sciences. President Obama appointed him the first U.S. Chief Data Scientist. He was a founding executive at Devoted Health, and before that he was Chief Scientist at LinkedIn, where he co-coined the term \"data scientist.\"\n\nFollow DJ:\nX: https://x.com/dpatil\nLI: https://www.linkedin.com/in/dpatil/\n\nAbout Pete Soderling\nPete Soderling is the founder of AI Council and Zero Prime, the early-stage firm behind it. A software engineer turned four-time founder, he started a data engineering meetup in 2013 that became the first data engineering conference and grew into AI Council. He invests in technical founders at pre-seed.\n\nFollow Pete Soderling\nX: https://x.com/petesoder\nLI: https://www.linkedin.com/in/petesoder/\n\nAbout Zero Prime\nZero Prime is the show from the team behind AI Council, the technical conference for people building AI systems. Subscribe so you don't miss an episode.\n\nFollow Zero Prime\nX: https://x.com/ZeroPrimeVC\nLI: https://www.linkedin.com/company/zero-prime-vc/home/\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nWebsite: https://aicouncil.com/\nLinkedIn: https://www.linkedin.com/company/aicouncilconf/\nX: https://x.com/aicouncilconf\n\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nWebsite: https://aicouncil.com/\nLinkedIn: https://www.linkedin.com/company/aicouncilconf/\nX: https://x.com/aicouncilconf",
+      "published_at": "2026-12-08T16:29:36Z",
+      "tags": [
+        "AI"
+      ],
+      "details_at": "2026-12-10T13:33:32+00:00"
+    },
     "8f1VB2ufNHc": {
       "video_id": "8f1VB2ufNHc",
       "title": "InQuery | AI Launchpad '24",
@@ -1880,6 +1895,15 @@
         "log analysis"
       ],
       "details_at": "2026-09-01T10:17:13+00:00"
+    },
+    "A3shHM3cNY0": {
+      "video_id": "A3shHM3cNY0",
+      "title": "Why DJ Patil's AI Lab Started With Human Chemists, Not Robots",
+      "duration_s": 95,
+      "channel": "AI Council",
+      "label": "Data Council / AI Council",
+      "year": null,
+      "source_url": "https://www.youtube.com/c/DataCouncil/videos"
     },
     "ADaPkGbpp7Y": {
       "video_id": "ADaPkGbpp7Y",

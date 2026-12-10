@@ -1,13 +1,13 @@
 ---
 id: wiK2SV3gkCo
-title: "Software Factories Are a Discipline, Not a Technology"
+title: "Software Factories Are a Discipline, Not a Technology | Massimo Re Ferre, AWS"
 slug: software-factories-are-a-discipline-not-a-technology
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
 edition: "AI DevCon NYC 2026"
 year: 2026
-speakers: []
+speakers: ["Massimo Re Ferre"]
 channel: "AI Native Dev"
 duration_min: 32
 published_at: 2026-11-07T21:36:29Z
@@ -19,9 +19,9 @@ topics: ["Coding assistants & agents"]
 transcript: true
 ---
 
-# Software Factories Are a Discipline, Not a Technology
+# Software Factories Are a Discipline, Not a Technology | Massimo Re Ferre, AWS
 
-**Speaker not identified**
+**Massimo Re Ferre**
 
 `AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `32 min`
 
