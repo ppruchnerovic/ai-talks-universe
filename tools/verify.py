@@ -54,8 +54,8 @@ External facts: ruff comes from PATH (CI pip-installs it; the refresh timer's
 import argparse
 import collections
 import contextlib
-import glob
 import io
+import json
 import os
 import pathlib
 import shutil
@@ -148,15 +148,21 @@ FIXTURE_STATS = FIXTURE_PRELUDE + (
     "db = query.stats(sqlite3.connect(sys.argv[2])); ours = verify.corpus_stats(); "
     "keys = ('talks', 'transcripts', 'conferences', 'years'); "
     "a, b = ({k: d[k] for k in keys} for d in (db, ours)); "
-    "a == b or sys.exit('talks.db ' + json.dumps(a) + '\\nverify   ' + json.dumps(b))"
+    "a == b or sys.exit('talks.db ' + json.dumps(a) + '\\nverify   ' + json.dumps(b)); "
+    # Pinned, so a rule that calls every talk transcribed (or none) on both
+    # sides cannot pass: 6 talks, 4 indexed transcripts (one held back, one absent).
+    "(a['talks'], a['transcripts']) == (6, 4) or "
+    "sys.exit(f'expected 6 talks, 4 transcripts; got {a[\"talks\"]}, {a[\"transcripts\"]}')"
 )
 
 
 def fixture_db(_ctx) -> None:
     """Build talks.db twice from a fixture under two hash seeds; count it both ways.
 
-    The corpus is test_build_index's four talks plus one transcript with no
-    word_count, the case where the browser's `w` and talks.db disagree.
+    The corpus is test_build_index's four talks (three transcripts, one talk
+    without) plus two: one whose transcript has no word_count, the case where
+    the browser's `w` and talks.db disagree, and one held back below the wpm
+    floor. So the count must tell present, absent and held back apart.
     """
     sys.path.insert(0, str(TOOLS))
     import atu
@@ -166,9 +172,17 @@ def fixture_db(_ctx) -> None:
         tmp = pathlib.Path(tmp)
         corpus = tmp / "in"
         tb.write_corpus(corpus)
-        extra = tb.transcript("ccccccccccc", tb.SPOKEN * 10)
+        doc = json.loads((corpus / "talks.json").read_text(encoding="utf-8"))
+        doc["talks"] += [tb.talk("eeeeeeeeeee", "No word count", "A transcript without one."),
+                         tb.talk("fffffffffff", "Held back", "Ten words in an hour.",
+                                 duration_min=60, duration_s=3600)]
+        doc["count"] = len(doc["talks"])
+        atu.write_json(corpus / "talks.json", doc)
+        extra = tb.transcript("eeeeeeeeeee", tb.SPOKEN * 10)
         del extra["word_count"]
-        atu.write_json(corpus / "transcripts" / "ccccccccccc.json", extra)
+        atu.write_json(corpus / "transcripts" / "eeeeeeeeeee.json", extra)
+        atu.write_json(corpus / "transcripts" / "fffffffffff.json",
+                       tb.transcript("fffffffffff", tb.SPOKEN[:10]))
         dbs = []
         for seed in ("1", "2"):
             out = tmp / f"out{seed}"
@@ -201,7 +215,7 @@ def doc_numbers(ctx) -> str | None:
     buf = io.StringIO()
     with numbers_without_db(), contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
         rc = refresh_docs.main(["--check"])
-        ours = refresh_docs.numbers()
+        ours = None if ctx.ci else refresh_docs.numbers()
     if rc:
         raise Fail(f"refresh_docs.py --check (numbers counted without talks.db) exited {rc}\n"
                    + buf.getvalue())
@@ -262,8 +276,12 @@ def steps() -> list[tuple[str, object, str, str]]:
          "every documented path exists and every script in tools/ is documented",
          "a doc that names a missing file, or a tool nobody describes, sends the next reader the wrong way"),
     ]
-    for t in sorted(glob.glob(str(TOOLS / "test_*.py"))):
-        name = pathlib.Path(t).name
+    # Path.glob, not glob.glob on a string: a checkout path holding [ or * would
+    # otherwise match nothing and run no suite at all.
+    suites = sorted(p.name for p in TOOLS.glob("test_*.py"))
+    if not suites:
+        raise SystemExit(f"verify.py: no tools/test_*.py found under {TOOLS}")
+    for name in suites:
         out.append((name, script(name),
                     f"the offline suite {name} passes",
                     "the suites are the executable statement of each tool's behaviour; "
