@@ -497,3 +497,25 @@ Gate: as M1, with `--unit M3`, the union of the S1-S8 scopes plus
 `--review .lh/M3.criteria.md`.
 Also: a final Lessons cleanup;
 `python3 ~/.claude/skills/long-horizon/scripts/calibrate.py --retro plans/coverage-speakers-transcripts.progress.md`.
+
+## Session 5b: devoxx, berkeley-agentic-ai-summit (D2 leftovers)   (est. 60k, branch `feat/agenda-devoxx-berkeley`)
+
+Run only after the S1-S8 stack is merged into `main`; branch from `main` (D1).
+Before it runs: a bead under `atu-viu` with `metadata.unit = S5b`, and an
+`S5b` case in `atu-bd-loop`'s `unit_cfg` (scope, tests and fast as S3).
+
+/goal Session 5b of plans/coverage-speakers-transcripts.goal.md is done, exactly as its bullets specify: the change is committed and the transcript shows a `GATE PASS unit=S5b` line from the session's gate command run after that commit, row S5b of plans/coverage-speakers-transcripts.progress.md is filled in (status, peak, commit, gate tree, proof, manual QA) and committed, and the final message summarises the result. A `GATE FAIL` with `repeat=2` or more means: change the approach or stop and report, do not repeat it. Or stop after 60 turns.
+
+Bullets: as Session 3, for devoxx (cfp.dev `/api/public/talks`, nine 2026
+events; titles decorated "… By Speaker" and "[VDBUH2026] Speaker: Title", so
+the decorations are stripped only with a checked speaker, as S3-S5 did) and
+berkeley-agentic-ai-summit (the Berkeley RDI summit page, inline YouTube ids:
+a video id on the page pairs a session with a talk directly, no title match
+needed). Re-measure first: on 2026-12-10 (before the merge with `main`) the
+2026 speaker gaps were devoxx 30 of 161 and berkeley-agentic-ai-summit 27 of
+159; after the merge, re-check D2's ≥25 list (`refresh_report.py`) and add
+any new conference to this row or to a written reason.
+Proof commands and gate: as Session 3, with `--unit S5b --base <main after the merge>`.
+Red first: no. Review wave: milestone only (none left: the maintainer decides
+whether S5b gets one).
+Stop and ask if: as Session 3.
