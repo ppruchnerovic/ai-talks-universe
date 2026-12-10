@@ -101,6 +101,11 @@ session-by-session record with numbers and provenance is
   a pull request with the coverage report.
 
 ### Changed
+- Eleven 2026 talks whose uploaders turned captions off now have
+  transcripts, bought with `--source supadata-generate` on 2026-12-10 (622
+  credits, the maintainer's choice of 11 of 52; exact timings, `source:
+  "supa-gen"`). The 2026 transcript gap is 59: 41 misses left unbought, 18
+  members-only.
 - Refresh the catalog on 2026-10-19: 466 new talks and 431 new transcripts;
   rebuild the search indexes for **10,473 talks and 4,042 transcripts**.
   `docs/STATS.md` is regenerated on the new corpus. Every 2026 talk again has

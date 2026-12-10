@@ -1,24 +1,4 @@
 {
-  "GMIWm5y90xA": {
-    "conference": "code-with-claude",
-    "reason": "TranscriptsDisabled",
-    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=GMIWm5y90xA! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
-  },
-  "tuY2ChJIx48": {
-    "conference": "code-with-claude",
-    "reason": "TranscriptsDisabled",
-    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=tuY2ChJIx48! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
-  },
-  "wI0ptqCSL0I": {
-    "conference": "code-with-claude",
-    "reason": "TranscriptsDisabled",
-    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=wI0ptqCSL0I! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
-  },
-  "OFDm3T7pVlc": {
-    "conference": "code-with-claude",
-    "reason": "TranscriptsDisabled",
-    "detail": "\nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=OFDm3T7pVlc! This is most likely caused by:\n\nSubtitles are disabled for this video\n\nIf you are sure that the described ca"
-  },
   "izk2gYKpSSs": {
     "conference": "goto",
     "reason": "LookupError",

@@ -65,6 +65,21 @@ Current state is `STATE.md`; the rules and the shape of the system are
   server while copying 199 MB of transcripts to /tmp; under load the
   navigation suite sees `ERR_CONNECTION_REFUSED` and passes on re-run. Poll
   the port instead. *Search enrichment*.
+- **41 caption-less 2026 talks are left untranscribed on purpose.** The
+  maintainer bought 11 of 52 with `--source supadata-generate` (D4, 2026-12-10);
+  the rest (The AI Conference 37: Startup Showdowns, panels, sponsor talks;
+  AMLD, Databricks, KubeCon, RSAC one each) would cost about 1,960 credits at
+  2 a minute. Buy more only on a new decision, by name with `--video`.
+  *Paid transcription of eleven caption-less talks*.
+- **Two of those 41 are re-uploads**: `Wiy2TLAij4s` is Peter Norvig's keynote
+  again (`GU9msk_eH7w`, now transcribed) and `2DnVMXcOkY4` repeats the AI
+  regulation panel `L0ONcTxWybQ`. Decide whether the catalogue should fold
+  such duplicates; until then neither is worth buying.
+- **Seven hardening findings on the generate route** from the S7 gate review
+  are open (all minor): a partial file after a failed write, overlapping runs
+  erasing a generate-failed marker, a proxy page at 200, a bare `OSError`
+  while reading, a non-object JSON 200, `language` from a later segment.
+  Listed in row S7 of `plans/coverage-speakers-transcripts.progress.md`.
 
 ## Curation calls — a decision, not a fix
 
