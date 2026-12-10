@@ -2113,6 +2113,89 @@ def _r4d():
           isinstance(exc, F.TransientError) and not F.about_the_video(exc), repr(exc))
 _sec("repair 4d", _r4d)
 
+
+print("\n-- --video ID: only the named videos are candidates (D4, 2026-12-10) --")
+def _video_select():
+    # select(): every source honours the filter, in select()'s order.
+    a = types.SimpleNamespace(only=[], priority=None, min_duration=0, year=None,
+                              min_year=None, include_unknown_year=False,
+                              videos=["v2025aaaaaa", "v2024aaaaaa"])
+    got = [t["id"] for t in F.select(CORPUS, a, {})]
+    check("--video: select() keeps only the named videos", got == ["v2024aaaaaa", "v2025aaaaaa"], got)
+    a.videos = []
+    got = [t["id"] for t in F.select(CORPUS, a, {})]
+    check("--video: no --video selects as before", got == ALL, got)
+    # select_generate(): the filter narrows; it never widens past its rules.
+    talks = [_GT("vidpickaaaa", dur=1200), _GT("vidpickbbbb", dur=2400),
+             _GT("vidskipaaaa", dur=3600), _GT("vidmembersa", dur=600),
+             _GT("vidnomissaa", dur=900)]
+    m = lambda d: {"conference": "x", "reason": "TranscriptsDisabled", "detail": d}
+    misses = {"vidpickaaaa": m("Subtitles are disabled for this video"),
+              "vidpickbbbb": m("Subtitles are disabled for this video"),
+              "vidskipaaaa": m("Subtitles are disabled for this video"),
+              "vidmembersa": m("goto: this talk requires channel membership")}
+    g = types.SimpleNamespace(only=[], priority=None, min_duration=0, year=None, min_year=None,
+                              include_unknown_year=False, retry_misses=False, source=GEN,
+                              videos=["vidpickaaaa", "vidpickbbbb"])
+    got = [t["id"] for t in F.select_generate(talks, g, misses)]
+    check("--video: select_generate() takes only the named misses, longest first",
+          got == ["vidpickbbbb", "vidpickaaaa"], got)
+    g.videos = ["vidmembersa", "vidnomissaa"]
+    got = [t["id"] for t in F.select_generate(talks, g, misses)]
+    check("--video: a named members-only or non-miss video is still never bought", got == [], got)
+_sec("--video select", _video_select)
+
+
+def _video_main():
+    talks = [_GT("vidpickaaaa", dur=600), _GT("vidpickbbbb", dur=1200),
+             _GT("vidskipaaaa", dur=3600)]
+    misses = {t["id"]: _miss("Subtitles are disabled for this video") for t in talks}
+    # An id not in the catalogue is an error before any request, not a skip.
+    _fresh()
+    reqs, fake_open = _recording_urlopen()
+    e, out, err = _run_main(_ARGV + ["--limit", "5", "--video", "vidpickaaaa",
+                                     "--video", "notcataloga"], talks, misses, fake_open)
+    check("--video: an id not in the catalogue exits non-zero, past argparse",
+          isinstance(e, SystemExit) and e.code not in (0, None)
+          and "unrecognized arguments" not in err, (repr(e), err[-160:]))
+    check("--video: the error names the unknown id",
+          "notcataloga" in (out + err + str(e)) and "unrecognized arguments" not in err,
+          (out + err + str(e))[-200:])
+    check("--video: an unknown id means no HTTP request", reqs == [], reqs)
+    # The named videos, and only those, are bought.
+    _fresh()
+    reqs, fake_open = _recording_urlopen()
+    e, out, err = _run_main(_ARGV + ["--limit", "5", "--video", "vidpickaaaa",
+                                     "--video", "vidpickbbbb"], talks, misses, fake_open)
+    check("--video: the run completes", e is None or (isinstance(e, SystemExit) and e.code in (0, None)),
+          (repr(e), err[-200:]))
+    asked = sorted({v for v in ("vidpickaaaa", "vidpickbbbb", "vidskipaaaa")
+                    if any(v in r for r in reqs)})
+    check("--video: only the named videos are requested", asked == ["vidpickaaaa", "vidpickbbbb"],
+          (asked, reqs))
+    check("--video: an unnamed miss gets no transcript",
+          not F.atu.transcript_path("vidskipaaaa").exists())
+    after = json.loads(F.MISSES.read_text())
+    check("--video: an unnamed miss keeps its caption detail",
+          after.get("vidskipaaaa") == misses["vidskipaaaa"], after.get("vidskipaaaa"))
+    # --limit still caps a --video run.
+    _fresh()
+    reqs, fake_open = _recording_urlopen()
+    e, out, err = _run_main(_ARGV + ["--limit", "1", "--video", "vidpickaaaa",
+                                     "--video", "vidpickbbbb"], talks, misses, fake_open)
+    asked = sorted({v for v in ("vidpickaaaa", "vidpickbbbb") if any(v in r for r in reqs)})
+    check("--video: --limit 1 still buys one video, the longest named", asked == ["vidpickbbbb"],
+          (asked, reqs))
+    # --help documents it.
+    out = io.StringIO()
+    saved, sys.argv = sys.argv, ["fetch_transcripts.py", "--help"]
+    with contextlib.redirect_stdout(out):
+        _r, _e = _call(F.main)
+    sys.argv = saved
+    check("--video: listed in --help", "--video" in out.getvalue(), out.getvalue()[-300:])
+_sec("--video main", _video_main)
+
+
 for _k, _v in _saved_env.items():
     if _v is None:
         os.environ.pop(_k, None)
