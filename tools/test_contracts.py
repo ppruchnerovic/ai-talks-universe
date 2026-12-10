@@ -306,8 +306,8 @@ with tempfile.TemporaryDirectory() as tmp_s:
     for needle in ("· transcript", "· match: ", "topics: ", "&t="):
         says("query.py text", out, needle, "query.py's hit block")
     if dup:   # the picker has already failed when there is none
-        rc, out2, _ = run(tmp, "query.py", "--no-semantic", "-n", "50", "--conference",
-                          dup[0]["conference"])
+        confs = [a for c in sorted({t["conference"] for t in dup}) for a in ("--conference", c)]
+        rc, out2, _ = run(tmp, "query.py", "--no-semantic", "-n", "50", *confs)
         says("query.py re-upload", out2, "(also: ", "query.py's collapse_dupes")
     rc, out2, err2 = run(tmp, "query.py", "agents", "--no-semantic", "--conference",
                          est["conference"])
@@ -420,6 +420,9 @@ with tempfile.TemporaryDirectory() as tmp_s:
           f"{md}: {err[-200:]}")
     rc, out, err = run(tmp, "excerpt.py", exact[0]["url"], "-q", "agents", "-n", "1")
     check("excerpt.py takes a YouTube URL", rc == 0 and "&t=" in out, err[-200:])
+    item_keys = {"passages": {"start", "end", "text", "words"},
+                 "quotes": {"start", "text", "words"},
+                 "outline": {"start", "end", "words", "hits", "terms"}}
     for view, mode, payload in (((), "passages", "passages"), (("--quotes",), "quotes", "quotes"),
                                 (("--outline",), "outline", "outline")):
         rc, out, err = run(tmp, "excerpt.py", "-q", "agents", "--json", *view, *ids)
@@ -428,7 +431,10 @@ with tempfile.TemporaryDirectory() as tmp_s:
         except ValueError:
             ex = None
         ok = (isinstance(ex, list) and sorted(x.get("id") for x in ex if isinstance(x, dict)) == sorted(ids)
-              and all(x.get("mode") == mode and x.get(payload) and "notes" in x for x in ex))
+              and all(x.get("mode") == mode and x.get(payload) and "notes" in x
+                      and all(isinstance(i, dict) and item_keys[payload] <= set(i)
+                              and all(i[k] not in (None, "") for k in item_keys[payload])
+                              for i in x[payload]) for x in ex))
         check(f"excerpt.py --json {' '.join(view) or '(passages)'}: one object a talk, "
               f"its id, mode {mode!r} and a non-empty {payload!r}", ok,
               f"{SKILL_REL} sends the model to --json for these; got {out[:200]!r}")
@@ -465,6 +471,20 @@ bad_k = [t["id"] for mt, t in zip(mtalks, talks)
 check("search-meta.json's `k` is talks.json's topics, omitted when none", not bad_k, str(bad_k[:5]))
 bad_x = [t["v"] for t in mtalks if ("x" in t and (t["x"] != 1 or not t["w"] > 0))
          or ("lg" in t and (not t["w"] > 0 or not isinstance(t["lg"], str) or t["lg"] == "en"))]
+
+
+def timing_of(vid: str) -> str | None:
+    """The transcript's `timing`, read from its first bytes (the header precedes the segments)."""
+    p = atu.TRANSCRIPTS / f"{vid}.json"
+    with p.open(encoding="utf-8") as f:
+        m = re.search(r'"timing"\s*:\s*"(\w+)"', f.read(4096))
+    return m.group(1) if m else json.loads(p.read_text(encoding="utf-8")).get("timing")
+
+
+bad_est = [t["v"] for t in mtalks if t.get("w", 0) > 0
+           and ("x" in t) != (timing_of(t["v"]) == "estimated")]
+check("search-meta.json carries `x` exactly on the indexed transcripts whose timing is estimated",
+      not bad_est, f"{bad_est[:5]}: index.html would show interpolated times as measured, or the reverse")
 check("`x` and `lg` appear only on talks with an indexed transcript, as 1 and a non-English code",
       not bad_x, str(bad_x[:5]))
 check("search-meta.json has one record per talks.json talk", len(mtalks) == len(talks),
@@ -571,6 +591,39 @@ for path in sorted(fetched):
     covered = any(path == c or path.startswith(c + "/") for c in published)
     check(f"index.html fetches {path} and assemble_site.sh copies it", covered,
           "the published site would 404 where the local checkout works")
+
+# The parse above cannot see an mkdir that changes where `cp -r` lands, so the
+# script also runs, on a skeleton: every source it copies, as empty files (a
+# directory gets two of its real names and _misses.json), and the result is read.
+with tempfile.TemporaryDirectory() as skel_s:
+    skel = pathlib.Path(skel_s)
+    (skel / "tools").mkdir()
+    shutil.copy(ASSEMBLE, skel / "tools" / ASSEMBLE.name)
+    for rel in copied:
+        src, dst = ROOT / rel, skel / rel
+        if src.is_dir():
+            dst.mkdir(parents=True, exist_ok=True)
+            names = sorted(x.name for x in src.iterdir())
+            keep = set(names[:2]) | ({"_manifest.json"} & set(names)) | {"_misses.json"}
+            for name in keep:
+                (dst / name).write_text("{}", encoding="utf-8")
+        elif src.exists():
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_text("", encoding="utf-8")
+    r = subprocess.run(["bash", str(skel / "tools" / ASSEMBLE.name), str(skel / "site")],
+                       capture_output=True, text=True)
+    check("assemble_site.sh runs on a skeleton of the repository", r.returncode == 0,
+          (r.stdout + r.stderr)[-300:])
+    site = skel / "site"
+    for path in sorted(fetched):
+        target = site / path
+        ok = (target.is_dir() and any(x.suffix == ".json" for x in target.iterdir())) \
+            if path.endswith("/") else target.is_file()
+        check(f"the assembled site has {path}" + (" with files in it" if path.endswith("/") else ""),
+              ok, "where index.html fetches it; the published site would 404 there")
+    tr_site = site / "data" / "transcripts"
+    check("the assembled site leaves out _misses.json", not (tr_site / "_misses.json").exists(),
+          "fetcher bookkeeping is not content")
 check("index.html's fetch paths were found", len(fetched) >= 3, str(sorted(fetched)))
 
 
