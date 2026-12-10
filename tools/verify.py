@@ -177,8 +177,9 @@ def rebuild(ci: bool) -> str | None:
     changed = run(["git", "status", "--porcelain"], cwd=ROOT)
     if changed:
         lines = changed.splitlines()
-        raise Fail(f"{len(lines)} path(s) changed by the rebuild:\n"
-                   + "\n".join(lines[:TAIL_LINES]))
+        shown = lines[:TAIL_LINES - 1]
+        raise Fail("\n".join(shown) + f"\n{len(lines)} path(s) changed by the rebuild"
+                   + (f" (the first {len(shown)} above)" if len(lines) > len(shown) else ""))
     return None
 
 
