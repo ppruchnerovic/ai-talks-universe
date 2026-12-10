@@ -45,7 +45,7 @@ the catalogue layer, because there is no agenda API.
 
 ```bash
 python3 tools/verify.py                  # lint, registry, spec map, every test_*.py, numbers, rebuild
-cd tools/uitest && node run.js                           # nine suites, 229 checks, about four minutes
+cd tools/uitest && node run.js           # nine suites, 229 checks, about four minutes
 KB_URL=https://ppruchnerovic.github.io/ai-talks-universe/ node run.js load moments   # against production
 ```
 

@@ -93,7 +93,8 @@ If the recordings are unlisted on YouTube, enumeration cannot see them; read
    in `tools/uitest`, and read the `du` lines in the `pages.yml` log, the only
    size report for the site (GitHub Pages' ceiling is 1 GB).
 
-The pull request template repeats this list as checkboxes.
+The pull request template's checklist still names the suites one by one; this
+list is the current one (the template is outside this change).
 
 ## Docs and numbers
 
