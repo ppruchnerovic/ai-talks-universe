@@ -80,6 +80,8 @@ something else at the time:
 * **`SUPADATA_API_KEY` and `YOUTUBE_API_KEY` live in `~/.bash_profile`**,
   which a non-login shell does not read. A tool-driven shell sees neither and
   the run silently degrades to the free routes. `source` it explicitly.
+  `refresh_local.sh` and its timer read `~/.config/ai-talks-universe/env`
+  instead.
 
 ## Handoff — running a transcript extraction
 
@@ -141,7 +143,8 @@ other kind: an English talk whose only caption track is somebody else's ASR.
 - **`SUPADATA_API_KEY` and `YOUTUBE_API_KEY` are exported in `~/.bash_profile`,
   which a non-login shell does not read.** A tool-driven or CI shell sees
   neither and the run silently degrades to the free routes. Source it
-  explicitly. This cost real debugging time.
+  explicitly. This cost real debugging time. (`refresh_local.sh` and its
+  timer read them, with `GH_TOKEN`, from `~/.config/ai-talks-universe/env`.)
 - **`sync_catalog.py` then `build_index.py` afterwards**, in that order:
   the first inlines the new transcripts into the markdown, the second rebuilds
   `talks.db` and the browser index. Neither touches the network.

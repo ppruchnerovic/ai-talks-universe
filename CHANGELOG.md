@@ -123,6 +123,11 @@ session-by-session record with numbers and provenance is
   `HISTORY`.
 
 ### Fixed
+- Docs: the secrets location is stated correctly everywhere (`~/.bash_profile`
+  for interactive shells, `~/.config/ai-talks-universe/env` for
+  `refresh_local.sh` and its timer); commits follow Conventional Commits
+  (checked by the maintainer's agent hook, not a repo hook);
+  `specs/publishing.md` no longer opens with the removed weekly bot.
 - Fully Connected (Weights & Biases): W&B moved its talks to CoreWeave's
   YouTube channel, which is now the registered source; the 49 talks a refresh
   would have dropped stay, and six new Fully Connected talks are in.

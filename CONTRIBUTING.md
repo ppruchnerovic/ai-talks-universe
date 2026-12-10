@@ -11,7 +11,10 @@ source of truth if the two ever disagree.
 - Open an issue before a large change so the approach can be agreed first.
   Small fixes can go straight to a pull request.
 - Never commit secrets. API keys are read from environment variables and the
-  tools degrade to free routes without them.
+  tools degrade to free routes without them. The maintainer exports them in
+  `~/.bash_profile` for interactive shells (a non-login shell must `source`
+  it); `tools/refresh_local.sh` and its timer read
+  `~/.config/ai-talks-universe/env` (mode 600) instead.
 - Never commit derived artefacts: `data/talks.db`, `_site/`,
   `data/embeddings/`, any virtualenv. `.gitignore` covers them; check
   `git status --porcelain` after a rebuild.
@@ -104,9 +107,11 @@ The pull request template repeats this list as checkboxes.
 
 ## Git conventions
 
-- Subject lines are full sentences in the imperative, no type prefix, no
-  trailing period: *Publish only what the browser fetches, not the whole
-  repository*. Doc-only commits may prefix the file: *STATE.md: …*.
+- Conventional Commits: `<type>(<scope>): <summary>`, imperative, at most 72
+  characters, no trailing period: *docs(plan): add the retire-specs plan*.
+  The maintainer's agent hook checks this; the repository has no commit
+  hook, so nothing enforces it for other contributors. Older history uses
+  plain sentences without a type prefix.
 - One branch per piece of work, merged with an explicit merge commit.
 - Never base work on a `refresh-YYYY-MM-DD` branch (the daily refresh's
   pull request) or `gh-pages` (one orphan commit, rewritten on every deploy).

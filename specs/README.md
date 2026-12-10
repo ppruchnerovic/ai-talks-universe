@@ -62,6 +62,8 @@ domain below.
   publishing.md has the full checklist.
 * Edit `conferences.json` and `ai-conferences.md` together; `check_registry.py` verifies they agree.
 * Never quote corpus counts from memory. Compute them with `query.py --stats`, and update the docs listed in publishing.md when they change.
-* Secrets are env vars sourced from the shell profile; never write values into the repo.
+* Secrets are env vars: `~/.bash_profile` exports them for interactive shells
+  (a non-login shell must `source` it), and `refresh_local.sh` and its timer read
+  `~/.config/ai-talks-universe/env` (mode 600). Never write values into the repo.
 * Keep each spec 50–500 lines. Split before it grows past that.
 * `tools/check_specs.py` verifies that every file the table above maps exists and that every script in `tools/` is named by some spec. Run it after adding, moving or deleting a tool.

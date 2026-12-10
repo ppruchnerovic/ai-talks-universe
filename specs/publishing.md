@@ -3,9 +3,10 @@
 ## What
 
 This domain is everything that happens *after* the corpus and indexes exist:
-how a push becomes a live site, how the weekly bot proposes new talks without
-being allowed to write, what is and is not committed, how a change is verified
-before it lands, and which document holds which fact.
+how a push becomes a live site, how the maintainer's daily local refresh
+proposes new talks and transcripts as a pull request (it never writes to
+`main`), what is and is not committed, how a change is verified before it
+lands, and which document holds which fact.
 
 Responsible for:
 
@@ -143,9 +144,11 @@ refresh"). These must move together:
 
 ### Git conventions (from `git log --oneline -25`)
 
-- Subject lines are full sentences in the imperative, no type prefix, no
-  trailing period, often 60–100 chars: *"Publish only what the browser fetches,
-  not the whole repository"*. Doc-only commits prefix the file: *"docs/STATE.md: …"*.
+- Conventional Commits: `<type>(<scope>): <summary>`, imperative, ≤72 chars,
+  no trailing period, no AI trailers. The maintainer's agent hook checks this;
+  the repository has no commit hook (no `.githooks/`, no `core.hooksPath` in
+  the repo). Older history uses plain sentences without a type prefix
+  (*"Publish only what the browser fetches, not the whole repository"*).
 - One branch per piece of work (`topic-facet`, `conference-type`,
   `infoq-presentations`, `fix-kb-refresh-gate`, …), merged into `main` with an
   explicit merge commit — *"Merge topic-facet"* or a descriptive *"Merge the
