@@ -2196,6 +2196,54 @@ def _video_main():
 _sec("--video main", _video_main)
 
 
+
+print("\n-- S8 discussion: segment order, 407/408, a 202 without a job id --")
+def _s8d():
+    # F2: generate answers can carry a seam fragment whose offset is earlier
+    # than the segment before it (seen on 9 of the 11 tier-1 talks). The saved
+    # list is in time order, keeps every segment, and stays exact.
+    _fresh()
+    content = [{"text": "one", "offset": 0, "duration": 1000},
+               {"text": "three", "offset": 5000, "duration": 1000},
+               {"text": "two", "offset": 2000, "duration": 1000},
+               {"text": "four", "offset": 9000, "duration": 1000}]
+    res, exc, seen = _gen_fetch([("mode=generate", Resp(200, {"lang": "en", "content": content}))])
+    segs, timing = (res[0], res[2]) if res else ([], None)
+    starts = [s["start"] for s in segs]
+    check("S8-F2: generated segments are saved in time order", starts == sorted(starts) and len(starts) == 4,
+          (starts, repr(exc)))
+    check("S8-F2: reordering keeps every segment's text",
+          sorted(s["text"] for s in segs) == ["four", "one", "three", "two"], segs)
+    check("S8-F2: a reordered answer is still exact", timing == "exact", timing)
+    # F4: 407 (a proxy wants credentials) and 408 (the server gave up waiting
+    # for the request) say nothing about the video, on submission or polling.
+    for code in (407, 408):
+        _fresh()
+        res, exc, seen = _gen_fetch([("mode=generate", http(code))] * 4)
+        check(f"S8-F4: a submission {code} is not a verdict on the video",
+              exc is not None and not F.about_the_video(exc)
+              and F.GENERATE_FAILED not in str(exc), repr(exc))
+        _fresh()
+        res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {"jobId": f"job-{code}"}))]
+                                    + [(f"transcript/job-{code}", http(code))] * 4)
+        check(f"S8-F4: a poll {code} is not a verdict on the video",
+              exc is not None and not F.about_the_video(exc), repr(exc))
+        jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+        check(f"S8-F4: a poll {code} keeps the cached job id, so a rerun does not buy it again",
+              jobs.get("VID", {}).get("jobId") == f"job-{code}", jobs)
+    # F5: an accepted request (202) without a job id has no result to wait
+    # for; it is not "no speech detected".
+    for body in ({}, {"jobId": ""}):
+        _fresh()
+        res, exc, seen = _gen_fetch([("mode=generate", Resp(202, body))])
+        check(f"S8-F5: a 202 with {body} is not a verdict on the video",
+              exc is not None and not F.about_the_video(exc)
+              and F.GENERATE_FAILED not in str(exc), repr(exc))
+        check(f"S8-F5: a 202 with {body} is still counted as charged",
+              "VID" in (getattr(F, "_generate_charged", None) or {}), getattr(F, "_generate_charged", None))
+_sec("S8 discussion", _s8d)
+
+
 for _k, _v in _saved_env.items():
     if _v is None:
         os.environ.pop(_k, None)
