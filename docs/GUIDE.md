@@ -255,6 +255,7 @@ together can ask either.
     ├── agenda.py                  a conference agenda -> speakers in seeds/ (exact-title match)
     ├── test_agenda.py             offline checks for the agenda matcher, on fixtures/agenda/
     ├── test_build_index.py        build_index.py --no-sqlite vs a full build, on a temp corpus
+    ├── test_contracts.py          SKILL.md vs the CLI, index.html vs search-meta/tindex, the site's paths
     ├── test_fetch_transcripts.py  offline checks for the quota bookkeeping
     ├── test_excerpt.py            offline checks for the excerpt budget
     ├── test_query.py              offline checks for the query parser and id resolution
@@ -923,6 +924,7 @@ cd tools && python3 test_semantic.py              # ~0.2s; skips its end-to-end 
 cd tools && python3 test_refresh_report.py        # ~0.1s, no corpus
 cd tools && python3 test_agenda.py                # ~0.1s, fixtures only, no network
 cd tools && python3 test_build_index.py           # ~0.5s; a four-talk corpus in a temp dir
+cd tools && python3 test_contracts.py            # ~5s; reads data/, runs the CLI on a few talks in a temp dir
 ```
 
 `python3 tools/verify.py` runs all of them by glob, with the linter, the

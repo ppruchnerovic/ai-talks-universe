@@ -9,6 +9,15 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- `tools/test_contracts.py`: the couplings between tools and their consumers
+  as checks. Every flag `SKILL.md` cites is in the tool's `--help`; the output
+  strings and `--json` keys it describes appear when `query.py` and
+  `excerpt.py` run on a few committed talks in a temporary directory (no
+  `data/talks.db` is built); `query.py --json` is a bare array; every
+  per-talk key `index.html` reads is in `search-meta.json` and the reverse,
+  shard postings name real talks, the manifest lists exactly the shard files;
+  and every path `assemble_site.sh` copies exists and covers what the page
+  fetches. A failure names the file to edit. `verify.py` runs it by glob.
 - `fetch_transcripts.py` guards, each replacing a rule in
   `specs/transcripts.md`: it exits with the reason on every route and
   `--probe` when `CI` or `GITHUB_ACTIONS` is set; it re-execs into
