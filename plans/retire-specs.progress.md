@@ -6,7 +6,7 @@ Goal file: `plans/retire-specs.goal.md`. One row per unit; the loop
 
 | Unit | Bead | Scope | Status | Est | Peak | Commit | Gate tree | Proof | Review | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| S21 | atu-wsq.1 | fix wrong statements: secrets, commit style, weekly bot | todo | 15k | | | | | | |
+| S21 | atu-wsq.1 | fix wrong statements: secrets, commit style, weekly bot | done | 15k | ~45k | e4eef79a1 | 4cf1fb385205 | GATE PASS unit=S21 (base f1da492fe; fast check_specs, FULL green); FULL baseline on the untouched tree passed, .lh/baseline.txt empty | milestone only | Secrets fixed in specs/README.md, CONTRIBUTING.md, docs/STATE.md (2 places); publishing.md Local setup was already right. No third location: Python tools read only the environment, refresh_local.sh sources the env file ($ATU_ENV_FILE only overrides its path). Commit style: Conventional Commits in CONTRIBUTING.md and publishing.md Git conventions; no repo hook (core.hooksPath is user-level). publishing.md opening now describes the daily local refresh PR. No derived data changed, no UI suite needed. |
 | S22 | atu-wsq.2 | refresh_local.sh: suites, gh host, chore(refresh) | todo | 10k | | | | | | |
 | S23 | atu-wsq.3 | short AGENTS.md, delete CLAUDE.md | todo | 15k | | | | | | |
 | S24 | atu-wsq.5 | build_index.py --no-sqlite (red first) | todo | 20k | | | | | | |
