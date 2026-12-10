@@ -40,7 +40,7 @@ Couplings: .claude/skills/ai-conference-talks/SKILL.md (flags, output strings,
 External facts: fetch_transcripts.py refuses to start under CI or
     GITHUB_ACTIONS, --help included, so its help is read with both unset. The
     semantic layer is optional and absent in CI, so its two output strings are
-    checked in query.py's source rather than in a run.
+    produced in a run through a stub semantic.py, never the real model.
 """
 
 import collections
@@ -64,6 +64,7 @@ DATA = ROOT / "data"
 
 sys.path.insert(0, str(TOOLS))
 import atu  # noqa: E402
+import build_index  # noqa: E402
 import query  # noqa: E402
 
 FAILS = []
@@ -490,14 +491,21 @@ check("`x` and `lg` appear only on talks with an indexed transcript, as 1 and a 
 check("search-meta.json has one record per talks.json talk", len(mtalks) == len(talks),
       f"{len(mtalks)} vs {len(talks)}")
 pairs = (("v", "video_id"), ("t", "title"), ("cs", "conference"), ("c", "conference_name"),
-         ("y", "year"), ("m", "duration_min"), ("s", "speakers"))
+         ("y", "year"), ("m", "duration_min"), ("s", "speakers"), ("g", "category"),
+         ("e", "edition"), ("a", "tags"), ("p", "published_at"), ("u", "conference_site"))
+names = ", ".join(k for k, _ in pairs)
 bad = [(n, k) for n, (mt, t) in enumerate(zip(mtalks, talks), 1)
        for k, src in pairs if mt.get("i") != n or mt.get(k) != t.get(src)]
-check("search-meta.json's i, v, t, cs, c, y, m, s are talks.json's, in its order", not bad,
-      f"first differences (i, key): {bad[:5]}")
+check(f"search-meta.json's i, {names} are talks.json's, in its order", not bad,
+      f"first differences (i, key): {bad[:5]}: index.html shows and filters on these fields")
+bad_d = [t["id"] for mt, t in zip(mtalks, talks)
+         if mt.get("d") != build_index.clip(t.get("description"), build_index.META_DESC_CHARS)]
+check("search-meta.json's `d` is talks.json's description clipped to META_DESC_CHARS", not bad_d,
+      f"{bad_d[:5]}: the page's description line and search would drift from the catalogue")
 bad_l = [t["id"] for mt, t in zip(mtalks, talks)
-         if (mt.get("l") is not None) != (not t.get("youtube_url") and bool(t.get("url")))]
-check("search-meta.json carries `l` exactly for the talks without a YouTube URL", not bad_l, str(bad_l[:5]))
+         if mt.get("l") != (t["url"] if not t.get("youtube_url") and t.get("url") else None)]
+check("search-meta.json carries `l` = talks.json's url exactly for the talks without a YouTube URL",
+      not bad_l, str(bad_l[:5]))
 
 manifest = json.loads((atu.TINDEX / "_manifest.json").read_text(encoding="utf-8"))
 man_read = set(re.findall(r"\bMANIFEST\.([a-z_]+)", html))
