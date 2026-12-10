@@ -127,7 +127,7 @@ session-by-session record with numbers and provenance is
   (seam fragments came back up to 24 s early in 9 of the first 11 talks; the
   11 files were re-sorted offline). HTTP 407/408 are transport failures, not
   misses, and keep a polled job's id; a 202 without a job id is transient,
-  not "no speech".
+  not "no speech", and a rerun does not buy that talk again.
 - `fetch_transcripts.py --retry-misses` no longer rewrites `_misses.json`
   with only the run's own misses: a narrow `-c` retry wiped every other
   conference's recorded misses. The file is now always loaded and written

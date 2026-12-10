@@ -867,6 +867,12 @@ def fetch_supadata_generate(video_id: str, key: str,
     every one of those says it came from generate.
     """
     job = _gen_job_get(video_id)
+    if job == "":
+        # An earlier run's 202 came without a job id: it was charged, and a
+        # new request would buy the talk again. Paying again is a choice.
+        raise TransientError(f"supadata generate: an earlier request was accepted (202) "
+                             f"without a job id and charged; remove {video_id} from "
+                             f"{GEN_JOBS} to pay again")
     if job:
         print(f"   ({video_id}: resuming generate job {job}, nothing charged again)")
         status, data = 202, {"jobId": job}
@@ -877,7 +883,9 @@ def fetch_supadata_generate(video_id: str, key: str,
             _gen_job_try(video_id, job)
         elif status == 202:
             # Accepted (and so counted as charged by _gen_submit) but with no
-            # job to poll: there is no result yet, so no verdict either.
+            # job to poll: there is no result yet, so no verdict either. The
+            # cache keeps an empty id so a rerun does not buy it again.
+            _gen_job_try(video_id, "")
             raise TransientError("supadata generate: accepted (202) without a job id; "
                                  "counted as charged, not resent")
     if status == 202 and job:

@@ -77,7 +77,9 @@ Rules the code enforces (`fetch_supadata_generate`, `select_generate`,
   server timed out waiting for the request) are retried like a 5xx on
   submission and polling and end transient: never a miss, never "job is
   gone" (which would drop the cached job id and pay again). A 202 without a
-  job id is counted as charged and transient, not "no speech".
+  job id is counted as charged and transient, not "no speech", and leaves an
+  empty `jobId` in the job cache: a later run refuses to submit that talk
+  again and names the cache file, so paying twice takes deleting the entry.
 - **Labels:** `source: "supa-gen"`, `auto_generated: true`, `timing: "exact"`
   only when every segment of the list carries a numeric offset ≥ 0 (a JSON
   `false` is not one; a `null` item is dropped); a list with any segment

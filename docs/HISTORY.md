@@ -2005,4 +2005,9 @@ live life"). The route now sorts an exact answer's segments stably by start
 before saving, and the 11 files on disk were sorted the same way offline (no
 refetch, no words dropped; 9 files changed). The same discussion moved HTTP
 407 and 408 to transport failures (never a miss, never a dropped job id) and
-made a 202 without a job id transient instead of "no speech".
+made a 202 without a job id transient instead of "no speech"; round 2
+added that such a 202 leaves an empty job id in the job cache, so a rerun
+refuses to buy that talk again. A few words repeated at chunk seams remain
+in the text (for example "But I love Python" twice in Lattner's talk): they
+are the ASR's output, now at the time they were spoken, and trimming them
+would be editing the transcript (`docs/TODO.md`).

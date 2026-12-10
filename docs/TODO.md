@@ -75,6 +75,12 @@ Current state is `STATE.md`; the rules and the shape of the system are
   again (`GU9msk_eH7w`, now transcribed) and `2DnVMXcOkY4` repeats the AI
   regulation panel `L0ONcTxWybQ`. Decide whether the catalogue should fold
   such duplicates; until then neither is worth buying.
+- **Seam repeats in `supa-gen` transcripts.** Supadata's generate answers
+  repeat a few words at chunk boundaries ("But I love Python. Everybody loves
+  Python." twice in `Wh2nMuEb83o`). Segments are in time order since S8;
+  removing the repeats needs a fuzzy merge that must never drop real speech.
+  Decide whether that edit is worth it. *Paid transcription of eleven
+  caption-less talks*.
 - **Seven hardening findings on the generate route** from the S7 gate review
   are open (all minor): a partial file after a failed write, overlapping runs
   erasing a generate-failed marker, a proxy page at 200, a bare `OSError`
