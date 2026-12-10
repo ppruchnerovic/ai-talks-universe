@@ -153,11 +153,36 @@ for (tool, flag), where in sorted(cited.items()):
           f"{flag} is not in `{tool} --help`: rename it back, or edit {SKILL_REL} "
           f"({', '.join(sorted(where))}) in the same change")
 
-anywhere = set().union(*FLAGS.values())
-prose_flags = set(re.findall(r"(?<![\w-])(--[a-z][a-z-]*)", prose))
-for flag in sorted(prose_flags):
-    check(f"SKILL.md names {flag} and a tool has it", flag in anywhere,
-          f"{flag} is in no --help of {', '.join(CLI)}: rename it back, or edit {SKILL_REL}")
+# Prose flags belong to the tool the section is about, plus any tool the
+# paragraph names; a flag must be in one of those tools' --help, so a rename in
+# query.py is not hidden by fetch_transcripts.py having a flag of that name.
+SECTION_TOOLS = (           # heading prefix -> the tool(s) its prose is about
+    ("## Know what the corpus", {"query.py"}),
+    ("## How to answer", {"query.py"}),
+    ("### 1. Find the talks", {"query.py"}),
+    ("### 2. Read what", {"excerpt.py"}),
+    ("### The optional semantic layer", {"query.py"}),
+    ("### 3. Synthesize", {"excerpt.py"}),
+    ("### What a question should cost", {"query.py", "excerpt.py"}),
+    ("### Fetching what is missing", {"fetch_transcripts.py"}),
+)
+owner, prose_flags = {"query.py"}, {}
+for block in re.split(r"\n\s*\n", prose):
+    head = block.lstrip()
+    for prefix, tools in SECTION_TOOLS:
+        if head.startswith(prefix):
+            owner = tools
+    named = {t for t in CLI if t in block}
+    for flag in re.findall(r"(?<![\w-])(--[a-z][a-z-]*)", block):
+        prose_flags.setdefault(flag, []).append(owner | named)
+headings = re.findall(r"^#{2,3} .*", prose, flags=re.M)
+check("SKILL.md's sections are the ones the flag ownership names",
+      all(any(h.startswith(p) for h in headings) for p, _ in SECTION_TOOLS),
+      f"a heading of {SKILL_REL} changed; update SECTION_TOOLS here")
+for flag, owners in sorted(prose_flags.items()):
+    bad = [sorted(o) for o in owners if not any(flag in FLAGS[t] for t in o)]
+    check(f"SKILL.md names {flag} where its tool has it", not bad,
+          f"{flag} is in no --help of {bad[0] if bad else ''}: rename it back, or edit {SKILL_REL}")
 check("SKILL.md cites flags at all", len(cited) >= 12 and len(prose_flags) >= 30,
       f"{len(cited)} command flags, {len(prose_flags)} prose flags: the parse of {SKILL_REL} broke")
 
@@ -198,7 +223,8 @@ def pick_fixture(talks: list[dict]) -> list[dict]:
             picked += [x for x in talks if key(x) == dup]
             continue
         if not info:
-            if bare < 1 and t.get("topics"):
+            said = " ".join([t["title"], t["description"], *t["tags"], *t["speakers"]]).lower()
+            if bare < 1 and t.get("topics") and "agent" not in said and seen[key(t)] == 1:
                 picked.append(t)
                 bare += 1
             continue
@@ -225,7 +251,8 @@ def pick_fixture(talks: list[dict]) -> list[dict]:
 
 
 PRELUDE = (
-    "import pathlib, runpy, sys; sys.path.insert(0, '.'); import atu; "
+    "import os, pathlib, runpy, sys; sys.path.insert(0, '.'); "
+    "os.environ['CONTRACT_STUB'] and sys.path.insert(0, os.environ['CONTRACT_STUB']); import atu; "
     "r = pathlib.Path(sys.argv[1]); atu.DATA = r; atu.TALKS_JSON = r / 'talks.json'; "
     "atu.TRANSCRIPTS = r / 'transcripts'; atu.TALKS_DB = r / 'talks.db'; "
     "atu.SEARCH_META = r / 'search-meta.json'; atu.TINDEX = r / 'tindex'; "
@@ -235,8 +262,9 @@ PRELUDE = (
 )
 
 
-def run(tmp: pathlib.Path, script: str, *args: str) -> tuple[int, str, str]:
-    env = {**os.environ, "NO_COLOR": "1", "PYTHONHASHSEED": "0"}
+def run(tmp: pathlib.Path, script: str, *args: str, stub: pathlib.Path | None = None):
+    """(rc, stdout, stderr) of a tool run on the fixture; `stub` goes first on sys.path."""
+    env = {**os.environ, "NO_COLOR": "1", "PYTHONHASHSEED": "0", "CONTRACT_STUB": str(stub or "")}
     r = subprocess.run([sys.executable, "-c", PRELUDE, str(tmp), script, *args],
                        cwd=TOOLS, env=env, capture_output=True, text=True)
     return r.returncode, r.stdout, r.stderr
@@ -268,6 +296,8 @@ with tempfile.TemporaryDirectory() as tmp_s:
 
     exact = [t for t in fixture if (transcript_info(t["id"]) or {}).get("timing") == "exact"]
     est = next(t for t in fixture if (transcript_info(t["id"]) or {}).get("timing") == "estimated")
+    bare = next(t for t in fixture if not transcript_info(t["id"]) and title_key(t) not in
+                {title_key(x) for x in fixture if x is not t})
     dup = [t for t in fixture if sum(title_key(x) == title_key(t) for x in fixture) > 1]
 
     # query.py, text: the hit block the skill describes.
@@ -275,8 +305,10 @@ with tempfile.TemporaryDirectory() as tmp_s:
     check("query.py runs on the fixture", rc == 0, err[-400:])
     for needle in ("· transcript", "· match: ", "topics: ", "&t="):
         says("query.py text", out, needle, "query.py's hit block")
-    rc, out2, _ = run(tmp, "query.py", "--no-semantic", "--transcript", "-n", "50")
-    says("query.py re-upload", out2, "(also: ", "query.py's collapse_dupes")
+    if dup:   # the picker has already failed when there is none
+        rc, out2, _ = run(tmp, "query.py", "--no-semantic", "-n", "50", "--conference",
+                          dup[0]["conference"])
+        says("query.py re-upload", out2, "(also: ", "query.py's collapse_dupes")
     rc, out2, err2 = run(tmp, "query.py", "agents", "--no-semantic", "--conference",
                          est["conference"])
     says("query.py estimated timing", out2, "~", "fmt_ts() for an estimated transcript")
@@ -296,10 +328,27 @@ with tempfile.TemporaryDirectory() as tmp_s:
     check("query.py --stats runs", rc == 0, err[-400:])
     for needle in ("year", "conference", "topic", "transcript"):
         says("query.py --stats", out.lower(), needle, "query.py --stats")
-    qsrc = (TOOLS / "query.py").read_text(encoding="utf-8")
-    for needle in ("(semantic match: none of the query's words, near it in meaning)",
-                   "semantic layer on: "):
-        says("query.py source (semantic layer)", qsrc, needle, "query.py")
+    # The layer is optional and absent in CI, so a stub stands in for
+    # semantic.py: it "finds" the untranscribed fixture talk, which says
+    # nothing about agents, so the hit is the vectors' alone.
+    stub = tmp / "stub"
+    stub.mkdir()
+    (stub / "semantic.py").write_text(
+        "def why_unavailable(): return None\n"
+        "def has_chunks(): return False\n"
+        f"def search_talks(text, k, pool=None): return [({bare['id']!r}, 0.5)]\n"
+        "def fuse_rrf(a, b):\n"
+        "    s = {}\n"
+        "    for lst in (a, b):\n"
+        "        for r, x in enumerate(lst, 1): s[x] = s.get(x, 0) + 1 / (60 + r)\n"
+        "    return sorted(s.items(), key=lambda kv: -kv[1])\n", encoding="utf-8")
+    rc, out, err = run(tmp, "query.py", "agents", "-n", "50", "--semantic", stub=stub)
+    check("query.py runs with a (stub) semantic layer", rc == 0, err[-400:])
+    says("query.py semantic-only hit", out,
+         "(semantic match: none of the query's words, near it in meaning)", "query.py's render()")
+    check("query.py: stderr `semantic layer on: 1 talks found by meaning alone`",
+          bool(re.search(r"semantic layer on: 1 talks? found by meaning alone", err)),
+          f"{SKILL_REL}: it says on stderr how many it added that way; got {err[-300:]!r}")
     fsrc = (TOOLS / "fetch_transcripts.py").read_text(encoding="utf-8")
     says("fetch_transcripts.py source", fsrc, "--retry-after will not resume", "fetch_transcripts.py")
 
@@ -337,8 +386,9 @@ with tempfile.TemporaryDirectory() as tmp_s:
           bool(brief) and not any("tags" in h or "channel" in h for h in brief),
           f"{SKILL_REL} says --brief is about a fifth of --json's bytes")
     rc, out, err = run(tmp, "query.py", "agents", "--ids", "--no-semantic")
+    lines = out.splitlines()
     check("query.py --ids prints one fixture id a line",
-          bool(out.split()) and set(out.split()) <= {t["id"] for t in fixture}, out[:200])
+          bool(lines) and all(ln in {t["id"] for t in fixture} for ln in lines), out[:200])
 
     # excerpt.py: the passages, the notes, the coverage line, the views.
     ids = [t["id"] for t in exact[:2]]
@@ -370,14 +420,18 @@ with tempfile.TemporaryDirectory() as tmp_s:
           f"{md}: {err[-200:]}")
     rc, out, err = run(tmp, "excerpt.py", exact[0]["url"], "-q", "agents", "-n", "1")
     check("excerpt.py takes a YouTube URL", rc == 0 and "&t=" in out, err[-200:])
-    rc, out, err = run(tmp, "excerpt.py", *ids, "-q", "agents", "--json")
-    try:
-        ex = json.loads(out)
-    except ValueError:
-        ex = None
-    check("excerpt.py --json is a list, one object a talk",
-          isinstance(ex, list) and len(ex) == len(ids) and all(isinstance(x, dict) for x in ex),
-          out[:200])
+    for view, mode, payload in (((), "passages", "passages"), (("--quotes",), "quotes", "quotes"),
+                                (("--outline",), "outline", "outline")):
+        rc, out, err = run(tmp, "excerpt.py", "-q", "agents", "--json", *view, *ids)
+        try:
+            ex = json.loads(out)
+        except ValueError:
+            ex = None
+        ok = (isinstance(ex, list) and sorted(x.get("id") for x in ex if isinstance(x, dict)) == sorted(ids)
+              and all(x.get("mode") == mode and x.get(payload) and "notes" in x for x in ex))
+        check(f"excerpt.py --json {' '.join(view) or '(passages)'}: one object a talk, "
+              f"its id, mode {mode!r} and a non-empty {payload!r}", ok,
+              f"{SKILL_REL} sends the model to --json for these; got {out[:200]!r}")
 
 
 # ── index.html ↔ search-meta.json ↔ tindex/ ↔ talks.json ─────────────────────
@@ -401,6 +455,18 @@ check("search-meta.json has the `topics` list index.html maps `k` through",
       isinstance(meta.get("topics"), list) and all(
           0 <= i < len(meta["topics"]) for t in mtalks for i in t.get("k", [])))
 
+ALWAYS = ("i", "v", "t", "d", "s", "c", "cs", "g", "e", "y", "m", "a", "p", "u", "w")
+for k in ALWAYS:
+    lacking = [t.get("v") for t in mtalks if k not in t]
+    check(f"every search-meta.json record has {k!r}", not lacking,
+          f"{len(lacking)} lack it, e.g. {lacking[:3]}: index.html reads it on every talk")
+bad_k = [t["id"] for mt, t in zip(mtalks, talks)
+         if [meta["topics"][i] for i in mt.get("k", [])] != (t.get("topics") or [])]
+check("search-meta.json's `k` is talks.json's topics, omitted when none", not bad_k, str(bad_k[:5]))
+bad_x = [t["v"] for t in mtalks if ("x" in t and (t["x"] != 1 or not t["w"] > 0))
+         or ("lg" in t and (not t["w"] > 0 or not isinstance(t["lg"], str) or t["lg"] == "en"))]
+check("`x` and `lg` appear only on talks with an indexed transcript, as 1 and a non-English code",
+      not bad_x, str(bad_x[:5]))
 check("search-meta.json has one record per talks.json talk", len(mtalks) == len(talks),
       f"{len(mtalks)} vs {len(talks)}")
 pairs = (("v", "video_id"), ("t", "title"), ("cs", "conference"), ("c", "conference_name"),
@@ -414,9 +480,19 @@ bad_l = [t["id"] for mt, t in zip(mtalks, talks)
 check("search-meta.json carries `l` exactly for the talks without a YouTube URL", not bad_l, str(bad_l[:5]))
 
 manifest = json.loads((atu.TINDEX / "_manifest.json").read_text(encoding="utf-8"))
-for k in sorted(set(re.findall(r"\bMANIFEST\.([a-z_]+)", html))):
+man_read = set(re.findall(r"\bMANIFEST\.([a-z_]+)", html))
+for inner in re.findall(r"\{([^{}]*)\}\s*=\s*MANIFEST\b", html):
+    man_read |= {part.split(":")[0].strip() for part in inner.split(",") if part.strip()}
+check("index.html's manifest reads were found", {"shards", "doc_len", "avg_doc_len"} <= man_read,
+      str(sorted(man_read)))
+for k in sorted(man_read):
     check(f"tindex/_manifest.json has {k!r}, which index.html reads", k in manifest,
           "build_index.py no longer writes it into the manifest")
+check("the manifest's avg_doc_len is a positive number and n_docs counts doc_len",
+      isinstance(manifest.get("avg_doc_len"), (int, float)) and manifest["avg_doc_len"] > 0
+      and manifest.get("n_docs") == len(manifest.get("doc_len", {})),
+      f"avg_doc_len {manifest.get('avg_doc_len')!r}, n_docs {manifest.get('n_docs')!r}: "
+      "index.html divides by avg_doc_len")
 files = {p.stem for p in atu.TINDEX.glob("*.json")} - {"_manifest"}
 check("tindex/_manifest.json lists exactly the shard files", set(manifest["shards"]) == files,
       f"listed only: {sorted(set(manifest['shards']) - files)[:5]}, "
@@ -431,15 +507,39 @@ missing_tr = [t["v"] for t in mtalks if t.get("w", 0) > 0
 check("every talk with `w` > 0 has data/transcripts/<v>.json, which index.html fetches",
       not missing_tr, str(missing_tr[:5]))
 
-entry_keys, bad_ids, n_max = set(), [], len(mtalks)
+def entry_problem(e: dict) -> str | None:
+    """What is wrong with one shard entry's shape, as index.html reads it."""
+    num = (int, float)
+    if not (e.get("p") or e.get("d")):
+        return "neither transcript postings `p` nor description postings `d`"
+    if "p" in e:
+        if not isinstance(e.get("f"), num):
+            return "transcript postings `p` without a numeric idf `f` (the score becomes NaN)"
+        if not all(isinstance(r, list) and len(r) == 3 and isinstance(r[0], int)
+                   and isinstance(r[1], int) and isinstance(r[2], str) for r in e["p"]):
+            return "a `p` row that is not [talk i, tf, positions]"
+    if "d" in e and not all(isinstance(r, list) and len(r) == 2 and all(isinstance(x, int) for x in r)
+                            for r in e["d"]):
+        return "a `d` row that is not [talk i, tf]"
+    if "m" in e and not isinstance(e["m"], int):
+        return "a non-integer `m`"
+    return None
+
+
+entry_keys, bad_ids, bad_shape, n_max = set(), [], [], len(mtalks)
 for p in sorted(atu.TINDEX.glob("*.json")):
     if p.name == "_manifest.json":
         continue
     for term, e in json.loads(p.read_text(encoding="utf-8")).items():
         entry_keys |= set(e)
+        why = entry_problem(e)
+        if why:
+            bad_shape.append((p.stem, term, why))
+            continue
         for row in e.get("p", []) + e.get("d", []):
             if not 1 <= row[0] <= n_max:
                 bad_ids.append((p.stem, term, row[0]))
+check("every shard entry has the shape index.html scores", not bad_shape, str(bad_shape[:3]))
 check("every shard posting names a search-meta.json talk `i`", not bad_ids, str(bad_ids[:5]))
 for k in sorted(entry_keys):
     check(f"shard entry key {k!r} is read by index.html",
@@ -450,19 +550,25 @@ for k in sorted(entry_keys):
 # ── assemble_site.sh copies what exists, and what the page fetches ──────────
 
 sh = ASSEMBLE.read_text(encoding="utf-8")
-copied = []
+copied, published = [], []   # sources under the repo; where each lands under $out
 for line in sh.splitlines():
     if not re.match(r"\s*cp\b", line):
         continue
     words = [w for w in shlex.split(line, comments=True)[1:] if not w.startswith("-")]
-    copied += [w.replace("$root/", "") for w in words[:-1]]
+    srcs, dest = [w.replace("$root/", "") for w in words[:-1]], words[-1]
+    check(f"assemble_site.sh copies into $out: {line.strip()}", dest.startswith("$out"), dest)
+    dest = dest.replace("$out", "").strip("/") if dest.startswith("$out") else dest
+    into_dir = words[-1].endswith("/") or len(srcs) > 1
+    copied += srcs
+    published += [(f"{dest}/{pathlib.PurePath(s).name}" if into_dir else dest).strip("/")
+                  for s in srcs]
 check("assemble_site.sh copies something", len(copied) >= 5, str(copied))
 for rel in copied:
     check(f"assemble_site.sh copies {rel}, which exists", (ROOT / rel).exists(),
           "a missing source makes the deploy fail under set -e")
 fetched = set(re.findall(r"fetch\(\s*[`'\"]([^`'\"$]+)", html))
 for path in sorted(fetched):
-    covered = any(path == c or path.startswith(c.rstrip("/") + "/") for c in copied)
+    covered = any(path == c or path.startswith(c + "/") for c in published)
     check(f"index.html fetches {path} and assemble_site.sh copies it", covered,
           "the published site would 404 where the local checkout works")
 check("index.html's fetch paths were found", len(fetched) >= 3, str(sorted(fetched)))
