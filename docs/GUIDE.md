@@ -249,6 +249,7 @@ together can ask either.
     ├── query.py                   ranked search from the terminal
     ├── excerpt.py                 the passages of a talk that answer a question
     ├── check_registry.py          conferences.json vs ai-conferences.md
+    ├── verify.py                  every offline check in order; what CI and the refresh run
     ├── refresh_report.py          field coverage before vs after a refresh, 2026 gaps by conference
     ├── test_refresh_report.py     offline checks for the coverage table
     ├── agenda.py                  a conference agenda -> speakers in seeds/ (exact-title match)
@@ -923,6 +924,10 @@ cd tools && python3 test_refresh_report.py        # ~0.1s, no corpus
 cd tools && python3 test_agenda.py                # ~0.1s, fixtures only, no network
 cd tools && python3 test_build_index.py           # ~0.5s; a four-talk corpus in a temp dir
 ```
+
+`python3 tools/verify.py` runs all of them by glob, with the linter, the
+registry and spec-map checks, the doc numbers and a rebuild that must leave
+the tree clean; it is what CI (`--ci`) and the daily refresh run.
 
 `test_query.py` holds the OR chains the skill recommends, the ids that once
 cut short at a hyphen, the column filters that used to be split at the colon,

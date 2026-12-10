@@ -9,6 +9,15 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- `tools/verify.py`: one command for every offline check, in order and
+  stopping at the first failure: `ruff`, `check_registry.py`,
+  `check_specs.py`, every `tools/test_*.py` by glob, a `talks.db`
+  determinism check on a fixture, `refresh_docs.py --check`, and on a clean
+  tree a rebuild that must leave `git status` empty (it catches hand edits to
+  `talks.json` and `talks/`, and a nondeterministic build). Each failure
+  prints the rule and why. `tests.yml` runs `verify.py --ci` (no `talks.db`)
+  instead of its own step list, and `refresh_local.sh` runs `verify.py`
+  instead of its suite loop.
 - `build_index.py --no-sqlite`: builds only the browser half,
   `search-meta.json` and `tindex/`, byte-identical to a full build's, and no
   `talks.db`; a `talks.db` already in the output directory is deleted, since

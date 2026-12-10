@@ -116,6 +116,6 @@ required to read every architecture diagram for an unrelated task.
 Run `python3 tools/check_specs.py` after map edits and check relative links
 and diagram syntax. That guard verifies mapped paths and tool coverage; it
 does not prove diagrams match runtime behavior. Follow
-[publishing.md — Verifying a change](publishing.md#verifying-a-change--ordered)
+[publishing.md — Verifying a change](publishing.md#verifying-a-change)
 for the checks appropriate to an implementation change. Documentation-only
 routing changes do not require regenerating the corpus or indexes.

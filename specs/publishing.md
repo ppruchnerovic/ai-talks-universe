@@ -31,8 +31,8 @@ Responsible for:
   → `sync_catalog.py` → `build_index.py` → `refresh_docs.py` (rewrites the
   corpus counts in `README.md`, `docs/GUIDE.md` and `docs/STATE.md`)
   → `refresh_report.py -o logs/…` (rc 2 aborts; the per-conference gap table
-  at its end never changes rc) → the eleven offline suites (the same as
-  `tests.yml`) → commit on `refresh-YYYY-MM-DD`, push, `gh pr create` with the
+  at its end never changes rc) → `verify.py` (the checks `tests.yml` runs; its
+  rebuild step skips itself on the refresh's dirty tree) → commit on `refresh-YYYY-MM-DD`, push, `gh pr create` with the
   report as body; commit and PR title are
   `chore(refresh): refresh the catalogue YYYY-MM-DD`. **Never** commits to `main`; merging the PR is the gate and triggers
   `pages.yml`. On abort it restores tracked files and deletes untracked ones
@@ -49,9 +49,10 @@ Responsible for:
   `--dry-run` prints the plan. The former `kb-refresh.yml` (a weekly Actions
   run that could enumerate but never enrich or fetch) was removed on
   2026-09-11; its design notes are in "The refresh branch" below.
-- `tests.yml` — every push to `main` and every pull request: `ruff check .`
-  (Pyflakes only, configured in `pyproject.toml`), `check_registry.py`, then
-  the eleven offline suites in one chain (the refresh above runs the same eleven). No network, no `talks.db`; the
+- `tests.yml` — every push to `main` and every pull request:
+  `python3 tools/verify.py --ci` (ruff, Pyflakes only, configured in
+  `pyproject.toml`; `check_registry.py`; the spec map; every `tools/test_*.py`;
+  the doc numbers; a `--no-sqlite` rebuild that must leave the tree clean). No network, no `talks.db`; the
   browser suites are not run here. This is the badge at the top of `README.md`.
 - The open-source set at the root: `LICENSE` (MIT, code), `DATA-NOTICE.md`
   (CC BY 4.0 for the curated data, no claim over transcripts, takedown
@@ -182,39 +183,9 @@ non-login (tool-driven) shell does not read it, and the tools degrade
 from `~/.config/ai-talks-universe/env` instead; `install_refresh_timer.sh`
 creates that file empty.
 
-### Verifying a change — ordered
+### Verifying a change
 
-1. `cd tools && python3 check_registry.py` — instant; fails if
-   `conferences.json` and `ai-conferences.md` drift.
-   `python3 tools/check_specs.py` — instant; fails if the spec map names a
-   path that is gone, or a script in `tools/` that no spec names.
-2. Offline suites, in one chain so a failure stops the run:
-   `python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && python3 test_stem.py && python3 test_fetch_transcripts.py && python3 test_refresh_report.py && python3 test_agenda.py && python3 test_build_index.py`
-   (all ~0.1–1 s except `test_stem.py` ~6 s, which reads the corpus and runs
-   node; `test_semantic.py` skips its end-to-end block when the layer is absent).
-   `docs/STATE.md`'s block omits `test_semantic.py`; `docs/GUIDE.md` includes it. Run it.
-3. If the corpus or the index changed, prove idempotence: run
-   `python3 sync_catalog.py && python3 build_index.py` **twice** and confirm
-   `git status --porcelain` is empty after the second run. Both must be
-   byte-identical run to run (`build_index.py` iterates shard terms sorted for
-   exactly this reason; a set-ordered build broke it silently once).
-4. The first `query.py`/`excerpt.py` call after a corpus change rebuilds
-   `talks.db` (~48 s, says so on stderr). That is `atu.db_stale()` working, not
-   a fault; do not "fix" it.
-5. `cd tools/uitest && node run.js` — nine suites, ~4 min. Read the **skip
-   count** as well as failures: fixtures the corpus lacks skip rather than fail,
-   so a green run with skips is weak evidence. The current check count is the
-   one in `docs/STATE.md`'s state table; trust `run.js`'s own tally over any prose.
-   `ranking` skips its CLI half without
-   `talks.db`. `navigation` runs `assemble_site.sh` itself, so a path the page
-   needs that the script forgets fails here.
-6. After a deploy: `KB_URL=https://ppruchnerovic.github.io/ai-talks-universe/ node run.js load moments`
-   against production, and read the `du` lines in the `pages.yml` log — the
-   only size report there is, since `build_index.py`'s 6 MiB trigger watches
-   `search-meta.json`, not the site. Pages ceiling is 1 GB; site is ~250 MB and
-   grows ~62 KB per transcript.
-7. If you changed what `index.html` fetches, change `assemble_site.sh` in the
-   same commit. Nothing else publishes it.
+`python3 tools/verify.py`
 
 ### The refresh branch
 
@@ -290,7 +261,7 @@ flowchart TD
     CH -- no --> END["nothing to propose"]
     CH -- yes --> REP["refresh_report.py: field coverage vs HEAD"]
     REP -- regression or error --> ABORT["abort; preserve purchased transcripts"]
-    REP -- pass --> TEST["eleven offline suites"]
+    REP -- pass --> TEST["verify.py"]
     TEST -- fail --> ABORT
     TEST -- pass --> PR["commit and push refresh-YYYY-MM-DD; open or update PR"]
     PR --> HUMAN{"human review"}

@@ -69,28 +69,28 @@ If the recordings are unlisted on YouTube, enumeration cannot see them; read
 
 ## Verifying a change
 
-In this order. A failure at one step stops the run.
-
-1. `cd tools && python3 check_registry.py`
-2. The offline suites, all under a few seconds except `test_stem.py`:
-
-   ```bash
-   python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && \
-   python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && \
-   python3 test_fetch_transcripts.py && python3 test_refresh_report.py && \
-   python3 test_agenda.py && python3 test_build_index.py && \
-   python3 test_stem.py
-   ```
-
-   CI runs these on every pull request, plus `ruff check`.
-3. If the corpus or the index changed, prove idempotence: run
-   `python3 sync_catalog.py && python3 build_index.py` twice and confirm
-   `git status --porcelain` is empty after the second run.
-4. If you touched `index.html`, `build_index.py` or the site assembly:
+1. Commit, then run `python3 tools/verify.py`. In this order, stopping at the
+   first failure: `ruff check .`, `check_registry.py`, `check_specs.py`, every
+   `tools/test_*.py` (found by glob, so a new suite needs no list), a
+   `talks.db` determinism check on a four-talk fixture, `refresh_docs.py
+   --check`, and, on a clean tree only, `sync_catalog.py` and
+   `build_index.py` once each, after which `git status --porcelain` must be
+   empty: that catches a hand edit to `data/talks.json` or `talks/` and a
+   build that is not byte-identical run to run. Each failure prints the rule
+   it enforces and why. CI runs `verify.py --ci`, which never builds
+   `talks.db`. The first `query.py` call after a corpus change rebuilds
+   `talks.db` (about 48 s, said on stderr): that is `atu.db_stale()` working,
+   not a fault.
+2. If you touched `index.html`, `build_index.py` or the site assembly:
    `cd tools/uitest && node run.js`. About four minutes. Read the skip count
-   as well as the failures.
-5. If you changed what `index.html` fetches, change `tools/assemble_site.sh`
-   in the same commit. Nothing else publishes it.
+   as well as the failures: a check whose fixture the corpus lacks skips
+   rather than fails. `ranking` skips its CLI half without `talks.db`.
+3. If you changed what `index.html` fetches, change `tools/assemble_site.sh`
+   in the same commit. Nothing else publishes it; the `navigation` suite runs
+   it, so a path it forgets fails there.
+4. After a deploy: `KB_URL=https://ppruchnerovic.github.io/ai-talks-universe/ node run.js load moments`
+   in `tools/uitest`, and read the `du` lines in the `pages.yml` log, the only
+   size report for the site (GitHub Pages' ceiling is 1 GB).
 
 The pull request template repeats this list as checkboxes.
 

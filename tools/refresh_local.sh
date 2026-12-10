@@ -47,7 +47,7 @@
 #      enumeration signature) aborts the run and resets the tree. The same
 #      report ends with the per-conference coverage table for this year's
 #      talks (no speakers, no transcript and why); that part only informs
-#   7. the offline test suites (the same eleven as tests.yml)
+#   7. tools/verify.py, the checks CI runs (every tools/test_*.py by glob)
 #   8. commit to refresh-YYYY-MM-DD, push, open a pull request with the
 #      report as its body; commit and PR title are
 #      "chore(refresh): refresh the catalogue YYYY-MM-DD". Merging is the human gate; it triggers pages.yml.
@@ -225,13 +225,10 @@ case "$rc" in
   *) abort "refresh_report.py (exit $rc)" ;;
 esac
 
-# ---- 7. tests ---------------------------------------------------------------
-for t in test_query test_excerpt test_infoq test_speakers test_topics \
-         test_semantic test_fetch_transcripts test_refresh_report test_agenda \
-         test_build_index test_stem; do
-  run python3 "$t.py" >/dev/null || abort "$t.py"
-done
-echo "+ offline suites: all passed"
+# ---- 7. verify --------------------------------------------------------------
+# The same checks as CI (lint, registry, doc map, every test_*.py by glob, the
+# doc numbers). Its rebuild step skips itself: the tree is dirty by now.
+run python3 verify.py || abort "verify.py"
 
 # ---- 8. branch, push, pull request ------------------------------------------
 cd "$ROOT"
