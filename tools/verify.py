@@ -59,6 +59,7 @@ import io
 import os
 import pathlib
 import shutil
+import sqlite3
 import subprocess
 import sys
 import tempfile
@@ -190,7 +191,8 @@ def doc_numbers(ctx) -> str | None:
     A stale or missing talks.db would make refresh_docs rebuild it, and that
     rewrites the tracked browser index before the rebuild step looks at it.
     So the numbers come from corpus_stats(); with a current talks.db (never
-    under --ci) the real refresh_docs.py --check runs too, and both must agree.
+    under --ci) refresh_docs's check also runs on it, opened read-only, and
+    the two counts must agree.
     """
     sys.path.insert(0, str(TOOLS))
     import atu
@@ -208,8 +210,20 @@ def doc_numbers(ctx) -> str | None:
     why = atu.db_stale()
     if why:
         return f"talks.db not compared ({why}); counted from the corpus files"
-    run([sys.executable, "refresh_docs.py", "--check"])
-    db = refresh_docs.numbers()
+    # Read-only, and not through atu.connect(): that re-checks staleness and
+    # would rebuild talks.db (and the tracked browser index) if a transcript
+    # landed since the check above.
+    real_connect = atu.connect
+    atu.connect = lambda: sqlite3.connect(f"file:{atu.TALKS_DB}?mode=ro", uri=True)
+    try:
+        with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
+            rc = refresh_docs.main(["--check"])
+            db = refresh_docs.numbers()
+    finally:
+        atu.connect = real_connect
+    if rc:
+        raise Fail(f"refresh_docs.py --check (numbers from talks.db) exited {rc}\n"
+                   + buf.getvalue())
     if db != ours:
         diff = {k: (db[k], ours.get(k)) for k in db if db[k] != ours.get(k)}
         raise Fail(f"talks.db and the corpus files count differently "
@@ -274,9 +288,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--ci", action="store_true",
                     help="never build talks.db: --no-sqlite rebuild, doc numbers counted from the corpus files")
     args = ap.parse_args(argv)
-    args.clean_at_start = not run(["git", "status", "--porcelain"], cwd=ROOT)
 
-    for name, fn, rule, why in steps():
+    def at_start(ctx) -> None:
+        ctx.clean_at_start = not run(["git", "status", "--porcelain"], cwd=ROOT)
+
+    start = ("git status", at_start, "verify.py runs in a git checkout it can read",
+             "the rebuild step decides what changed from `git status`; without it nothing can be compared")
+    for name, fn, rule, why in [start, *steps()]:
         t0 = time.monotonic()
         try:
             note = fn(args)
