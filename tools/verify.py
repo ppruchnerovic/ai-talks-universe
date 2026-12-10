@@ -26,15 +26,20 @@ Invariants:
       list kept by hand in two places drifted (refresh_local.sh missed one).
     - --ci never builds talks.db (D5 of plans/retire-specs.goal.md): it takes
       half a minute and CI does not need it. The rebuild uses
-      build_index.py --no-sqlite, the doc numbers are read from
-      search-meta.json, and talks.db determinism is proven on a four-talk
-      fixture instead. Locally both readings of the numbers are compared, so
-      the CI shortcut cannot drift from `query.py --stats`.
-    - The rebuild runs on a clean tree only. On a dirty tree it is skipped and
-      says so: a diff there would mix the build's changes with yours.
+      build_index.py --no-sqlite, the doc numbers are counted from talks.json
+      and the transcripts with build_index's own has-a-transcript rule, and
+      talks.db determinism is proven on a fixture instead, where the same
+      count is checked against query.py --stats. Locally, with a current
+      talks.db, both counts are compared on the real corpus too.
+    - Nothing before the rebuild writes a tracked file: the doc-number check
+      never lets refresh_docs rebuild a stale talks.db into data/ (that
+      rewrites the browser index). Cleanliness is read once, at the start.
+    - The rebuild runs only if the tree was clean at the start. Otherwise it
+      is skipped and says so: a diff would mix the build's changes with yours.
 
 Couplings: tools/refresh_docs.py (numbers(), main(), its RULES), tools/query.py
-    stats() (the CI stand-in returns the keys numbers() reads),
+    stats() (corpus_stats returns the keys numbers() reads),
+    tools/build_index.py indexed_transcript() (the has-a-transcript rule),
     tools/test_build_index.py (write_corpus, the fixture corpus), the FULL and
     IDEM commands in plans/retire-specs.goal.md, .github/workflows/tests.yml
     (installs ruff, calls --ci), tools/refresh_local.sh (step 7).
@@ -51,7 +56,6 @@ import collections
 import contextlib
 import glob
 import io
-import json
 import os
 import pathlib
 import shutil
@@ -59,6 +63,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import traceback
 
 TOOLS = pathlib.Path(__file__).resolve().parent
 ROOT = TOOLS.parent
@@ -80,7 +85,7 @@ def run(cmd: list[str], cwd: pathlib.Path = TOOLS, env: dict | None = None) -> s
 
 # ── the steps ────────────────────────────────────────────────────────────────
 
-def ruff(_ci: bool) -> None:
+def ruff(_ctx) -> None:
     exe = shutil.which("ruff")
     if not exe:
         raise Fail("ruff is not on PATH: pip install ruff (CI and the refresh timer have it)")
@@ -88,92 +93,138 @@ def ruff(_ci: bool) -> None:
 
 
 def script(name: str, *args: str):
-    def step(_ci: bool) -> None:
+    def step(_ctx) -> None:
         run([sys.executable, name, *args])
     return step
 
 
-def fixture_db(_ci: bool) -> None:
-    """Build talks.db twice from the test_build_index corpus, under two hash seeds."""
-    sys.path.insert(0, str(TOOLS))
-    import test_build_index as tb
+def corpus_stats(_con=None) -> dict:
+    """query.stats() as far as refresh_docs.numbers() reads it, without talks.db.
 
-    with tempfile.TemporaryDirectory() as tmp:
-        tmp = pathlib.Path(tmp)
-        tb.write_corpus(tmp / "in")
-        dbs = []
-        for seed in ("1", "2"):
-            out = tmp / f"out{seed}"
-            code = (
-                "import pathlib, sys; sys.path.insert(0, '.'); import atu; "
-                f"atu.TALKS_JSON = pathlib.Path({str(tmp / 'in' / 'talks.json')!r}); "
-                f"atu.TRANSCRIPTS = pathlib.Path({str(tmp / 'in' / 'transcripts')!r}); "
-                "import build_index; build_index.main(sys.argv[1:])"
-            )
-            run([sys.executable, "-c", code, "-o", str(out), "-q"],
-                env={"PYTHONHASHSEED": seed})
-            dbs.append((out / "talks.db").read_bytes())
-        if dbs[0] != dbs[1]:
-            raise Fail(f"two builds of the same four talks gave talks.db files of "
-                       f"{len(dbs[0])} and {len(dbs[1])} bytes that differ")
-
-
-def meta_stats(_con=None) -> dict:
-    """query.stats() as far as refresh_docs.numbers() reads it, from search-meta.json."""
+    Counted from talks.json and the transcript files with build_index's own
+    rule for "has a transcript" (indexed_transcript), which is what talks.db's
+    has_transcript column stores.
+    """
     import atu
+    import build_index
 
-    meta = json.loads(atu.SEARCH_META.read_text(encoding="utf-8"))["talks"]
     years = collections.defaultdict(lambda: {"talks": 0, "transcripts": 0})
-    for m in meta:
-        years[m["y"]]["talks"] += 1
-        years[m["y"]]["transcripts"] += 1 if m["w"] else 0
-    return {"talks": len(meta), "transcripts": sum(1 for m in meta if m["w"]),
-            "conferences": len({m["cs"] for m in meta}),
-            "years": [{"year": y, **v} for y, v in years.items()]}
+    confs, n, n_tr = set(), 0, 0
+    for t in atu.load_talks():
+        has = 1 if build_index.indexed_transcript(t["id"], t["duration_min"])[0] else 0
+        n, n_tr = n + 1, n_tr + has
+        confs.add(t["conference"])
+        years[t["year"]]["talks"] += 1
+        years[t["year"]]["transcripts"] += has
+    return {"talks": n, "transcripts": n_tr, "conferences": len(confs),
+            "years": sorted(({"year": y, **v} for y, v in years.items()),
+                            key=lambda y: (y["year"] is None, -(y["year"] or 0)))}
 
 
 @contextlib.contextmanager
-def numbers_from_meta():
-    """Point refresh_docs at search-meta.json instead of talks.db, then restore."""
+def numbers_without_db():
+    """Point refresh_docs at corpus_stats() instead of talks.db, then restore."""
     import atu
     import query
 
     saved = atu.connect, query.stats
-    atu.connect, query.stats = (lambda: None), meta_stats
+    atu.connect, query.stats = (lambda: None), corpus_stats
     try:
         yield
     finally:
         atu.connect, query.stats = saved
 
 
-def doc_numbers(ci: bool) -> None:
+# Run in a fresh interpreter with atu's paths pointed at a fixture corpus.
+FIXTURE_PRELUDE = (
+    "import pathlib, sys; sys.path.insert(0, '.'); import atu; "
+    "atu.TALKS_JSON = pathlib.Path(sys.argv[1]) / 'talks.json'; "
+    "atu.TRANSCRIPTS = pathlib.Path(sys.argv[1]) / 'transcripts'; "
+)
+FIXTURE_BUILD = FIXTURE_PRELUDE + "import build_index; build_index.main(sys.argv[2:])"
+FIXTURE_STATS = FIXTURE_PRELUDE + (
+    "import json, sqlite3, query, verify; "
+    "db = query.stats(sqlite3.connect(sys.argv[2])); ours = verify.corpus_stats(); "
+    "keys = ('talks', 'transcripts', 'conferences', 'years'); "
+    "a, b = ({k: d[k] for k in keys} for d in (db, ours)); "
+    "a == b or sys.exit('talks.db ' + json.dumps(a) + '\\nverify   ' + json.dumps(b))"
+)
+
+
+def fixture_db(_ctx) -> None:
+    """Build talks.db twice from a fixture under two hash seeds; count it both ways.
+
+    The corpus is test_build_index's four talks plus one transcript with no
+    word_count, the case where the browser's `w` and talks.db disagree.
+    """
     sys.path.insert(0, str(TOOLS))
+    import atu
+    import test_build_index as tb
+
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp)
+        corpus = tmp / "in"
+        tb.write_corpus(corpus)
+        extra = tb.transcript("ccccccccccc", tb.SPOKEN * 10)
+        del extra["word_count"]
+        atu.write_json(corpus / "transcripts" / "ccccccccccc.json", extra)
+        dbs = []
+        for seed in ("1", "2"):
+            out = tmp / f"out{seed}"
+            run([sys.executable, "-c", FIXTURE_BUILD, str(corpus), "-o", str(out), "-q"],
+                env={"PYTHONHASHSEED": seed})
+            dbs.append((out / "talks.db").read_bytes())
+        if dbs[0] != dbs[1]:
+            raise Fail(f"two builds of the same fixture gave talks.db files of "
+                       f"{len(dbs[0])} and {len(dbs[1])} bytes that differ")
+        try:
+            run([sys.executable, "-c", FIXTURE_STATS, str(corpus), str(tmp / "out1" / "talks.db")])
+        except Fail as e:
+            raise Fail(f"{e}\nthe count --ci uses (corpus_stats) differs from query.py --stats "
+                       f"on the fixture") from None
+
+
+def doc_numbers(ctx) -> str | None:
+    """refresh_docs.py --check, never rebuilding talks.db into data/.
+
+    A stale or missing talks.db would make refresh_docs rebuild it, and that
+    rewrites the tracked browser index before the rebuild step looks at it.
+    So the numbers come from corpus_stats(); with a current talks.db (never
+    under --ci) the real refresh_docs.py --check runs too, and both must agree.
+    """
+    sys.path.insert(0, str(TOOLS))
+    import atu
     import refresh_docs
 
-    if not ci:
-        run([sys.executable, "refresh_docs.py", "--check"])
-        db = refresh_docs.numbers()
-        with numbers_from_meta():
-            meta = refresh_docs.numbers()
-        if db != meta:
-            diff = {k: (db[k], meta.get(k)) for k in db if db[k] != meta.get(k)}
-            raise Fail(f"talks.db and search-meta.json count differently "
-                       f"(key: (talks.db, search-meta.json)): {diff}")
-        return
     buf = io.StringIO()
-    with numbers_from_meta(), contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
+    with numbers_without_db(), contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
         rc = refresh_docs.main(["--check"])
+        ours = refresh_docs.numbers()
     if rc:
-        raise Fail(f"refresh_docs.py --check (numbers from search-meta.json) exited {rc}\n"
+        raise Fail(f"refresh_docs.py --check (numbers counted without talks.db) exited {rc}\n"
                    + buf.getvalue())
+    if ctx.ci:
+        return None
+    why = atu.db_stale()
+    if why:
+        return f"talks.db not compared ({why}); counted from the corpus files"
+    run([sys.executable, "refresh_docs.py", "--check"])
+    db = refresh_docs.numbers()
+    if db != ours:
+        diff = {k: (db[k], ours.get(k)) for k in db if db[k] != ours.get(k)}
+        raise Fail(f"talks.db and the corpus files count differently "
+                   f"(key: (talks.db, corpus)): {diff}")
+    return None
 
 
-def rebuild(ci: bool) -> str | None:
+def rebuild(ctx) -> str | None:
+    if not ctx.clean_at_start:
+        return "skipped: the tree had uncommitted changes, so a diff would mix them with the build's"
     dirty = run(["git", "status", "--porcelain"], cwd=ROOT)
     if dirty:
-        return "skipped: the tree has uncommitted changes, so a diff would mix them with the build's"
+        raise Fail(f"{dirty}\nthe checks before the rebuild changed tracked files")
     run([sys.executable, "sync_catalog.py"])
-    run([sys.executable, "build_index.py", *(["--no-sqlite"] if ci else [])])
+    run([sys.executable, "build_index.py", *(["--no-sqlite"] if ctx.ci else [])])
     changed = run(["git", "status", "--porcelain"], cwd=ROOT)
     if changed:
         lines = changed.splitlines()
@@ -188,7 +239,7 @@ def steps() -> list[tuple[str, object, str, str]]:
     docs = "check_docs.py" if (TOOLS / "check_docs.py").exists() else "check_specs.py"
     out = [
         ("ruff check .", ruff,
-         "the tree passes `ruff check .` with the repository's ruff.toml",
+         "the tree passes `ruff check .` configured in pyproject.toml",
          "lint errors are cheap to fix now and noisy in every later diff"),
         ("check_registry.py", script("check_registry.py"),
          "conferences.json and ai-conferences.md list the same conferences",
@@ -205,7 +256,8 @@ def steps() -> list[tuple[str, object, str, str]]:
                     "they run by glob, so a new one needs no list"))
     out += [
         ("talks.db determinism (fixture)", fixture_db,
-         "two builds of the same corpus write byte-identical talks.db files, whatever the hash seed",
+         "two builds of the same corpus write byte-identical talks.db files, whatever the hash seed, "
+         "and --ci counts its transcripts as query.py --stats does",
          "CI never builds the real talks.db (D5), so a set-ordered or time-stamped build would go unseen"),
         ("refresh_docs.py --check", doc_numbers,
          "the counts in README.md, docs/GUIDE.md and docs/STATE.md equal the corpus's",
@@ -220,23 +272,24 @@ def steps() -> list[tuple[str, object, str, str]]:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--ci", action="store_true",
-                    help="never build talks.db: --no-sqlite rebuild, doc numbers from search-meta.json")
+                    help="never build talks.db: --no-sqlite rebuild, doc numbers counted from the corpus files")
     args = ap.parse_args(argv)
+    args.clean_at_start = not run(["git", "status", "--porcelain"], cwd=ROOT)
 
     for name, fn, rule, why in steps():
         t0 = time.monotonic()
         try:
-            note = fn(args.ci)
-        except Fail as e:
-            detail = str(e).strip().splitlines()
+            note = fn(args)
+        except Exception as e:  # a crash is a failure too, and gets the rule
+            detail = (str(e) if isinstance(e, Fail) else traceback.format_exc()).strip().splitlines()
             print(f"FAIL {name}")
             for line in detail[-TAIL_LINES:]:
                 print(f"     {line}")
             print(f"rule: {rule}")
             print(f"why:  {why}")
             return 1
-        # A step returns a note only when it did not run (the rebuild on a dirty tree).
-        print(f"{'skip' if note else 'ok  '} {name}  ({time.monotonic() - t0:.1f}s)"
+        skipped = bool(note) and note.startswith("skipped")
+        print(f"{'skip' if skipped else 'ok  '} {name}  ({time.monotonic() - t0:.1f}s)"
               + (f"  {note}" if note else ""))
     print("verify: all passed" + (" (--ci)" if args.ci else ""))
     return 0

@@ -32,8 +32,8 @@
 #
 # What it does, and where it stops:
 #
-#   1. refuses a dirty tree, a second concurrent run, a missing key, no gh
-#      login for github.com, or an open pull request from an earlier refresh-* branch (its
+#   1. refuses a dirty tree, a second concurrent run, a missing key, no ruff,
+#      no gh login for github.com, or an open pull request from an earlier refresh-* branch (its
 #      transcripts live only on that branch; merge or close it first or the
 #      same videos are bought again)
 #   2. upgrades yt-dlp in tools/.venv (YouTube changes, enumeration follows),
@@ -116,6 +116,8 @@ gh auth status --hostname github.com >/dev/null 2>&1 || { echo "gh is not authen
 # The venv's yt-dlp (kept current below) goes first; sync_catalog.py takes it from PATH.
 [ -x "$TOOLS/.venv/bin/yt-dlp" ] && export PATH="$TOOLS/.venv/bin:$PATH"
 command -v yt-dlp >/dev/null || { echo "yt-dlp must be on PATH for enumeration" >&2; exit 2; }
+# verify.py lints in step 7; find out now, before any credit is spent, not after.
+command -v ruff >/dev/null || { echo "ruff must be on PATH for verify.py (pip install ruff)" >&2; exit 2; }
 
 cd "$ROOT"
 # Untracked transcripts are allowed: an aborted run leaves the ones it bought

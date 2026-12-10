@@ -172,6 +172,7 @@ refresh"). These must move together:
 ```bash
 python3 -m venv tools/.venv && source tools/.venv/bin/activate   # Python 3.12 (CI pins it)
 pip install -r tools/requirements.txt        # yt-dlp must also be on PATH for sync_catalog.py
+pip install ruff                             # tools/verify.py lints first; refresh_local.sh checks for it
 cd tools/uitest && npm install               # Playwright + Chromium, for run.js and test_stem.py's node half
 tools/install_semantic.sh [--chunks]         # optional; see semantic.md
 ```

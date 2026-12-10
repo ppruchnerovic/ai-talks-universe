@@ -262,17 +262,29 @@ def transcript_text(vid: str, duration_min: int | None = None) -> tuple[str, lis
     than on any text it holds; returning a live count with no text would leave a
     deep link into 150 words of fragments.
     """
+    text, tr = indexed_transcript(vid, duration_min)
+    if tr is None:
+        return "", [], 0, None, None
+    return (text, to_passages(tr.get("segments", [])), tr.get("word_count", 0),
+            tr.get("timing") or "exact", tr.get("language"))
+
+
+def indexed_transcript(vid: str, duration_min: int | None = None) -> tuple[str, dict | None]:
+    """The transcript's joined text and record if it is indexed, else ("", None).
+
+    A missing file and one held back below the wpm floor both give ("", None).
+    talks.db's has_transcript, and so `query.py --stats`, is exactly "this
+    text is non-empty"; verify.py counts transcripts with this function so it
+    agrees with them without building talks.db.
+    """
     tr = atu.load_transcript(vid)
     if not tr:
-        return "", [], 0, None, None
-    segs = tr.get("segments", [])
-    words = tr.get("word_count", 0)
-    why = held_back(words, duration_min)
+        return "", None
+    why = held_back(tr.get("word_count", 0), duration_min)
     if why:
         HELD_BACK[vid] = why
-        return "", [], 0, None, None
-    return (" ".join(s["text"] for s in segs), to_passages(segs), words,
-            tr.get("timing") or "exact", tr.get("language"))
+        return "", None
+    return " ".join(s["text"] for s in tr.get("segments", [])), tr
 
 
 def clip(text: str, n: int) -> str:

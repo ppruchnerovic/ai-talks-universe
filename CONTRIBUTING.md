@@ -69,7 +69,8 @@ If the recordings are unlisted on YouTube, enumeration cannot see them; read
 
 ## Verifying a change
 
-1. Commit, then run `python3 tools/verify.py`. In this order, stopping at the
+1. Commit, then run `python3 tools/verify.py` (it needs `ruff`: `pip install
+   ruff`). In this order, stopping at the
    first failure: `ruff check .`, `check_registry.py`, `check_specs.py`, every
    `tools/test_*.py` (found by glob, so a new suite needs no list), a
    `talks.db` determinism check on a four-talk fixture, `refresh_docs.py
