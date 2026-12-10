@@ -2244,6 +2244,23 @@ def _s8d():
 _sec("S8 discussion", _s8d)
 
 
+
+print("\n-- S8 discussion N1: a 202 without a job id is not bought twice --")
+def _s8n1():
+    _fresh()
+    res, exc, seen = _gen_fetch([("mode=generate", Resp(202, {}))])
+    jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+    check("S8-N1: the job cache remembers an accepted request without a job id",
+          "VID" in jobs and not jobs["VID"].get("jobId"), jobs)
+    res, exc, seen = _gen_fetch([])
+    check("S8-N1: a rerun sends no request for it", seen == [], seen)
+    check("S8-N1: a rerun is transient, not a verdict on the video",
+          isinstance(exc, F.TransientError) and not F.about_the_video(exc), repr(exc))
+    check("S8-N1: the refusal names the job cache, the way to pay again",
+          exc is not None and str(F.GEN_JOBS) in str(exc), repr(exc))
+_sec("S8 discussion N1", _s8n1)
+
+
 for _k, _v in _saved_env.items():
     if _v is None:
         os.environ.pop(_k, None)
