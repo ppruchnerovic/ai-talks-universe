@@ -8,6 +8,14 @@ session-by-session record with numbers and provenance is
 
 ## Unreleased
 
+### Fixed
+- Fully Connected (Weights & Biases): W&B moved its talks to CoreWeave's
+  YouTube channel, which is now the registered source; the 49 talks a refresh
+  would have dropped stay, and six new Fully Connected talks are in.
+- A catalogue refresh no longer deletes most of a source's talks because its
+  channel suddenly lists far fewer videos: it keeps them, marks the source
+  stale and says so in the log.
+
 ### Added
 - AI DevCon NYC 2026 (Tessl / AI Native Dev): its unlisted sessions playlist
   is now a registered source, so talks absent from the channel page are read.

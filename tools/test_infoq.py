@@ -339,5 +339,58 @@ S.merge_source(vids, CAP, [dict(listed("old00000001")[0], channel="Renamed")])
 check("a listing that does name a channel is believed",
       vids["old00000001"]["channel"] == "Renamed", vids["old00000001"])
 
+
+# --- merge_source: a listing that shrank is not a list of deletions ----------
+# 2026-12-10: W&B moved its back catalogue to @CoreWeave. @WeightsBiases/videos
+# listed 8 videos where the cache held 288; 8 < first: 300 read as "the whole
+# channel was seen", so a --refresh deleted the other 280 (49 talks, three with
+# transcripts). A --refresh listing that would remove most of what its source
+# holds keeps them and says so; the maintainer moves the source.
+MOVED = {"url": "https://www.youtube.com/@moved/videos", "first": 300}
+def moved_cache(n):
+    return {f"mov{i:08d}": {"video_id": f"mov{i:08d}", "title": f"t{i}",
+                            "source_url": MOVED["url"], "channel": "Moved"} for i in range(n)}
+def moved_listing(*ids):
+    return [{"video_id": i, "title": i, "duration_s": 600, "channel": None,
+             "label": None, "year": None, "source_url": MOVED["url"]} for i in ids]
+vids = moved_cache(40)
+held = S.merge_source(vids, MOVED, moved_listing("mov00000000", "new00000001"), hold_shrink=True)
+check("a --refresh listing that would drop most of its source keeps the cached videos",
+      len(vids) == 41 and "mov00000039" in vids, len(vids))
+check("and reports how many it held back", held == 39, held)
+check("the new upload in that listing is still added", "new00000001" in vids, sorted(vids)[-3:])
+vids = moved_cache(40)
+held = S.merge_source(vids, MOVED, moved_listing(*[f"mov{i:08d}" for i in range(31)]), hold_shrink=True)
+check("a listing that drops a minority still deletes it",
+      len(vids) == 31 and held == 0, (len(vids), held))
+vids = moved_cache(12)
+held = S.merge_source(vids, MOVED, moved_listing("mov00000000"), hold_shrink=True)
+check("a small source is held too once ten or more would go", len(vids) == 12 and held == 11, (len(vids), held))
+vids = moved_cache(9)
+held = S.merge_source(vids, MOVED, moved_listing("mov00000000"), hold_shrink=True)
+check("fewer than ten removals are believed even when they are most of the source",
+      len(vids) == 1 and held == 0, (len(vids), held))
+vids = moved_cache(40)
+held = S.merge_source(vids, MOVED, moved_listing("mov00000000"))
+check("without hold_shrink (seeds: the maintainer's own edit) the removals happen",
+      len(vids) == 1 and held == 0, (len(vids), held))
+
+# refresh_conference wires it: the held source is marked stale with what it kept.
+_saved = (S.enumerate_source, S.atu.load_catalog, S.atu.write_json, S.time.sleep)
+written = {}
+S.enumerate_source = lambda src: moved_listing("mov00000000")
+S.atu.load_catalog = lambda slug: {"videos": moved_cache(40)}
+S.atu.write_json = lambda path, obj: written.update(obj=obj)
+S.time.sleep = lambda s: None
+try:
+    out = S.refresh_conference({"slug": "moved", "name": "Moved", "sources": [MOVED]}, 0)
+finally:
+    S.enumerate_source, S.atu.load_catalog, S.atu.write_json, S.time.sleep = _saved
+check("refresh_conference keeps the moved channel's videos", out["count"] == 40, out["count"])
+meta = out["sources"][0]
+check("and marks the source stale with the count it still holds",
+      meta.get("stale") is True and meta.get("count") == 40, meta)
+check("and records what the listing returned", meta.get("listed") == 1, meta)
+
 print("\n" + (f"{len(FAILS)} FAILED: {FAILS}" if FAILS else "all checks passed"))
 sys.exit(1 if FAILS else 0)

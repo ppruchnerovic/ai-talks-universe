@@ -142,7 +142,7 @@ from the previous file when nothing else changed (`generated_at()`, line
 
 | Path | Shape | Who writes | Role in derivation |
 |---|---|---|---|
-| `data/catalog/<slug>.json` | `{slug, name, enumerated_at, sources[{url,label,year,count,stale?}], count, videos{<id>: {video_id, title, duration_s, channel, label, year, source_url, description?, published_at?, tags?, details_at?, page_url?, infoq_at?…}}}` | `sync_catalog.py --refresh` (listing), `enrich.py` (details), `infoq.py` (onto matched records), `sync_seeds()`/`sync_infoq()` (folded in every run) | The only input `build_talks()` reads per conference. |
+| `data/catalog/<slug>.json` | `{slug, name, enumerated_at, sources[{url,label,year,count,stale?,listed?}], count, videos{<id>: {video_id, title, duration_s, channel, label, year, source_url, description?, published_at?, tags?, details_at?, page_url?, infoq_at?…}}}` | `sync_catalog.py --refresh` (listing), `enrich.py` (details), `infoq.py` (onto matched records), `sync_seeds()`/`sync_infoq()` (folded in every run) | The only input `build_talks()` reads per conference. |
 | `data/seeds/<name>.json` | `{conference, channel, label, year, source, generated_at, count, videos[{video_id, title, duration_s, description, speakers, tags, published_at, session_page}]}` | `import_kb.py` | `enumerate_seed()` (line 127) turns each into a catalog record; `SEED_FIELDS` (line 124) win over enrichment because `details_at` is stamped. Only one today: `wearedevelopers-wwc26.json`, 358 talks. |
 | `data/infoq/<edition>.json` | `{edition, name, year, fetched_at, count, talks{<slug>: {slug, page_url, title, description, speakers, has_transcript, matched_youtube?, …}}}` | `infoq.py` | `enumerate_infoq()` (line 179) emits `iq-` records for talks with no `matched_youtube`; `claim_for_infoq()` (line 219) folds an `iq-` record onto a YouTube record whose title now matches, moving its transcript. |
 | `data/transcripts/<id>.json` | `{video_id, title, conference, language, auto_generated, source, timing: exact|estimated, word_count, segments[{start, duration, text}]}` (compact JSON) | `fetch_transcripts.py`, `infoq.py`, `import_kb.py` | Inlined into the markdown; indexed by `build_index.py`. `_misses.json` sits beside them — never count transcripts by filename prefix. |
@@ -171,7 +171,8 @@ a trailing hyphen allowed ("AI-native" matches) but no leading one
 
 Two guards after the filter, both in `sync_catalog.py`: a source that returns
 nothing keeps its cached videos (marked `stale` in the catalog's `sources`),
-and `check_not_shrinking()` (line 991) refuses to write a corpus more than 10%
+so does a `--refresh` listing that would drop 10 or more and over half of its
+source's cached videos (a moved channel; `stale` plus `listed`), and `check_not_shrinking()` (line 991) refuses to write a corpus more than 10%
 smaller than the previous `talks.json` without `--allow-shrink`.
 
 ### Who gave the talk
