@@ -34,6 +34,4 @@ Goal file: `plans/retire-specs.goal.md`. One row per unit; the loop
 remove lessons that a check now enforces.)
 
 - From S25: `python3 tools/verify.py` is the check; commit before running it, or its rebuild step skips. A teeth proof must commit the tamper in its scratch worktree.
-- Red-first units: the red test file is frozen after the red commit (tamper check; only added files pass, and they must be in scope). Put every check the fix needs into it, including the edge cases a reviewer is likely to raise (S26).
-- Red-first units: put the spec-map entry for a new test in the red commit (gate --expect-red accepts --scope paths), so check_specs passes there too (S24 review F3).
 - tools/test_contracts.py keys SKILL.md's prose flags by its headings (SECTION_TOOLS): a session that renames a SKILL.md heading or retires skill.md (S33) updates that table; its failure says so (S27).
