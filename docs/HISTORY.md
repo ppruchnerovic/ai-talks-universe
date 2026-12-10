@@ -1994,3 +1994,15 @@ Databricks Data + AI Summit, KubeCon and RSAC), 18 members-only, 0 pending,
 0 generate failures. Two of the 41 are re-uploads of talks the corpus
 already has (`docs/TODO.md`). `query.py --stats`: 10,725 talks, 4,310
 transcripts (4,079 exact), 2026 4,069 of 4,132.
+
+### After the review discussion
+
+The S8 review discussion found that the generate answers carry seam
+fragments out of time order: 79 segments in 9 of the 11 files start before
+the segment above them, most by under a second, a few by up to 24 s (a
+short phrase repeated at a chunk boundary, as in Chris Lattner's "way to
+live life"). The route now sorts an exact answer's segments stably by start
+before saving, and the 11 files on disk were sorted the same way offline (no
+refetch, no words dropped; 9 files changed). The same discussion moved HTTP
+407 and 408 to transport failures (never a miss, never a dropped job id) and
+made a 202 without a job id transient instead of "no speech".

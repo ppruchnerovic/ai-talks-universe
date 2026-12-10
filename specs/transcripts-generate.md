@@ -68,6 +68,16 @@ Rules the code enforces (`fetch_supadata_generate`, `select_generate`,
   widens these rules (a named members-only video or a talk that is not a miss
   is still not sent), and an id not in the catalogue stops the run before
   any request.
+- **Time order:** an exact answer's segments are stably sorted by start
+  before saving. Generate answers carry seam fragments whose offset is
+  earlier than the segment before them (9 of the first 11 talks, up to 24 s
+  back, often repeating a few words); sorting puts each where it was spoken
+  and drops no words.
+- **Transport statuses:** HTTP 407 (a proxy wants credentials) and 408 (the
+  server timed out waiting for the request) are retried like a 5xx on
+  submission and polling and end transient: never a miss, never "job is
+  gone" (which would drop the cached job id and pay again). A 202 without a
+  job id is counted as charged and transient, not "no speech".
 - **Labels:** `source: "supa-gen"`, `auto_generated: true`, `timing: "exact"`
   only when every segment of the list carries a numeric offset ≥ 0 (a JSON
   `false` is not one; a `null` item is dropped); a list with any segment

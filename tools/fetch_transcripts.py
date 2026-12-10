@@ -458,6 +458,9 @@ def _supadata_get(url: str, key: str, pace=None) -> tuple[int, dict]:
                 # --workers 32 every request in flight at that moment went with
                 # it.
                 raise AccountError(f"supadata: {why}")
+            if e.code in TRANSPORT_HTTP:
+                last = e          # about the path to Supadata, not the video
+                continue
             if e.code < 500:
                 raise LookupError(f"supadata: HTTP {e.code} {_error_body(e)}")
             last = e
@@ -602,6 +605,11 @@ GEN_MIN_INTERVAL = 1.0
 CONFIG_DIR = (Path(os.environ["ATU_ENV_FILE"]).expanduser().parent
               if os.environ.get("ATU_ENV_FILE")
               else Path.home() / ".config" / "ai-talks-universe")
+
+# HTTP statuses about the path to Supadata, never about a video: a proxy that
+# wants credentials, a request the server timed out waiting for. Retried, then
+# transient; never a miss, and never "job is gone" while polling.
+TRANSPORT_HTTP = (407, 408)
 
 # Accepted generate jobs, by video id, outside the repo like every other HTTP
 # cache: a job survives an interrupt or a failed poll, and the next run polls
@@ -776,6 +784,12 @@ def _gen_submit(video_id: str, key: str) -> tuple[int, dict]:
                     print(f"   (supadata: {why} — dropping that route for this run)")
                 _supadata_off.append(why)
                 raise AccountError(f"supadata: {why}")
+            if e.code in TRANSPORT_HTTP:
+                # Nothing was processed: a proxy wanted credentials (407) or
+                # Supadata gave up waiting for the request (408). Not charged,
+                # not about the video: retried like a 5xx.
+                last = e
+                continue
             if e.code < 500:
                 raise LookupError(f"{GENERATE_FAILED}HTTP {e.code} {_error_body(e)}")
             last = e
@@ -861,6 +875,11 @@ def fetch_supadata_generate(video_id: str, key: str,
         if status == 202 and data.get("jobId"):
             job = str(data["jobId"])
             _gen_job_try(video_id, job)
+        elif status == 202:
+            # Accepted (and so counted as charged by _gen_submit) but with no
+            # job to poll: there is no result yet, so no verdict either.
+            raise TransientError("supadata generate: accepted (202) without a job id; "
+                                 "counted as charged, not resent")
     if status == 202 and job:
         try:
             data = _gen_poll(job, key)
@@ -916,6 +935,10 @@ def fetch_supadata_generate(video_id: str, key: str,
                          "text": text})
     if not segments:
         raise LookupError(f"{GENERATE_FAILED}empty transcript")
+    # Generate answers carry seam fragments whose offset is earlier than the
+    # segment before them (9 of the first 11 talks, up to 24 s back). A stable
+    # sort puts each where it was spoken and drops no words.
+    segments.sort(key=lambda s: s["start"])
     return segments, lang, "exact"
 
 
