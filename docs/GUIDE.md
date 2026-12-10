@@ -789,7 +789,8 @@ rather than one a talk, so this route is never part of `auto`/`exact`, never
 runs under CI or `refresh_local.sh`, refuses to start without `--limit`, and
 only ever spends on talks `_misses.json` already lists (never a members-only
 one; one whose generate already failed only with `--retry-misses`, which pays
-again). Files say `source: "supa-gen"`;
+again). `--video ID` (repeatable) limits a run to the talks you name, so it
+buys exactly those. Files say `source: "supa-gen"`;
 each run appends its spend to the monthly credit ledger
 (`specs/transcripts-generate.md`; it runs one talk at a time):
 

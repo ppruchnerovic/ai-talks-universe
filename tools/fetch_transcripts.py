@@ -1260,11 +1260,23 @@ def save(t: dict, segments, lang, generated, timing, source) -> int:
     return words
 
 
+def video_wanted(vid: str, args) -> bool:
+    """--video narrows a run to the named videos; it never widens one.
+
+    Every other rule of select() and select_generate() still applies, so a
+    named members-only video or a talk that is not a miss is still not bought.
+    """
+    videos = getattr(args, "videos", None)
+    return not videos or vid in videos
+
+
 def select(talks: list[dict], args, misses: dict) -> list[dict]:
     out = []
     for t in talks:
         if not atu.is_youtube_id(t["id"]):
             continue                      # an InfoQ-only talk: no video to fetch from
+        if not video_wanted(t["id"], args):
+            continue
         if args.only and t["conference"] not in args.only:
             continue
         if args.priority and t["priority"] > args.priority:
@@ -1297,6 +1309,8 @@ def select_generate(talks: list[dict], args, misses: dict) -> list[dict]:
     for t in talks:
         miss = misses.get(t["id"])
         if miss is None or not atu.is_youtube_id(t["id"]):
+            continue
+        if not video_wanted(t["id"], args):
             continue
         detail = str(miss.get("detail") or "")
         if MEMBERS_ONLY in detail:
@@ -1473,6 +1487,9 @@ def main() -> None:
     ap.add_argument("--min-duration", type=int, default=0, metavar="MINUTES")
     atu.add_year_args(ap)
     ap.add_argument("--limit", type=int, help="only attempt the first N talks")
+    ap.add_argument("--video", action="append", dest="videos", default=[], metavar="ID",
+                    help="only this video id; repeatable. An id not in the catalogue "
+                         "is an error. Narrows the other filters, never widens them")
     ap.add_argument("--workers", type=int, default=None,
                     help="parallel fetches (default: one per egress identity, min 2, "
                          f"max 8; {OFF_IP_WORKERS} for --source supadata/kome, which "
@@ -1501,6 +1518,11 @@ def main() -> None:
     args = ap.parse_args()
 
     talks = atu.load_talks()
+    if args.videos:
+        known = {t["id"] for t in talks}
+        unknown = [v for v in args.videos if v not in known]
+        if unknown:
+            sys.exit(f"--video: not in the catalogue: {', '.join(unknown)}")
     atu.TRANSCRIPTS.mkdir(parents=True, exist_ok=True)
     # `misses` is what _misses.json holds and is always loaded whole, so every
     # write keeps the entries this run never touched. `--retry-misses` changes

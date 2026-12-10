@@ -9,6 +9,11 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- `fetch_transcripts.py --video ID` (repeatable): only the named videos are
+  candidates, on every source. It narrows the other filters and never widens
+  them; an id not in the catalogue stops the run before any request. A paid
+  `supadata-generate` run uses it to buy exactly the talks the maintainer
+  approved.
 - `fetch_transcripts.py --source supadata-generate`: an opt-in, paid route
   that has Supadata transcribe the audio of a talk whose uploader turned
   captions off (`mode=generate`, 2 credits a minute). Files say
