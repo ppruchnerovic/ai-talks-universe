@@ -285,8 +285,8 @@
       "min_duration": 300,
       "match": "Fully Connected",
       "sources": [
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLD80i8An1OEEh-4vRV5PF6MgN7OYRB7v4", "label": "Fully Connected Tokyo 2025", "year": 2025},
-        {"type": "channel", "url": "https://www.youtube.com/@WeightsBiases/videos", "label": "Weights & Biases", "first": 300}
+        {"type": "channel", "url": "https://www.youtube.com/@CoreWeave/videos", "label": "Weights & Biases", "first": 500},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLD80i8An1OEEh-4vRV5PF6MgN7OYRB7v4", "label": "Fully Connected Tokyo 2025", "year": 2025}
       ]
     },
     {

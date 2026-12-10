@@ -128,7 +128,8 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 
 ### Weights & Biases — Fully Connected
 - Site: https://wandb.ai/ (event: fullyconnected.com)
-- YouTube: https://www.youtube.com/@WeightsBiases — [Fully Connected Tokyo 2025](https://www.youtube.com/playlist?list=PLD80i8An1OEEh-4vRV5PF6MgN7OYRB7v4)
+- YouTube: https://www.youtube.com/@CoreWeave — [Fully Connected Tokyo 2025](https://www.youtube.com/playlist?list=PLD80i8An1OEEh-4vRV5PF6MgN7OYRB7v4)
+- Since 2026-12 the W&B talks live on CoreWeave's channel (CoreWeave bought W&B in 2025): 287 of the 288 videos @WeightsBiases used to list moved there, and @WeightsBiases now posts short explainers. CoreWeave's channel is mostly CoreWeave's own content, so the `match: "Fully Connected"` rule (title or description) does the selecting; `first: 500` reaches the oldest moved talk (position ~386 of 757). The channel is listed before the Tokyo 2025 playlist because it carries those workshops too, and the later source's edition and year win.
 - Practitioner series (SF/Tokyo/London) on LLM evaluation, agents, MLOps. ✅ free.
 
 ### Applied Machine Learning Days (AMLD)

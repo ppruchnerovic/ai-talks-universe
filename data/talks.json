@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:32:09+00:00",
+  "generated_at": "2026-12-10T11:50:59+00:00",
   "source": "YouTube playlists and channels listed in conferences.json, plus InfoQ's own presentation pages",
   "ai_filter": true,
   "min_year": 2023,
@@ -270,7 +270,7 @@
       "category": "Business & industry events"
     }
   ],
-  "count": 10725,
+  "count": 10731,
   "talks": [
     {
       "id": "-CnA2lGfymY",
@@ -214813,6 +214813,143 @@
       "has_details": true
     },
     {
+      "id": "Q7UwZjEVFWA",
+      "video_id": "Q7UwZjEVFWA",
+      "slug": "coreweave-forge-demo-from-fully-connected-2026-with-corey",
+      "title": "CoreWeave Forge: Demo from Fully Connected 2026, with Corey Sanders",
+      "description": "",
+      "speakers": [],
+      "conference": "fully-connected-wandb",
+      "conference_name": "Fully Connected (Weights & Biases)",
+      "category": "Practitioner AI conferences",
+      "edition": "Weights & Biases",
+      "year": 2026,
+      "channel": null,
+      "duration_min": 11,
+      "duration_s": 684,
+      "published_at": null,
+      "tags": [],
+      "topics": [],
+      "youtube_url": "https://www.youtube.com/watch?v=Q7UwZjEVFWA",
+      "url": "https://www.youtube.com/watch?v=Q7UwZjEVFWA",
+      "page_url": null,
+      "conference_site": "https://fullyconnected.com/",
+      "availability": "free",
+      "priority": 3,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "has_details": false
+    },
+    {
+      "id": "vRh3PtkQOOo",
+      "video_id": "vRh3PtkQOOo",
+      "slug": "coreweave-fully-connected-2026-keynote-introducing",
+      "title": "CoreWeave Fully Connected 2026 Keynote: Introducing CoreWeave Forge | Built for Adoption",
+      "description": "",
+      "speakers": [],
+      "conference": "fully-connected-wandb",
+      "conference_name": "Fully Connected (Weights & Biases)",
+      "category": "Practitioner AI conferences",
+      "edition": "Weights & Biases",
+      "year": 2026,
+      "channel": null,
+      "duration_min": 112,
+      "duration_s": 6693,
+      "published_at": null,
+      "tags": [],
+      "topics": [
+        "Enterprise adoption & strategy"
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=vRh3PtkQOOo",
+      "url": "https://www.youtube.com/watch?v=vRh3PtkQOOo",
+      "page_url": null,
+      "conference_site": "https://fullyconnected.com/",
+      "availability": "free",
+      "priority": 3,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "has_details": false
+    },
+    {
+      "id": "ZdDNT6zOv8w",
+      "video_id": "ZdDNT6zOv8w",
+      "slug": "coreweave-fully-connected-2026-everything-announced-in-10",
+      "title": "CoreWeave Fully Connected 2026: Everything Announced in 10 Minutes",
+      "description": "",
+      "speakers": [],
+      "conference": "fully-connected-wandb",
+      "conference_name": "Fully Connected (Weights & Biases)",
+      "category": "Practitioner AI conferences",
+      "edition": "Weights & Biases",
+      "year": 2026,
+      "channel": null,
+      "duration_min": 10,
+      "duration_s": 575,
+      "published_at": null,
+      "tags": [],
+      "topics": [],
+      "youtube_url": "https://www.youtube.com/watch?v=ZdDNT6zOv8w",
+      "url": "https://www.youtube.com/watch?v=ZdDNT6zOv8w",
+      "page_url": null,
+      "conference_site": "https://fullyconnected.com/",
+      "availability": "free",
+      "priority": 3,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "has_details": false
+    },
+    {
+      "id": "uHf-gKuyp_w",
+      "video_id": "uHf-gKuyp_w",
+      "slug": "fully-connected-2026-day-2-mike-intrator-on-hot-ones-parag",
+      "title": "Fully Connected 2026 Day 2: Mike Intrator on Hot Ones, Parag Agrawal, Dylan Patel, and Jenson Button",
+      "description": "",
+      "speakers": [],
+      "conference": "fully-connected-wandb",
+      "conference_name": "Fully Connected (Weights & Biases)",
+      "category": "Practitioner AI conferences",
+      "edition": "Weights & Biases",
+      "year": 2026,
+      "channel": null,
+      "duration_min": 108,
+      "duration_s": 6491,
+      "published_at": null,
+      "tags": [],
+      "topics": [],
+      "youtube_url": "https://www.youtube.com/watch?v=uHf-gKuyp_w",
+      "url": "https://www.youtube.com/watch?v=uHf-gKuyp_w",
+      "page_url": null,
+      "conference_site": "https://fullyconnected.com/",
+      "availability": "free",
+      "priority": 3,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "has_details": false
+    },
+    {
+      "id": "GXJHIqlEHyc",
+      "video_id": "GXJHIqlEHyc",
+      "slug": "fully-connected-2026-east-coast-recap-coreweave",
+      "title": "Fully Connected 2026: East Coast Recap | CoreWeave",
+      "description": "",
+      "speakers": [],
+      "conference": "fully-connected-wandb",
+      "conference_name": "Fully Connected (Weights & Biases)",
+      "category": "Practitioner AI conferences",
+      "edition": "Weights & Biases",
+      "year": 2026,
+      "channel": null,
+      "duration_min": 41,
+      "duration_s": 2464,
+      "published_at": null,
+      "tags": [],
+      "topics": [],
+      "youtube_url": "https://www.youtube.com/watch?v=GXJHIqlEHyc",
+      "url": "https://www.youtube.com/watch?v=GXJHIqlEHyc",
+      "page_url": null,
+      "conference_site": "https://fullyconnected.com/",
+      "availability": "free",
+      "priority": 3,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "has_details": false
+    },
+    {
       "id": "DmfVlf1yHb4",
       "video_id": "DmfVlf1yHb4",
       "slug": "ais-600b-question-scaling-for-what-comes-next",
@@ -214836,7 +214973,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -214866,7 +215003,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -214895,7 +215032,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -214924,7 +215061,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -214954,7 +215091,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -214984,7 +215121,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215013,7 +215150,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215043,7 +215180,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215190,7 +215327,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215220,7 +215357,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215251,7 +215388,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215281,7 +215418,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215311,7 +215448,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215340,7 +215477,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215371,7 +215508,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215402,7 +215539,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215433,7 +215570,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215463,7 +215600,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215492,7 +215629,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215522,7 +215659,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215551,7 +215688,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215580,7 +215717,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215607,7 +215744,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215636,7 +215773,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215666,7 +215803,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215695,7 +215832,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215722,7 +215859,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215751,7 +215888,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215780,7 +215917,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215809,7 +215946,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215839,7 +215976,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215866,7 +216003,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215893,7 +216030,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215923,7 +216060,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215953,7 +216090,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -215984,7 +216121,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216011,7 +216148,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216040,7 +216177,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216069,7 +216206,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216099,7 +216236,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216128,7 +216265,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216157,7 +216294,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216184,7 +216321,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216213,7 +216350,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216242,7 +216379,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216271,7 +216408,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216302,7 +216439,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {
@@ -216331,8 +216468,35 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
+    },
+    {
+      "id": "IgvJT88Oj8o",
+      "video_id": "IgvJT88Oj8o",
+      "slug": "fully-connected-2023-welcome-and-opening-remarks",
+      "title": "Fully Connected 2023: Welcome and Opening Remarks",
+      "description": "",
+      "speakers": [],
+      "conference": "fully-connected-wandb",
+      "conference_name": "Fully Connected (Weights & Biases)",
+      "category": "Practitioner AI conferences",
+      "edition": "Weights & Biases",
+      "year": 2023,
+      "channel": null,
+      "duration_min": 24,
+      "duration_s": 1469,
+      "published_at": null,
+      "tags": [],
+      "topics": [],
+      "youtube_url": "https://www.youtube.com/watch?v=IgvJT88Oj8o",
+      "url": "https://www.youtube.com/watch?v=IgvJT88Oj8o",
+      "page_url": null,
+      "conference_site": "https://fullyconnected.com/",
+      "availability": "free",
+      "priority": 3,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
+      "has_details": false
     },
     {
       "id": "J_OBnNsfE_8",
@@ -216364,7 +216528,7 @@
       "conference_site": "https://fullyconnected.com/",
       "availability": "free",
       "priority": 3,
-      "source_url": "https://www.youtube.com/@WeightsBiases/videos",
+      "source_url": "https://www.youtube.com/@CoreWeave/videos",
       "has_details": true
     },
     {

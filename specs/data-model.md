@@ -117,8 +117,8 @@ other's drop report.
 | File | Written by | Derived from | Committed |
 |---|---|---|---|
 | `data/talks.json` | `sync_catalog.py` | `data/catalog/*.json` + `data/seeds/*.json` + `data/infoq/*.json` + the registry | yes — the source of truth |
-| `data/talks.csv` | `sync_catalog.py`, same run | `talks.json` records via `csv_row()` (`sync_catalog.py:984`): 14 columns (`CSV_FIELDS`, line 980); `speakers` joined with `", "`, `topics` with `"; "` | yes |
-| `talks/<conf>/<id>-<slug>.md` | `sync_catalog.py`, same run; the whole `talks/` tree is deleted and rewritten | one record + `data/transcripts/<id>.json` inlined as ~45 s paragraphs with `&t=` deep links (`transcript_block()`, line 911) | yes |
+| `data/talks.csv` | `sync_catalog.py`, same run | `talks.json` records via `csv_row()` (`sync_catalog.py:1036`): 14 columns (`CSV_FIELDS`, line 1032); `speakers` joined with `", "`, `topics` with `"; "` | yes |
+| `talks/<conf>/<id>-<slug>.md` | `sync_catalog.py`, same run; the whole `talks/` tree is deleted and rewritten | one record + `data/transcripts/<id>.json` inlined as ~45 s paragraphs with `&t=` deep links (`transcript_block()`, line 963) | yes |
 | `data/talks.db` | `build_index.py`; rebuilt automatically by `atu.connect()` when `atu.db_stale()` says so | `talks.json` + `transcripts/` | **no** (gitignored; schema pinned by `atu.DB_SCHEMA_VERSION = 6`) |
 
 Why four (README "Why four representations"): JSON/CSV are exact and complete
@@ -142,7 +142,7 @@ from the previous file when nothing else changed (`generated_at()`, line
 
 | Path | Shape | Who writes | Role in derivation |
 |---|---|---|---|
-| `data/catalog/<slug>.json` | `{slug, name, enumerated_at, sources[{url,label,year,count,stale?}], count, videos{<id>: {video_id, title, duration_s, channel, label, year, source_url, description?, published_at?, tags?, details_at?, page_url?, infoq_at?…}}}` | `sync_catalog.py --refresh` (listing), `enrich.py` (details), `infoq.py` (onto matched records), `sync_seeds()`/`sync_infoq()` (folded in every run) | The only input `build_talks()` reads per conference. |
+| `data/catalog/<slug>.json` | `{slug, name, enumerated_at, sources[{url,label,year,count,stale?,listed?}], count, videos{<id>: {video_id, title, duration_s, channel, label, year, source_url, description?, published_at?, tags?, details_at?, page_url?, infoq_at?…}}}` | `sync_catalog.py --refresh` (listing), `enrich.py` (details), `infoq.py` (onto matched records), `sync_seeds()`/`sync_infoq()` (folded in every run) | The only input `build_talks()` reads per conference. |
 | `data/seeds/<name>.json` | `{conference, channel, label, year, source, generated_at, count, videos[{video_id, title, duration_s, description, speakers, tags, published_at, session_page}]}` | `import_kb.py`, `agenda.py` | `enumerate_seed()` (line 127) turns each into a catalog record; `SEED_FIELDS` (line 124) win over enrichment because `details_at` is stamped. Eleven today: `wearedevelopers-wwc26.json` (358 unlisted talks, the full record) and ten agenda seeds of talks the channel already lists, `the-ai-conference-2026.json` (82), `ai-council-2026.json` (76), `ray-summit-2026.json` (11), `ai-devcon-tessl-2026.json` (54), `kubecon-2026.json` (120), `lf-ai-dev-2026.json` (64), `mcp-dev-summit-2026.json` (61), `mlops-world-tmls-2026.json` (50), `pydata-2026.json` (129) and `ai-engineer-2026.json` (263) ( entries are `{video_id, title, duration_s, label, speakers, session_title}`, plus `session_page` when the session came from another page than the seed's `source` (it stays in the catalogue record), so only `speakers` and `source_url` change on the talk — `catalog-sync.md` §`tools/agenda.py`). |
 | `data/infoq/<edition>.json` | `{edition, name, year, fetched_at, count, talks{<slug>: {slug, page_url, title, description, speakers, has_transcript, matched_youtube?, …}}}` | `infoq.py` | `enumerate_infoq()` (line 179) emits `iq-` records for talks with no `matched_youtube`; `claim_for_infoq()` (line 219) folds an `iq-` record onto a YouTube record whose title now matches, moving its transcript. |
 | `data/transcripts/<id>.json` | `{video_id, title, conference, language, auto_generated, source, timing: exact|estimated, word_count, segments[{start, duration, text}]}` (compact JSON) | `fetch_transcripts.py`, `infoq.py`, `import_kb.py` | Inlined into the markdown; indexed by `build_index.py`. `_misses.json` sits beside them (`{id: {conference, reason, detail[, generate_failed]}}`, see `transcripts.md`) — never count transcripts by filename prefix. |
@@ -171,7 +171,8 @@ a trailing hyphen allowed ("AI-native" matches) but no leading one
 
 Two guards after the filter, both in `sync_catalog.py`: a source that returns
 nothing keeps its cached videos (marked `stale` in the catalog's `sources`),
-and `check_not_shrinking()` (line 991) refuses to write a corpus more than 10%
+so does a `--refresh` listing that would drop 10 or more and over half of its
+source's cached videos (a moved channel; `stale` plus `listed`), and `check_not_shrinking()` (line 991) refuses to write a corpus more than 10%
 smaller than the previous `talks.json` without `--allow-shrink`.
 
 ### Who gave the talk
@@ -189,7 +190,7 @@ smaller than the previous `talks.json` without `--allow-shrink`.
 - `category` is inherited from the conference; it is a venue, never a subject, and enters no ranker.
 - `topics` = `atu.topics_of(title, tags', description')` (`tools/atu.py:662`), where `tags'` and `description'` have the conference's boilerplate removed first — by the caller, `sync_catalog.py`; `atu` has no notion of boilerplate and takes no ignore list. Scoring (`topic_scores`, line 648): any phrase of a topic in the title = 2; each *distinct* phrase of that topic in tags+description = 1; assigned at score >= 2 (`TITLE_HIT`, `TOPIC_THRESHOLD`, lines 606-607). Transcripts are never read.
 - The phrase lists are `atu.TOPICS` (line 436): fifteen `(name, [regex phrases])`, compiled with the same boundaries as `AI_RE` (`_phrase_re`, line 618). Deliberate boundaries: bare "enterprise" never fires *Enterprise adoption*; a bare tool name ("Copilot", "Cursor") never fires *AI in the SDLC*; "prompt" excludes "prompt injection".
-- Boilerplate (`sync_catalog.py:708-737`): for a conference with >= `BOILERPLATE_MIN_TALKS` (10) candidates, a description line (>= `BOILERPLATE_MIN_CHARS`, 40) repeated verbatim under more than `BOILERPLATE_LINE_SHARE` (10%) of its talks, or a tag on more than `BOILERPLATE_TAG_SHARE` (30%) of them, is stripped before scoring (`boilerplate()`, `without_lines()`; call site at line 818-826). Titles are never stripped. All four thresholds live in `sync_catalog.py`; nothing in `atu.py` knows about them.
+- Boilerplate (`sync_catalog.py:766-790`): for a conference with >= `BOILERPLATE_MIN_TALKS` (10) candidates, a description line (>= `BOILERPLATE_MIN_CHARS`, 40) repeated verbatim under more than `BOILERPLATE_LINE_SHARE` (10%) of its talks, or a tag on more than `BOILERPLATE_TAG_SHARE` (30%) of them, is stripped before scoring (`boilerplate()`, `without_lines()`; call site at lines 866-878). Titles are never stripped. All four thresholds live in `sync_catalog.py`; nothing in `atu.py` knows about them.
 
 ### `tools/atu.py` — what is exported
 

@@ -123,6 +123,12 @@ session-by-session record with numbers and provenance is
   `HISTORY`.
 
 ### Fixed
+- Fully Connected (Weights & Biases): W&B moved its talks to CoreWeave's
+  YouTube channel, which is now the registered source; the 49 talks a refresh
+  would have dropped stay, and six new Fully Connected talks are in.
+- A catalogue refresh no longer deletes most of a source's talks because its
+  channel suddenly lists far fewer videos: it keeps them, marks the source
+  stale and says so in the log.
 - `supadata-generate` saves an exact answer's segments in time order
   (seam fragments came back up to 24 s early in 9 of the first 11 talks; the
   11 files were re-sorted offline). HTTP 407/408 are transport failures, not
