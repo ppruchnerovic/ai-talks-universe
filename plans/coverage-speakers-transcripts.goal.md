@@ -63,6 +63,10 @@ Turn backstop: 60 per session, 40 per milestone.
   pilot is the five cheapest of the 11 (`eC0gKKFa-1M`, `J6eJbzBUk9w`,
   `Wh2nMuEb83o`, `GU9msk_eH7w`, `WfxMx1WgerM`: 176 credits). Any spend beyond
   these 11 is a new question to the maintainer.
+  **One-time cap exception (maintainer, 2026-12-10):** after day 1 (7 of 11,
+  296 credits), the last four code-with-claude videos (326 credits) are
+  bought the same day, so 2026-12-10 spends the whole 622; the 300-a-day
+  cap applies again afterwards.
 - **D5 Coverage report:** extend `tools/refresh_report.py` (no new tool).
 - **D6 Restricted sites:** S2's research flags robots.txt or terms problems;
   stop and ask before fetching any flagged site. Answered by the maintainer on
