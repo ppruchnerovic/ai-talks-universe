@@ -294,6 +294,11 @@ def yta_client_side(e: BaseException) -> bool:
     return any(n in YTA_CLIENT_SIDE for n in names)
 
 
+def yta_verdict(e: BaseException) -> bool:
+    """A youtube-transcript-api verdict on the video, by class name over the MRO."""
+    return any(c.__name__ in YTA_VIDEO_VERDICTS for c in type(e).__mro__)
+
+
 def about_the_video(e: Exception) -> bool:
     """Is this failure a verdict on the talk, and so safe to write to _misses.json?
 
@@ -304,7 +309,14 @@ def about_the_video(e: Exception) -> bool:
     That holds anywhere in the exception's chain: a route that wraps a raw
     HTTP 402 in a LookupError has still been refused for money, not captions,
     and one that wraps a truncated read was never answered at all.
+
+    The default is no: the chain must hold a recognised verdict (a plain
+    LookupError, as this module's routes raise one about the video, or a
+    youtube-transcript-api class in YTA_VIDEO_VERDICTS), and no link may be
+    rejected by the rules above. An exception nobody classified (an XML
+    ParseError from an empty caption body, say) stays retryable.
     """
+    verdict = False
     for x in _chain(e):
         if is_block(x) or isinstance(x, (AccountError, TransientError)) or yta_client_side(x):
             return False
@@ -315,7 +327,9 @@ def about_the_video(e: Exception) -> bool:
             continue
         if isinstance(x, TRANSPORT_ERRORS + MALFORMED_ANSWER):
             return False
-    return True
+        if type(x) is LookupError or yta_verdict(x):
+            verdict = True
+    return verdict
 
 
 class NotAMiss(TypeError):
@@ -678,6 +692,10 @@ def _supadata_once(video_id: str, key: str,
                 # fetchable rather than be written off as having none.
                 raise TransientError("supadata: job still running after 15 minutes")
 
+    if status != 206 and "content" not in data:
+        # {"error": ...} at 200, or a completed job without content: Supadata
+        # did not answer about the captions.
+        raise TransientError(f"supadata: answer has no content ({str(data)[:120]})")
     content = data.get("content")
     if not content or isinstance(content, str):
         # 206 lands here too: the account was charged, the video has no captions.
@@ -1187,6 +1205,11 @@ def fetch_ytdlp(video_id: str, proxy: str | None = None) -> tuple[list[dict], st
             # surface it under the name the block handling looks for.
             if "429" in detail or "Too Many Requests" in detail or "not a bot" in detail:
                 raise BlockedError(f"yt-dlp: {detail}")
+            rc = getattr(proc, "returncode", 0) or 0
+            if rc < 0 or (rc != 0 and not err):
+                # Killed by a signal, or failed without a word: yt-dlp never
+                # gave a verdict on the video.
+                raise TransientError(f"yt-dlp: exit {rc} with no caption file and no message")
             if YTDLP_NETWORK_RE.search(detail):
                 # The path to YouTube failed, not the video: a dead proxy, a
                 # DNS blip, a dropped connection. A proxy that died mid-run

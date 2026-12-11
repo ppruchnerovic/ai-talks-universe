@@ -404,13 +404,14 @@ print("\n-- yt-dlp: the network failing is not the video failing --")
 import subprocess as _sp
 
 class FakeProc:
-    def __init__(self, stderr): self.stderr, self.stdout, self.returncode = stderr, "", 1
+    def __init__(self, stderr, returncode=1):
+        self.stderr, self.stdout, self.returncode = stderr, "", returncode
 
-def ytdlp_with(stderr=None, exc=None):
+def ytdlp_with(stderr=None, exc=None, returncode=1):
     saved = _sp.run
     def fake_run(cmd, **kw):
         if exc: raise exc
-        return FakeProc(stderr)
+        return FakeProc(stderr, returncode)
     _sp.run = fake_run
     F.ytdlp_binary = lambda: "/bin/true"
     try:
@@ -432,8 +433,12 @@ check("a bot wall is still a block", F.is_block(e), f"{type(e).__name__}: {e}")
 e = ytdlp_with("ERROR: [youtube] VID: Video unavailable. This video is private")
 check("a private video is still a verdict on the video",
       isinstance(e, LookupError) and F.about_the_video(e), f"{type(e).__name__}: {e}")
-e = ytdlp_with("")
-check("no caption file at all is still a verdict", isinstance(e, LookupError), type(e).__name__)
+e = ytdlp_with("", returncode=0)
+check("no caption file at all (exit 0) is still a verdict", isinstance(e, LookupError), type(e).__name__)
+for rc in (-9, 1):
+    e = ytdlp_with("", returncode=rc)
+    check(f"M21: yt-dlp exit {rc}, no output, no file: TransientError, not a miss",
+          isinstance(e, F.TransientError) and not F.about_the_video(e), f"{type(e).__name__}: {e}")
 
 print("\n-- kome: an outage is not a verdict on the video --")
 def kome_with(*outs):
@@ -2587,6 +2592,53 @@ def _m21_hardening():
         F._supadata_get, F.time.sleep = saved, saved_sleep
     check("M21: a 404 on the Supadata job URL raises TransientError, refused by Miss.of",
           isinstance(got, F.TransientError) and refused(got), repr(got))
+    # Run 4: the default is no. An unclassified exception is not a miss.
+    import xml.etree.ElementTree as _ET
+    try:
+        _ET.fromstring("")
+    except _ET.ParseError as e:
+        check("M21: an XML ParseError (empty caption body) is not a miss", refused(e), repr(e))
+    check("M21: an unclassified RuntimeError is not a miss", refused(RuntimeError("?")))
+    check("M21: a LookupError subclass nobody named (KeyError) is not a miss", refused(KeyError("k")))
+    # Run 4: Supadata with no `content` key (not a 206) is transient.
+    for label, script in (
+            ("(200, {'error': 'x'})", [(200, {"error": "x"})]),
+            ("a 202 job completed without content", [(202, {"jobId": "j"}), (200, {"status": "completed"})])):
+        answers = list(script)
+        F._supadata_get = lambda url, key: answers.pop(0)
+        F.time.sleep = lambda s: None
+        try:
+            F._supadata_once("m21aaaaaaaa", "K", "en")
+            got = None
+        except Exception as e:  # noqa: BLE001
+            got = e
+        finally:
+            F._supadata_get, F.time.sleep = saved, saved_sleep
+        check(f"M21: Supadata {label} raises TransientError, refused by Miss.of",
+              isinstance(got, F.TransientError) and refused(got), repr(got))
+    F._supadata_get = lambda url, key: (200, {"content": []})
+    try:
+        F._supadata_once("m21aaaaaaaa", "K", "en")
+        got = None
+    except Exception as e:  # noqa: BLE001
+        got = e
+    finally:
+        F._supadata_get = saved
+    check("M21: Supadata (200, {'content': []}) stays a LookupError miss",
+          type(got) is LookupError and not refused(got), repr(got))
+    # Run 4, end to end: a --source youtube run whose fetch raises a ParseError
+    # leaves _misses.json empty.
+    try:
+        _ET.fromstring("")
+    except _ET.ParseError as e:
+        parse_err = e
+    _fresh()
+    _calls, F.fetch_one = _s26_fetch_recorder(exc=parse_err)
+    _run_main(["--source", "youtube", "--workers", "1"], [_GT("m21bbbbbbbb")], {},
+              _recording_urlopen()[1])
+    left = json.loads(F.MISSES.read_text()) if F.MISSES.exists() else {}
+    check("M21: --source youtube with a ParseError leaves _misses.json without the talk",
+          "m21bbbbbbbb" not in left and _calls, (left, _calls))
     wrapped = LookupError("supadata: bad answer")
     wrapped.__cause__ = exc
     check("M21: that TransientError under a LookupError is still refused", refused(wrapped))
