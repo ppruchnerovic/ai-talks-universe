@@ -168,7 +168,10 @@ session-by-session record with numbers and provenance is
 ### Fixed
 - `fetch_transcripts.py`: a non-numeric timing in any supplier's answer
   (Supadata, generate, json3) and a Supadata 202 without a job id are
-  retryable errors, no longer permanent entries in `_misses.json`; the
+  retryable errors, no longer permanent entries in `_misses.json`; so are
+  youtube-transcript-api's client-side failures (unparsable page, PO token,
+  consent or cookie), a kome answer without a transcript and a 4xx on a
+  Supadata job URL; the
   follow-up `cd` is shell-quoted. `test_contracts.py` compares every
   `search-meta.json` field with `talks.json` (category, edition, tags,
   published date, site, link and the clipped description too).

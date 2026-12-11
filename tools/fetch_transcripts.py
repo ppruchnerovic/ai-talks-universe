@@ -270,6 +270,30 @@ TRANSPORT_ERRORS = (OSError, http.client.HTTPException, json.JSONDecodeError,
 MALFORMED_ANSWER = (AttributeError, TypeError, KeyError, IndexError, ValueError)
 
 
+# youtube-transcript-api's verdicts on the video, by class name (the module
+# must import without the library). Every other exception of that library is
+# about the client: an unparsable page, a PO token, a consent or cookie
+# failure, a block, a failed request; those stay retryable.
+YTA_VIDEO_VERDICTS = frozenset({
+    "TranscriptsDisabled", "NoTranscriptFound", "VideoUnavailable", "VideoUnplayable",
+    "AgeRestricted", "InvalidVideoId", "NotTranslatable", "TranslationLanguageNotAvailable"})
+YTA_CLIENT_SIDE = frozenset({
+    "YouTubeDataUnparsable", "PoTokenRequired", "FailedToCreateConsentCookie",
+    "CookieError", "CookieInvalid", "CookiePathInvalid", "RequestBlocked", "IpBlocked",
+    "YouTubeRequestFailed", "CouldNotRetrieveTranscript", "YouTubeTranscriptApiException"})
+
+
+def yta_client_side(e: BaseException) -> bool:
+    """A youtube-transcript-api failure that is not a verdict on the video.
+
+    Read over the MRO, so a subclass a library upgrade adds counts as client
+    side unless it derives from a verdict class."""
+    names = [c.__name__ for c in type(e).__mro__]
+    if any(n in YTA_VIDEO_VERDICTS for n in names):
+        return False
+    return any(n in YTA_CLIENT_SIDE for n in names)
+
+
 def about_the_video(e: Exception) -> bool:
     """Is this failure a verdict on the talk, and so safe to write to _misses.json?
 
@@ -282,7 +306,7 @@ def about_the_video(e: Exception) -> bool:
     and one that wraps a truncated read was never answered at all.
     """
     for x in _chain(e):
-        if is_block(x) or isinstance(x, (AccountError, TransientError)):
+        if is_block(x) or isinstance(x, (AccountError, TransientError)) or yta_client_side(x):
             return False
         code = _http_status(x)
         if code is not None:
@@ -492,7 +516,10 @@ def fetch_kome(video_id: str) -> tuple[list[dict], str, float]:
 
     if not isinstance(data, dict):
         raise TransientError(f"kome: answer is {type(data).__name__}, not an object")
-    text = (data.get("transcript") or "").strip()
+    if not isinstance(data.get("transcript"), str):
+        # {"error": ...} and the like: kome did not answer about the video.
+        raise TransientError(f"kome: answer has no transcript ({str(data)[:120]})")
+    text = data["transcript"].strip()
     if not text:
         raise LookupError("kome returned an empty transcript")
     if data.get("hasMore"):
@@ -634,7 +661,11 @@ def _supadata_once(video_id: str, key: str,
         deadline = time.time() + 900
         while True:
             time.sleep(6)
-            _s, data = _supadata_get(f"{SUPADATA_API}/{urllib.parse.quote(job)}", key)
+            try:
+                _s, data = _supadata_get(f"{SUPADATA_API}/{urllib.parse.quote(job)}", key)
+            except LookupError as e:
+                # A 4xx on the job URL is about the job, not the captions.
+                raise TransientError(f"supadata: job {job} is gone ({str(e)[:120]})") from None
             state = data.get("status")
             if state == "completed":
                 break

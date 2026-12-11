@@ -2543,6 +2543,50 @@ def _m21_hardening():
         check("M21: parse_json3 with tStartMs 'soon' fails, and Miss.of refuses it",
               got is not None and refused(got), repr(got))
     check("M21: LookupError('no captions') is still a miss", not refused(LookupError("no captions")))
+    # Run 3: youtube-transcript-api client-side failures are not misses.
+    for name in sorted(F.YTA_CLIENT_SIDE):
+        check(f"M21: youtube-transcript-api {name} is not a miss", refused(type(name, (Exception,), {})("x")))
+    for name in sorted(F.YTA_VIDEO_VERDICTS):
+        check(f"M21: youtube-transcript-api {name} is a miss", not refused(type(name, (Exception,), {})("x")))
+    try:
+        import youtube_transcript_api._errors as yerr
+    except ImportError:
+        yerr = None
+    if yerr is not None:
+        unknown = sorted(n for n, c in vars(yerr).items() if isinstance(c, type)
+                         and issubclass(c, BaseException) and c.__module__ == yerr.__name__
+                         and n not in F.YTA_CLIENT_SIDE | F.YTA_VIDEO_VERDICTS)
+        check("M21: every youtube-transcript-api exception is classified (video or client)",
+              not unknown, f"add to YTA_VIDEO_VERDICTS or YTA_CLIENT_SIDE: {unknown}")
+    # Run 3: kome {"error": ...} is transient; a present empty transcript is a verdict.
+    saved_open = urllib.request.urlopen
+    try:
+        got = kome_with(Resp(200, {"error": "service unavailable"}))
+        check("M21: kome {'error': ...} raises TransientError, refused by Miss.of",
+              isinstance(got, F.TransientError) and refused(got), repr(got))
+        got = kome_with(Resp(200, {"transcript": ""}))
+        check("M21: kome {'transcript': ''} is still a LookupError and a miss",
+              type(got) is LookupError and not refused(got), repr(got))
+    finally:
+        urllib.request.urlopen = saved_open
+    # Run 3: a 4xx on the Supadata job URL is about the job, not the video.
+    answers = [(202, {"jobId": "j"}), LookupError("supadata: HTTP 404")]
+
+    def job_gone(url, key):
+        a = answers.pop(0)
+        if isinstance(a, Exception):
+            raise a
+        return a
+    F._supadata_get, saved_sleep, F.time.sleep = job_gone, F.time.sleep, lambda s: None
+    try:
+        F._supadata_once("m21aaaaaaaa", "K", "en")
+        got = None
+    except Exception as e:  # noqa: BLE001
+        got = e
+    finally:
+        F._supadata_get, F.time.sleep = saved, saved_sleep
+    check("M21: a 404 on the Supadata job URL raises TransientError, refused by Miss.of",
+          isinstance(got, F.TransientError) and refused(got), repr(got))
     wrapped = LookupError("supadata: bad answer")
     wrapped.__cause__ = exc
     check("M21: that TransientError under a LookupError is still refused", refused(wrapped))
