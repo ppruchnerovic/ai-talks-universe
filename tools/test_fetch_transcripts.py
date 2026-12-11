@@ -2512,6 +2512,37 @@ def _m21_hardening():
     check("M21: a non-numeric Supadata offset raises TransientError",
           isinstance(exc, F.TransientError), repr(exc))
     check("M21: ... and Miss.of refuses it", exc is not None and refused(exc), repr(exc))
+    # R5: 202 without a job id is transient; 206 without content is a verdict.
+    for status, want in ((202, F.TransientError), (206, LookupError)):
+        F._supadata_get = lambda url, key, st=status: (st, {})
+        try:
+            F._supadata_once("m21aaaaaaaa", "K", "en")
+            got = None
+        except Exception as e:  # noqa: BLE001
+            got = e
+        finally:
+            F._supadata_get = saved
+        check(f"M21: Supadata ({status}, {{}}) raises {want.__name__}",
+              type(got) is want, repr(got))
+        check(f"M21: ... and Miss.of {'refuses' if status == 202 else 'accepts'} it",
+              got is not None and refused(got) == (status == 202), repr(got))
+    # R4: a timing float() cannot read is malformed on every route, not a miss.
+    try:
+        float("soon")
+    except ValueError as e:
+        check("M21: a ValueError from a generate answer's duration is not a miss", refused(e))
+    with tempfile.TemporaryDirectory() as d:
+        j3 = os.path.join(d, "x.json3")
+        with open(j3, "w", encoding="utf-8") as f:
+            json.dump({"events": [{"tStartMs": "soon", "segs": [{"utf8": "hi"}]}]}, f)
+        try:
+            F.parse_json3(j3)
+            got = None
+        except Exception as e:  # noqa: BLE001
+            got = e
+        check("M21: parse_json3 with tStartMs 'soon' fails, and Miss.of refuses it",
+              got is not None and refused(got), repr(got))
+    check("M21: LookupError('no captions') is still a miss", not refused(LookupError("no captions")))
     wrapped = LookupError("supadata: bad answer")
     wrapped.__cause__ = exc
     check("M21: that TransientError under a LookupError is still refused", refused(wrapped))

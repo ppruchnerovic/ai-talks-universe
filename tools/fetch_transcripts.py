@@ -263,8 +263,11 @@ TRANSPORT_ERRORS = (OSError, http.client.HTTPException, json.JSONDecodeError,
                     UnicodeDecodeError)
 # An answer of the wrong shape (`null` where an object was due, a missing key)
 # trips one of these in the parsing code. That is the supplier misbehaving, or
-# a bug here, not a verdict on the video, so the talk stays retryable.
-MALFORMED_ANSWER = (AttributeError, TypeError, KeyError, IndexError)
+# a bug here, not a verdict on the video, so the talk stays retryable. A
+# ValueError is a timing that float() cannot read (Supadata, json3); no route
+# raises one as a verdict, and youtube-transcript-api's errors do not derive
+# from it.
+MALFORMED_ANSWER = (AttributeError, TypeError, KeyError, IndexError, ValueError)
 
 
 def about_the_video(e: Exception) -> bool:
@@ -622,8 +625,11 @@ def _supadata_once(video_id: str, key: str,
                                 "lang": lang,
                                 "mode": "native"})
     status, data = _supadata_get(f"{SUPADATA_API}?{q}", key)
+    if status == 202 and not data.get("jobId"):
+        # Accepted, but nothing to poll: no answer about the captions yet.
+        raise TransientError("supadata: accepted (202) without a job id")
 
-    if status == 202 and data.get("jobId"):
+    if status == 202:
         job = str(data["jobId"])
         deadline = time.time() + 900
         while True:

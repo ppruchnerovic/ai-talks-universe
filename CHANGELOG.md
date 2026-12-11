@@ -166,8 +166,9 @@ session-by-session record with numbers and provenance is
   `HISTORY`.
 
 ### Fixed
-- `fetch_transcripts.py`: a Supadata segment with a non-numeric timing is a
-  retryable error, no longer a permanent entry in `_misses.json`; the
+- `fetch_transcripts.py`: a non-numeric timing in any supplier's answer
+  (Supadata, generate, json3) and a Supadata 202 without a job id are
+  retryable errors, no longer permanent entries in `_misses.json`; the
   follow-up `cd` is shell-quoted. `test_contracts.py` compares every
   `search-meta.json` field with `talks.json` (category, edition, tags,
   published date, site, link and the clipped description too).
