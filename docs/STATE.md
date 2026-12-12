@@ -44,13 +44,8 @@ the catalogue layer, because there is no agenda API.
 ## Verifying a change
 
 ```bash
-cd tools
-python3 check_registry.py
-python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py \
-  && python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py \
-  && python3 test_stem.py && python3 test_fetch_transcripts.py \
-  && python3 test_refresh_report.py && python3 test_agenda.py
-cd uitest && node run.js                 # nine suites, 229 checks, about four minutes
+python3 tools/verify.py                  # lint, registry, spec map, every test_*.py, numbers, rebuild
+cd tools/uitest && node run.js           # nine suites, 229 checks, about four minutes
 KB_URL=https://ppruchnerovic.github.io/ai-talks-universe/ node run.js load moments   # against production
 ```
 
@@ -65,7 +60,7 @@ nothing.
 Things a session has actually got wrong, kept here because each looked like
 something else at the time:
 
-* **Verify with**: `cd tools && python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && python3 test_stem.py && python3 test_fetch_transcripts.py && python3 test_refresh_report.py && python3 test_agenda.py`, then `cd uitest && node run.js` (all nine suites, about four minutes). The first `query.py` call rebuilds `talks.db` (48 s) if `data/transcripts/` or `talks.json` is newer than the DB on disk — `atu.db_stale()` working, not a fault.
+* **Verify with**: `python3 tools/verify.py`, then `cd tools/uitest && node run.js` (all nine suites, about four minutes). The first `query.py` call rebuilds `talks.db` (48 s) if `data/transcripts/` or `talks.json` is newer than the DB on disk — `atu.db_stale()` working, not a fault.
 * **The speaker rules are exact on their line arithmetic.** `DESC_SPEAKER_RE` must use `[ \t]*` after the colon, not `\s*` — `\s*` eats the newline and hands "* Joshua Corbett" to the name test, which rejects the bullet — and the line after the heading is counted from `m.end()`, not `m.start()`, because the pattern's leading `^\s*` matches the blank lines above the heading. Both mistakes were made and each looked like "the heading is never found".
 * **`build_index.py` must iterate the shard terms sorted.** A set's order differs run to run, and the build's byte-identity — which the README promises and the review verified — quietly went with it until two consecutive builds were diffed.
 * **The stemmer is memoised** (`functools.lru_cache`): un-memoised it took the build from 48 s to 1 m 54 s on ~30 million transcript tokens.
@@ -80,6 +75,8 @@ something else at the time:
 * **`SUPADATA_API_KEY` and `YOUTUBE_API_KEY` live in `~/.bash_profile`**,
   which a non-login shell does not read. A tool-driven shell sees neither and
   the run silently degrades to the free routes. `source` it explicitly.
+  `refresh_local.sh` and its timer read `~/.config/ai-talks-universe/env`
+  instead.
 
 ## Handoff — running a transcript extraction
 
@@ -141,7 +138,8 @@ other kind: an English talk whose only caption track is somebody else's ASR.
 - **`SUPADATA_API_KEY` and `YOUTUBE_API_KEY` are exported in `~/.bash_profile`,
   which a non-login shell does not read.** A tool-driven or CI shell sees
   neither and the run silently degrades to the free routes. Source it
-  explicitly. This cost real debugging time.
+  explicitly. This cost real debugging time. (`refresh_local.sh` and its
+  timer read them, with `GH_TOKEN`, from `~/.config/ai-talks-universe/env`.)
 - **`sync_catalog.py` then `build_index.py` afterwards**, in that order:
   the first inlines the new transcripts into the markdown, the second rebuilds
   `talks.db` and the browser index. Neither touches the network.
@@ -166,7 +164,8 @@ other kind: an English talk whose only caption track is somebody else's ASR.
 - **466 of October's 3,000 credits are recorded as attempted** in
   `~/.config/ai-talks-universe/credits-2026-10.log`: 299 and 167 from the two
   fetches of 2026-10-19, leaving a ledger budget of 2,534. September closed
-  at 210. The ledger counts fetched plus missed talks; the
+  at 210. The ledger counts fetched and missed talks, plus
+  talks left on a transient error since December; the
   billing dashboard is authoritative for actual charges and any extra
   language requests.
 

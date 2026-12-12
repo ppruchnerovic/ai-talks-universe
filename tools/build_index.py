@@ -16,6 +16,7 @@ Two independent indexes from the same corpus:
                          site needs no backend.
 
     python3 build_index.py             # rebuild both indexes into data/
+    python3 build_index.py --no-sqlite # the browser half only, what CI checks
     python3 build_index.py --help      # the flags, without rebuilding anything
 """
 
@@ -261,17 +262,29 @@ def transcript_text(vid: str, duration_min: int | None = None) -> tuple[str, lis
     than on any text it holds; returning a live count with no text would leave a
     deep link into 150 words of fragments.
     """
+    text, tr = indexed_transcript(vid, duration_min)
+    if tr is None:
+        return "", [], 0, None, None
+    return (text, to_passages(tr.get("segments", [])), tr.get("word_count", 0),
+            tr.get("timing") or "exact", tr.get("language"))
+
+
+def indexed_transcript(vid: str, duration_min: int | None = None) -> tuple[str, dict | None]:
+    """The transcript's joined text and record if it is indexed, else ("", None).
+
+    A missing file and one held back below the wpm floor both give ("", None).
+    talks.db's has_transcript, and so `query.py --stats`, is exactly "this
+    text is non-empty"; verify.py counts transcripts with this function so it
+    agrees with them without building talks.db.
+    """
     tr = atu.load_transcript(vid)
     if not tr:
-        return "", [], 0, None, None
-    segs = tr.get("segments", [])
-    words = tr.get("word_count", 0)
-    why = held_back(words, duration_min)
+        return "", None
+    why = held_back(tr.get("word_count", 0), duration_min)
     if why:
         HELD_BACK[vid] = why
-        return "", [], 0, None, None
-    return (" ".join(s["text"] for s in segs), to_passages(segs), words,
-            tr.get("timing") or "exact", tr.get("language"))
+        return "", None
+    return " ".join(s["text"] for s in tr.get("segments", [])), tr
 
 
 def clip(text: str, n: int) -> str:
@@ -541,6 +554,12 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
                          f"(default: {META_DESC_CHARS}); halving it is the remedy when "
                          f"the file crosses the {META_SIZE_TRIGGER_BYTES // (1024 * 1024)}"
                          f" MiB trigger")
+    ap.add_argument("--no-sqlite", action="store_true",
+                    help="build search-meta.json and tindex/ only, byte-identical to a full "
+                         "build's, and no talks.db; a talks.db already in the output "
+                         "directory is deleted, since it came from another build "
+                         "(query.py rebuilds it on first use). For CI, which never "
+                         "builds the database")
     args = ap.parse_args(argv)
     if args.desc_chars < 1:
         ap.error("--desc-chars must be at least 1")
@@ -562,7 +581,7 @@ def redirect_outputs(out: pathlib.Path) -> None:
 
 
 def main(argv: list[str] | None = None) -> None:
-    """Build both indexes.
+    """Build both indexes, or only the browser half with --no-sqlite.
 
     argv defaults to *no arguments* rather than to sys.argv[1:], because
     query.py imports this module and calls main() to build the index on first
@@ -573,7 +592,12 @@ def main(argv: list[str] | None = None) -> None:
         redirect_outputs(args.out)
 
     talks = atu.load_talks()
-    n_tr, n_seg = build_sqlite(talks)
+    if args.no_sqlite:
+        # `n` only means the same thing in both halves when one build wrote
+        # them, so a database from an earlier build must not survive this one.
+        atu.TALKS_DB.unlink(missing_ok=True)
+    else:
+        n_tr, n_seg = build_sqlite(talks)
     stats = build_browser_index(talks, args.desc_chars)
     meta_size = atu.SEARCH_META.stat().st_size
 
@@ -582,13 +606,19 @@ def main(argv: list[str] | None = None) -> None:
             print(meta_size_report(meta_size, args.desc_chars))
         return
 
-    print(f"indexed {len(talks)} talks · {n_tr} with transcripts · {n_seg:,} passages")
+    if args.no_sqlite:
+        print(f"indexed {len(talks)} talks for the browser (--no-sqlite)")
+    else:
+        print(f"indexed {len(talks)} talks · {n_tr} with transcripts · {n_seg:,} passages")
     if HELD_BACK:
         print(f"  {len(HELD_BACK)} transcript(s) held back below the {MIN_WPM} wpm floor "
               f"— the files are kept, they are just not indexed as content:")
         for vid in sorted(HELD_BACK):
             print(f"    {vid}  {HELD_BACK[vid]}")
-    print(f"  data/talks.db          {atu.human_size(atu.TALKS_DB.stat().st_size)}")
+    if args.no_sqlite:
+        print("  data/talks.db          not built (--no-sqlite)")
+    else:
+        print(f"  data/talks.db          {atu.human_size(atu.TALKS_DB.stat().st_size)}")
     print(f"  data/search-meta.json  {atu.human_size(meta_size)}")
     if stats["shards"]:
         total = sum(p.stat().st_size for p in atu.TINDEX.glob("*.json"))

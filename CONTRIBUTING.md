@@ -11,7 +11,10 @@ source of truth if the two ever disagree.
 - Open an issue before a large change so the approach can be agreed first.
   Small fixes can go straight to a pull request.
 - Never commit secrets. API keys are read from environment variables and the
-  tools degrade to free routes without them.
+  tools degrade to free routes without them. The maintainer exports them in
+  `~/.bash_profile` for interactive shells (a non-login shell must `source`
+  it); `tools/refresh_local.sh` and its timer read
+  `~/.config/ai-talks-universe/env` (mode 600) instead.
 - Never commit derived artefacts: `data/talks.db`, `_site/`,
   `data/embeddings/`, any virtualenv. `.gitignore` covers them; check
   `git status --porcelain` after a rebuild.
@@ -35,8 +38,9 @@ tools/install_semantic.sh                    # optional embedding layer, see spe
 
 Optional keys, both free tiers: `YOUTUBE_API_KEY` for descriptions and dates
 (`docs/GUIDE.md` has the console recipe), `SUPADATA_API_KEY` for transcripts
-from any network. Export them in your shell; nothing in the repo reads a file
-for them.
+from any network. The Python tools read only the environment, so export them
+in your shell; `tools/refresh_local.sh` and its timer read
+`~/.config/ai-talks-universe/env` instead (see Ground rules).
 
 ## Adding a conference
 
@@ -66,30 +70,32 @@ If the recordings are unlisted on YouTube, enumeration cannot see them; read
 
 ## Verifying a change
 
-In this order. A failure at one step stops the run.
-
-1. `cd tools && python3 check_registry.py`
-2. The offline suites, all under a few seconds except `test_stem.py`:
-
-   ```bash
-   python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && \
-   python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && \
-   python3 test_fetch_transcripts.py && python3 test_refresh_report.py && \
-   python3 test_agenda.py && \
-   python3 test_stem.py
-   ```
-
-   CI runs these on every pull request, plus `ruff check`.
-3. If the corpus or the index changed, prove idempotence: run
-   `python3 sync_catalog.py && python3 build_index.py` twice and confirm
-   `git status --porcelain` is empty after the second run.
-4. If you touched `index.html`, `build_index.py` or the site assembly:
+1. Commit, then run `python3 tools/verify.py` (it needs `ruff`: `pip install
+   ruff`). In this order, stopping at the
+   first failure: `ruff check .`, `check_registry.py`, `check_specs.py`, every
+   `tools/test_*.py` (found by glob, so a new suite needs no list), a
+   `talks.db` determinism check on a small fixture, `refresh_docs.py
+   --check`, and, on a clean tree only, `sync_catalog.py` and
+   `build_index.py` once each, after which `git status --porcelain` must be
+   empty: that catches a hand edit to `data/talks.json` or `talks/` and a
+   build that is not byte-identical run to run. Each failure prints the rule
+   it enforces and why. CI runs `verify.py --ci`, which never builds
+   `talks.db`. The first `query.py` call after a corpus change rebuilds
+   `talks.db` (about 48 s, said on stderr): that is `atu.db_stale()` working,
+   not a fault.
+2. If you touched `index.html`, `build_index.py` or the site assembly:
    `cd tools/uitest && node run.js`. About four minutes. Read the skip count
-   as well as the failures.
-5. If you changed what `index.html` fetches, change `tools/assemble_site.sh`
-   in the same commit. Nothing else publishes it.
+   as well as the failures: a check whose fixture the corpus lacks skips
+   rather than fails. `ranking` skips its CLI half without `talks.db`.
+3. If you changed what `index.html` fetches, change `tools/assemble_site.sh`
+   in the same commit. Nothing else publishes it; the `navigation` suite runs
+   it, so a path it forgets fails there.
+4. After a deploy: `KB_URL=https://ppruchnerovic.github.io/ai-talks-universe/ node run.js load moments`
+   in `tools/uitest`, and read the `du` lines in the `pages.yml` log, the only
+   size report for the site (GitHub Pages' ceiling is 1 GB).
 
-The pull request template repeats this list as checkboxes.
+The pull request template's checklist still names the suites one by one; this
+list is the current one (the template is outside this change).
 
 ## Docs and numbers
 
@@ -104,9 +110,11 @@ The pull request template repeats this list as checkboxes.
 
 ## Git conventions
 
-- Subject lines are full sentences in the imperative, no type prefix, no
-  trailing period: *Publish only what the browser fetches, not the whole
-  repository*. Doc-only commits may prefix the file: *STATE.md: …*.
+- Conventional Commits: `<type>(<scope>): <summary>`, imperative, at most 72
+  characters, no trailing period: *docs(plan): add the retire-specs plan*.
+  The maintainer's agent hook checks this; the repository has no commit
+  hook, so nothing enforces it for other contributors. Older history uses
+  plain sentences without a type prefix.
 - One branch per piece of work, merged with an explicit merge commit.
 - Never base work on a `refresh-YYYY-MM-DD` branch (the daily refresh's
   pull request) or `gh-pages` (one orphan commit, rewritten on every deploy).
