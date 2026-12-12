@@ -164,7 +164,8 @@ other kind: an English talk whose only caption track is somebody else's ASR.
 - **466 of October's 3,000 credits are recorded as attempted** in
   `~/.config/ai-talks-universe/credits-2026-10.log`: 299 and 167 from the two
   fetches of 2026-10-19, leaving a ledger budget of 2,534. September closed
-  at 210. The ledger counts fetched plus missed talks; the
+  at 210. The ledger counts fetched and missed talks, plus
+  talks left on a transient error since December; the
   billing dashboard is authoritative for actual charges and any extra
   language requests.
 

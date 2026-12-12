@@ -24,8 +24,9 @@
 #     SUPADATA_MONTHLY_BUDGET=3000   credits per calendar month (default 3000, the Pro plan)
 #
 # Credits are metered in ~/.config/ai-talks-universe/credits-YYYY-MM.log, one
-# "date attempted" line per run, where attempted = fetched + missed (Supadata
-# charges for a miss too; a language re-request costs a second credit the
+# "date attempted" line per run, where attempted = fetched + missed + LEFT
+# TransientError (Supadata charges for a miss too, and may have charged for a
+# transient answer; a language re-request costs a second credit the
 # ledger does not see, so leave a little headroom). Before fetching, --limit is
 # lowered to what is left of the month; at zero the fetch is skipped and the
 # rest of the refresh still runs.
@@ -194,9 +195,15 @@ if [ "$TRANSCRIPTS" = 1 ]; then
       || abort "fetch_transcripts.py"
   if [ "$DRY" = 0 ]; then
     attempted="$(grep -oE '^done: [0-9]+ fetched, [0-9]+ missed' "$FETCH_OUT" | awk '{print $2+$4}' || true)"
+    # A LEFT TransientError may already have been charged (a 200 or completed
+    # job without content, unreadable timings, a jobless 202, a vanished or
+    # stalled job), yet it is in neither "fetched" nor "missed". Count it, so
+    # the budget errs high; RateLimited (a 429) is not charged and is left out.
+    left_n="$(grep -cE '^\[[0-9]+/[0-9]+\] LEFT TransientError ' "$FETCH_OUT" || true)"
+    attempted=$(( ${attempted:-0} + ${left_n:-0} ))
     mkdir -p "$(dirname "$LEDGER")"
-    echo "$TODAY ${attempted:-0}" >> "$LEDGER"
-    echo "+ credits: ${attempted:-0} attempted this run, recorded in $LEDGER"
+    echo "$TODAY $attempted" >> "$LEDGER"
+    echo "+ credits: $attempted attempted this run (${left_n:-0} of them LEFT), recorded in $LEDGER"
   fi
 fi
 
