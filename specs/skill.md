@@ -103,10 +103,11 @@ the ladder costs ~15-17k (`--brief -n 15` ~1.5k, six default excerpts ~7k,
 
 ### Couplings: what in SKILL.md must change when a tool changes
 
-The skill quotes flag names and output strings verbatim; there is no test that
-checks SKILL.md against argparse (`test_query.py`/`test_excerpt.py` cover the
-flags themselves). Verified 2026-09-03: every flag below exists. When you
-rename or reformat any of these, grep SKILL.md for the old string.
+The skill quotes flag names and output strings verbatim.
+`tools/test_contracts.py` checks every flag SKILL.md writes against the
+tools' `--help`, and these output strings and `--json` keys against a run on
+a few committed talks; a failure names SKILL.md. When you rename or reformat
+any of these, edit SKILL.md in the same change.
 
 | Tool | Flags the skill cites | Output strings the skill describes |
 |---|---|---|

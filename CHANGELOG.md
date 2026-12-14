@@ -9,6 +9,41 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- `tools/test_contracts.py`: the couplings between tools and their consumers
+  as checks. Every flag `SKILL.md` cites is in the tool's `--help`; the output
+  strings and `--json` keys it describes appear when `query.py` and
+  `excerpt.py` run on a few committed talks in a temporary directory (no
+  `data/talks.db` is built); `query.py --json` is a bare array; every
+  per-talk key `index.html` reads is in `search-meta.json` and the reverse,
+  shard postings name real talks, the manifest lists exactly the shard files;
+  and every path `assemble_site.sh` copies exists and covers what the page
+  fetches. A failure names the file to edit. `verify.py` runs it by glob.
+- `fetch_transcripts.py` guards, each replacing a rule in
+  `specs/transcripts.md`: it exits with the reason on every route and
+  `--probe` when `CI` or `GITHUB_ACTIONS` is set; it re-execs into
+  `tools/.venv/bin/python` (once) when `yt_dlp` is not importable; a
+  `_misses.json` entry can only be a read-only `Miss`, built by `Miss.of()`,
+  which raises for a blocked, account or transient error, a transport failure
+  (a truncated read, a reset) or an HTTP 402 anywhere in the exception's chain
+  (a raw 402, a truncated kome answer and a missing yt-dlp used to be recorded
+  as "no captions"); and a run that wrote a transcript prints the
+  `sync_catalog.py && build_index.py` follow-up, with the `cd` it needs, even
+  when it was interrupted or failed.
+- `tools/verify.py`: one command for every offline check, in order and
+  stopping at the first failure: `ruff`, `check_registry.py`,
+  `check_specs.py`, every `tools/test_*.py` by glob, a `talks.db`
+  determinism check on a fixture, `refresh_docs.py --check`, and on a clean
+  tree a rebuild that must leave `git status` empty (it catches hand edits to
+  `talks.json` and `talks/`, and a nondeterministic build). Each failure
+  prints the rule and why. `tests.yml` runs `verify.py --ci` (no `talks.db`)
+  instead of its own step list, and `refresh_local.sh` runs `verify.py`
+  instead of its suite loop.
+- `build_index.py --no-sqlite`: builds only the browser half,
+  `search-meta.json` and `tindex/`, byte-identical to a full build's, and no
+  `talks.db`; a `talks.db` already in the output directory is deleted, since
+  it came from another build. For CI, which never builds the database.
+  `tools/test_build_index.py` checks it against a full build on a four-talk
+  corpus and runs in `tests.yml` and `refresh_local.sh`.
 - `fetch_transcripts.py --video ID` (repeatable): only the named videos are
   candidates, on every source. It narrows the other filters and never widens
   them; an id not in the catalogue stops the run before any request. A paid
@@ -101,6 +136,14 @@ session-by-session record with numbers and provenance is
   a pull request with the coverage report.
 
 ### Changed
+- One short `AGENTS.md` is the only agent entry point: the skill pointer
+  first, then the task-to-spec routing table and the repo-wide rules, both
+  moved in from `specs/README.md`. The separate Claude Code pointer file is
+  gone; Claude Code loads `AGENTS.md` itself.
+- `tools/refresh_local.sh` runs the same checks as CI, now through
+  `tools/verify.py` (before that it skipped `test_agenda.py`); checks the `gh` login for `github.com` only, so a
+  `GH_TOKEN` next to a keyring login no longer stops the run; and titles its
+  commit and pull request `chore(refresh): refresh the catalogue <date>`.
 - Eleven 2026 talks whose uploaders turned captions off now have
   transcripts, bought with `--source supadata-generate` on 2026-12-10 (622
   credits, the maintainer's choice of 11 of 52; exact timings, `source:
@@ -123,6 +166,22 @@ session-by-session record with numbers and provenance is
   `HISTORY`.
 
 ### Fixed
+- `fetch_transcripts.py`: a non-numeric timing in any supplier's answer
+  (Supadata, generate, json3) and a Supadata 202 without a job id are
+  retryable errors, no longer permanent entries in `_misses.json`; so are
+  youtube-transcript-api's client-side failures (unparsable page, PO token,
+  consent or cookie), a kome answer without a transcript and a 4xx on a
+  Supadata job URL, a Supadata answer without content and a yt-dlp run
+  killed or failing silently. `about_the_video` now records a miss only
+  for a recognised verdict; anything unclassified stays retryable; the
+  follow-up `cd` is shell-quoted. `test_contracts.py` compares every
+  `search-meta.json` field with `talks.json` (category, edition, tags,
+  published date, site, link and the clipped description too).
+- Docs: the secrets location is stated correctly everywhere (`~/.bash_profile`
+  for interactive shells, `~/.config/ai-talks-universe/env` for
+  `refresh_local.sh` and its timer); commits follow Conventional Commits
+  (checked by the maintainer's agent hook, not a repo hook);
+  `specs/publishing.md` no longer opens with the removed weekly bot.
 - Fully Connected (Weights & Biases): W&B moved its talks to CoreWeave's
   YouTube channel, which is now the registered source; the 49 talks a refresh
   would have dropped stay, and six new Fully Connected talks are in.

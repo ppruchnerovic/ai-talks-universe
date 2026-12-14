@@ -24,16 +24,17 @@
 #     SUPADATA_MONTHLY_BUDGET=3000   credits per calendar month (default 3000, the Pro plan)
 #
 # Credits are metered in ~/.config/ai-talks-universe/credits-YYYY-MM.log, one
-# "date attempted" line per run, where attempted = fetched + missed (Supadata
-# charges for a miss too; a language re-request costs a second credit the
+# "date attempted" line per run, where attempted = fetched + missed + LEFT
+# TransientError (Supadata charges for a miss too, and may have charged for a
+# transient answer; a language re-request costs a second credit the
 # ledger does not see, so leave a little headroom). Before fetching, --limit is
 # lowered to what is left of the month; at zero the fetch is skipped and the
 # rest of the refresh still runs.
 #
 # What it does, and where it stops:
 #
-#   1. refuses a dirty tree, a second concurrent run, a missing key, no gh
-#      login, or an open pull request from an earlier refresh-* branch (its
+#   1. refuses a dirty tree, a second concurrent run, a missing key, no ruff,
+#      no gh login for github.com, or an open pull request from an earlier refresh-* branch (its
 #      transcripts live only on that branch; merge or close it first or the
 #      same videos are bought again)
 #   2. upgrades yt-dlp in tools/.venv (YouTube changes, enumeration follows),
@@ -47,9 +48,10 @@
 #      enumeration signature) aborts the run and resets the tree. The same
 #      report ends with the per-conference coverage table for this year's
 #      talks (no speakers, no transcript and why); that part only informs
-#   7. the offline test suites
+#   7. tools/verify.py, the checks CI runs (every tools/test_*.py by glob)
 #   8. commit to refresh-YYYY-MM-DD, push, open a pull request with the
-#      report as its body. Merging is the human gate; it triggers pages.yml.
+#      report as its body; commit and PR title are
+#      "chore(refresh): refresh the catalogue YYYY-MM-DD". Merging is the human gate; it triggers pages.yml.
 #
 # A run that changes nothing exits 0 with no commit. Everything is logged to
 # logs/refresh-YYYY-MM-DD.log (gitignored); the last lines are the summary.
@@ -109,10 +111,14 @@ if [ "$TRANSCRIPTS" = 1 ] && [ -z "${SUPADATA_API_KEY:-}" ]; then
 fi
 MONTHLY_BUDGET="${MONTHLY_BUDGET:-${SUPADATA_MONTHLY_BUDGET:-3000}}"
 command -v gh >/dev/null || { echo "gh (GitHub CLI) is required to open the pull request" >&2; exit 2; }
-gh auth status >/dev/null 2>&1 || { echo "gh is not authenticated; put GH_TOKEN in $ENV_FILE" >&2; exit 2; }
+# Scoped to github.com: with GH_TOKEN and a keyring login side by side, an
+# unscoped `gh auth status` failed on the other entry and stopped the run.
+gh auth status --hostname github.com >/dev/null 2>&1 || { echo "gh is not authenticated; put GH_TOKEN in $ENV_FILE" >&2; exit 2; }
 # The venv's yt-dlp (kept current below) goes first; sync_catalog.py takes it from PATH.
 [ -x "$TOOLS/.venv/bin/yt-dlp" ] && export PATH="$TOOLS/.venv/bin:$PATH"
 command -v yt-dlp >/dev/null || { echo "yt-dlp must be on PATH for enumeration" >&2; exit 2; }
+# verify.py lints in step 7; find out now, before any credit is spent, not after.
+command -v ruff >/dev/null || { echo "ruff must be on PATH for verify.py (pip install ruff)" >&2; exit 2; }
 
 cd "$ROOT"
 # Untracked transcripts are allowed: an aborted run leaves the ones it bought
@@ -189,9 +195,15 @@ if [ "$TRANSCRIPTS" = 1 ]; then
       || abort "fetch_transcripts.py"
   if [ "$DRY" = 0 ]; then
     attempted="$(grep -oE '^done: [0-9]+ fetched, [0-9]+ missed' "$FETCH_OUT" | awk '{print $2+$4}' || true)"
+    # A LEFT TransientError may already have been charged (a 200 or completed
+    # job without content, unreadable timings, a jobless 202, a vanished or
+    # stalled job), yet it is in neither "fetched" nor "missed". Count it, so
+    # the budget errs high; RateLimited (a 429) is not charged and is left out.
+    left_n="$(grep -cE '^\[[0-9]+/[0-9]+\] LEFT TransientError ' "$FETCH_OUT" || true)"
+    attempted=$(( ${attempted:-0} + ${left_n:-0} ))
     mkdir -p "$(dirname "$LEDGER")"
-    echo "$TODAY ${attempted:-0}" >> "$LEDGER"
-    echo "+ credits: ${attempted:-0} attempted this run, recorded in $LEDGER"
+    echo "$TODAY $attempted" >> "$LEDGER"
+    echo "+ credits: $attempted attempted this run (${left_n:-0} of them LEFT), recorded in $LEDGER"
   fi
 fi
 
@@ -222,12 +234,10 @@ case "$rc" in
   *) abort "refresh_report.py (exit $rc)" ;;
 esac
 
-# ---- 7. tests ---------------------------------------------------------------
-for t in test_query test_excerpt test_infoq test_speakers test_topics \
-         test_semantic test_fetch_transcripts test_refresh_report test_stem; do
-  run python3 "$t.py" >/dev/null || abort "$t.py"
-done
-echo "+ offline suites: all passed"
+# ---- 7. verify --------------------------------------------------------------
+# The same checks as CI (lint, registry, doc map, every test_*.py by glob, the
+# doc numbers). Its rebuild step skips itself: the tree is dirty by now.
+run python3 verify.py || abort "verify.py"
 
 # ---- 8. branch, push, pull request ------------------------------------------
 cd "$ROOT"
@@ -235,14 +245,14 @@ stats=""
 [ "$DRY" = 1 ] || stats="$(python3 tools/query.py --stats 2>/dev/null | head -3 | tr '\n' ' ' || true)"
 run git checkout -q -B "$BRANCH" || abort "git checkout"
 run git add -A || abort "git add"
-run git commit -q -m "Refresh the catalogue: $TODAY" -m "$stats" || abort "git commit"
+run git commit -q -m "chore(refresh): refresh the catalogue $TODAY" -m "$stats" || abort "git commit"
 run git push -f -u origin "$BRANCH" || abort "git push"
 if [ "$DRY" = 0 ]; then
   if gh pr view "$BRANCH" >/dev/null 2>&1; then
     gh pr edit "$BRANCH" --body-file "$REPORT" >/dev/null
   else
     gh pr create --base main --head "$BRANCH" \
-      --title "Refresh the catalogue: $TODAY" --body-file "$REPORT" >/dev/null
+      --title "chore(refresh): refresh the catalogue $TODAY" --body-file "$REPORT" >/dev/null
   fi
   url="$(gh pr view "$BRANCH" --json url -q .url)"
   git checkout -q main

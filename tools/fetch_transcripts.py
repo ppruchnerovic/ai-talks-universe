@@ -31,6 +31,12 @@ video whose uploader turned captions off. It costs 2 credits a minute, so it
 runs only when named, only with --limit, never under CI, and appends its spend
 to ~/.config/ai-talks-universe/credits-YYYY-MM.log.
 
+Guards that hold whatever the arguments: it exits before any work when CI or
+GITHUB_ACTIONS is set (YouTube blocks CI ranges; a schedule must not spend);
+run by a python3 that cannot import yt_dlp, it re-runs itself once under
+tools/.venv/bin/python; _misses.json takes only Miss values (Miss.of); and a
+run that wrote a transcript ends by printing the sync_catalog/build_index line.
+
 READ THIS BEFORE A BIG RUN. YouTube meters the caption endpoint per egress IP
 with an allowance that refills over hours; a consumer connection yields roughly
 20-25 talks before it closes, and slowing down does not raise that number. Only
@@ -71,12 +77,14 @@ import argparse
 import contextlib
 import datetime as dt
 import glob
+import importlib
 import http.client
 import json
 import math
 import os
 import random
 import re
+import shlex
 import shutil
 import socket
 import subprocess
@@ -107,6 +115,24 @@ OFF_IP_WORKERS = 8
 UA = "ai-talks-universe/1.0 (+https://github.com/ppruchnerovic/ai-talks-universe)"
 
 MISSES = atu.TRANSCRIPTS / "_misses.json"
+
+# The interpreter that has the deps (requirements.txt): main() re-runs itself
+# there when yt-dlp is not importable, and REEXEC_MARK stops a second hop.
+VENV_PYTHON = Path(__file__).resolve().parent / ".venv" / "bin" / "python"
+REEXEC_MARK = "ATU_FETCH_REEXECED"
+# Either one means a CI runner. Present at all counts, empty included.
+CI_VARS = ("CI", "GITHUB_ACTIONS")
+FOLLOW_UP = "python3 sync_catalog.py && python3 build_index.py"
+
+
+def follow_up() -> str:
+    """The line to run next, from wherever this was started."""
+    tools = Path(__file__).resolve().parent
+    try:
+        where = os.path.relpath(tools)
+    except ValueError:
+        where = str(tools)
+    return "Next:  " + ("" if where == "." else f"cd {shlex.quote(where)} && ") + FOLLOW_UP
 
 # Preference order. `en` variants first, then the majors these conferences use.
 LANGUAGES = ["en", "en-US", "en-GB", "de", "es", "fr", "pt", "it", "nl", "ja", "pl", "uk"]
@@ -202,6 +228,77 @@ def is_block(e: Exception) -> bool:
     return any(k in name for k in ("IpBlocked", "TooManyRequests", "RequestBlocked"))
 
 
+# HTTP answers that are about the caller or the far end, never the video: bad
+# key, no credits (402), proxy auth, rate limit, server trouble. A 403 or 404
+# can be the video (members-only, removed), so it is not on this list.
+NOT_ABOUT_THE_VIDEO_HTTP = frozenset({401, 402, 407, 408, 429})
+
+
+def _http_status(e: BaseException) -> int | None:
+    """The HTTP status an exception carries, or None (urllib and requests style)."""
+    if isinstance(e, urllib.error.HTTPError):
+        return e.code
+    code = getattr(getattr(e, "response", None), "status_code", None)
+    return code if isinstance(code, int) else None
+
+
+def _chain(e: BaseException):
+    """e, then what caused it, then what it was raised while handling.
+
+    `raise X from None` is a deliberate cut, so the chain stops there.
+    """
+    seen = set()
+    while e is not None and id(e) not in seen:
+        seen.add(id(e))
+        yield e
+        e = e.__cause__ if e.__cause__ is not None else (
+            None if e.__suppress_context__ else e.__context__)
+
+
+# The path to the far end failed, or the answer was cut off or garbled: a dead
+# proxy, DNS, a reset, an IncompleteRead, a body that is not JSON. None of them
+# is the far end saying something about the video. (An HTTP error with a status
+# is judged by its status above, not here, though it is an OSError too.)
+TRANSPORT_ERRORS = (OSError, http.client.HTTPException, json.JSONDecodeError,
+                    UnicodeDecodeError)
+# An answer of the wrong shape (`null` where an object was due, a missing key)
+# trips one of these in the parsing code. That is the supplier misbehaving, or
+# a bug here, not a verdict on the video, so the talk stays retryable. A
+# ValueError is a timing that float() cannot read (Supadata, json3); no route
+# raises one as a verdict, and youtube-transcript-api's errors do not derive
+# from it.
+MALFORMED_ANSWER = (AttributeError, TypeError, KeyError, IndexError, ValueError)
+
+
+# youtube-transcript-api's verdicts on the video, by class name (the module
+# must import without the library). Every other exception of that library is
+# about the client: an unparsable page, a PO token, a consent or cookie
+# failure, a block, a failed request; those stay retryable.
+YTA_VIDEO_VERDICTS = frozenset({
+    "TranscriptsDisabled", "NoTranscriptFound", "VideoUnavailable", "VideoUnplayable",
+    "AgeRestricted", "InvalidVideoId", "NotTranslatable", "TranslationLanguageNotAvailable"})
+YTA_CLIENT_SIDE = frozenset({
+    "YouTubeDataUnparsable", "PoTokenRequired", "FailedToCreateConsentCookie",
+    "CookieError", "CookieInvalid", "CookiePathInvalid", "RequestBlocked", "IpBlocked",
+    "YouTubeRequestFailed", "CouldNotRetrieveTranscript", "YouTubeTranscriptApiException"})
+
+
+def yta_client_side(e: BaseException) -> bool:
+    """A youtube-transcript-api failure that is not a verdict on the video.
+
+    Read over the MRO, so a subclass a library upgrade adds counts as client
+    side unless it derives from a verdict class."""
+    names = [c.__name__ for c in type(e).__mro__]
+    if any(n in YTA_VIDEO_VERDICTS for n in names):
+        return False
+    return any(n in YTA_CLIENT_SIDE for n in names)
+
+
+def yta_verdict(e: BaseException) -> bool:
+    """A youtube-transcript-api verdict on the video, by class name over the MRO."""
+    return any(c.__name__ in YTA_VIDEO_VERDICTS for c in type(e).__mro__)
+
+
 def about_the_video(e: Exception) -> bool:
     """Is this failure a verdict on the talk, and so safe to write to _misses.json?
 
@@ -209,8 +306,75 @@ def about_the_video(e: Exception) -> bool:
     in it on all later runs, so anything recorded there is lost until someone
     passes --retry-misses. A refusal aimed at our IP, at our account, or at
     nobody in particular says nothing about the video and must stay retryable.
+    That holds anywhere in the exception's chain: a route that wraps a raw
+    HTTP 402 in a LookupError has still been refused for money, not captions,
+    and one that wraps a truncated read was never answered at all.
+
+    The default is no: the chain must hold a recognised verdict (a plain
+    LookupError, as this module's routes raise one about the video, or a
+    youtube-transcript-api class in YTA_VIDEO_VERDICTS), and no link may be
+    rejected by the rules above. An exception nobody classified (an XML
+    ParseError from an empty caption body, say) stays retryable.
     """
-    return not is_block(e) and not isinstance(e, (AccountError, TransientError))
+    verdict = False
+    for x in _chain(e):
+        if is_block(x) or isinstance(x, (AccountError, TransientError)) or yta_client_side(x):
+            return False
+        code = _http_status(x)
+        if code is not None:
+            if code in NOT_ABOUT_THE_VIDEO_HTTP or code >= 500:
+                return False
+            continue
+        if isinstance(x, TRANSPORT_ERRORS + MALFORMED_ANSWER):
+            return False
+        if type(x) is LookupError or yta_verdict(x):
+            verdict = True
+    return verdict
+
+
+class NotAMiss(TypeError):
+    """Something tried to record a failure that says nothing about the video."""
+
+
+_MISS_TOKEN = object()
+
+
+class Miss(dict):
+    """One _misses.json entry: a fact about the video, and the only value
+    save_misses() accepts for this run's misses.
+
+    Built only by Miss.of(talk, exc): calling Miss(...) directly raises, and a
+    Miss is read-only, so nothing can relabel a checked verdict. A blocked,
+    account or transient error, a transport failure, or an HTTP 402 anywhere in
+    the chain makes Miss.of raise NotAMiss, so a failure path nobody classified
+    crashes loudly rather than filing a talk as captionless for good. It stays
+    a dict so callers read it like the records loaded from the file.
+    """
+
+    def __init__(self, *a, _token=None, **k):
+        if _token is not _MISS_TOKEN:
+            raise NotAMiss("build a Miss with Miss.of(talk, exc)")
+        super().__init__(*a, **k)
+        self._sealed = tuple(sorted(self.items()))
+
+    def intact(self) -> bool:
+        """Still what Miss.of checked: dict.update(miss, ...) gets past the
+        read-only methods, not past this, which save_misses() asks."""
+        return tuple(sorted(self.items())) == getattr(self, "_sealed", None)
+
+    def _read_only(self, *a, **k):
+        raise TypeError("a Miss is read-only; save_misses() copies it into the file's map")
+
+    __setitem__ = __delitem__ = __ior__ = _read_only
+    clear = pop = popitem = setdefault = update = _read_only
+
+    @classmethod
+    def of(cls, t: dict, e: Exception) -> "Miss":
+        if not about_the_video(e):
+            raise NotAMiss(f"{type(e).__name__} is not a fact about video {t['id']}: "
+                           f"{str(e)[:120]}") from e
+        return cls(conference=t["conference"], reason=type(e).__name__,
+                   detail=str(e)[:200], _token=_MISS_TOKEN)
 
 
 # --- egress identities -------------------------------------------------------
@@ -355,7 +519,8 @@ def fetch_kome(video_id: str) -> tuple[list[dict], str, float]:
                 # kome, or the path to it, not answering at all.
                 raise LookupError(f"kome: HTTP {e.code}")
             last = e
-        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError,
+                http.client.HTTPException) as e:
             last = e
     else:
         # Raised bare, a URLError is neither a block nor an account refusal,
@@ -363,7 +528,12 @@ def fetch_kome(video_id: str) -> tuple[list[dict], str, float]:
         # _misses.json as "this video has no captions" — permanently.
         raise TransientError(f"kome: {type(last).__name__} after 4 attempts ({str(last)[:120]})")
 
-    text = (data.get("transcript") or "").strip()
+    if not isinstance(data, dict):
+        raise TransientError(f"kome: answer is {type(data).__name__}, not an object")
+    if not isinstance(data.get("transcript"), str):
+        # {"error": ...} and the like: kome did not answer about the video.
+        raise TransientError(f"kome: answer has no transcript ({str(data)[:120]})")
+    text = data["transcript"].strip()
     if not text:
         raise LookupError("kome returned an empty transcript")
     if data.get("hasMore"):
@@ -496,13 +666,20 @@ def _supadata_once(video_id: str, key: str,
                                 "lang": lang,
                                 "mode": "native"})
     status, data = _supadata_get(f"{SUPADATA_API}?{q}", key)
+    if status == 202 and not data.get("jobId"):
+        # Accepted, but nothing to poll: no answer about the captions yet.
+        raise TransientError("supadata: accepted (202) without a job id")
 
-    if status == 202 and data.get("jobId"):
+    if status == 202:
         job = str(data["jobId"])
         deadline = time.time() + 900
         while True:
             time.sleep(6)
-            _s, data = _supadata_get(f"{SUPADATA_API}/{urllib.parse.quote(job)}", key)
+            try:
+                _s, data = _supadata_get(f"{SUPADATA_API}/{urllib.parse.quote(job)}", key)
+            except LookupError as e:
+                # A 4xx on the job URL is about the job, not the captions.
+                raise TransientError(f"supadata: job {job} is gone ({str(e)[:120]})") from None
             state = data.get("status")
             if state == "completed":
                 break
@@ -515,6 +692,10 @@ def _supadata_once(video_id: str, key: str,
                 # fetchable rather than be written off as having none.
                 raise TransientError("supadata: job still running after 15 minutes")
 
+    if status != 206 and "content" not in data:
+        # {"error": ...} at 200, or a completed job without content: Supadata
+        # did not answer about the captions.
+        raise TransientError(f"supadata: answer has no content ({str(data)[:120]})")
     content = data.get("content")
     if not content or isinstance(content, str):
         # 206 lands here too: the account was charged, the video has no captions.
@@ -525,9 +706,16 @@ def _supadata_once(video_id: str, key: str,
         text = " ".join(str(c.get("text") or "").split())
         if not text:
             continue
-        segments.append({"start": round(float(c.get("offset") or 0) / 1000.0, 2),
-                         "duration": round(max(float(c.get("duration") or 0) / 1000.0,
-                                               0.5), 2),
+        try:
+            start = float(c.get("offset") or 0) / 1000.0
+            length = float(c.get("duration") or 0) / 1000.0
+        except (TypeError, ValueError) as e:
+            # A non-numeric timing is the supplier misbehaving, not a verdict
+            # on the video's captions: keep the talk retryable.
+            raise TransientError(f"supadata: malformed segment timing "
+                                 f"({str(e)[:80]})") from e
+        segments.append({"start": round(start, 2),
+                         "duration": round(max(length, 0.5), 2),
                          "text": text})
     if not segments:
         raise LookupError("supadata returned an empty transcript")
@@ -992,7 +1180,8 @@ YTDLP_NETWORK_RE = re.compile(
 def fetch_ytdlp(video_id: str, proxy: str | None = None) -> tuple[list[dict], str]:
     exe = ytdlp_binary()
     if not exe:
-        raise LookupError("yt-dlp is not installed")
+        # This machine lacks a tool, which says nothing about the video.
+        raise TransientError("yt-dlp is not installed (tools/.venv has it)")
     with tempfile.TemporaryDirectory() as tmp:
         cmd = [exe, "--skip-download", "--write-auto-subs", "--write-subs",
                "--sub-langs", YTDLP_SUB_LANGS, "--sub-format", "json3",
@@ -1016,6 +1205,11 @@ def fetch_ytdlp(video_id: str, proxy: str | None = None) -> tuple[list[dict], st
             # surface it under the name the block handling looks for.
             if "429" in detail or "Too Many Requests" in detail or "not a bot" in detail:
                 raise BlockedError(f"yt-dlp: {detail}")
+            rc = getattr(proc, "returncode", 0) or 0
+            if rc < 0 or (rc != 0 and not err):
+                # Killed by a signal, or failed without a word: yt-dlp never
+                # gave a verdict on the video.
+                raise TransientError(f"yt-dlp: exit {rc} with no caption file and no message")
             if YTDLP_NETWORK_RE.search(detail):
                 # The path to YouTube failed, not the video: a dead proxy, a
                 # DNS blip, a dropped connection. A proxy that died mid-run
@@ -1232,8 +1426,14 @@ def save_misses(misses: dict, fresh: dict) -> None:
 
     Never writes a subset: an id leaves _misses.json only when its transcript
     is on disk (a retried miss that now has captions), never because this run
-    did not look at it. Both dicts are updated in place.
+    did not look at it. Both dicts are updated in place. Every value in
+    `fresh` must be a Miss (see Miss.of); anything else raises NotAMiss before
+    the file is touched.
     """
+    for vid, new in fresh.items():
+        if not isinstance(new, Miss) or not new.intact():
+            raise NotAMiss(f"_misses.json takes only Miss values as Miss.of built "
+                           f"them; {vid} has {type(new).__name__} {new!r:.120}")
     for vid, new in fresh.items():
         # A caption route's verdict on a retried talk replaces the entry, but
         # must not wipe the record that a paid generate already failed on it:
@@ -1241,9 +1441,10 @@ def save_misses(misses: dict, fresh: dict) -> None:
         old = misses.get(vid) or {}
         mark = old.get("generate_failed") or (
             old.get("detail") if str(old.get("detail") or "").startswith(GENERATE_FAILED) else None)
+        rec = dict(new)
         if mark and not str(new.get("detail") or "").startswith(GENERATE_FAILED):
-            new["generate_failed"] = mark
-    misses.update(fresh)
+            rec["generate_failed"] = mark
+        misses[vid] = rec
     for vid in [v for v in misses if atu.transcript_path(v).exists()]:
         del misses[vid]
         fresh.pop(vid, None)
@@ -1288,6 +1489,7 @@ def save(t: dict, segments, lang, generated, timing, source) -> int:
         "word_count": words,
         "segments": segments,
     }, compact=True)
+    _written.append(t["id"])
     return words
 
 
@@ -1502,7 +1704,60 @@ def build_pool(args) -> Pool:
     return Pool(uniq, args.proxy_cooldown)
 
 
+def refuse_ci() -> None:
+    """Exit with the reason when CI or GITHUB_ACTIONS is set, before any work.
+
+    YouTube blocks CI IP ranges outright, so the free routes would only burn
+    requests, and a paid route run from a schedule spends credits with nobody
+    watching. Every route and --probe stop here.
+    """
+    for var in CI_VARS:
+        if var in os.environ:
+            sys.exit(f"fetch_transcripts.py never runs in CI ({var} is set): YouTube "
+                     "blocks CI IP ranges, and a paid route would spend credits "
+                     "unattended. Run it from a home connection.")
+
+
+def reexec_into_venv() -> None:
+    """Re-run this script under tools/.venv/bin/python when yt-dlp is missing.
+
+    The deps and the yt-dlp binary live in that venv (ytdlp_binary() looks
+    beside the interpreter), so `python3 fetch_transcripts.py` from a shell
+    that lacks them would quietly lose a route. REEXEC_MARK, inherited by the
+    new process, stops a venv without yt-dlp from re-exec'ing forever.
+    """
+    try:
+        importlib.import_module("yt_dlp")
+        return
+    except ImportError:
+        pass
+    if os.environ.get(REEXEC_MARK) is not None or not Path(VENV_PYTHON).exists():
+        return
+    os.environ[REEXEC_MARK] = "1"
+    exe = str(VENV_PYTHON)
+    print(f"yt-dlp is not importable by {sys.executable}; re-running under {exe}",
+          file=sys.stderr, flush=True)
+    sys.stdout.flush()
+    os.execv(exe, [exe, str(Path(__file__).resolve()), *sys.argv[1:]])
+
+
 def main() -> None:
+    refuse_ci()
+    reexec_into_venv()
+    # Set by save() for each transcript written; the follow-up line is printed
+    # in the finally below, so an interrupted or failed run still names it.
+    _written.clear()
+    try:
+        _main()
+    finally:
+        if _written:
+            print(follow_up())
+
+
+_written: list[str] = []
+
+
+def _main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--source",
                     choices=("auto", "exact", "youtube", "ytdlp", "supadata", GENERATE, "kome"),
@@ -1582,8 +1837,6 @@ def main() -> None:
                      f"{GEN_CREDITS_PER_MIN} credits per minute of audio")
         if args.probe:
             sys.exit(f"--probe never spends on {GENERATE}; probe with --source supadata")
-        if "CI" in os.environ:
-            sys.exit(f"--source {GENERATE} never runs in CI")
     if args.limit and args.retry_after:
         print("note: --limit caps the run at one round, so --retry-after will not resume it")
     print(f"egress: {', '.join(e.label for e in pool.entries)}"
@@ -1640,8 +1893,6 @@ def main() -> None:
 
     save_misses(misses, fresh)
     print(f"\ndone: {total_ok} fetched, {total_fail} missed. Misses recorded in {MISSES.name}")
-    if total_ok:
-        print("Next:  python3 sync_catalog.py && python3 build_index.py")
 
 
 def run_generate(talks, misses, fresh, pool, args, key) -> None:
@@ -1687,8 +1938,6 @@ def run_generate(talks, misses, fresh, pool, args, key) -> None:
             save_misses(misses, fresh)
             print(f"done: {ok} fetched, {fail} missed. Misses recorded in {MISSES.name}")
             _gen_jobs_prune(fresh)
-    if ok:
-        print("Next:  python3 sync_catalog.py && python3 build_index.py")
 
 
 def spent(pool: Pool, args, key: str | None) -> bool:
@@ -1748,8 +1997,7 @@ def run_parallel(pool, todo, misses, args, key):
                         continue
                     done += 1
                     fail += 1
-                    misses[t["id"]] = {"conference": t["conference"],
-                                       "reason": type(e).__name__, "detail": str(e)[:200]}
+                    misses[t["id"]] = Miss.of(t, e)
                     print(f"[{done}/{len(todo)}] MISS {type(e).__name__:<24} {t['title'][:48]}")
                     continue
                 done += 1
@@ -1786,8 +2034,7 @@ def run_serial(pool, todo, misses, args, key):
                     break
                 continue
             fail += 1
-            misses[t["id"]] = {"conference": t["conference"],
-                               "reason": type(e).__name__, "detail": str(e)[:200]}
+            misses[t["id"]] = Miss.of(t, e)
             print(f"[{i}/{len(todo)}] MISS {type(e).__name__:<28} {label}")
     return ok, fail, blocked
 

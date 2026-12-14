@@ -15,6 +15,7 @@ import argparse
 import contextlib
 import io
 import json
+import os
 import sys
 import threading
 import time
@@ -24,6 +25,13 @@ import urllib.request
 
 sys.path.insert(0, ".")
 import fetch_transcripts as F
+
+# GitHub Actions exports CI and GITHUB_ACTIONS, and main() refuses to start
+# under either. Every check here fakes its requests, so main() runs without
+# them; the S26 section sets them on purpose. The marker main() leaves when it
+# re-execs into tools/.venv keeps it from doing so in the middle of this file.
+_CI_ENV = {k: os.environ.pop(k, None) for k in ("CI", "GITHUB_ACTIONS")}
+os.environ["ATU_FETCH_REEXECED"] = "1"
 
 # F.time is the time module itself, so this fakes sleeping everywhere — which
 # is what we want for backoff and job polling, and not what we want for the
@@ -396,13 +404,14 @@ print("\n-- yt-dlp: the network failing is not the video failing --")
 import subprocess as _sp
 
 class FakeProc:
-    def __init__(self, stderr): self.stderr, self.stdout, self.returncode = stderr, "", 1
+    def __init__(self, stderr, returncode=1):
+        self.stderr, self.stdout, self.returncode = stderr, "", returncode
 
-def ytdlp_with(stderr=None, exc=None):
+def ytdlp_with(stderr=None, exc=None, returncode=1):
     saved = _sp.run
     def fake_run(cmd, **kw):
         if exc: raise exc
-        return FakeProc(stderr)
+        return FakeProc(stderr, returncode)
     _sp.run = fake_run
     F.ytdlp_binary = lambda: "/bin/true"
     try:
@@ -424,8 +433,12 @@ check("a bot wall is still a block", F.is_block(e), f"{type(e).__name__}: {e}")
 e = ytdlp_with("ERROR: [youtube] VID: Video unavailable. This video is private")
 check("a private video is still a verdict on the video",
       isinstance(e, LookupError) and F.about_the_video(e), f"{type(e).__name__}: {e}")
-e = ytdlp_with("")
-check("no caption file at all is still a verdict", isinstance(e, LookupError), type(e).__name__)
+e = ytdlp_with("", returncode=0)
+check("no caption file at all (exit 0) is still a verdict", isinstance(e, LookupError), type(e).__name__)
+for rc in (-9, 1):
+    e = ytdlp_with("", returncode=rc)
+    check(f"M21: yt-dlp exit {rc}, no output, no file: TransientError, not a miss",
+          isinstance(e, F.TransientError) and not F.about_the_video(e), f"{type(e).__name__}: {e}")
 
 print("\n-- kome: an outage is not a verdict on the video --")
 def kome_with(*outs):
@@ -2261,10 +2274,413 @@ def _s8n1():
 _sec("S8 discussion N1", _s8n1)
 
 
+
+# =============================================================================
+# S26: fetcher guards (red first). The rules specs/transcripts.md used to state
+# in prose, now enforced by fetch_transcripts.py itself. Every request is faked.
+# =============================================================================
+_S26_SOURCES = ["auto", "exact", "youtube", "ytdlp", "supadata", "kome"]
+
+
+def _s26_fetch_recorder(result=None, exc=None):
+    calls = []
+
+    def fake(eg, vid, source, key=None):
+        calls.append((vid, source))
+        if exc is not None:
+            raise exc
+        return result
+    return calls, fake
+
+
+print("\n-- S26 guard 1: CI or GITHUB_ACTIONS ends every route before any request --")
+def _s26_ci():
+    routes = ([["--source", s, "--workers", "1"] for s in _S26_SOURCES]
+              + [["--probe"], ["--source", "supadata", "--probe"],
+                 ["--source", GEN, "--limit", "1", "--workers", "1"],
+                 ["--retry-misses", "--workers", "1"], ["--video", "ciaaaaaaaaa"]])
+    for var in ("CI", "GITHUB_ACTIONS"):
+        for argv in routes:
+            _fresh()
+            calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("fake: no captions"))
+            reqs, fake_open = _recording_urlopen()
+            os.environ.pop("CI", None)
+            os.environ.pop("GITHUB_ACTIONS", None)
+            os.environ[var] = "true"
+            try:
+                e, out, err = _run_main(argv, [_GT("ciaaaaaaaaa")], {}, fake_open)
+            finally:
+                os.environ.pop(var, None)
+            msg = str(getattr(e, "code", "") or "")
+            name = f"{var} set, {' '.join(argv)}"
+            check(f"S26-1: {name}: exits", isinstance(e, SystemExit) and e.code not in (0, None),
+                  (repr(e), out[-160:]))
+            check(f"S26-1: {name}: the exit message names {var}", var in msg, msg)
+            check(f"S26-1: {name}: no fetch and no HTTP request", calls == [] and reqs == [],
+                  (calls, reqs))
+            check(f"S26-1: {name}: _misses.json untouched",
+                  json.loads(F.MISSES.read_text()) == {}, F.MISSES.read_text())
+    # An empty value still counts: GitHub sets these to "true", but a runner
+    # that exports CI= is still a runner.
+    _fresh()
+    calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("fake"))
+    os.environ["GITHUB_ACTIONS"] = ""
+    try:
+        e, out, err = _run_main(["--workers", "1"], [_GT("ciaaaaaaaaa")], {}, _recording_urlopen()[1])
+    finally:
+        os.environ.pop("GITHUB_ACTIONS", None)
+    check("S26-1: GITHUB_ACTIONS= (empty) still exits before any fetch",
+          isinstance(e, SystemExit) and calls == [], (repr(e), calls))
+_sec("S26 guard 1", _s26_ci)
+
+
+print("\n-- S26 guard 2: without an importable yt-dlp, re-exec into tools/.venv --")
+def _s26_venv():
+    real_execv = os.execv
+    saved_mod = sys.modules.get("yt_dlp", "absent")
+    tmp = _fresh()
+    venv_py = tmp / ".venv" / "bin" / "python"
+    venv_py.parent.mkdir(parents=True)
+    venv_py.write_text("#!/bin/sh\n")
+    execs = []
+
+    class Execd(BaseException):
+        pass
+
+    def fake_execv(exe, argv):
+        execs.append((str(exe), [str(a) for a in argv], os.environ.get("ATU_FETCH_REEXECED")))
+        raise Execd()
+
+    def run(argv, importable, venv, marker):
+        _fresh()
+        F.VENV_PYTHON = venv
+        calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("fake: no captions"))
+        execs.clear()
+        if importable:
+            if saved_mod in ("absent", None):
+                sys.modules["yt_dlp"] = types.ModuleType("yt_dlp")
+            else:
+                sys.modules["yt_dlp"] = saved_mod
+        else:
+            sys.modules["yt_dlp"] = None      # `import yt_dlp` raises ImportError
+        if marker:
+            os.environ["ATU_FETCH_REEXECED"] = "1"
+        else:
+            os.environ.pop("ATU_FETCH_REEXECED", None)
+        os.execv = fake_execv
+        try:
+            e, out, err = _run_main(argv, [_GT("venvaaaaaaa")], {}, _recording_urlopen()[1])
+        finally:
+            os.execv = real_execv
+            os.environ["ATU_FETCH_REEXECED"] = "1"
+        return e, calls, err
+
+    try:
+        argv = ["--source", "kome", "--limit", "3", "--workers", "1"]
+        e, calls, err = run(argv, importable=False, venv=venv_py, marker=False)
+        check("S26-2: yt-dlp missing and tools/.venv/bin/python present: execs once",
+              len(execs) == 1, execs)
+        if execs:
+            exe, args, mark = execs[0]
+            check("S26-2: execs the venv interpreter", exe == str(venv_py), exe)
+            check("S26-2: argv is the venv interpreter, this script, then the same arguments",
+                  args[0] == str(venv_py) and args[1].endswith("fetch_transcripts.py")
+                  and args[2:] == argv, args)
+            check("S26-2: the script path it re-runs exists",
+                  pathlib.Path(args[1]).is_file(), args[1])
+            check("S26-2: the re-exec'd process inherits the loop marker", mark, mark)
+        check("S26-2: no fetch before the re-exec", calls == [], calls)
+        e, calls, err = run(argv, importable=False, venv=venv_py, marker=True)
+        check("S26-2: already re-exec'd once (marker set): no second exec", execs == [], execs)
+        e, calls, err = run(argv, importable=False, venv=tmp / "no-venv" / "python", marker=False)
+        check("S26-2: no tools/.venv/bin/python: no exec, the run goes on", execs == [], execs)
+        e, calls, err = run(argv, importable=True, venv=venv_py, marker=False)
+        check("S26-2: yt-dlp importable: no exec", execs == [], execs)
+        os.environ["CI"] = "true"
+        try:
+            e, calls, err = run(argv, importable=False, venv=venv_py, marker=False)
+        finally:
+            os.environ.pop("CI", None)
+        check("S26-2: under CI the refusal comes first, nothing is exec'd",
+              execs == [] and isinstance(e, SystemExit), (execs, repr(e)))
+    finally:
+        os.execv = real_execv
+        if saved_mod == "absent":
+            sys.modules.pop("yt_dlp", None)
+        else:
+            sys.modules["yt_dlp"] = saved_mod
+        os.environ["ATU_FETCH_REEXECED"] = "1"
+_sec("S26 guard 2", _s26_venv)
+
+
+print("\n-- S26 guard 3: only a fact about the video can be written to _misses.json --")
+def _http_error(code):
+    return urllib.error.HTTPError("https://api.example/x", code, "refused", {}, None)
+
+
+def _s26_miss():
+    _fresh()
+    Miss = getattr(F, "Miss", None)
+    check("S26-3: fetch_transcripts.Miss exists", Miss is not None)
+    if Miss is None:
+        return
+    t = {"id": "missaaaaaaa", "conference": "x", "title": "t"}
+    m = Miss.of(t, LookupError("Subtitles are disabled for this video"))
+    check("S26-3: a LookupError is a miss with conference, reason and detail",
+          isinstance(m, dict) and m == {"conference": "x", "reason": "LookupError",
+                                        "detail": "Subtitles are disabled for this video"}, m)
+    chained = LookupError("wrapped")
+    chained.__cause__ = _http_error(402)
+    not_facts = [
+        ("BlockedError", F.BlockedError("ip")),
+        ("AccountError", F.AccountError("no credits")),
+        ("TransientError", F.TransientError("timeout")),
+        ("RateLimited", F.RateLimited("429")),
+        ("HTTP 402", _http_error(402)),
+        ("HTTP 402 as the cause of a LookupError", chained),
+    ]
+    for name, exc in not_facts:
+        r, err = _call(Miss.of, t, exc)
+        check(f"S26-3: {name} cannot become a miss: Miss.of raises",
+              r is None and isinstance(err, Exception), (r, repr(err)))
+        check(f"S26-3: {name} is not about the video", not F.about_the_video(exc), repr(exc))
+    # The writer takes only Miss values: a hand-built dict is refused, and the
+    # file is not touched.
+    F.atu.write_json(F.MISSES, {"keepaaaaaaa": {"conference": "x", "reason": "LookupError",
+                                                "detail": "no captions"}})
+    before = F.MISSES.read_text()
+    r, err = _call(F.save_misses, F.load_misses(),
+                   {"missaaaaaaa": {"conference": "x", "reason": "AccountError", "detail": "402"}})
+    check("S26-3: save_misses refuses a value that is not a Miss",
+          isinstance(err, Exception), repr(err))
+    check("S26-3: a refused save leaves _misses.json as it was", F.MISSES.read_text() == before,
+          F.MISSES.read_text())
+    # End to end, both runners: an HTTP 402 that escapes a route raw is left
+    # retryable, not recorded as "no captions".
+    for workers in ("1", "4"):
+        _fresh()
+        calls, F.fetch_one = _s26_fetch_recorder(exc=_http_error(402))
+        e, out, err = _run_main(["--source", "kome", "--workers", workers],
+                                [_GT("pay4aaaaaaa"), _GT("pay4bbbbbbb")], {}, _recording_urlopen()[1])
+        misses = json.loads(F.MISSES.read_text())
+        check(f"S26-3: --workers {workers}: a raw HTTP 402 is never written to _misses.json",
+              misses == {} and len(calls) >= 1, (misses, calls, repr(e)))
+        _fresh()
+        calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("no captions"))
+        e, out, err = _run_main(["--source", "kome", "--workers", workers],
+                                [_GT("nocapaaaaaa")], {}, _recording_urlopen()[1])
+        misses = json.loads(F.MISSES.read_text())
+        check(f"S26-3: --workers {workers}: a real no-captions verdict is still recorded",
+              misses.get("nocapaaaaaa", {}).get("detail") == "no captions", (misses, repr(e)))
+_sec("S26 guard 3", _s26_miss)
+
+
+print("\n-- S26 guard 4: a run that wrote files names the follow-up --")
+FOLLOW_UP = "python3 sync_catalog.py && python3 build_index.py"
+def _s26_next():
+    seg = [{"start": 0.0, "duration": 1.0, "text": "hello world"}]
+    _fresh()
+    calls, F.fetch_one = _s26_fetch_recorder(result=(seg, "en", True, "exact", "kome"))
+    e, out, err = _run_main(["--source", "kome", "--workers", "1"], [_GT("nextaaaaaaa")], {},
+                            _recording_urlopen()[1])
+    check("S26-4: a run that wrote a transcript prints the follow-up", FOLLOW_UP in out, out[-300:])
+    _fresh()
+    calls, F.fetch_one = _s26_fetch_recorder(exc=LookupError("no captions"))
+    e, out, err = _run_main(["--source", "kome", "--workers", "1"], [_GT("nextbbbbbbb")], {},
+                            _recording_urlopen()[1])
+    check("S26-4: a run that wrote nothing does not", FOLLOW_UP not in out, out[-300:])
+_sec("S26 guard 4", _s26_next)
+
+
+print("\n-- M21: the hardening added after the S26 red commit --")
+def _m21_hardening():
+    talk = {"id": "m21aaaaaaaa", "conference": "x"}
+
+    def refused(exc):
+        try:
+            F.Miss.of(talk, exc)
+        except F.NotAMiss:
+            return True
+        return False
+
+    # A Supadata segment with a non-numeric timing: retryable, never a miss.
+    answer = {"content": [{"text": "hello", "offset": "soon", "duration": 1000}], "lang": "en"}
+    saved = F._supadata_get
+    F._supadata_get = lambda url, key: (200, answer)
+    try:
+        F._supadata_once("m21aaaaaaaa", "K", "en")
+        exc = None
+    except Exception as e:  # noqa: BLE001
+        exc = e
+    finally:
+        F._supadata_get = saved
+    check("M21: a non-numeric Supadata offset raises TransientError",
+          isinstance(exc, F.TransientError), repr(exc))
+    check("M21: ... and Miss.of refuses it", exc is not None and refused(exc), repr(exc))
+    # R5: 202 without a job id is transient; 206 without content is a verdict.
+    for status, want in ((202, F.TransientError), (206, LookupError)):
+        F._supadata_get = lambda url, key, st=status: (st, {})
+        try:
+            F._supadata_once("m21aaaaaaaa", "K", "en")
+            got = None
+        except Exception as e:  # noqa: BLE001
+            got = e
+        finally:
+            F._supadata_get = saved
+        check(f"M21: Supadata ({status}, {{}}) raises {want.__name__}",
+              type(got) is want, repr(got))
+        check(f"M21: ... and Miss.of {'refuses' if status == 202 else 'accepts'} it",
+              got is not None and refused(got) == (status == 202), repr(got))
+    # R4: a timing float() cannot read is malformed on every route, not a miss.
+    try:
+        float("soon")
+    except ValueError as e:
+        check("M21: a ValueError from a generate answer's duration is not a miss", refused(e))
+    with tempfile.TemporaryDirectory() as d:
+        j3 = os.path.join(d, "x.json3")
+        with open(j3, "w", encoding="utf-8") as f:
+            json.dump({"events": [{"tStartMs": "soon", "segs": [{"utf8": "hi"}]}]}, f)
+        try:
+            F.parse_json3(j3)
+            got = None
+        except Exception as e:  # noqa: BLE001
+            got = e
+        check("M21: parse_json3 with tStartMs 'soon' fails, and Miss.of refuses it",
+              got is not None and refused(got), repr(got))
+    check("M21: LookupError('no captions') is still a miss", not refused(LookupError("no captions")))
+    # Run 3: youtube-transcript-api client-side failures are not misses.
+    for name in sorted(F.YTA_CLIENT_SIDE):
+        check(f"M21: youtube-transcript-api {name} is not a miss", refused(type(name, (Exception,), {})("x")))
+    for name in sorted(F.YTA_VIDEO_VERDICTS):
+        check(f"M21: youtube-transcript-api {name} is a miss", not refused(type(name, (Exception,), {})("x")))
+    try:
+        import youtube_transcript_api._errors as yerr
+    except ImportError:
+        yerr = None
+    if yerr is not None:
+        unknown = sorted(n for n, c in vars(yerr).items() if isinstance(c, type)
+                         and issubclass(c, BaseException) and c.__module__ == yerr.__name__
+                         and n not in F.YTA_CLIENT_SIDE | F.YTA_VIDEO_VERDICTS)
+        check("M21: every youtube-transcript-api exception is classified (video or client)",
+              not unknown, f"add to YTA_VIDEO_VERDICTS or YTA_CLIENT_SIDE: {unknown}")
+    # Run 3: kome {"error": ...} is transient; a present empty transcript is a verdict.
+    saved_open = urllib.request.urlopen
+    try:
+        got = kome_with(Resp(200, {"error": "service unavailable"}))
+        check("M21: kome {'error': ...} raises TransientError, refused by Miss.of",
+              isinstance(got, F.TransientError) and refused(got), repr(got))
+        got = kome_with(Resp(200, {"transcript": ""}))
+        check("M21: kome {'transcript': ''} is still a LookupError and a miss",
+              type(got) is LookupError and not refused(got), repr(got))
+    finally:
+        urllib.request.urlopen = saved_open
+    # Run 3: a 4xx on the Supadata job URL is about the job, not the video.
+    answers = [(202, {"jobId": "j"}), LookupError("supadata: HTTP 404")]
+
+    def job_gone(url, key):
+        a = answers.pop(0)
+        if isinstance(a, Exception):
+            raise a
+        return a
+    F._supadata_get, saved_sleep, F.time.sleep = job_gone, F.time.sleep, lambda s: None
+    try:
+        F._supadata_once("m21aaaaaaaa", "K", "en")
+        got = None
+    except Exception as e:  # noqa: BLE001
+        got = e
+    finally:
+        F._supadata_get, F.time.sleep = saved, saved_sleep
+    check("M21: a 404 on the Supadata job URL raises TransientError, refused by Miss.of",
+          isinstance(got, F.TransientError) and refused(got), repr(got))
+    # Run 4: the default is no. An unclassified exception is not a miss.
+    import xml.etree.ElementTree as _ET
+    try:
+        _ET.fromstring("")
+    except _ET.ParseError as e:
+        check("M21: an XML ParseError (empty caption body) is not a miss", refused(e), repr(e))
+    check("M21: an unclassified RuntimeError is not a miss", refused(RuntimeError("?")))
+    check("M21: a LookupError subclass nobody named (KeyError) is not a miss", refused(KeyError("k")))
+    # Run 4: Supadata with no `content` key (not a 206) is transient.
+    for label, script in (
+            ("(200, {'error': 'x'})", [(200, {"error": "x"})]),
+            ("a 202 job completed without content", [(202, {"jobId": "j"}), (200, {"status": "completed"})])):
+        answers = list(script)
+        F._supadata_get = lambda url, key: answers.pop(0)
+        F.time.sleep = lambda s: None
+        try:
+            F._supadata_once("m21aaaaaaaa", "K", "en")
+            got = None
+        except Exception as e:  # noqa: BLE001
+            got = e
+        finally:
+            F._supadata_get, F.time.sleep = saved, saved_sleep
+        check(f"M21: Supadata {label} raises TransientError, refused by Miss.of",
+              isinstance(got, F.TransientError) and refused(got), repr(got))
+    F._supadata_get = lambda url, key: (200, {"content": []})
+    try:
+        F._supadata_once("m21aaaaaaaa", "K", "en")
+        got = None
+    except Exception as e:  # noqa: BLE001
+        got = e
+    finally:
+        F._supadata_get = saved
+    check("M21: Supadata (200, {'content': []}) stays a LookupError miss",
+          type(got) is LookupError and not refused(got), repr(got))
+    # Run 4, end to end: a --source youtube run whose fetch raises a ParseError
+    # leaves _misses.json empty.
+    try:
+        _ET.fromstring("")
+    except _ET.ParseError as e:
+        parse_err = e
+    _fresh()
+    _calls, F.fetch_one = _s26_fetch_recorder(exc=parse_err)
+    _run_main(["--source", "youtube", "--workers", "1"], [_GT("m21bbbbbbbb")], {},
+              _recording_urlopen()[1])
+    left = json.loads(F.MISSES.read_text()) if F.MISSES.exists() else {}
+    check("M21: --source youtube with a ParseError leaves _misses.json without the talk",
+          "m21bbbbbbbb" not in left and _calls, (left, _calls))
+    wrapped = LookupError("supadata: bad answer")
+    wrapped.__cause__ = exc
+    check("M21: that TransientError under a LookupError is still refused", refused(wrapped))
+    check("M21: an http.client.IncompleteRead is not a miss",
+          refused(_httpc.IncompleteRead(b"par")))
+    try:
+        None.get("content")
+    except AttributeError as e:
+        check("M21: an AttributeError from a `null` answer is not a miss", refused(e), repr(e))
+    m = F.Miss.of(talk, LookupError("no captions"))
+    dict.update(m, reason="relabelled")
+    try:
+        F.save_misses({}, {"m21aaaaaaaa": m})
+        ok = False
+    except F.NotAMiss:
+        ok = True
+    check("M21: save_misses refuses a Miss changed with dict.update", ok)
+    try:
+        F.Miss(conference="x", reason="LookupError", detail="")
+        ok = False
+    except F.NotAMiss:
+        ok = True
+    check("M21: Miss(...) called directly raises NotAMiss", ok)
+    saved_rel = F.os.path.relpath
+    F.os.path.relpath = lambda p, *a: "my dir/tools"
+    try:
+        line = F.follow_up()
+    finally:
+        F.os.path.relpath = saved_rel
+    check("M21: follow_up quotes a path with a space",
+          line.startswith("Next:  cd 'my dir/tools' && "), line)
+_sec("M21 hardening", _m21_hardening)
+
+
 for _k, _v in _saved_env.items():
     if _v is None:
         os.environ.pop(_k, None)
     else:
+        os.environ[_k] = _v
+
+for _k, _v in _CI_ENV.items():
+    if _v is not None:
         os.environ[_k] = _v
 
 print("\n" + (f"{len(FAILS)} FAILED: {FAILS}" if FAILS else

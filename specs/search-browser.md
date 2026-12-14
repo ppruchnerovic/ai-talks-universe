@@ -186,6 +186,8 @@ node, ~10 s) is the guard for any edit inside the stemmer markers.
 ```bash
 cd tools && python3 build_index.py            # both halves, ~50 s; prints held-back transcripts and the size report
 python3 build_index.py -o /tmp/idx            # rebuild elsewhere to diff against the committed one
+python3 build_index.py --no-sqlite           # browser half only (what CI needs): no talks.db, and one left in the output dir is deleted
+python3 test_build_index.py                  # --no-sqlite vs a full build on a four-talk corpus in a temp dir, ~0.5 s
 python3 test_stem.py                          # after touching the stemmer in either language
 cd uitest && npm install && node run.js       # all suites, ~4 min; node run.js search filters for a subset
 KB_URL=https://ppruchnerovic.github.io/ai-talks-universe/ node run.js navigation   # against production
@@ -198,6 +200,10 @@ Invariants and the mistakes a model makes here:
 - **Always rebuild both halves together, and commit `search-meta.json` +
   `tindex/` but never `talks.db`.** `n` is the position in `talks.json`; a
   browser index from one build and a database from another disagree silently.
+  `--no-sqlite` is the one exception: it writes `search-meta.json` and
+  `tindex/` byte-identical to a full build's and deletes any `talks.db` in the
+  output directory rather than leave one from another build (`query.py`
+  rebuilds it on first use). CI uses it because it never builds `talks.db`.
   Output is byte-identical run to run (terms sorted, `generated_at` untouched),
   so a diff after a rebuild shows only real corpus changes — a noisy diff means
   something upstream changed, not the build.

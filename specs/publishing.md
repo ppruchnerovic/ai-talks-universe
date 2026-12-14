@@ -3,9 +3,10 @@
 ## What
 
 This domain is everything that happens *after* the corpus and indexes exist:
-how a push becomes a live site, how the weekly bot proposes new talks without
-being allowed to write, what is and is not committed, how a change is verified
-before it lands, and which document holds which fact.
+how a push becomes a live site, how the maintainer's daily local refresh
+proposes new talks and transcripts as a pull request (it never writes to
+`main`), what is and is not committed, how a change is verified before it
+lands, and which document holds which fact.
 
 Responsible for:
 
@@ -30,32 +31,35 @@ Responsible for:
   → `sync_catalog.py` → `build_index.py` → `refresh_docs.py` (rewrites the
   corpus counts in `README.md`, `docs/GUIDE.md` and `docs/STATE.md`)
   → `refresh_report.py -o logs/…` (rc 2 aborts; the per-conference gap table
-  at its end never changes rc) → the nine offline suites →
-  commit on `refresh-YYYY-MM-DD`, push, `gh pr create` with the report as
-  body. **Never** commits to `main`; merging the PR is the gate and triggers
+  at its end never changes rc) → `verify.py` (the checks `tests.yml` runs; its
+  rebuild step skips itself on the refresh's dirty tree) → commit on `refresh-YYYY-MM-DD`, push, `gh pr create` with the
+  report as body; commit and PR title are
+  `chore(refresh): refresh the catalogue YYYY-MM-DD`. **Never** commits to `main`; merging the PR is the gate and triggers
   `pages.yml`. On abort it restores tracked files and deletes untracked ones
   *except* `data/transcripts/`, so bought transcripts survive and the next
   run folds them in; the dirty-tree check ignores untracked transcripts for
   the same reason. Keys come from `~/.config/ai-talks-universe/env` (mode
   600), never the shell profile; `GH_TOKEN` lives there too because a timer
-  inherits no `gh` login. An open `refresh-*` PR blocks the next run because
+  inherits no `gh` login. The login check is scoped to `github.com`
+  (`gh auth status --hostname github.com`): unscoped, it failed when `GH_TOKEN`
+  and a keyring login coexisted. An open `refresh-*` PR blocks the next run because
   its transcripts exist only on that branch: merge or close it first, or the
   same videos are bought again. `install_refresh_timer.sh` enables
   `loginctl` lingering so the timer fires without a login session. Logs to `logs/refresh-<date>.log`.
   `--dry-run` prints the plan. The former `kb-refresh.yml` (a weekly Actions
   run that could enumerate but never enrich or fetch) was removed on
   2026-09-11; its design notes are in "The refresh branch" below.
-- `tests.yml` — every push to `main` and every pull request: `ruff check .`
-  (Pyflakes only, configured in `pyproject.toml`), `check_registry.py`, then
-  the ten offline suites in one chain (the refresh above runs nine of them:
-  `test_agenda.py` is not in `refresh_local.sh`). No network, no `talks.db`; the
+- `tests.yml` — every push to `main` and every pull request:
+  `python3 tools/verify.py --ci` (ruff, Pyflakes only, configured in
+  `pyproject.toml`; `check_registry.py`; the spec map; every `tools/test_*.py`;
+  the doc numbers; a `--no-sqlite` rebuild that must leave the tree clean). No network, no `talks.db`; the
   browser suites are not run here. This is the badge at the top of `README.md`.
 - The open-source set at the root: `LICENSE` (MIT, code), `DATA-NOTICE.md`
   (CC BY 4.0 for the curated data, no claim over transcripts, takedown
   route), `CONTRIBUTING.md` (the verification order below, distilled),
   `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CHANGELOG.md` (dated, Keep a
   Changelog; user-visible changes only, `docs/HISTORY.md` keeps the detail),
-  `AGENTS.md` and `CLAUDE.md` (both point at `specs/README.md`),
+  `AGENTS.md` (the one agent entry point),
   `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md`,
   `.github/dependabot.yml`. When the verification order changes, change
   `CONTRIBUTING.md` and the PR template in the same commit as this spec.
@@ -122,7 +126,7 @@ in `.gitignore` cite Pages.
 |---|---|---|
 | `README.md` | the landing page: the headline numbers, the browse link, a terminal quick start, the docs index, licence |
 | `docs/GUIDE.md` | user prose: what the corpus is, how to search (browser, CLI, skill, semantic, excerpt), how to rebuild, what gets published, how to test | session narrative, open items |
-| `specs/README.md` | brief orientation and task routing | detailed diagrams or rationale |
+| `specs/README.md` | brief orientation and the file-to-spec map | detailed diagrams or rationale |
 | `specs/ARCHITECTURE.md` | system boundary and artifact-flow diagrams, ownership and cross-domain contract directory | local algorithms, historical measurements, duplicate contract definitions |
 | Domain specs | detailed behavior, local diagrams, files, invariants and verification; authoritative for their domain | copies of another spec’s diagrams or contracts |
 | `docs/ARCHITECTURE.md` | explanation, tradeoffs, historical measurements and links to canonical spec diagrams | implementation rules; define them in the owning spec and link there |
@@ -143,9 +147,11 @@ refresh"). These must move together:
 
 ### Git conventions (from `git log --oneline -25`)
 
-- Subject lines are full sentences in the imperative, no type prefix, no
-  trailing period, often 60–100 chars: *"Publish only what the browser fetches,
-  not the whole repository"*. Doc-only commits prefix the file: *"docs/STATE.md: …"*.
+- Conventional Commits: `<type>(<scope>): <summary>`, imperative, ≤72 chars,
+  no trailing period, no AI trailers. The maintainer's agent hook checks this;
+  the repository has no commit hook (no `.githooks/`, no `core.hooksPath` in
+  the repo). Older history uses plain sentences without a type prefix
+  (*"Publish only what the browser fetches, not the whole repository"*).
 - One branch per piece of work (`topic-facet`, `conference-type`,
   `infoq-presentations`, `fix-kb-refresh-gate`, …), merged into `main` with an
   explicit merge commit — *"Merge topic-facet"* or a descriptive *"Merge the
@@ -166,6 +172,7 @@ refresh"). These must move together:
 ```bash
 python3 -m venv tools/.venv && source tools/.venv/bin/activate   # Python 3.12 (CI pins it)
 pip install -r tools/requirements.txt        # yt-dlp must also be on PATH for sync_catalog.py
+pip install ruff                             # tools/verify.py lints first; refresh_local.sh checks for it
 cd tools/uitest && npm install               # Playwright + Chromium, for run.js and test_stem.py's node half
 tools/install_semantic.sh [--chunks]         # optional; see semantic.md
 ```
@@ -177,39 +184,9 @@ non-login (tool-driven) shell does not read it, and the tools degrade
 from `~/.config/ai-talks-universe/env` instead; `install_refresh_timer.sh`
 creates that file empty.
 
-### Verifying a change — ordered
+### Verifying a change
 
-1. `cd tools && python3 check_registry.py` — instant; fails if
-   `conferences.json` and `ai-conferences.md` drift.
-   `python3 tools/check_specs.py` — instant; fails if the spec map names a
-   path that is gone, or a script in `tools/` that no spec names.
-2. Offline suites, in one chain so a failure stops the run:
-   `python3 test_query.py && python3 test_excerpt.py && python3 test_infoq.py && python3 test_speakers.py && python3 test_topics.py && python3 test_semantic.py && python3 test_stem.py && python3 test_fetch_transcripts.py && python3 test_refresh_report.py && python3 test_agenda.py`
-   (all ~0.1–1 s except `test_stem.py` ~6 s, which reads the corpus and runs
-   node; `test_semantic.py` skips its end-to-end block when the layer is absent).
-   `docs/STATE.md`'s block omits `test_semantic.py`; `docs/GUIDE.md` includes it. Run it.
-3. If the corpus or the index changed, prove idempotence: run
-   `python3 sync_catalog.py && python3 build_index.py` **twice** and confirm
-   `git status --porcelain` is empty after the second run. Both must be
-   byte-identical run to run (`build_index.py` iterates shard terms sorted for
-   exactly this reason; a set-ordered build broke it silently once).
-4. The first `query.py`/`excerpt.py` call after a corpus change rebuilds
-   `talks.db` (~48 s, says so on stderr). That is `atu.db_stale()` working, not
-   a fault; do not "fix" it.
-5. `cd tools/uitest && node run.js` — nine suites, ~4 min. Read the **skip
-   count** as well as failures: fixtures the corpus lacks skip rather than fail,
-   so a green run with skips is weak evidence. The current check count is the
-   one in `docs/STATE.md`'s state table; trust `run.js`'s own tally over any prose.
-   `ranking` skips its CLI half without
-   `talks.db`. `navigation` runs `assemble_site.sh` itself, so a path the page
-   needs that the script forgets fails here.
-6. After a deploy: `KB_URL=https://ppruchnerovic.github.io/ai-talks-universe/ node run.js load moments`
-   against production, and read the `du` lines in the `pages.yml` log — the
-   only size report there is, since `build_index.py`'s 6 MiB trigger watches
-   `search-meta.json`, not the site. Pages ceiling is 1 GB; site is ~250 MB and
-   grows ~62 KB per transcript.
-7. If you changed what `index.html` fetches, change `assemble_site.sh` in the
-   same commit. Nothing else publishes it.
+`python3 tools/verify.py`
 
 ### The refresh branch
 
@@ -276,7 +253,7 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-    TIMER["Daily local systemd timer or manual run"] --> PRE["refresh_local.sh<br/>clean main, keys, gh login, no open refresh PR, lock, fast-forward pull; upgrade yt-dlp"]
+    TIMER["Daily local systemd timer or manual run"] --> PRE["refresh_local.sh<br/>clean main, keys, gh login for github.com, no open refresh PR, lock, fast-forward pull; upgrade yt-dlp"]
     PRE --> ENUM["check_registry.py; sync_catalog.py --refresh"]
     ENUM --> ENR["enrich.py for current year, including unknown years; derive"]
     ENR --> FETCH["fetch_transcripts.py via Supadata<br/>current year plus unknown, per-run cap and monthly ledger; optional --no-transcripts"]
@@ -285,7 +262,7 @@ flowchart TD
     CH -- no --> END["nothing to propose"]
     CH -- yes --> REP["refresh_report.py: field coverage vs HEAD"]
     REP -- regression or error --> ABORT["abort; preserve purchased transcripts"]
-    REP -- pass --> TEST["nine offline suites"]
+    REP -- pass --> TEST["verify.py"]
     TEST -- fail --> ABORT
     TEST -- pass --> PR["commit and push refresh-YYYY-MM-DD; open or update PR"]
     PR --> HUMAN{"human review"}

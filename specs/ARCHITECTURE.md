@@ -99,8 +99,8 @@ Update each contract in its owning spec and follow its verification guidance.
 | Shared synonyms and lexical ranking behavior | [search-cli.md — How](search-cli.md#how), with browser implementation mapped by [search-browser.md](search-browser.md) |
 | SQLite schema or staleness | [search-cli.md](search-cli.md); optional-layer stamp behavior in [semantic.md](semantic.md) |
 | Optional embedding availability and fusion | [semantic.md — How](semantic.md#how) |
-| CLI flags, output strings or citation fields | [skill.md — Couplings: what in SKILL.md must change when a tool changes](skill.md#couplings-what-in-skillmd-must-change-when-a-tool-changes) |
-| Browser fetch paths, published files or refresh gates | [publishing.md](publishing.md), including its publish and local-refresh diagrams |
+| CLI flags, output strings or citation fields | [skill.md — Couplings: what in SKILL.md must change when a tool changes](skill.md#couplings-what-in-skillmd-must-change-when-a-tool-changes); checked by `tools/test_contracts.py` |
+| Browser fetch paths, published files or refresh gates | [publishing.md](publishing.md), including its publish and local-refresh diagrams; the page's per-talk and shard keys and the paths `assemble_site.sh` copies are checked by `tools/test_contracts.py` |
 
 ### Maintaining the map
 
@@ -116,6 +116,6 @@ required to read every architecture diagram for an unrelated task.
 Run `python3 tools/check_specs.py` after map edits and check relative links
 and diagram syntax. That guard verifies mapped paths and tool coverage; it
 does not prove diagrams match runtime behavior. Follow
-[publishing.md — Verifying a change](publishing.md#verifying-a-change--ordered)
+[publishing.md — Verifying a change](publishing.md#verifying-a-change)
 for the checks appropriate to an implementation change. Documentation-only
 routing changes do not require regenerating the corpus or indexes.

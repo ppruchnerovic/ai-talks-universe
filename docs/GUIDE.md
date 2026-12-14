@@ -249,10 +249,13 @@ together can ask either.
     ├── query.py                   ranked search from the terminal
     ├── excerpt.py                 the passages of a talk that answer a question
     ├── check_registry.py          conferences.json vs ai-conferences.md
+    ├── verify.py                  every offline check in order; what CI and the refresh run
     ├── refresh_report.py          field coverage before vs after a refresh, 2026 gaps by conference
     ├── test_refresh_report.py     offline checks for the coverage table
     ├── agenda.py                  a conference agenda -> speakers in seeds/ (exact-title match)
     ├── test_agenda.py             offline checks for the agenda matcher, on fixtures/agenda/
+    ├── test_build_index.py        build_index.py --no-sqlite vs a full build, on a temp corpus
+    ├── test_contracts.py          SKILL.md vs the CLI, index.html vs search-meta/tindex, the site's paths
     ├── test_fetch_transcripts.py  offline checks for the quota bookkeeping
     ├── test_excerpt.py            offline checks for the excerpt budget
     ├── test_query.py              offline checks for the query parser and id resolution
@@ -658,7 +661,9 @@ API key*. Restrict it to that one API afterwards, since an unrestricted key that
 leaks works against every API the project has enabled; leave the *application*
 restriction unset, because this runs from a script rather than a browser. If the
 export lives in `~/.bash_profile` it will not reach a non-login shell — put it
-in `~/.bashrc`, or source it explicitly.
+in `~/.bashrc`, or source it explicitly. The daily refresh
+(`tools/refresh_local.sh` and its timer) does not read either: it takes the
+keys from `~/.config/ai-talks-universe/env` (mode 600).
 
 `videos.list` bills one unit per call and takes 50 video ids at a time, so the
 corpus costs about 196 units and `--all` over the full 17,943-video catalogue
@@ -861,12 +866,13 @@ talks it already has. To redo one, delete its file first. Afterwards rerun
 `sync_catalog.py` (to inline transcripts into the markdown) and
 `build_index.py`, and commit.
 
-The `Refresh the catalogue` workflow re-enumerates weekly and **opens a pull
-request** rather than committing to `main`. It deliberately does not attempt
-transcripts, because YouTube blocks GitHub's IP ranges outright. `--source
-supadata` is the one route that would work from CI, since it never touches the
-runner's IP — it is not wired into the workflow because that would spend
-credits on a schedule.
+The daily refresh (`tools/refresh_local.sh`, run by a systemd timer on the
+maintainer's machine) **opens a pull request** titled `chore(refresh): refresh
+the catalogue YYYY-MM-DD` rather than committing to `main`. It runs there, not
+in GitHub Actions, because YouTube blocks GitHub's IP ranges outright and the
+keys live on that machine; its transcript spend is capped by `--limit` and a
+monthly credit budget. The weekly Actions workflow that preceded it was
+removed on 2026-09-11.
 
 The review gate exists because enumeration from a runner degrades rather than
 fails: a throttled listing returns titles and durations with no uploader, and
@@ -919,7 +925,13 @@ cd tools && python3 test_stem.py                  # ~6s; reads the corpus, runs 
 cd tools && python3 test_semantic.py              # ~0.2s; skips its end-to-end block when the layer is absent
 cd tools && python3 test_refresh_report.py        # ~0.1s, no corpus
 cd tools && python3 test_agenda.py                # ~0.1s, fixtures only, no network
+cd tools && python3 test_build_index.py           # ~0.5s; a four-talk corpus in a temp dir
+cd tools && python3 test_contracts.py            # ~5s; reads data/, runs the CLI on a few talks in a temp dir
 ```
+
+`python3 tools/verify.py` runs all of them by glob, with the linter, the
+registry and spec-map checks, the doc numbers and a rebuild that must leave
+the tree clean; it is what CI (`--ci`) and the daily refresh run.
 
 `test_query.py` holds the OR chains the skill recommends, the ids that once
 cut short at a hyphen, the column filters that used to be split at the colon,
