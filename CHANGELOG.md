@@ -169,6 +169,11 @@ session-by-session record with numbers and provenance is
   `HISTORY`.
 
 ### Fixed
+- `fetch_transcripts.py`: five more retryable failures no longer become
+  permanent entries in `_misses.json`: a Supadata 200 whose `content` is empty
+  but not a list, a failed Supadata job or a yt-dlp error whose wording does
+  not say the video has no captions, a generate answer that clearly names an
+  error on Supadata's side, and a truncated kome answer (`hasMore`).
 - `fetch_transcripts.py`: a non-numeric timing in any supplier's answer
   (Supadata, generate, json3) and a Supadata 202 without a job id are
   retryable errors, no longer permanent entries in `_misses.json`; so are

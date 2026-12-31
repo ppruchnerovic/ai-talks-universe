@@ -332,6 +332,30 @@ def about_the_video(e: Exception) -> bool:
     return verdict
 
 
+# What a supplier's free-text reason says, for the two that give one: a failed
+# Supadata job and yt-dlp's last line. SERVICE_ERROR_RE is their side (or our
+# IP's location) failing, and wins when both match: YouTube words a rate limit
+# as "Video unavailable. This content isn't available, try again later".
+SERVICE_ERROR_RE = re.compile(
+    r"\binternal\b|server error|try again|timed? ?-?out|temporar|overloaded|"
+    r"service[ -]unavailable|bad gateway|rate[ -]?limit|limit-exceeded|too many requests|"
+    r"\b(?:http|status|code)(?: error)?:? ?5\d\d\b|in your (?:country|location|region)", re.I)
+VIDEO_VERDICT_RE = re.compile(
+    r"\bno (?:\w+ )?(?:captions?|subtitles?|transcripts?|speech|audio)\b|"
+    r"(?:captions?|subtitles?|transcripts?) (?:are |is )?(?:disabled|unavailable|not available)|"
+    r"transcript-unavailable|video-not-found|video (?:is )?(?:unavailable|not found|private)|"
+    r"private video|has been removed|no longer available|been terminated|copyright|"
+    r"members[ -]only|channel member|confirm your age|age[ -]restricted|requires payment", re.I)
+
+
+def reason_about_the_video(reason: str) -> bool:
+    """Does a supplier's own wording say the video has no captions to give?
+
+    The default is no, as in about_the_video(): wording nobody recognised
+    leaves the talk retryable."""
+    return bool(VIDEO_VERDICT_RE.search(reason)) and not SERVICE_ERROR_RE.search(reason)
+
+
 class NotAMiss(TypeError):
     """Something tried to record a failure that says nothing about the video."""
 
@@ -534,11 +558,12 @@ def fetch_kome(video_id: str) -> tuple[list[dict], str, float]:
         # {"error": ...} and the like: kome did not answer about the video.
         raise TransientError(f"kome: answer has no transcript ({str(data)[:120]})")
     text = data["transcript"].strip()
-    if not text:
-        raise LookupError("kome returned an empty transcript")
     if data.get("hasMore"):
         # A truncated transcript silently misrepresents the talk — refuse it.
-        raise LookupError("kome returned a truncated transcript (hasMore)")
+        # It also proves the video has captions, so it is never a miss.
+        raise TransientError("kome returned a truncated transcript (hasMore)")
+    if not text:
+        raise LookupError("kome returned an empty transcript")
 
     total = kome_length_seconds(str(data.get("length") or ""))
     lines = [l for l in text.splitlines() if l.strip()] or [text]
@@ -684,8 +709,10 @@ def _supadata_once(video_id: str, key: str,
             if state == "completed":
                 break
             if state == "failed":
-                raise LookupError(f"supadata: job failed "
-                                  f"({str(data.get('error'))[:120]})")
+                # Their job broke unless its reason names the video.
+                kind = (LookupError if reason_about_the_video(str(data.get("error")))
+                        else TransientError)
+                raise kind(f"supadata: job failed ({str(data.get('error'))[:120]})")
             if time.time() > deadline:
                 # Their queue was slow, which says nothing about the captions —
                 # and the credit is already spent, so the talk must stay
@@ -697,6 +724,10 @@ def _supadata_once(video_id: str, key: str,
         # did not answer about the captions.
         raise TransientError(f"supadata: answer has no content ({str(data)[:120]})")
     content = data.get("content")
+    if status != 206 and not content and not isinstance(content, list):
+        # null, "" or {} where a list was due is malformed; only an empty list
+        # says there are no captions.
+        raise TransientError(f"supadata: malformed empty content ({content!r})")
     if not content or isinstance(content, str):
         # 206 lands here too: the account was charged, the video has no captions.
         raise LookupError("supadata: no timed transcript for this video")
@@ -1088,6 +1119,11 @@ def fetch_supadata_generate(video_id: str, key: str,
         # be able to fetch this result again rather than buy it twice.
         if data.get("status") == "failed":
             err = data.get("error")
+            if SERVICE_ERROR_RE.search(str(err)):
+                # Their side broke. A failed job has no result to come back
+                # for, so its id goes and a later run may submit the talk again.
+                _gen_job_try(video_id, None)
+                raise TransientError(f"supadata generate: job failed ({str(err)[:120]})")
             if isinstance(err, dict):
                 err = err.get("details") or err.get("message") or err.get("error")
             raise LookupError(f"{GENERATE_FAILED}job failed ({str(err)[:120]})")
@@ -1117,7 +1153,15 @@ def fetch_supadata_generate(video_id: str, key: str,
             return segments, lang, "estimated"
     if not isinstance(content, list) or not content:
         # 206, a body without content, or an empty list: Supadata's way of
-        # saying it found no speech. Charged or not, it is about the video.
+        # saying it found no speech. Charged or not, it is about the video,
+        # unless the body names an error on their side. Only a clear one
+        # counts: this route is paid by the minute, so wording nobody
+        # recognised stays a miss rather than being bought again.
+        said = f"{data.get('error') or ''} {data.get('message') or ''} {data.get('details') or ''}"
+        if status != 206 and SERVICE_ERROR_RE.search(said):
+            if job:
+                _gen_job_try(video_id, None)
+            raise TransientError(f"supadata generate: answer has no content ({said.strip()[:120]})")
         why = data.get("message") or data.get("error") or "no speech detected"
         raise LookupError(f"{GENERATE_FAILED}{str(why)[:120]}")
     segments = []
@@ -1214,6 +1258,10 @@ def fetch_ytdlp(video_id: str, proxy: str | None = None) -> tuple[list[dict], st
                 # The path to YouTube failed, not the video: a dead proxy, a
                 # DNS blip, a dropped connection. A proxy that died mid-run
                 # used to record every talk it touched as having no captions.
+                raise TransientError(f"yt-dlp: {detail}")
+            if err and not reason_about_the_video(err[-1]):
+                # A diagnostic nobody recognised (an extractor bug, a format
+                # error, a rate limit) is not a verdict on the captions.
                 raise TransientError(f"yt-dlp: {detail}")
             raise LookupError(f"yt-dlp: {detail}")
 
