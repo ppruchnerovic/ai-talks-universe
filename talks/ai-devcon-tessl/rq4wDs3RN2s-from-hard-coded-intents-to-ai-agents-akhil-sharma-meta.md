@@ -5,7 +5,7 @@ slug: from-hard-coded-intents-to-ai-agents-akhil-sharma-meta
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
-edition: "AI DevCon NYC 2026"
+edition: "Tessl"
 year: 2026
 speakers: ["Akhil Sharma"]
 channel: "AI Native Dev"
@@ -23,7 +23,7 @@ transcript: true
 
 **Akhil Sharma**
 
-`AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `21 min`
+`AI DevCon (Tessl)` · `Tessl` · `2026` · `21 min`
 
 [Watch the recording](https://www.youtube.com/watch?v=rq4wDs3RN2s) · [Conference site](https://tessl.io/devcon/)
 

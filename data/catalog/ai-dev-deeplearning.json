@@ -1,7 +1,7 @@
 {
   "slug": "ai-dev-deeplearning",
   "name": "AI Dev (DeepLearning.AI)",
-  "enumerated_at": "2026-12-10T13:26:45+00:00",
+  "enumerated_at": "2026-12-31T13:26:45+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@Deeplearningai/videos",
@@ -10,7 +10,7 @@
       "count": 400
     }
   ],
-  "count": 412,
+  "count": 413,
   "videos": {
     "-B0zaWoPEFs": {
       "video_id": "-B0zaWoPEFs",
@@ -5085,6 +5085,15 @@
       "published_at": "2022-12-01T13:23:11Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:09+00:00"
+    },
+    "vyxYLmHUIj0": {
+      "video_id": "vyxYLmHUIj0",
+      "title": "Adapting Teamwork for AI-Assisted Software Development",
+      "duration_s": 110,
+      "channel": "DeepLearningAI",
+      "label": "DeepLearning.AI",
+      "year": null,
+      "source_url": "https://www.youtube.com/@Deeplearningai/videos"
     },
     "w7vqXL4PWEE": {
       "video_id": "w7vqXL4PWEE",

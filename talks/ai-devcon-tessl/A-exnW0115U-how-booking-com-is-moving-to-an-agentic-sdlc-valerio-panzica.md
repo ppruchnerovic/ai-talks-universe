@@ -5,7 +5,7 @@ slug: how-booking-com-is-moving-to-an-agentic-sdlc-valerio-panzica
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
-edition: "AI DevCon NYC 2026"
+edition: "Tessl"
 year: 2026
 speakers: ["Valerio Panzica"]
 channel: "AI Native Dev"
@@ -23,7 +23,7 @@ transcript: true
 
 **Valerio Panzica**
 
-`AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `32 min`
+`AI DevCon (Tessl)` · `Tessl` · `2026` · `32 min`
 
 [Watch the recording](https://www.youtube.com/watch?v=A-exnW0115U) · [Conference site](https://tessl.io/devcon/)
 

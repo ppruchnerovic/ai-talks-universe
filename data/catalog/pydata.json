@@ -1,7 +1,7 @@
 {
   "slug": "pydata",
   "name": "PyData",
-  "enumerated_at": "2026-12-10T13:28:05+00:00",
+  "enumerated_at": "2026-12-31T13:27:59+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/playlist?list=PLGVZCDnMOq0qmerwB1eITnr5AfYRGm0DF",
@@ -23,7 +23,7 @@
       "type": "videos"
     }
   ],
-  "count": 675,
+  "count": 726,
   "videos": {
     "-2iBKx2O9ls": {
       "video_id": "-2iBKx2O9ls",
@@ -418,6 +418,15 @@
         "machine learning"
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
+    },
+    "0EXKLSYyxeg": {
+      "video_id": "0EXKLSYyxeg",
+      "title": "Stelios Christodoulou - Will Santa's GPS work this Xmas? | PyData London Meetup 112",
+      "duration_s": 335,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "0Mh271tYYmQ": {
       "video_id": "0Mh271tYYmQ",
@@ -893,6 +902,15 @@
       ],
       "details_at": "2026-09-06T13:24:01+00:00"
     },
+    "1OoV_iuLxOY": {
+      "video_id": "1OoV_iuLxOY",
+      "title": "Egemen Tunçarslan - 0.99 R² in Testing, -3.06 in Production - PyData Global 2026",
+      "duration_s": 1200,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "1Ugoy9N0ty0": {
       "video_id": "1Ugoy9N0ty0",
       "title": "F Gravin - A Journey Through a Geospatial Data Pipeline: From Raw Coordinates to Actionable Insights",
@@ -946,6 +964,15 @@
         "data science",
         "machine learning"
       ]
+    },
+    "1bfcYvhFFG8": {
+      "video_id": "1bfcYvhFFG8",
+      "title": "Reuven M. Lerner - The PyArrow revolution in Pandas - PyData Global 2026",
+      "duration_s": 1772,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "1fpTYyHOLz4": {
       "video_id": "1fpTYyHOLz4",
@@ -1387,6 +1414,34 @@
       ],
       "details_at": "2026-12-10T13:33:33+00:00"
     },
+    "3WjmJKWnXGg": {
+      "video_id": "3WjmJKWnXGg",
+      "title": "Bruno Gonçalves - From Loop to Harness - Reliable LLM Agents in Pure Python - PyData Global 2026",
+      "duration_s": 1851,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:09Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "3p11YqelPLs": {
       "video_id": "3p11YqelPLs",
       "title": "Sander van Donkelaar - Building, Deploying and Managing AI Agents at Scale - PyData Eindhoven 2025",
@@ -1615,6 +1670,34 @@
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
     },
+    "4hAPWJBr1FM": {
+      "video_id": "4hAPWJBr1FM",
+      "title": "Nitish Agarwal - Your RAG Pipeline Is a Data Pipeline - Freshness as a Contract - PyData Global 2026",
+      "duration_s": 1509,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:10Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "4u1hp0LiB-k": {
       "video_id": "4u1hp0LiB-k",
       "title": "Vibe NLP for Applied NLP [PyCon DE & PyData 2026]",
@@ -1737,6 +1820,15 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
+    },
+    "5YoB-GhEPXA": {
+      "video_id": "5YoB-GhEPXA",
+      "title": "Keynote - Dr. Kari L. Jordan - Because of You - A Love Letter to Our Community - PyData Global 2026",
+      "duration_s": 2326,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "5carh9XBnsY": {
       "video_id": "5carh9XBnsY",
@@ -2153,6 +2245,15 @@
       ],
       "details_at": "2026-12-10T13:33:33+00:00"
     },
+    "7AQYPFu_HJI": {
+      "video_id": "7AQYPFu_HJI",
+      "title": "Pier Paolo La Pastina - The illusion of sequential execution in PySpark - PyData Global 2026",
+      "duration_s": 1688,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "7BMEzKhiqpw": {
       "video_id": "7BMEzKhiqpw",
       "title": "Rob Mulder - Hier is Vincent. Eén en al oor. [Closing Key note]- PyData Eindhoven 2025",
@@ -2236,6 +2337,32 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:01+00:00"
+    },
+    "7LcG6bTGVQ0": {
+      "video_id": "7LcG6bTGVQ0",
+      "title": "Gabriele Monti - How far can $1.50 go? Fine-tuning LLMs and Stable Diffusion on a budget | PyData",
+      "duration_s": 749,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Speaker: Gabriele Monti\n\nLightning talk recorded at the 112th PyData London Meetup on Tuesday 1 December 2026, hosted by Jane Street.\nEvent page: https://www.meetup.com/pydata-london-meetup/events/317483522/\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R.\n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.",
+      "published_at": "2026-12-23T12:18:38Z",
+      "tags": [
+        "Gabriele Monti",
+        "LLM",
+        "LoRA",
+        "NumFOCUS",
+        "PyData",
+        "PyData London",
+        "Python",
+        "Stable Diffusion",
+        "data science",
+        "fine-tuning",
+        "lightning talk",
+        "meetup"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "7PZoZhqiV8U": {
       "video_id": "7PZoZhqiV8U",
@@ -2381,6 +2508,15 @@
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
     },
+    "7iD3zd-Jc28": {
+      "video_id": "7iD3zd-Jc28",
+      "title": "Kaushik Holla - Retrain, Recalibrate, or Neither? Diagnosing Model Degradation - PyData Global 2026",
+      "duration_s": 1841,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "7iumXJtAB20": {
       "video_id": "7iumXJtAB20",
       "title": "Sooraj Sivadasan-Designing a Fast, Offline-Capable Reverse Geocoder in Python - PyData Global 2025",
@@ -2422,6 +2558,15 @@
       "video_id": "7zPS7aIbuW4",
       "title": "Auxten Wang - No GIL, Real Gains: Porting a C++ Python Extension to Free-Threaded Python 3.14",
       "duration_s": 2185,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
+    "80-sD_5yjzM": {
+      "video_id": "80-sD_5yjzM",
+      "title": "Jennifer Jiang-Kells - When Valid JSON Isn’t Enough - PyData Global 2026",
+      "duration_s": 1144,
       "channel": "PyData",
       "label": "PyData",
       "year": null,
@@ -2544,6 +2689,15 @@
         "how to program",
         "scientific programming"
       ]
+    },
+    "8k1TLCVrBvc": {
+      "video_id": "8k1TLCVrBvc",
+      "title": "Scott Routledge - Text-to-Analytics with Iceberg, PyDough, and BodoSQL - PyData Global 2026",
+      "duration_s": 1752,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "8pdtc2pv9j0": {
       "video_id": "8pdtc2pv9j0",
@@ -2857,6 +3011,15 @@
         "machine learning"
       ]
     },
+    "9lZbuI7xbCQ": {
+      "video_id": "9lZbuI7xbCQ",
+      "title": "Shaurita D. Hutchins - Building HPC Interfaces with Flask and Open OnDemand - PyData Global 2026",
+      "duration_s": 1236,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "9n3dpkzPmSc": {
       "video_id": "9n3dpkzPmSc",
       "title": "Abhishek Murthy, Evans Addo - Classifying Time Series with Foundation Models (PyData Boston)",
@@ -3000,6 +3163,15 @@
         "how to program",
         "scientific programming"
       ]
+    },
+    "A0Pu9qD6n3o": {
+      "video_id": "A0Pu9qD6n3o",
+      "title": "Eyal Kazin - Don't Stop 'til You Get Enough - Precision Is the Goal - PyData Global 2026",
+      "duration_s": 2173,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "A2GoLOkEQ24": {
       "video_id": "A2GoLOkEQ24",
@@ -3469,6 +3641,15 @@
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
     },
+    "BecPaA2eh1g": {
+      "video_id": "BecPaA2eh1g",
+      "title": "Dr. Nisha Arora - Images Are Data - A scikit-image Segmentation Playbook - PyData Global 2026",
+      "duration_s": 5380,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "Bh7phaQGSBk": {
       "video_id": "Bh7phaQGSBk",
       "title": "PyData Madrid June Meet-Up",
@@ -3779,6 +3960,15 @@
       ],
       "details_at": "2026-09-06T13:24:01+00:00"
     },
+    "CPHBYUDrSwY": {
+      "video_id": "CPHBYUDrSwY",
+      "title": "Vincent D. Warmerdam - Python, meet Red Alert (and friends) - PyData Global 2026",
+      "duration_s": 1693,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "CPZGlrNnTKs": {
       "video_id": "CPZGlrNnTKs",
       "title": "Nathaniel Forde - Hazards on the Causal Path | Pydata London 26",
@@ -3840,6 +4030,34 @@
         "synthetic data"
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
+    },
+    "CbI0HZ_uDbI": {
+      "video_id": "CbI0HZ_uDbI",
+      "title": "Kavit Tolia - Stress-testing multilingual embeddings beyond single words - PyData Global 2026",
+      "duration_s": 1562,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:14Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "CiPqCzqWvro": {
       "video_id": "CiPqCzqWvro",
@@ -4660,6 +4878,15 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "FvmL8stoEvA": {
+      "video_id": "FvmL8stoEvA",
+      "title": "Ángel Álvarez Pascua - The Graph Is Guilty - Fraud Investigation in Python - PyData Global 2026",
+      "duration_s": 1756,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "FzaMnDCHIA4": {
       "video_id": "FzaMnDCHIA4",
       "title": "Wages - From Chaos to Confidence: Solving Python's Environment Reprodu... | PyData Vermont 2025",
@@ -4955,6 +5182,31 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
+    },
+    "Gxeytqimeko": {
+      "video_id": "Gxeytqimeko",
+      "title": "John Sandall - Citation Needed: Friends Don't Let Friends Use LLMs to Maintain Critical Spreadsheets",
+      "duration_s": 642,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Speaker: John Sandall\n\nLightning talk recorded at the 112th PyData London Meetup on Tuesday 1 December 2026, hosted by Jane Street.\nEvent page: https://www.meetup.com/pydata-london-meetup/events/317483522/\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R.\n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.",
+      "published_at": "2026-12-23T12:18:43Z",
+      "tags": [
+        "John Sandall",
+        "LLM",
+        "NumFOCUS",
+        "PyData",
+        "PyData London",
+        "Python",
+        "data quality",
+        "data science",
+        "lightning talk",
+        "meetup",
+        "spreadsheets"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "HHPAzNan7Uw": {
       "video_id": "HHPAzNan7Uw",
@@ -5623,6 +5875,15 @@
       ],
       "details_at": "2026-08-31T15:35:29+00:00"
     },
+    "JEr0FG4ZyeY": {
+      "video_id": "JEr0FG4ZyeY",
+      "title": "Zulfian - From Messy CSV to Natural-Language Insights - PyData Global 2026",
+      "duration_s": 1826,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "JMfJFzqF8RM": {
       "video_id": "JMfJFzqF8RM",
       "title": "Saurabh Garg-Optimizing AI_ML Workloads_Resource Management and Cost Attribution- PyData Global 2025",
@@ -5650,6 +5911,15 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "JOHlSZ1nsaI": {
+      "video_id": "JOHlSZ1nsaI",
+      "title": "Paco Nathan - How to get started in money laundering - PyData Global 2026",
+      "duration_s": 1815,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "JOye06P5JZI": {
       "video_id": "JOye06P5JZI",
@@ -6518,6 +6788,34 @@
         "scientific programming"
       ]
     },
+    "M96a0Z3MV8M": {
+      "video_id": "M96a0Z3MV8M",
+      "title": "Keynote - Dr. Katrina Riehl - Open Source Community in the Agentic Age - PyData Global 2026",
+      "duration_s": 3690,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:13Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "MIVaBFq0Daw": {
       "video_id": "MIVaBFq0Daw",
       "title": "Nadieh Bremer - Amidst the Visualization and Art of Data",
@@ -7247,6 +7545,15 @@
         "machine learning"
       ]
     },
+    "O7ebMF2Zc48": {
+      "video_id": "O7ebMF2Zc48",
+      "title": "Emmanuel Okedele - Writing Evals: Ideas from the Wild | PyData London Meetup 112",
+      "duration_s": 462,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "OBK_rgcY56I": {
       "video_id": "OBK_rgcY56I",
       "title": "Bill Engels - Actually using GPs in practice with PyMC | PyData Seattle 2025",
@@ -7274,6 +7581,15 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "ODP2SoNA6Tc": {
+      "video_id": "ODP2SoNA6Tc",
+      "title": "Nevasini Sasikumar - World Models for Long-Horizon Computer Use - PyData Global 2026",
+      "duration_s": 1090,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "OFFU38CmaaA": {
       "video_id": "OFFU38CmaaA",
@@ -7704,6 +8020,34 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "PwGGzeQC8Zk": {
+      "video_id": "PwGGzeQC8Zk",
+      "title": "Alain Andrade Valenzuela - Data Science in Observational Astrophysics - PyData Global 2026",
+      "duration_s": 1890,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-16T20:55:43Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "Q5kHkcinvu0": {
       "video_id": "Q5kHkcinvu0",
       "title": "Joe Pringle - Computer Vision Data Version Control and Reproducibility at Scale - PyData Global 2025",
@@ -7988,6 +8332,15 @@
         "data science",
         "machine learning"
       ]
+    },
+    "QyEPopQ9akU": {
+      "video_id": "QyEPopQ9akU",
+      "title": "Pushkar Devanahalli Gopalakrishna - Sketching at Scale with Apache DataSketches - PyData Global 2026",
+      "duration_s": 1827,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "RDqJ2ZFBxgA": {
       "video_id": "RDqJ2ZFBxgA",
@@ -8925,6 +9278,34 @@
         "machine learning"
       ]
     },
+    "VDISiowQh_I": {
+      "video_id": "VDISiowQh_I",
+      "title": "Todd Anderson - Building Bodo’s High-Performance, Scalable GPU DataFrame Engine - PyData Global 2026",
+      "duration_s": 1599,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:17Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "VFkaHZgzoDY": {
       "video_id": "VFkaHZgzoDY",
       "title": "The Importance and Elegance of Polars Expressions",
@@ -9147,6 +9528,15 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "VmdcT1kW-R8": {
+      "video_id": "VmdcT1kW-R8",
+      "title": "Mustafa Tareq Qader Al-Bayti - A guard-railed agent that does machine learning | PyData London 112",
+      "duration_s": 494,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "W4rjcvSzB1A": {
       "video_id": "W4rjcvSzB1A",
@@ -10045,6 +10435,24 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "Z05Up_U4do0": {
+      "video_id": "Z05Up_U4do0",
+      "title": "Deepyaman Datta - One backend to validate them all - Pandera and Narwhals - PyData Global 2026",
+      "duration_s": 1840,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
+    "Z50D11DbpPI": {
+      "video_id": "Z50D11DbpPI",
+      "title": "Palak Jain & Stuti Jain - Beyond Hello World - gRPC in Python for Real Systems - PyData Global 2026",
+      "duration_s": 1033,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "Z8VVDCei91w": {
       "video_id": "Z8VVDCei91w",
       "title": "Ophelie Bleu - When Your Dataset Has Blind Spots LLM-Based Data Augmentation | Pydata London 26",
@@ -10072,6 +10480,34 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "ZFWtUqzZagc": {
+      "video_id": "ZFWtUqzZagc",
+      "title": "Sheetal Borar & Niharika Krishnan - Personalization in the Era of AI - PyData Global 2026",
+      "duration_s": 1789,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:17Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "ZHYA-v4Vk2g": {
       "video_id": "ZHYA-v4Vk2g",
@@ -10358,6 +10794,15 @@
       "video_id": "_UdRuek25Gg",
       "title": "PyData Chicago Meetup: Sept. 17, 2026",
       "duration_s": 2181,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
+    "_X5dQfEuhPI": {
+      "video_id": "_X5dQfEuhPI",
+      "title": "Rich Iannone - How Your Docs Are Already Your API - PyData Global 2026",
+      "duration_s": 1047,
       "channel": "PyData",
       "label": "PyData",
       "year": null,
@@ -10800,6 +11245,15 @@
       "year": null,
       "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
+    "aytH6uxYiG0": {
+      "video_id": "aytH6uxYiG0",
+      "title": "Takeo Shibata - CAD as Code - Reproducible Parametric 3D Design with Python - PyData Global 2026",
+      "duration_s": 1840,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "azVyCKvOBHs": {
       "video_id": "azVyCKvOBHs",
       "title": "Bryce Casavant-Measuring Media Impact- Practical Geo-Lift Incrementality Testing-PyData Boston 2025",
@@ -10970,6 +11424,15 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "bJZQSErRRio": {
+      "video_id": "bJZQSErRRio",
+      "title": "Naveen Kumar Puppala - Silent Wrong Results - A Spark Join Correctness Bug - PyData Global 2026",
+      "duration_s": 1380,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "bPc0afWxEwo": {
       "video_id": "bPc0afWxEwo",
       "title": "Bouquin - MCP basics with Conda and Claude | PyData Vermont 2025",
@@ -11113,6 +11576,15 @@
         "scientific programming"
       ],
       "details_at": "2026-12-10T13:33:33+00:00"
+    },
+    "bjz57_BXLOU": {
+      "video_id": "bjz57_BXLOU",
+      "title": "Engineering Trust in Open Source | Michael Zargham Give Me 5 Season 3, Episode 9",
+      "duration_s": 390,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "bkJRzF9Lk9Q": {
       "video_id": "bkJRzF9Lk9Q",
@@ -11626,6 +12098,15 @@
         "scientific programming"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "d5jWHmkaw20": {
+      "video_id": "d5jWHmkaw20",
+      "title": "Emil Hvitfeldt - Preprocessing as a Contract - PyData Global 2026",
+      "duration_s": 1948,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "d72MZy12zOo": {
       "video_id": "d72MZy12zOo",
@@ -12340,6 +12821,34 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "fEdBYMtkqs8": {
+      "video_id": "fEdBYMtkqs8",
+      "title": "Arzaan Ul Mairaj - Using Hybrid Machine Learning to Improve Carbon Offset-PyData Global 2026",
+      "duration_s": 1475,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "Arzaan Ul Mairaj - Using Hybrid Machine Learning to Improve Carbon Offset Investment Decisions\n\nwww.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-21T20:40:18Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "fh1Vmwy0pyM": {
       "video_id": "fh1Vmwy0pyM",
       "title": "Eyal Kazin - Lessons in Decision Making from the Monty Hall Problem-PyData Global 2025",
@@ -12682,6 +13191,34 @@
         "machine learning"
       ]
     },
+    "h9dCOvHOv8A": {
+      "video_id": "h9dCOvHOv8A",
+      "title": "Maksym Bilychenko - How AI Agents Work in a Data Scientist's Workflow - PyData Global 2026",
+      "duration_s": 1923,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:17Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "hB_iHQ14mLM": {
       "video_id": "hB_iHQ14mLM",
       "title": "Laura Summers & Andy Kitchen - Mothering the Machine",
@@ -13016,6 +13553,15 @@
       "video_id": "iKJvUalB-0g",
       "title": "Konstantinos Tsoumas: Open Source Is a People Model | Give Me 5",
       "duration_s": 385,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
+    "iXruVeOYGOU": {
+      "video_id": "iXruVeOYGOU",
+      "title": "Alessandro Pireno - Deterministic Knowledge Graphs from Text - PyData Global 2026",
+      "duration_s": 1688,
       "channel": "PyData",
       "label": "PyData",
       "year": null,
@@ -14106,6 +14652,34 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "m055Bl7Ikew": {
+      "video_id": "m055Bl7Ikew",
+      "title": "Nidhin Pattaniyil - Build, Trace, and Evaluate a Personalized Shopping Agent - PyData Global 2026",
+      "duration_s": 5385,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:24Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "m0WGHOnAxmA": {
       "video_id": "m0WGHOnAxmA",
       "title": "Python Takes Root in Robotics: ROS 2, Simulation, and Reinforcement Learning",
@@ -14343,6 +14917,24 @@
         "scientific programming"
       ]
     },
+    "mWRg-XWbh_Q": {
+      "video_id": "mWRg-XWbh_Q",
+      "title": "Arthi Arumugam - The numbers were wrong and nothing crashed - PyData Global 2026",
+      "duration_s": 2226,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
+    "mXT8GGN_uWE": {
+      "video_id": "mXT8GGN_uWE",
+      "title": "Sooraj TS - The Database Is Not Your Data Lake - PyData Global 2026",
+      "duration_s": 1502,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "m_cuAhkY-_4": {
       "video_id": "m_cuAhkY-_4",
       "title": "Schelto Crone & Joost van 't Schip - The unreasonable effectiveness of DAS",
@@ -14446,6 +15038,15 @@
         "web analytics"
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
+    },
+    "mpdayREe0r4": {
+      "video_id": "mpdayREe0r4",
+      "title": "Dmitry Orlyakov - Turning a Python Bottleneck into a Rust Module - PyData Global 2026",
+      "duration_s": 1224,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "nD3V6kLN6uU": {
       "video_id": "nD3V6kLN6uU",
@@ -14738,6 +15339,34 @@
         "scientific programming"
       ]
     },
+    "oDTgsABaUxM": {
+      "video_id": "oDTgsABaUxM",
+      "title": "Anwar Khan - Eval-as-Code - The Test Harness Your LLM System Needed Yesterday - PyData Global 2026",
+      "duration_s": 1637,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:24Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "oOqRctpii6I": {
       "video_id": "oOqRctpii6I",
       "title": "Vincent Warmerdam - Untitled13.ipynb | PyData Amsterdam 2025",
@@ -14877,6 +15506,15 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "ovYwQW0Gbwo": {
+      "video_id": "ovYwQW0Gbwo",
+      "title": "Hugh Evans - Tour de PyData: speaking at every PyData group in the UK in one year | PyData London",
+      "duration_s": 423,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "oyOnp65WutY": {
       "video_id": "oyOnp65WutY",
@@ -15204,6 +15842,15 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "qJEsS-CY6Qk": {
+      "video_id": "qJEsS-CY6Qk",
+      "title": "Benjamin Vincent - Accurate Predictions, Wrong Decisions - PyData Global 2026",
+      "duration_s": 1866,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "qNa2eZjgi-4": {
       "video_id": "qNa2eZjgi-4",
       "title": "Risk Budget Optimization for Causal Mix Models",
@@ -15473,6 +16120,15 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "qf6TXXEz8B8": {
+      "video_id": "qf6TXXEz8B8",
+      "title": "Yavuz Tunç Emran - Measuring AI Adoption That Matters | PyData London Meetup 112",
+      "duration_s": 575,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "qfQ-fqaCpSc": {
       "video_id": "qfQ-fqaCpSc",
@@ -16202,6 +16858,34 @@
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
     },
+    "sX1cIsPqKac": {
+      "video_id": "sX1cIsPqKac",
+      "title": "Vijay Erramilli - Counting What You Can't Keep - LLM Telemetry - PyData Global 2026",
+      "duration_s": 1700,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:24Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "shfsFce0_Fw": {
       "video_id": "shfsFce0_Fw",
       "title": "Erik Davtyan - How to Engineer Better Prompts Using Data Science",
@@ -16566,6 +17250,15 @@
         "scientific programming"
       ],
       "details_at": "2026-09-06T13:24:02+00:00"
+    },
+    "uF3pBWTcp60": {
+      "video_id": "uF3pBWTcp60",
+      "title": "What Makes a Data Community Thrive? | Winifred Njoaguani | Give Me 5",
+      "duration_s": 356,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
     },
     "uHcDOc1ZYlM": {
       "video_id": "uHcDOc1ZYlM",
@@ -17057,6 +17750,34 @@
       ],
       "details_at": "2026-08-31T15:35:30+00:00"
     },
+    "vKbBAteY988": {
+      "video_id": "vKbBAteY988",
+      "title": "Salih Serdar Guclu - Lightweight Provenance for Large-Scale ML Experiments - PyData Global 2026",
+      "duration_s": 2137,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos",
+      "description": "www.pydata.org\n\nPyData is an educational program of NumFOCUS, a 501(c)3 non-profit organization in the United States. PyData provides a forum for the international community of users and developers of data analysis tools to share ideas and learn from each other. The global PyData network promotes discussion of best practices, new approaches, and emerging technologies for data management, processing, analytics, and visualization. PyData communities approach data science using many languages, including (but not limited to) Python, Julia, and R. \n\nPyData conferences aim to be accessible and community-driven, with novice to advanced level presentations. PyData tutorials and talks bring attendees the latest project features along with cutting-edge use cases.\n\n00:00 Welcome!\n00:10 Help us add time stamps or captions to this video! See the description for details.\n\nWant to help add timestamps to our YouTube videos to help with discoverability? Find out more here: https://github.com/numfocus/YouTubeVideoTimestamps",
+      "published_at": "2026-12-18T14:30:24Z",
+      "tags": [
+        "Python",
+        "Tutorial",
+        "Education",
+        "NumFOCUS",
+        "PyData",
+        "Opensource",
+        "learn",
+        "software",
+        "python 3",
+        "Julia",
+        "coding",
+        "learn to code",
+        "how to program",
+        "scientific programming"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
+    },
     "vL3fGSQRlCk": {
       "video_id": "vL3fGSQRlCk",
       "title": "Sarthak Pattnaik-Tracking Policy Evolution Through Clustering- -PyData Boston 2025",
@@ -17163,10 +17884,28 @@
         "machine learning"
       ]
     },
+    "vgaNKgPcYFI": {
+      "video_id": "vgaNKgPcYFI",
+      "title": "Allen Downey - Beyond Trend Lines - Bayesian Period–Cohort Models with PyMC - PyData Global 2026",
+      "duration_s": 1969,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
     "vj43wVmKDo4": {
       "video_id": "vj43wVmKDo4",
       "title": "Backpropagation Based Systems as a Model of Human Cognition | Michael Crist",
       "duration_s": 2634,
+      "channel": "PyData",
+      "label": "PyData",
+      "year": null,
+      "source_url": "https://www.youtube.com/@PyDataTV/videos"
+    },
+    "vpVRWkcVLLk": {
+      "video_id": "vpVRWkcVLLk",
+      "title": "Avik Basu & Beata Luczywek - What Your Uplift Curve Isn't Telling You - PyData Global 2026",
+      "duration_s": 1816,
       "channel": "PyData",
       "label": "PyData",
       "year": null,

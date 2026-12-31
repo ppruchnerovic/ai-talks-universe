@@ -5,7 +5,7 @@ slug: openai-s-mashrur-hossain-what-happens-after-the-ai-pilot
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
-edition: "AI DevCon NYC 2026"
+edition: "Tessl"
 year: 2026
 speakers: []
 channel: "AI Native Dev"
@@ -23,7 +23,7 @@ transcript: true
 
 **Speaker not identified**
 
-`AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `33 min`
+`AI DevCon (Tessl)` · `Tessl` · `2026` · `33 min`
 
 [Watch the recording](https://www.youtube.com/watch?v=4Az77VWto6k) · [Conference site](https://tessl.io/devcon/)
 

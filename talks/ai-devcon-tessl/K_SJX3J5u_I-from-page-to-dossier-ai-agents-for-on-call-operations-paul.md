@@ -5,7 +5,7 @@ slug: from-page-to-dossier-ai-agents-for-on-call-operations-paul
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
-edition: "AI DevCon NYC 2026"
+edition: "Tessl"
 year: 2026
 speakers: ["Paul Stack"]
 channel: "AI Native Dev"
@@ -23,7 +23,7 @@ transcript: true
 
 **Paul Stack**
 
-`AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `34 min`
+`AI DevCon (Tessl)` · `Tessl` · `2026` · `34 min`
 
 [Watch the recording](https://www.youtube.com/watch?v=K_SJX3J5u_I) · [Conference site](https://tessl.io/devcon/)
 

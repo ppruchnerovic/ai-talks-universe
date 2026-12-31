@@ -1,7 +1,7 @@
 {
   "slug": "goto",
   "name": "GOTO Conferences",
-  "enumerated_at": "2026-12-10T13:28:54+00:00",
+  "enumerated_at": "2026-12-31T13:28:49+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@GOTO-/videos",
@@ -10,7 +10,7 @@
       "count": 800
     }
   ],
-  "count": 843,
+  "count": 850,
   "videos": {
     "-5kK50d-duc": {
       "video_id": "-5kK50d-duc",
@@ -5564,6 +5564,15 @@
       ],
       "details_at": "2026-09-06T13:23:56+00:00"
     },
+    "9zvzsqdUX2A": {
+      "video_id": "9zvzsqdUX2A",
+      "title": "Unscripted: The Neuroscience of Stepping Away • Barbara Oakley % Evan Ratliff • GOTO Copenhagen 2026",
+      "duration_s": 2550,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "ABdpAjDDh-c": {
       "video_id": "ABdpAjDDh-c",
       "title": "Elm & Open Source: What's Next? • Evan Czaplicki & Kris Jenkins • GOTO 2024",
@@ -6022,6 +6031,15 @@
         "Cross-Site Scripting"
       ],
       "details_at": "2026-09-06T13:23:56+00:00"
+    },
+    "BKv9CYxHAxY": {
+      "video_id": "BKv9CYxHAxY",
+      "title": "Designing and building for public service users • Erik Doernenburg • GOTO Copenhagen 2026",
+      "duration_s": 2485,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
     },
     "BPCcxYHLzkI": {
       "video_id": "BPCcxYHLzkI",
@@ -11808,6 +11826,15 @@
       ],
       "details_at": "2026-09-06T13:23:56+00:00"
     },
+    "PVuaYPS7xbY": {
+      "video_id": "PVuaYPS7xbY",
+      "title": "Learning Modern Java The Playful Way • Marit van Dijk & Piotr Przybyl • GOTO Copenhagen 2026",
+      "duration_s": 2798,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "PXKICIiXEUM": {
       "video_id": "PXKICIiXEUM",
       "title": "Learn C++ by Example • Frances Buontempo & Matt Godbolt • GOTO 2026",
@@ -15159,6 +15186,15 @@
       ],
       "details_at": "2026-09-06T13:23:57+00:00"
     },
+    "VnHotYlmyRM": {
+      "video_id": "VnHotYlmyRM",
+      "title": "Unscripted: What can software learn from improv? • Kent Beck & Charles Humble • GOTO Copenhagen 2026",
+      "duration_s": 2908,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "VwPCtxxvwjI": {
       "video_id": "VwPCtxxvwjI",
       "title": "What the Tech World Can Learn from Video Game UX • Theodora Bock • YOW! 2024",
@@ -16849,6 +16885,15 @@
       ],
       "details_at": "2026-08-31T15:35:21+00:00"
     },
+    "ZYM6HNvxAO4": {
+      "video_id": "ZYM6HNvxAO4",
+      "title": "Unscripted: Are the people smarter than the group? • Lu Wilson & Linda Rising • GOTO Copenhagen 2026",
+      "duration_s": 3211,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
     "ZcR07FY3jDs": {
       "video_id": "ZcR07FY3jDs",
       "title": "Decision Dials • Venkat Subramaniam • GOTO 2024",
@@ -17112,6 +17157,34 @@
       "label": "GOTO",
       "year": null,
       "source_url": "https://www.youtube.com/@GOTO-/videos"
+    },
+    "_2XsagxPhXA": {
+      "video_id": "_2XsagxPhXA",
+      "title": "Why AI Projects Fail Even When The Systems Are Right • Andrew J. Turner • GOTO Copenhagen 2026",
+      "duration_s": 1716,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos",
+      "description": "This presentation was recorded at GOTO Copenhagen 2026. #GOTOcon #GOTOcph\nJoin us at GOTO Copenhagen 2027, October 4–8. https://gotocph.com/2027?utm_source=youtube&utm_medium=video&utm_campaign=cph26-talks\n\nAndrew J. Turner -GM at Praxi Data & Host of The G&T Sessions Podcast @iamandrewjturner @the_gtsessions \n\nRESOURCES\nhttps://x.com/andrewjturner\nhttps://www.linkedin.com/in/iamandrewjturner\nhttps://linktr.ee/thegtsessions\n\n\nABSTRACT\n\n\nTIMECODES\n00:00 Intro\n00:38 Who am i? \n01:47 AI failure and the reality behind it\n05:16 Fourteen cases of AI failure\n05:57 Case 1 - Cost of failure\n07:20 Case 2 . Knight capiral group\n08:35 Case 3 - Boing 737 MCAS \n 10:01 Case 4 - Toeslagenaffaire\n11:24 What the four cases shares\n14:45 Case 5 - Zillow Offers\n16:37 The four defination, a framework\n19:58 Three quistions to test your decision architecture\n22:55 Closing the loop\n24:06 My books and projects\n28:18 Outro\n\n\nDownload slides and read the full abstract here:\nhttps://gotocph.com/2026/sessions/\n\n\nhttps://bsky.app/profile/gotocon.com\nhttps://www.linkedin.com/company/goto-\nhttps://www.instagram.com/goto_con\n#GOTOcph #GOTO #ai  #strategy  #AndrewJTurner\n\nHEAR TALKS LIKE THIS LIVE\nGOTO Copenhagen 2027, October 4–8. Five days of talks, masterclasses and the people behind the tools you use.\nTickets: https://gotocph.com/2027?utm_source=youtube&utm_medium=video&utm_campaign=cph26-talks\nMore GOTO events worldwide: https://gotopia.tech\nSign up for updates: https://gotopia.tech/newsletter\n\nCHANNEL MEMBERSHIP BONUS\nJoin this channel for early access to Book Club episodes, GOTO Copenhagen special offers and other benefits:\nhttps://www.youtube.com/channel/UCs_tLP3AiwYKwdUHpltJPuA/join\n\nSUBSCRIBE TO OUR CHANNEL - new videos posted almost daily.\nhttps://www.youtube.com/user/GotoConferences/?sub_confirmation=1",
+      "published_at": "2026-12-30T13:00:10Z",
+      "tags": [
+        "GOTO",
+        "GOTOcon",
+        "GOTO Conference",
+        "GOTO (Software Conference)",
+        "Videos for Developers",
+        "Computer Science",
+        "Programming",
+        "Software Engineering",
+        "GOTOpia",
+        "Tech",
+        "Software Development",
+        "Tech Channel",
+        "Tech Conference",
+        "Today in Tech"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "_8VDvfFzHAk": {
       "video_id": "_8VDvfFzHAk",
@@ -18016,7 +18089,7 @@
     "bT3uEOvakA0": {
       "video_id": "bT3uEOvakA0",
       "title": "Shipping Every Day in a Highly Regulated Environment • Anders Sveen • GOTO Copenhagen 2026",
-      "duration_s": null,
+      "duration_s": 2392,
       "channel": "GOTO Conferences",
       "label": "GOTO",
       "year": null,
@@ -19724,6 +19797,15 @@
         "Himba"
       ],
       "details_at": "2026-09-06T13:23:57+00:00"
+    },
+    "fCYm74zj5t4": {
+      "video_id": "fCYm74zj5t4",
+      "title": "Watch Your Language • Kevlin Henny • GOTO Copenhagen 2026",
+      "duration_s": 2452,
+      "channel": "GOTO Conferences",
+      "label": "GOTO",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GOTO-/videos"
     },
     "fD3CwDk3No0": {
       "video_id": "fD3CwDk3No0",

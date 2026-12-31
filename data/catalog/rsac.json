@@ -1,7 +1,7 @@
 {
   "slug": "rsac",
   "name": "RSAC Conference",
-  "enumerated_at": "2026-12-10T13:30:34+00:00",
+  "enumerated_at": "2026-12-31T13:30:30+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@OneRSAC/videos",
@@ -10,7 +10,7 @@
       "count": 400
     }
   ],
-  "count": 403,
+  "count": 404,
   "videos": {
     "-7gtEQ9iswA": {
       "video_id": "-7gtEQ9iswA",
@@ -6403,6 +6403,15 @@
         "infosec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "lK7xOTuxpOY": {
+      "video_id": "lK7xOTuxpOY",
+      "title": "RSAC CEO Jen Easterly on The Closing Window to Establish AI Guardrails",
+      "duration_s": 317,
+      "channel": "RSAC Cybersecurity",
+      "label": "RSAC",
+      "year": null,
+      "source_url": "https://www.youtube.com/@OneRSAC/videos"
     },
     "lKqTRibGn-o": {
       "video_id": "lKqTRibGn-o",
