@@ -9,7 +9,7 @@ A searchable knowledge base of recorded talks from the world's AI conferences:
 titles, descriptions, speakers, conference and year, recording links and, where
 they have been fetched, full timestamped transcripts.
 
-**11,051 talks from 53 conferences, 4,670 of them with a full transcript.**
+**12,653 talks from 58 conferences, 5,928 of them with a full transcript.**
 More numbers in [`docs/STATS.md`](docs/STATS.md); which conferences and why in
 [`ai-conferences.md`](ai-conferences.md).
 

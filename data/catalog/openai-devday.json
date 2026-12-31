@@ -1,7 +1,7 @@
 {
   "slug": "openai-devday",
   "name": "OpenAI DevDay",
-  "enumerated_at": "2026-12-31T13:27:29+00:00",
+  "enumerated_at": "2026-12-31T17:06:52+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/playlist?list=PLOXw6I10VTv8-mTZk0v7oy1Bxfo3D2K5o",
@@ -20,9 +20,15 @@
       "label": "DevDay 2023",
       "year": 2023,
       "count": 11
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "count": 15
     }
   ],
-  "count": 58,
+  "count": 73,
   "videos": {
     "-l0OqapibAA": {
       "video_id": "-l0OqapibAA",
@@ -76,6 +82,19 @@
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
     },
+    "3glzJZ-_qB8": {
+      "video_id": "3glzJZ-_qB8",
+      "title": "Stack Overflow - From Idea to Product | DevDay 2026",
+      "duration_s": 792,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "See how small teams at Stack Overflow used Codex to build Stack Overflow for Agents and reimagine Stack Internal. Take away lessons for accelerating R&D and bringing new products to market.",
+      "published_at": "2026-10-07T21:10:48Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
     "44eFf-tRiSg": {
       "video_id": "44eFf-tRiSg",
       "title": "Intro to Agent Builder",
@@ -127,6 +146,19 @@
       "published_at": "2025-10-08T17:01:45Z",
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
+    },
+    "8804JYm81cc": {
+      "video_id": "8804JYm81cc",
+      "title": "Higgsfield - Building Agents That Provision Their Own Compute | DevDay 2026",
+      "duration_s": 770,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Explore how Higgsfield agents choose models and provision their own compute. Learn when to use dedicated GPUs or hosted models, how to deliver predictable throughput, and where the approach can fail.",
+      "published_at": "2026-10-07T21:10:48Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
     },
     "Bx6sUDRMx-8": {
       "video_id": "Bx6sUDRMx-8",
@@ -323,6 +355,19 @@
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
     },
+    "QRm7VNMnurA": {
+      "video_id": "QRm7VNMnurA",
+      "title": "Sites and the Next Generation of Web Apps | DevDay 2026",
+      "duration_s": 1248,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Turn an idea into an interactive web experience with Astra, ChatGPT Sites, and WebMCP. Learn how to build new kinds of interfaces alongside your colleagues and agents.",
+      "published_at": "2026-11-11T01:24:07Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
     "RNcXWPCaLqg": {
       "video_id": "RNcXWPCaLqg",
       "title": "OpenAI DevDay 2024 | Community Spotlight | Dust",
@@ -349,6 +394,19 @@
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
     },
+    "SXCfs7mitPo": {
+      "video_id": "SXCfs7mitPo",
+      "title": "How OpenAI Puts ChatGPT to Work | DevDay 2026",
+      "duration_s": 1181,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "See how OpenAI’s teams use ChatGPT to manage launches, research competitors, and turn expertise into tools. Take practical ideas back to your own work.",
+      "published_at": "2026-10-07T21:10:48Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
     "TK9MN22q6E0": {
       "video_id": "TK9MN22q6E0",
       "title": "Measuring Agents With Interactive Evaluations",
@@ -374,6 +432,19 @@
       "published_at": "2024-12-17T17:00:25Z",
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
+    },
+    "U1IVZy9FhVQ": {
+      "video_id": "U1IVZy9FhVQ",
+      "title": "What Will You Build With Coding Agents That Don’t Quit? | DevDay 2026",
+      "duration_s": 1629,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Learn from a Codex run that spent over 1,000 hours keeping builds and tests passing. Explore how to choose recurring tasks, improve feedback, manage token budgets, and decide when engineers should step in.",
+      "published_at": "2026-11-11T01:24:07Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
     },
     "U9mJuUkhUzk": {
       "video_id": "U9mJuUkhUzk",
@@ -440,6 +511,19 @@
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
     },
+    "XkKdbPhIvbY": {
+      "video_id": "XkKdbPhIvbY",
+      "title": "Codex Has Left The Laptop | DevDay 2026",
+      "duration_s": 1321,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Explore what’s new in Codex across the CLI, app, and web. Through live demos, see how to move from delegating individual tasks to letting Codex tackle entire problems and goals.",
+      "published_at": "2026-10-07T21:10:48Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
     "YEaKXjHENyQ": {
       "video_id": "YEaKXjHENyQ",
       "title": "Evals in Action: From Frontier Research to Production Applications",
@@ -478,6 +562,32 @@
       "published_at": "2024-12-17T17:00:39Z",
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
+    },
+    "_nmlHbSB8kM": {
+      "video_id": "_nmlHbSB8kM",
+      "title": "Stop Overpaying for Intelligence | DevDay 2026",
+      "duration_s": 1384,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Cut AI costs while preserving quality. Learn to measure cost per completed task, choose models and reasoning effort, and use prompt caching, Programmatic Tool Calling, and the Batch API.",
+      "published_at": "2026-10-07T21:10:51Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "aDTPTwnrRyA": {
+      "video_id": "aDTPTwnrRyA",
+      "title": "From Single Player to Multiplayer with Codex | DevDay 2026",
+      "duration_s": 1381,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Follow a 2am outage from the first Slack message to a reviewed fix. See how voice, Appshots, plugins, and meeting notes help a persistent personal agent investigate and keep the team informed.",
+      "published_at": "2026-10-07T21:10:48Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
     },
     "aFedOROUXMQ": {
       "video_id": "aFedOROUXMQ",
@@ -518,6 +628,32 @@
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
     },
+    "b7l_Dhe1h8M": {
+      "video_id": "b7l_Dhe1h8M",
+      "title": "Harness-as-a-Service: Building with the Agents API | DevDay 2026",
+      "duration_s": 1185,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Build with the Codex harness through the Agents API. Learn how to run agents in your environment, keep long-running tasks going, and understand which infrastructure OpenAI manages.",
+      "published_at": "2026-11-11T01:24:07Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "bQ3-pXCpCTg": {
+      "video_id": "bQ3-pXCpCTg",
+      "title": "Qodo - The Last Human Code Review | DevDay 2026",
+      "duration_s": 1116,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "See how Qodo uses OpenAI to review AI-generated code. Explore an adversarial reviewer that challenges coding agents’ assumptions and output, and learn when model confidence still needs human judgment.",
+      "published_at": "2026-10-07T21:10:48Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
     "eaS0omKFZhQ": {
       "video_id": "eaS0omKFZhQ",
       "title": "OpenAI DevDay 2024 | Fireside chat with Sam Altman and Kevin Weil",
@@ -530,6 +666,19 @@
       "published_at": "2024-12-17T17:00:41Z",
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
+    },
+    "gUQN7juxvVI": {
+      "video_id": "gUQN7juxvVI",
+      "title": "Codex Security: From Vulnerability to Verified Fix | DevDay 2026",
+      "duration_s": 1271,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Find and fix vulnerabilities with OpenAI’s cyber models and open-source CLI and SDK. Learn to scan large codebases, catch issues in pull requests, and verify fixes, drawing on OpenAI’s own security work.",
+      "published_at": "2026-11-11T01:24:07Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
     },
     "g_4Ncmf9CiQ": {
       "video_id": "g_4Ncmf9CiQ",
@@ -583,6 +732,19 @@
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
     },
+    "jDxKzlGLCas": {
+      "video_id": "jDxKzlGLCas",
+      "title": "Building with GPT-Live and Image Generation | DevDay 2026",
+      "duration_s": 1358,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "See GPT-Live brainstorm, play games, and create images while coordinating work in the background. Learn to add voice to agents and design for delegation, latency, interruptions, and changing requests.",
+      "published_at": "2026-11-11T01:24:08Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
     "jogHE6EOfAo": {
       "video_id": "jogHE6EOfAo",
       "title": "OpenAI DevDay 2024 | Community Spotlight | Altera",
@@ -635,6 +797,19 @@
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
     },
+    "nAubbmlhPfI": {
+      "video_id": "nAubbmlhPfI",
+      "title": "What Comes After Loops?: Deep Dive Into Agentic Architecture | DevDay 2026",
+      "duration_s": 1441,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Trace the evolution from simple agent loops to collaborating agents. Explore the design choices and model advances behind that shift, and take a closer look at what comes next.",
+      "published_at": "2026-11-11T01:24:07Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
     "nKuXMDCtyQI": {
       "video_id": "nKuXMDCtyQI",
       "title": "OpenAI on OpenAI: Applying AI to Our Own Workflows",
@@ -647,6 +822,19 @@
       "published_at": "2025-10-08T17:00:44Z",
       "tags": [],
       "details_at": "2026-09-06T13:23:51+00:00"
+    },
+    "pIW_8VyvCuQ": {
+      "video_id": "pIW_8VyvCuQ",
+      "title": "Build What’s Next on the ChatGPT Platform with Plugins | DevDay 2026",
+      "duration_s": 1665,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "Bring your tools, knowledge, and interfaces into ChatGPT and Codex with plugin extensions. Through live demos, learn how to turn an idea into a useful experience, share it, and reach new users.",
+      "published_at": "2026-11-11T01:24:08Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
     },
     "pgF98Xm-xkE": {
       "video_id": "pgF98Xm-xkE",
@@ -751,6 +939,19 @@
       "published_at": "2023-11-15T21:12:12Z",
       "tags": [],
       "details_at": "2026-09-06T13:23:52+00:00"
+    },
+    "wZYnJfL4c2Y": {
+      "video_id": "wZYnJfL4c2Y",
+      "title": "ClawLabs: Building Open Source Together | DevDay 2026",
+      "duration_s": 2090,
+      "channel": "OpenAI",
+      "label": "DevDay 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8",
+      "description": "See how agents help small open-source teams build together. Explore workflows for sharing context across projects and working with contributors, with live demos of cloud sessions and computer use.",
+      "published_at": "2026-10-07T21:10:48Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:08:53+00:00"
     },
     "wnsZ7DuqYp0": {
       "video_id": "wnsZ7DuqYp0",

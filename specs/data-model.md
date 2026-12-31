@@ -43,7 +43,7 @@ from title, tags and description only).
 
 | File | What it is |
 |---|---|
-| `conferences.json` | The registry. Top level: `version`, `note`, `min_year` (2023, the corpus floor), `fields` (prose docs for the non-obvious keys), `conferences[]` (53 entries). |
+| `conferences.json` | The registry. Top level: `version`, `note`, `min_year` (2023, the corpus floor), `fields` (prose docs for the non-obvious keys), `conferences[]` (58 entries). |
 | `ai-conferences.md` | Human curation. One `### <Conference>` block per conference under `## <section>` headings; each block lists Site, YouTube channel/playlists, availability and the reasoning. Sections `## Academic research…` and `## Checked but weak sources…` are ignored by the checker. |
 | `tools/check_registry.py` | Compares the two. `markdown_blocks()` (line 33) maps each `###` heading to the YouTube URLs under it; `key()` (line 51) reduces a URL to `list:<id>` or `chan:@handle` so tracking params and `/videos` suffixes do not matter. Flags a documented block whose URLs the registry reads *none* of, and a registered YouTube source no block mentions. `videos` and `infoq` sources are skipped (no YouTube URL to match). Exit 1 on drift. Runs in CI (`.github/workflows/tests.yml`, step "Registry agrees with the curated list"). |
 
@@ -60,14 +60,14 @@ A conference entry (the key is **`sources`**, not "listings"):
 | `min_duration` | yes | Seconds. A video with a shorter *or unknown* duration is dropped. |
 | `min_year` | no | Per-conference override of the top-level floor. **`null` means no floor** (camlis, defcon-ai-village, bsides-lv keep their back catalogue). Presence of the key is what counts, not its value. |
 | `match` | no | Regex (case-insensitive) that title+description must match. Used by 5 conferences whose channel carries more than the conference (`ai-dev-deeplearning: "AI Dev"`, `ray-summit`, `dotai`, `fully-connected-wandb`, `usenix-security`). |
-| `exclude` | no | Regex against the title. Supported by `keep_video()`; **no entry currently uses it**. |
+| `exclude` | no | Regex against the title. Used by `unprompted` (speaker interviews) and, per source, by the 2026 `aws-reinvent` playlists (partner and sales sessions). |
 | `sources[]` | yes | The listings, below. |
 
 A source entry:
 
 | Key | Meaning |
 |---|---|
-| `type` | `channel` (25), `playlist` (59), `videos` (11: seed files), `infoq` (1: infoq.com pages). |
+| `type` | `channel` (25), `playlist` (88), `videos` (11: seed files), `infoq` (1: infoq.com pages). |
 | `url` | Identity of the source. `merge_source()` deletes a cached video only when the source with the same `url` no longer lists it. For a seed it is the agenda URL, for documentation only. |
 | `label` | Becomes the talk's `edition` (and the catalog record's `label`). |
 | `year` | Set when a playlist is one edition; overrides every other year signal (`atu.year_of` reads it first). |

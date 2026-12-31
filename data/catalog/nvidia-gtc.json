@@ -1,7 +1,7 @@
 {
   "slug": "nvidia-gtc",
   "name": "NVIDIA GTC",
-  "enumerated_at": "2026-12-31T13:31:02+00:00",
+  "enumerated_at": "2026-12-31T17:08:12+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
@@ -14,9 +14,21 @@
       "label": "GTC 2025",
       "year": 2025,
       "count": 35
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "count": 19
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "label": "GTC 2026",
+      "year": 2026,
+      "count": 27
     }
   ],
-  "count": 72,
+  "count": 109,
   "videos": {
     "-2nCxItGNvE": {
       "video_id": "-2nCxItGNvE",
@@ -25,7 +37,7 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
       "description": "A silent revolution in AI is rewriting the rules of computation. Autonomous, self-evolving \"\"claws\"\" like OpenClaw are now being adopted at an unprecedented pace, demonstrating their ability to execute complex, long-running goals indefinitely. These agents write code, manage entire workflows, and access local files, ushering in the new application layer for AI. But with unprecedented self-evolving capability, guardrails are essential to give users control over how agents behave and handle data. Watch to understand this explosive shift and the infrastructure emerging to govern long-running agents more safely.\n\nLearn more about how to run autonomous agents safely: https://www.nvidia.com/nemoclaw\n\n#OpenClaw #NVIDIAGTC #AgenticAI",
       "published_at": "2026-03-18T15:48:36Z",
       "tags": [
@@ -73,6 +85,19 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "2Fp3jIrFTMo": {
+      "video_id": "2Fp3jIrFTMo",
+      "title": "Building Towards Self-Driving Codebases with Long-Running, Asynchronous Agents",
+      "duration_s": 2269,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "Aman Sanger, co-founder and CTO at Cursor, will share how Cursor is building long-running coding agents that can autonomously execute more ambitious software tasks.\n\nKey Takeaways:\nSoftware engineering is quickly shifting to async agents that work independently and report back like colleagues\nSelf-driving codebases will require multi-agent systems that delegate specialized subtasks to the best model for each job\nDevelopers will focus on building detailed, verifiable specs that serve as an implementation plan and evaluation suite\n\nIndustry: All Industries\nTopic: Agentic AI / Generative AI - Code / Software Generation\nTechnical Level: Technical - Advanced\nIntended Audience: Data Scientist\nNVIDIA Technology: Hopper, Blackwell, DGX Cloud\n\n#NVIDIAGTC",
+      "published_at": "2026-04-12T18:00:02Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "2XYnhUEeVho": {
       "video_id": "2XYnhUEeVho",
       "title": "How NVIDIA Open Models Power Every Industry’s AI",
@@ -80,7 +105,7 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
       "description": "AI is not one-size-fits-all—no single model can serve every industry, workload, or research domain. In this video, we explore how NVIDIA open models power one of the world’s largest and most diverse AI ecosystems, spanning language, vision, biology, physics, and autonomous systems.\n\nSee how nearly three million open models and six frontier open model families give developers the building blocks to customize AI for specialized domains. New leaderboard-topping models are launching for every family. And at their core: Nemotron reasoning models.\n\nLearn more about NVIDIA open model families: Nemotron, Cosmos, Alpamayo, Isaac GR00T, BioNeMo, and Earth-2.\n\nRead Press Release: https://nvidianews.nvidia.com/news/nvidia-expands-open-model-families-to-power-the-next-wave-of-agentic-physical-and-healthcare-ai\n\n#OpenModels #Nemotron #NVIDIAGTC",
       "published_at": "2026-03-18T15:48:31Z",
       "tags": [
@@ -102,6 +127,19 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "43mHY4HA0lo": {
+      "video_id": "43mHY4HA0lo",
+      "title": "Accelerate AI through Open Source Inference | NVIDIA GTC",
+      "duration_s": 2901,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "The open AI ecosystem is thriving—powered by a new wave of high-performance inference frameworks and community-driven model development. In this session, we hear from ecosystem leaders as they discuss the critical role of open models in progressing AI innovation. We’ll dive deep into the collaborative infrastructure enabling state-of-the-art generative systems—from tokenizer to transformer to GPU kernel. Whether you’re building your own language model, optimizing inference pipelines, or contributing to open AI research, this is your chance to learn about optimization breakthroughs, interoperability standards, and the future of deploying open models at scale.\n\nAnu Srivastava | Sr. Technical Marketing Manager | NVIDIA\nOfir Bibi | Director of Research | Lightricks\nTim Dockhorn | Co-Founder | Black Forest Labs\nJeff Boudier | VP of Product | Hugging Face\nPatrick von Platen | Research Engineer | Mistral AI\n\nKey Takeaways:\n\nOptimization at the kernel-level is key to driving inference performance.\nLearn how the future of open source supports enterprise grade applications.\nLearn how to balance inference throughput with cost for your production applications.\nHear from leaders on the future of open source and sovereign AI.\n\nIndustry: All Industries\nTopic: Agentic AI / Generative AI - Text Generation\nTechnical Level: Technical - Intermediate\nIntended Audience: Developer / Engineer\nNVIDIA Technology: CUDA\n\n#nvidiagtc",
+      "published_at": "2026-04-11T23:00:11Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "6o_Wme-FdCU": {
       "video_id": "6o_Wme-FdCU",
       "title": "CUDA: New Features and Beyond | NVIDIA GTC 2025",
@@ -114,6 +152,19 @@
       "published_at": "2025-04-09T20:00:04Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "6vVzPnU7KwM": {
+      "video_id": "6vVzPnU7KwM",
+      "title": "Insights from NVIDIA Research | NVIDIA GTC",
+      "duration_s": 2298,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "The talk highlights breakthroughs from NVIDIA Research from past year, spanning AI acceleration, training efficiency, and next-generation robotics.\n\nBill Dally | Chief Scientist and SVP of Research | NVIDIA\n\nIndustry: Academia / Higher Education\nTopic: Agentic AI / Generative AI - 3D Model Generation\nTechnical Level: General Interest\nIntended Audience: Research: Non-Academic\nNVIDIA Technology: CUDA\n\n#nvidiagtc",
+      "published_at": "2026-04-06T18:00:38Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "7N38fD4ksnI": {
       "video_id": "7N38fD4ksnI",
@@ -247,6 +298,19 @@
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
     },
+    "BMyY1pXcjnE": {
+      "video_id": "BMyY1pXcjnE",
+      "title": "Reinforcement Learning at Scale: Engineering the Next Generation of Intelligence",
+      "duration_s": 2374,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "Reinforcement learning (RL) is entering a new phase—one defined as much by systems engineering as by algorithmic innovation. In this panel, we convene industry leading experts to discuss current challenges in scaling RL along with emerging RL paradigms, which together can unlock scientific discovery, multi-modal reasoning, collaborative agents, and continual learning—the vanguard of more adaptive and intelligent systems.\n\nYuchen He | Co-Founder | Humans&\nLinden Li | Co-Founder and Chief Architect | Applied Compute\nVartika Singh | Strategic AI Lead | NVIDIA\nWilliam Fedus | Co-Founder | Periodic Labs\nJerry Tworek | CEO | Stealth startup\n\nKey Takeaways:\nRL is a critical component to unlock advanced reasoning and intelligence.\nFurther advances in RL will require systems engineering to efficiently orchestrate complex and dynamic workflows at scale.\nThe next generation of intelligence will require scalable systems that can learn, adapt, and reason in the wild.\n\nIndustry: All Industries\nTopic: Developer Tools & Techniques - Reinforcement Learning\nTechnical Level: Technical - Intermediate\nIntended Audience: Developer / Engineer\nNVIDIA Technology: Cloud / Data Center GPU, Hopper, Blackwell\n\n#NVIDIAGTC",
+      "published_at": "2026-04-11T17:00:21Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "BmD22FNOAY4": {
       "video_id": "BmD22FNOAY4",
       "title": "A New Era for Generalist Robotics: The Rise of Humanoids | NVIDIA GTC 2025",
@@ -267,7 +331,7 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
       "description": "At GTC, NVIDIA made NVQLink publicly available through a new application programming interface (API) called cudaq-realtime — and shared demonstrations advancing the state-of-the-art in quantum error correction. Hear Nicholas Harrigan, product marketing manager for quantum computing at NVIDIA, explain why quantum processors needs GPU supercomputers.",
       "published_at": "2026-03-20T20:54:02Z",
       "tags": [
@@ -310,6 +374,32 @@
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
     },
+    "DqMIYc-keBQ": {
+      "video_id": "DqMIYc-keBQ",
+      "title": "Advancing to AI's Next Frontier: Insights From Jeff Dean and Bill Dally",
+      "duration_s": 3542,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "In this 60-minute wide-ranging discussion, NVIDIA Chief Scientist and GPU architect Bill Dally engages in a focused dialogue with Google's Chief Scientist Jeff Dean, co-instigator of TPUs, overall Gemini co-tech lead, and pioneer in large-scale ML systems. \n\nThe conversation explores the critical intersections of hardware innovation, systems scaling, and algorithmic advancement needed to propel AI into the 2026–2030 era of agentic systems, ultra-low-latency reasoning, and energy-efficient scaling.\n\nBill Dally, Chief Scientist and SVP of Research, NVIDIA\nJeff Dean, Chief Scientist, Google DeepMind and Google Research\n\n#NVIDIAGTC",
+      "published_at": "2026-04-09T21:00:22Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "ETq3ZTqxFlo": {
+      "video_id": "ETq3ZTqxFlo",
+      "title": "Agentic AI 101 | NVIDIA GTC",
+      "duration_s": 2329,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "Agentic AI is evolving rapidly, shifting AI systems from passive responders to active systems that can plan, reason, and take action. In this session, we break down what agentic AI is, how the space has changed in the last year, and how both frontier models and open models are enabling a new class of AI applications. \n\nYou will learn the core components of agentic systems, where different model types fit, and practical ways to get started building agents today. This session is designed to give developers and technical leaders a clear mental model for agentic AI and a concrete path from experimentation to real applications.\n\nSpeaker: Erik Pounds, Sr. Director, Product Marketing, Enterprise AI, NVIDIA\n\nKey Takeaways:\n\nUnderstand what agentic AI is, and how it differs from traditional chat-based systems.\nLearn how recent advances in frontier models and open models are accelerating agent development.\nExplore the core building blocks of agentic systems, including planning, tool use, memory, and evaluation.\nIdentify common use cases where agentic AI delivers the most value today.\nGet started with practical steps, patterns, and tools for building your first agentic AI application.\n\nIndustry: All Industries\nTopic: Agentic AI / Generative AI - Retrieval-Augmented Generation (RAG)\nTechnical Level: Technical - Beginner\nIntended Audience: Developer / Engineer\nNVIDIA Technology: NeMo, NVIDIA NIM, Nemotron\n\n#nvidiagtc",
+      "published_at": "2026-03-31T14:26:32Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "GmNkYayuaA4": {
       "video_id": "GmNkYayuaA4",
       "title": "Getting Started with CUDA and Parallel Programming | NVIDIA GTC 2025 Session",
@@ -322,6 +412,21 @@
       "published_at": "2025-04-10T21:28:18Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "H26xnpL-ei0": {
+      "video_id": "H26xnpL-ei0",
+      "title": "NVIDIA GTC 2026 Open Models Panel Highlights with Jensen Huang",
+      "duration_s": 1333,
+      "channel": "NVIDIA",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "We are no longer just building models; we are building a new industry. Join top AI leaders and pioneers as they break down the rapidly evolving tech landscape.\n\nIn this panel, experts move past the \"open vs. closed\" model debate, revealing how the true future of AI lies in an ecosystem where both thrive. Discover why the industry is shifting from raw foundation models to complex orchestration systems, \"compound agents,\" and specialized AI that mirrors the specialized shape of human society.\n\nLearn more:\nhttps://nvda.ws/4lWcmbe",
+      "published_at": "2026-03-25T19:00:41Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "H37l-5PzHCo": {
       "video_id": "H37l-5PzHCo",
@@ -349,6 +454,77 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "HwZDFUpx3kE": {
+      "video_id": "HwZDFUpx3kE",
+      "title": "Gordon Bell Winner: Forecasting Tsunamis in Real Time With Digital Twins | NVIDIA GTC",
+      "duration_s": 2496,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "The Cascadia subduction zone is capable of unleashing a magnitude 9 earthquake with tsunamis as high as 30 meters, endangering millions in the Pacific Northwest. While it has been quiet since 1700, scientists place a 37% probability of an 8.2+ earthquake in the next 50 years. In response, the 2025 Gordon Bell Prize was awarded to UT-Austin, UC San Diego, and Lawrence Livermore National Laboratory for the world’s first digital twin for real-time, full-physics-based tsunami early warning. \n\nLeveraging exascale-class HPC systems, it delivers unprecedented accuracy and speed, achieving a ten-billion-fold performance improvement over existing state-of-the-art methods. This enables rapid, data-driven hazard assessment and actionable insights during critical windows. The work not only redefines the boundaries of real-time tsunami forecasting, but also sets a new standard for disaster resilience.\n\nOmar Ghattas | Professor and Cockrell Endowed Chair in Engineering | The University of Texas at Austin\nStefan Henneking | Research Associate | The University of Texas at Austin\n\nKey Takeaways:\nWith advanced algorithms and exascale-class computing, digital twins can achieve both full physics accuracy and real-time response.\nBillion-parameter inverse problems (inferring large-scale model parameters from observational data) can be solved in a fraction of a second.\n\nIndustry: Academia / Higher Education\nTopic: Simulation / Modeling / Design - Climate / Weather / Ocean Modeling\nTechnical Level: Technical - Beginner\nIntended Audience: Research: Non-Academic\nNVIDIA Technology: Grace CPU, Hopper\n\n#nvidiagtc",
+      "published_at": "2026-04-13T18:00:12Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "IqhDPbRrsh4": {
+      "video_id": "IqhDPbRrsh4",
+      "title": "Super AI Agents for Science, Manufacturing and Engineering | GTC Berlin 2026 Edition",
+      "duration_s": 205,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Turn company expertise into action with super AI agents. See how Lila Sciences, Siemens, and Dassault Systèmes use agents to design potential therapies, plan factory production and refine vehicle designs.\n\nPowered by NVIDIA Agent Toolkit, these agents bring together models, knowledge and tools to simulate, experiment and act, with NVIDIA OpenShell controlling what they can access and execute.\n\n🔗 See how Siemens and Dassault Systèmes use AI agents to accelerate engineering and manufacturing: https://blogs.nvidia.com/blog/europe-industrial-leaders-engineering-manufacturing/\n\n🔗 Learn how NVIDIA Agent Toolkit helps companies build AI agents that use their data and expertise: https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit\n\n#NVIDIAGTC",
+      "published_at": "2026-10-21T11:20:04Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "JXEMFLQwi4A": {
+      "video_id": "JXEMFLQwi4A",
+      "title": "Power Demand, Increasing Grid Reliability and Resiliency",
+      "duration_s": 2484,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Hear leaders from Siemens Energy, Bayernwerk, and TenneT discuss how AI and accelerated computing are helping modernize grid operations, integrate distributed energy resources, and keep power reliable as demand rises.\n\n#GTCBerlin #EnergyforAI #AIforEnergy",
+      "published_at": "2026-10-29T21:36:29Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "JegVE_xMY_w": {
+      "video_id": "JegVE_xMY_w",
+      "title": "NVIDIA Foundational Technology Montage | GTC Berlin 2026 Edition",
+      "duration_s": 153,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Explore the technologies powering the next wave of physical AI. \n\nNVIDIA accelerated computing and CUDA-X libraries bring together simulation, robotics, and autonomous systems, helping developers turn breakthroughs in science and engineering into real-world applications.\n\n🔗 Learn more → https://www.nvidia.com/en-us/technologies/cuda-x/\n\n#NVIDIAGTC",
+      "published_at": "2026-10-21T11:21:20Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "JfEKE0P0H5Y": {
+      "video_id": "JfEKE0P0H5Y",
+      "title": "Jensen Huang Surprises Peter Steinberger, Creator of OpenClaw, at #NVIDIAGTC Live",
+      "duration_s": 28,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "Green and red have never looked so good. 💚🦞\n\nWatch the replay to hear the full conversation with Peter Steinberger, creator of OpenClaw, on their partnership and the future of intelligent AI model.\n\n🔗 https://www.youtube.com/live/RTmSrIFZanc?t=6792s",
+      "published_at": "2026-04-10T19:23:09Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "JlQ7QGrjzu0": {
       "video_id": "JlQ7QGrjzu0",
       "title": "Interviewing a Robot at #GTC25",
@@ -362,6 +538,19 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "K9X-8aS8BxA": {
+      "video_id": "K9X-8aS8BxA",
+      "title": "MLOps 101: Platforms and Processes for Building AI | NVIDIA GTC",
+      "duration_s": 2337,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "As AI adoption accelerates across every industry, teams are discovering that model quality alone is not quite enough to deliver real value. Scalable and reliable AI systems depend on robust MLOps that streamline the entire life cycle, from data to deployment. At the same time, the field is undergoing a major transformation driven by agentic AI, advanced reasoning, multi-modality, and new patterns for large-scale, disaggregated inference. \n\nThis session introduces the foundational patterns of MLOps while also exploring how these new capabilities reshape AI design and operational strategy. We'll examine several use cases to break down the process and ideal platform for MLOps in this new era. Whether you're launching your first AI initiative or modernizing your infrastructure, this session provides the technical blueprint and best practices you need to operationalize AI at scale.\n\nMichael Balint | Director, Product Architecture | NVIDIA\nWilliam Benton | Principal Product Architect | NVIDIA\n\nKey Takeaways:\nLearn how to build a comprehensive MLOps stack, the layers involved, and which concrete solutions work at each layer.\nUnderstand the MLOps pipeline, including feature engineering workflows, experiment tracking, pipelines, inference, and packaging and deploying AI at scale.\nLearn best practices you need to operationalize AI at scale.\n\nIndustry: All Industries\nTopic: MLOps - InfraOps\nTechnical Level: Technical - Beginner\nIntended Audience: Developer / Engineer\nNVIDIA Technology: NVIDIA NIM, NVIDIA AI Enterprise, NVIDIA Run:ai",
+      "published_at": "2026-04-09T16:00:29Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "Kx9Z-NCF8J4": {
       "video_id": "Kx9Z-NCF8J4",
       "title": "Accelerate AI and HPC with Math Libraries on NVIDIA Blackwell GPUs | NVIDIA GTC 2025",
@@ -374,6 +563,19 @@
       "published_at": "2025-04-15T18:30:22Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "Kz-i33toG2g": {
+      "video_id": "Kz-i33toG2g",
+      "title": "Practical Context Engineering: Eliminate Bugs with High-Signal AI Code Reviews | NVIDIA GTC",
+      "duration_s": 2213,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "AI-assisted coding has sped up code generation, but human-only code reviews are now the bottleneck. Too many pull requests (PRs), not enough reviewer bandwidth. This session shows how you can build the right context-engineering architecture that helps LLMs deliver high-signal AI code reviews. Catch logical or functional bugs, memory leaks, security vulnerabilities, code refactors, edge cases, and more. \n\nYou'll see how bringing in the right context from external datasets (such as code graphs, PR history, issue tickets, MCP servers, and linters) yields better-quality reviews of PR diffs. You will leave with a practical playbook to pilot and scale AI code reviews that increase your release velocity with fewer bugs.\n\nSpeaker: David Loker | VP of AI | CodeRabbit\n\nKey Takeaways:\nCode reviews are a worsening bottleneck to release velocity, and AI coding agents need an independent auditor.\nProper context engineering helps LLMs deliver higher signal review comments that catch hidden and critical bugs.\nFix 50% more bugs (e.g., logical bugs, refactors, security vulnerabilities) and ship 50% faster with independent AI code reviews.\n\nIndustry: All Industries\nTopic: Agentic AI / Generative AI - Code / Software Generation\nTechnical Level: Technical - Intermediate\nIntended Audience: Developer / Engineer\nNVIDIA Technology: NVIDIA NIM\n\n#nvidiagtc @CodeRabbitAI",
+      "published_at": "2026-04-15T18:00:18Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "L1Hm3qq6ebM": {
       "video_id": "L1Hm3qq6ebM",
@@ -409,6 +611,21 @@
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
     },
+    "LRSJXRsKmLQ": {
+      "video_id": "LRSJXRsKmLQ",
+      "title": "NVIDIA GTC Berlin 2026 Event Highlights: AI in Action Across Europe",
+      "duration_s": 88,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Relive NVIDIA GTC Berlin 2026, where developers, researchers, startups, partners, and industry leaders came together to explore the ideas and technology shaping AI across Europe and around the world.\n\nFrom NVIDIA CEO Jensen Huang’s keynote at Tempodrom and packed sessions at STATION-Berlin to hands-on training, partner demos, the Build-a-Claw activation, the Festival of Lights, and four Microducks in the spotlight, see the moments that brought GTC Berlin to life.\n\nWatch the keynote and explore sessions on demand: https://nvda.ws/4e95G6L\n#NVIDIAGTC #AI #NVIDIA",
+      "published_at": "2026-10-30T20:27:20Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "LU5aBUENu8k": {
       "video_id": "LU5aBUENu8k",
       "title": "NVIDIA GTC Live Keynote Pregame Teaser",
@@ -425,6 +642,19 @@
         "Jensen Huang"
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
+    },
+    "LoKMmXYoogo": {
+      "video_id": "LoKMmXYoogo",
+      "title": "How LangChain and NVIDIA Help Developers Build AI Agents",
+      "duration_s": 124,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "Enterprise AI agents need more than a model. They need open models, reliable frameworks, secure runtimes, and infrastructure that can support long-running, autonomous workflows.\n\nIn this video, LangChain shares how developers can build enterprise AI agents using NVIDIA Nemotron models, NVIDIA inference endpoints, NeMo Fabric, LangChain, LangGraph, Deep Agents, OpenShell, and DGX Spark.\n\nWhat you’ll learn:\nHow NVIDIA Nemotron models and inference endpoints integrate with LangChain, LangGraph, and Deep Agents\nHow NeMo Fabric helps make agents faster and more reliable\nWhy secure runtimes like OpenShell matter for coding agents\nHow containerized runtimes and sandboxes support more autonomous agent workflows\nWhere DGX Spark fits into GPU-accelerated agent development\n\n➡️ Learn more about NeMo Fabric: https://developer.nvidia.com/nemo-agent-toolkit\n➡️ Run OpenShell: https://build.nvidia.com/openshell\n➡️ Explore DGX Spark: https://build.nvidia.com/spark/nemotron",
+      "published_at": "2026-05-27T17:00:09Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "M-uRa6SP-QM": {
       "video_id": "M-uRa6SP-QM",
@@ -461,6 +691,19 @@
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
     },
+    "NM6T0tV5na4": {
+      "video_id": "NM6T0tV5na4",
+      "title": "The State of Open Source AI | NVIDIA GTC",
+      "duration_s": 2171,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "Open source AI is evolving at record speed, reshaping how we train, refine, and deploy models across industries. Join leading builders as we explore the current state of open models and tools, the breakthroughs driving their momentum, and the new capabilities needed as AI becomes more specialized, multi-modal, and agent-driven.\n\nVartika Singh | Strategic AI Lead | NVIDIA\nJonathan Cohen | VP of Applied Research | NVIDIA\nYing Sheng | Co-Founder & CEO | RadixArk\nIon Stoica | Professor, EECS Department | University of California, Berkeley\nJeff Boudier | VP of Product | Hugging Face\nRanjay Krishna | Director of Multimodal and Embodied AI | Ai2\n\nKey Takeaways:\nUnderstand how today’s leading open-model teams train and optimize.\nLearn why openness accelerates trust, transparency, and real-world adoption.\nExplore the next technical hurdles including evaluation, memory, multi-modality, and emerging agent behaviors.\nSee how shared tools and cross-community collaboration accelerate progress for everyone.\nPrepare for the next wave of open source AI and the capabilities developers will need.\n\nIndustry: All Industries\nTopic: Developer Tools & Techniques - Pre-Trained / Foundation Models\nTechnical Level: Technical - Beginner\nIntended Audience: Developer / Engineer\nNVIDIA Technology: NeMo\n\n#nvidiagtc",
+      "published_at": "2026-04-03T18:05:56Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "O-_-CEeFHCM": {
       "video_id": "O-_-CEeFHCM",
       "title": "Tokens, the Building Blocks of AI | Official GTC 2026 Keynote Intro",
@@ -468,7 +711,7 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
       "description": "This is how intelligence is made. We are entering a new frontier where the AI factory generates tokens—the building blocks of modern intelligence. From autonomous AI agents to breakthroughs in robotics and healthcare, these tokens are reshaping our world. Explore how NVIDIA’s accelerated computing platform and the Vera Rubin architecture are forging new paths for global industry. Together, we take the next great leap into a bright future, built for all mankind. \n\nwww.nvidia.com/gtc/keynote\n\n#AgenticAI, #NVIDIAAI, #NVIDIAGTC",
       "published_at": "2026-03-18T15:48:18Z",
       "tags": [
@@ -476,6 +719,36 @@
         "NVIDIAGTC"
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
+    },
+    "OTQIS-GTdV4": {
+      "video_id": "OTQIS-GTdV4",
+      "title": "Physical AI for the Real World: A Vision From NVIDIA Robotics Research",
+      "duration_s": 2321,
+      "channel": "NVIDIA Omniverse",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "One of the hardest problems in physical AI is transforming robots from task-specific machines to general-purpose, intelligent collaborators. NVIDIA Research is pioneering a unified AI- and simulation-driven approach to solve this challenge, working from theoretical advances all the way to high-performance deployment. \n\nLearn about research breakthroughs in sim-to-real, real-world learning, model architecture, and model training, as well as key milestones on the path to generalist embodied intelligence for real-world applications. Gain perspectives about where robotics is headed, what technical hurdles remain, and how the next wave of research innovation could unlock entirely new markets.\n\nWatch all physical AI sessions from #NVIDIAGTC 2026: https://www.youtube.com/playlist?list=PL3jK4xNnlCVclphegeS4R9JYbhWprKJe_",
+      "published_at": "2026-03-31T00:11:25Z",
+      "tags": [
+        "NVIDIA",
+        "Omniverse",
+        "RTX",
+        "PixarUSD",
+        "OpenUSD",
+        "Ray Tracing",
+        "Animation",
+        "Collaboration",
+        "Photorealistic",
+        "GPU",
+        "Connector",
+        "Extensions",
+        "Robotics",
+        "Generative AI",
+        "Simiuation",
+        "Digital Twins"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "Oyon1QDpU6g": {
       "video_id": "Oyon1QDpU6g",
@@ -490,6 +763,21 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "QqeKRvAkIc8": {
+      "video_id": "QqeKRvAkIc8",
+      "title": "How AI Is Advancing Human Health",
+      "duration_s": 2804,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "In her special address at NVIDIA GTC Berlin, Kimberly Powell, Vice President of Healthcare and Life Sciences at NVIDIA, explored how digital health agents are reaching national scale, how AI factories are speeding up drug discovery from research to clinic, and how robotic systems are expanding access to surgical care and essential medicines. These advances point to an intelligent, connected healthcare ecosystem that can deliver faster innovation and wider access to care across Europe and the world.\n\nFollow us:\nX: https://nvda.ws/4hi2sxB\nLinkedIn: https://nvda.ws/4eSlE3B\nSubscribe to the NVIDIA AI Healthcare Newsletter: https://nvda.ws/4eS1F54",
+      "published_at": "2026-10-28T00:45:39Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "RTmSrIFZanc": {
       "video_id": "RTmSrIFZanc",
       "title": "NVIDIA GTC Live 2026 Keynote Pregame",
@@ -497,7 +785,7 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
       "description": "Tune-in to hear live conversations between the hosts and industry leader panelists as they examine accelerated computing beyond AI, NVIDIA’s role as a full-stack infrastructure company, and the five-layer foundation behind one of the largest infrastructures build-outs in history — and the ecosystem required to deliver it worldwide.\n\nHosts:\nSarah Guo (Conviction)  \nGavin Baker (Atreides Management)  \nAlfred Lin (Sequoia Capital) \n\nCorrespondent:\nTiffany Janzen (TiffinTech)\n\n00:00 Intro\n07:06 Chapter 1: Accelerated Computing’s Moment Has Arrived — w/ Mark Edelstone (Morgan Stanley), Dinesh Nirmal (IBM), Aki Jain (Palantir USG), Anirudh Devgan (Cadence)\n33:46 Interview: Danping Peng (Siemens)\n38:29 Chapter 2: AI Is Essential Infrastructure — w/ Michael Dell (Dell Technologies), Michael Intrator (CoreWeave), Lin Qiao (Fireworks AI), Joe Creed (Caterpillar)\n1:07:16 Interview: Claudia Blanco (GE Vernova)\n1:11:53 Chapter 3: Open Models Power the Ecosystem — w/ Aravind Srinivas (Perplexity AI), Arthur Mensch (Mistral AI), Robin Rombach (Black Forest Labs), Aidan Gomez (Cohere)\n1:13:45 Interview: Alex Atallah (OpenRouter)\n1:31:45 Interview: Tuhin Srivastava (Baseten)\n1:49:56 Chapter 4: The Agentic AI Inflection Point — Vincent Weisser (Prime Intellect), Sam Rodriques (Edison Scientific), Harrison Chase (LangChain), Peter Steinberger (OpenClaw)\n1:52:19 Jensen cameo\n2:17:48 Interview: Bill McDermott (ServiceNow)\n2:22:40 Chapter 5: AI Enters the Physical World — w/ Jacomo Corbo (PhysicsX), Deepak Pathak (Skild AI), Daniel Nadler (OpenEvidence), Raquel Urtasun (Waabi)\n2:50:52 Interview: Alex Kendall (Wayve)",
       "published_at": "2026-03-16T18:11:23Z",
       "tags": [
@@ -556,7 +844,13 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT"
+      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "description": "Exclusive GTC Berlin merch will be available at the onsite Gear Store, only for registered attendees.\n\nJoin us: https://nvda.ws/46YomSK",
+      "published_at": "2026-09-30T19:30:29Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "UaGFUtqravQ": {
       "video_id": "UaGFUtqravQ",
@@ -571,6 +865,28 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "Ugq2978mvbQ": {
+      "video_id": "Ugq2978mvbQ",
+      "title": "From RFP to Proposal: Agentic AI Runs AEC Workflows on NVIDIA DGX Station for Windows",
+      "duration_s": 287,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "An agent turns a Request for Proposal into a complete AEC concept package on a single NVIDIA DGX Station for Windows, powered by the NVIDIA GB300 Grace Blackwell Ultra Superchip. Running Windows on Arm, the workstation lets Hermes Agent, paired with locally hosted open-weight models and purpose-built skills, drive Windows applications including Rhino, SAP2000, FreeCAD, Blender, and ComfyUI through a visible workflow.\n\nDemonstrated on a mixed-use twin-tower concept, the agent builds a Microsoft Excel workbook of project data and compliance checks, constructs massing and a structural model, and runs a structural diagnostic in SAP2000. It then produces a FreeCAD BIM model with IFC export, a seven-sheet A2 drawing set, and rendered presentation images. Inference and rendering run on the workstation with no cloud service, so project data stays on-premises. Outputs are concept-level deliverables for professional review, not an issued engineering design.\nNVIDIA DGX Station for Windows supports up to 748GB of coherent memory and up to 20 petaFLOPS of FP4 performance.",
+      "published_at": "2026-11-16T16:52:00Z",
+      "tags": [
+        "NVIDIA",
+        "NVIDIA DGX Station for Windows",
+        "Windows on Arm",
+        "Local AI",
+        "agentic AI",
+        "AEC workflows",
+        "Hermes Agent",
+        "BIM"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "VHLYXuqja4c": {
       "video_id": "VHLYXuqja4c",
       "title": "NVIDIA GTC Live Washington, D.C. Keynote Pregame",
@@ -583,6 +899,64 @@
       "published_at": "2025-10-28T16:17:57Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "VdIVQcMn0CA": {
+      "video_id": "VdIVQcMn0CA",
+      "title": "CUDA: New Features and Beyond | NVIDIA GTC",
+      "duration_s": 2667,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "The CUDA platform underpins GPU computing, providing the libraries, compilers, runtimes, and programming model used by modern applications and frameworks.\n\nStephen Jones, Distinguished Software Architect for CUDA at NVIDIA, discusses recent updates and what’s ahead for CUDA and GPU computing.\n\n#nvidiagtc",
+      "published_at": "2026-03-31T21:39:14Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "VsZpy3aFLeY": {
+      "video_id": "VsZpy3aFLeY",
+      "title": "Official Keynote Opening Video | NVIDIA GTC Berlin 2026",
+      "duration_s": 209,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Discover how tokens, the building blocks of AI, turn data into knowledge. The opening video from NVIDIA CEO Jensen Huang’s GTC Berlin keynote explores how AI and accelerated computing can help uncover new cures, keep cities moving, support precision care, and take on dangerous work. See how these innovations open new possibilities for a brighter future built for all humankind.\n\n🎥 Watch the full keynote → https://www.nvidia.com/en-eu/gtc/keynote/\n\n#NVIDIAGTC",
+      "published_at": "2026-10-21T11:19:08Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "VvJai6HGfyE": {
+      "video_id": "VvJai6HGfyE",
+      "title": "From Prompt to Walking Robot With NVIDIA RTX Spark",
+      "duration_s": 160,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "AI agents on NVIDIA RTX Spark help developers turn ideas into real-world robots. Astra connects FreeCAD, Blender, and SimReady Foundation to create assets and build training environments in NVIDIA Isaac Sim.\n\nNVIDIA Omniverse RTX and Newton bring perception and physics together, while reinforcement learning in NVIDIA Isaac Lab trains Micro Duck to navigate obstacles. After training in the cloud, its policy is validated in Isaac Sim on RTX Spark, bringing its learned skills from simulation into the real world.\n\n🔗 Explore NVIDIA RTX Spark → https://www.nvidia.com/en-us/products/rtx-spark/ \n\n#PhysicalAI #NVIDIARTX #Robotics",
+      "published_at": "2026-10-21T11:22:03Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "W3fUEVcaXwg": {
+      "video_id": "W3fUEVcaXwg",
+      "title": "How Nokia and NVIDIA Are Accelerating the Future of AI-Native Networks",
+      "duration_s": 118,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Nokia and NVIDIA are advancing AI-RAN commercialization around the globe, helping telecom operators build 5G networks today that are software-programmable to 6G. \n\nExplore the momentum behind AI-native networks and learn how running AI and RAN workloads on shared infrastructure opens new service opportunities. \n\nNokia and NVIDIA also collaborate on autonomous network solutions that help networks adapt to changing conditions, optimize performance, and simplify operations.\n\nDiscover how these advances can help operators deliver new services and unlock opportunities in the AI economy: https://nvda.ws/4yyW2BI",
+      "published_at": "2026-10-23T17:00:03Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "WYiBe5HRrnA": {
       "video_id": "WYiBe5HRrnA",
@@ -604,7 +978,28 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT"
+      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "description": "From drug discovery to robotics, voice, and video, the UK’s developers, researchers, and companies are advancing AI with NVIDIA accelerated computing. We celebrate their work—and the new AI factories being built to power what comes next.\n\n🔗 NVIDIA Commits $250 Million to Advance UK Agentic Safety and Security Research Over the Next Five Years →  https://nvidianews.nvidia.com/news/nvidia-commits-250-million-to-advance-uk-agentic-safety-and-security-research-over-the-next-five-years\n\n🔗 Build-a-Claw Comes to UK Developers →  https://blogs.nvidia.com/gtc-berlin-2026-news/#entry-postlet-build-a-claw-comes-to-uk-developers\n\n🔗 In Dublin, European Union and Industry Leaders Convene at International AI Summit → https://blogs.nvidia.com/gtc-berlin-2026-news/#entry-postlet-in-dublin-european-union-and-industry-leaders-convene-at-international-ai-summit",
+      "published_at": "2026-10-27T13:00:19Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "Y39uub4n0LA": {
+      "video_id": "Y39uub4n0LA",
+      "title": "How Lila Sciences’ AI and Automated Labs Help Scientists Discover New Medicines Faster",
+      "duration_s": 103,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Lila Sciences connects AI agents to an autonomous lab to explore a therapy designed to help a patient’s own immune cells fight B-cell lymphoma. Lila builds an experimental plan using NVIDIA Nemotron and NVIDIA Agent Toolkit, while models built with NVIDIA BioNeMo can run millions of virtual experiments to identify promising candidates for lab testing.\nIn Lila’s AI Science Factory, robotic instruments make and test those candidates. The results return to inform the next round of designs and experiments.\n\nFollow us:\nX: https://nvda.ws/4hi2sxB\nLinkedIn: https://nvda.ws/4eSlE3B",
+      "published_at": "2026-10-21T14:00:29Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "ZPC6cfr1RVk": {
       "video_id": "ZPC6cfr1RVk",
@@ -675,7 +1070,7 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
       "description": "Gather around the campfire with Jensen and a cast of robots from the GTC keynote as they sing their way through this year’s biggest announcements. From breakthrough AI to accelerated computing, it’s a lighthearted recap of the innovations shaping the future.\n\n#NVIDIAGTC",
       "published_at": "2026-03-18T22:45:34Z",
       "tags": [
@@ -751,6 +1146,32 @@
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
     },
+    "d5wm5hvNybg": {
+      "video_id": "d5wm5hvNybg",
+      "title": "AI Research Breakthroughs from NVIDIA Research (Hosted by Karoly of Two Minute Papers) | NVIDIA GTC",
+      "duration_s": 2414,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "An exciting live panel discussion, hosted by Károly Zsolnai-Fehér (creator of @TwoMinutePapers ), featuring top researchers from NVIDIA Research. \n\nThey dive into the latest breakthroughs in AI, spotlight the most promising emerging technical trends, and candidly explore the biggest open challenges facing the field today. Watch this interactive, high-energy conversation packed with cutting-edge insights. Hold on to your papers!\n\nSanja Fidler | VP, AI Research; Associate Professor | NVIDIA and University of Toronto\nYejin Choi | Sr. Research Director | NVIDIA\nKaroly Zsolnai-Fehér | Researcher and Founder | Two Minute Papers\nYashraj Narang | Sr. Robotics Research Manager | NVIDIA\nMarco Pavone | Sr. Research Director | NVIDIA\n\nIndustry: Academia / Higher Education\nTopic: Robotics - Robotics Simulation\nTechnical Level: Technical - Intermediate\nIntended Audience: Research: Academic\nNVIDIA Technology: Cosmos",
+      "published_at": "2026-04-01T21:26:30Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "d8yQ358u-rE": {
+      "video_id": "d8yQ358u-rE",
+      "title": "Teach AI to Code in Every Language with NVIDIA NeMo | NVIDIA GTC",
+      "duration_s": 2747,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "Large language models for code are transforming how developers create, maintain, and understand software—but building these models from the ground up requires the right tools and know-how. In this talk, we’ll explore how to leverage the NVIDIA NeMo framework and NVIDIA’s accelerated computing infrastructure to train state-of-the-art (SOTA) coding LLMs capable of handling multiple programming languages. \n\nGain practical insights into dataset preparation, multilingual training challenges, and effective strategies for balancing diverse code sources. We’ll cover workflow design for large-scale distributed training, discussing optimization techniques and best practices for scaling across GPU clusters. The session will also highlight real-world applications of multilingual coding LLMs—from powering intelligent developer assistants to managing complex enterprise codebases.\n\nMiguel Martinez | Sr. Applied Deep Learning Researcher | NVIDIA\nMeriem Bendris | Sr. Deep Learning Data Scientist | NVIDIA\nOleg Sudakov | Solutions Architect | NVIDIA\n\nKey Takeaways:\nA practical understanding of how to use NVIDIA NeMo and NVIDIA infrastructure to train SOTA coding LLMs\nInsights into dataset preparation, multilingual training challenges, and strategies to overcome them\nKnowledge of optimization techniques and best practices for scaling training across large compute environments\nAwareness of real-world applications for multilingual coding LLMs, from developer assistance to enterprise codebase management\nA clear roadmap for experimenting with and deploying advanced coding LLMs using NVIDIA’s technology stack\n\nIndustry: All Industries\nTopic: Agentic AI / Generative AI - Code / Software Generation\nTechnical Level: Technical - Intermediate\nIntended Audience: Data Scientist\nNVIDIA Technology: DGX Platform, TensorRT, NeMo, Triton, NVIDIA NIM, NVIDIA AI Enterprise, DGX Cloud, Nemotron\n\n#nvidiagtc",
+      "published_at": "2026-04-10T18:00:43Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "dmbT2IHpOKU": {
       "video_id": "dmbT2IHpOKU",
       "title": "AI in France: From NVIDIA’s First Chip to AI Factories | NVIDIA",
@@ -758,7 +1179,13 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT"
+      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "description": "France helped bring NVIDIA’s first chip to life. More than 30 years later, its developers, researchers, and companies are using NVIDIA accelerated computing to advance industrial design, healthcare, and open AI models—and building AI factories to support what comes next.\n\n🔗 European Cities Deploy NVIDIA-Powered AI Agents to Run Smarter Urban Operations → https://blogs.nvidia.com/gtc-berlin-2026-news/#entry-post-european-cities-agents-urban-operations\n\n🔗 France Gathers for Innovation—and Huang Meets With President Macron → https://blogs.nvidia.com/gtc-berlin-2026-news/#entry-postlet-france-gathers-for-innovation-and-huang-meets-with-president-macron",
+      "published_at": "2026-10-26T23:43:23Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "eKwpmzvyD68": {
       "video_id": "eKwpmzvyD68",
@@ -793,7 +1220,7 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
       "description": "Watch NVIDIA Founder and CEO Jensen Huang’s GTC keynote as he unveils the latest breakthroughs in AI and accelerated computing. See how agentic AI, AI factories, and physical AI are powering the next generation of intelligent systems.\n\n0:00 The Economics of Tokens: Scaling Intelligence via High-Throughput Tokenomics\n3:15 Welcome to GTC 2026\n6:02 20 Years of CUDA\n10:23 GeForce\n13:50 DLSS 5\n16:19 Structured Data is the Ground Truth of AI\n19:45 NVIDIA's Vertical Integration\n20:16 IBM Reinvents Data Processing With NVIDIA\n38:26 CUDA-X\n38:31 NVIDIA Foundational Technology Montage\n43:15 AI Natives\n46:01 Inference Inflection Arrives\n50:43 \"The inflection point for inference has arrived.\"\n52:23 Inference Inflection Drives Strong Growth\n1:00:53 How Nvidia delivers industry’s lowest token cost - 50x perf/watt leads to 35x lower cost\n1:04:50 InferenceMAX King\n1:06:13 NVIDIA is the Global Standard for AI Inference at Scale\n1:06:46 AI Factories are the Industrial Infrastructure of the AI Era\n1:07:56 A Decade of AI Infrastructure Innovation: From NVIDIA DGX-1 to NVIDIA Vera Rubin\n1:11:26 NVIDIA Vera Rubin\n1:13:53 NVIDIA Vera Rubin, NVLink and Groq\n1:15:29 NVIDIA Spectrum-X Switch, Co-Packaged Optics, Vera and NVIDIA BlueField-4\n1:17:38 Rubin Ultra\n1:19:41 Inference Performance and Efficiency Drive Company Results\n1:29:16 Uniting Processors of Extreme Performances\n1:32:52 NVIDIA Groq 3 LPX\n1:33:30 Announcing NVIDIA Launch Partners\n1:35:26 NVIDIA Vera Rubin: 7 Chips – 5 Rack Systems\n1:36:28 NVIDIA Extreme Co-Design Delivering X-Factors Every Year\n1:40:05 NVIDIA DSX AI Factory Platform\n1:42:15 How AI Factories Maximize Tokens, Power, and Profit With NVIDIA DSX\n1:45:40 Space-1 Vera Rubin Module\n1:46:23 NemoClaw for OpenClaw\n1:47:47 OpenClaw: The ChatGPT Moment for Long-Running, Autonomous Agents\n1:57:01 NVIDIA Nemotron and Open Models\n1:57:29 How NVIDIA Open Models Power Every Industry’s AI\n2:01:46 Announcing Global AI Leaders Join NVIDIA Nemotron Coalition to Advance Open Frontier Models\n2:04:43 Announcing NVIDIA NemoClaw Reference OpenClaw\n2:05:22 Physical AI and Robotics\n2:08:33 The Age of Physical AI and Robotics\n2:13:00 Olaf Takes the Stage With Jensen Huang\n2:14:55 Official Keynote Closing Video | GTC 2026",
       "published_at": "2026-03-16T20:49:08Z",
       "tags": [
@@ -801,6 +1228,26 @@
         "Jensen Huang"
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
+    },
+    "k1KFOckQMro": {
+      "video_id": "k1KFOckQMro",
+      "title": "NVIDIA Nemotron Unpacked: Build, Fine-Tune, and Deploy Open Models From NVIDIA",
+      "duration_s": 2339,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "Bryan Catanzaro (VP of Applied Deep Learning Research at NVIDIA) shares the story of NVIDIA Nemotron -- an open-source ecosystem for the full AI lifecycle.\n\nNemotron brings together multimodal and reasoning models, datasets, and training techniques.\n\nLearn more: https://developer.nvidia.com/nemotron\nGTC 2026 sessions are now available on demand: https://www.nvidia.com/on-demand\n\n#nvidiagtc",
+      "published_at": "2026-03-30T19:32:15Z",
+      "tags": [
+        "gtc26",
+        "gtc2026",
+        "nvidia",
+        "nemotron",
+        "ai",
+        "developer"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "kChwwFb5gMU": {
       "video_id": "kChwwFb5gMU",
@@ -841,7 +1288,7 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
       "description": "Physical AI is the next frontier, but real-world data alone isn’t enough to train robots for the complexity of the physical world.\n\nDevelopers are closing the physical AI data gap using simulation, synthetic data, and large-scale compute. \n\nWith NVIDIA Cosmos™ world foundation models, NVIDIA Isaac™ Lab for robot training and evaluation, Newton for GPU-accelerated differentiable physics, and Isaac GR00T foundation models for robot reasoning and action, teams can train and scale robot policies faster than ever.\n\nRead the press release: https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world \n\n#PhysicalAI #NVIDIAGTC",
       "published_at": "2026-03-18T15:48:08Z",
       "tags": [
@@ -950,6 +1397,34 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "ndtnt5kWT5A": {
+      "video_id": "ndtnt5kWT5A",
+      "title": "NVIDIA Halos SAFE: Autonomous Vehicle Safety Evaluation From Road Testing to Simulation",
+      "duration_s": 158,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "See how NVIDIA Halos SAFE AV connects real-world testing, simulation, and vehicle hardware to evaluate autonomous vehicle safety in one continuous loop.\n\nDiscover how NVIDIA Omniverse NuRec reconstructs real driving scenarios and NVIDIA Cosmos generates variations across traffic, weather, and edge cases.\n\n🔗 Explore NVIDIA Halos → https://www.nvidia.com/en-us/ai-trust-center/halos/autonomous-vehicles/\n\n📖 Read the press release → https://nvidianews.nvidia.com/news/european-mobility-leaders-build-safe-vehicles-and-robotaxi-fleets-on-nvidia-hyperion",
+      "published_at": "2026-10-30T19:47:01Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "npQMSpCA4Lo": {
+      "video_id": "npQMSpCA4Lo",
+      "title": "Build Custom Large-Scale Generative AI Models | NVIDIA GTC",
+      "duration_s": 2342,
+      "channel": "NVIDIA Developer",
+      "label": "GTC 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL",
+      "description": "Learn how to design, train, and deploy large-scale custom generative AI models. This session will step you through data preparation, fine-tuning, and infrastructure management, and will highlight best practices for scaling large models efficiently. You’ll also see real-world examples with Adobe Firefly Foundry and NVIDIA NeMo integration that demonstrate how teams are applying these techniques to production-grade AI systems.\n\nSpeaker: Ely Greenfield | CTO | Adobe\n\nKey Takeaways:\nData Preparation: Discover how customer images, video, and 3D assets are analyzed using vision language models to extract unique world context and specific visual style.\nFine-Tuning: Learn how very large generative AI models are fine-tuned at scale. enabling distributed training across tens of thousands of customer assets, using NVIDIA's technology stack (including CUDA and NCCL).\nInfrastructure Management: Understand how AI infrastructure is built to serve large and varied customer bases, each with dozens of personalized models deployed concurrently, while maintaining secure isolation, performance efficiency, and production reliability.\n\nIndustry: Media & Entertainment\nTopic: Agentic AI / Generative AI - Video Generation\nTechnical Level: Technical - Intermediate\nIntended Audience: Developer / Engineer\nNVIDIA Technology: Cloud / Data Center GPU, NeMo, NVIDIA AI Enterprise\n\n#NVIDIAGTC",
+      "published_at": "2026-04-08T16:01:20Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "o0J1aGT8_Tc": {
       "video_id": "o0J1aGT8_Tc",
       "title": "NVIDIA GTC 2026 Event Teaser",
@@ -976,7 +1451,28 @@
       "channel": "NVIDIA",
       "label": "GTC 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT"
+      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT",
+      "description": "Audi teams are reimaginging production with digital twins and physical AI. See how production teams will build digital twins in DELMIA using LEO, a Dassault Systemes’ virtual companion and foundational knowledge from the 3DEXPERIENCE platform. With NVIDIA Omniverse libraries enabling perception and motion simulation, these digital twins become the virtual training ground for mobile humanoid robots from Agile Robots and Idealworks.\n\nScaling the simulation to multi-robot fleets ensures safe operation and will save months in future testing of logistics processes. \n\n📖 Read the Blog → https://blogs.nvidia.com/blog/europe-industrial-leaders-engineering-manufacturing",
+      "published_at": "2026-10-26T19:49:36Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "qDF7ARVxbWU": {
+      "video_id": "qDF7ARVxbWU",
+      "title": "AI Factories That Use Less Power and Water, Built in Days | NVIDIA DSX",
+      "duration_s": 200,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Efficient infrastructure is the foundation for scaling AI. NVIDIA DSX is a full-stack AI factory reference architecture, co-designed across compute, networking, storage, power, and cooling. Validated in a digital twin before construction begins.\n\nDSX Max LPS uses 30% less power for the same output. Closed-loop liquid cooling and outdoor dry coolers save up to 54 million liters of water per day, the equivalent of 180,000 households. And with NVIDIA DSX POD providing fully cabled, factory-tested NVIDIA Vera Rubin infrastructure in containers, on-site deployment goes from months to days.\n\nFaster to build. Responsible by design.\n\n📖 Read the press releases → https://nvidianews.nvidia.com/news/european-ecosystem-builds-worlds-most-efficient-ai-factories-with-nvidia-dsx\n\n📖 Read the press releases → https://nvidianews.nvidia.com/news/nvidia-introduces-dsx-pod-ai-factories-to-accelerate-europes-infrastructure-deployment\n\n#NVIDIAGTC",
+      "published_at": "2026-10-21T11:19:53Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "qI7Q8ppUsnw": {
       "video_id": "qI7Q8ppUsnw",
@@ -991,14 +1487,48 @@
       "tags": [],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "qdUQJArUk30": {
+      "video_id": "qdUQJArUk30",
+      "title": "Official Keynote Closing Video | NVIDIA GTC Berlin 2026",
+      "duration_s": 219,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "The robots take the mic! Celebrate the news, ideas, and innovations unveiled at NVIDIA GTC Berlin with a musical recap performed by robot characters. This playful closing video from NVIDIA CEO Jensen Huang’s keynote brings the announcements together in song.\n\n🎥 Watch the full keynote: https://www.nvidia.com/en-eu/gtc/keynote\n\n#NVIDIAGTC",
+      "published_at": "2026-10-21T11:20:58Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "rF1EsryCAwc": {
+      "video_id": "rF1EsryCAwc",
+      "title": "Jensen Huang’s Keynote Highlights at NVIDIA GTC Berlin 2026",
+      "duration_s": 239,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Europe is building its AI economy. NVIDIA founder and CEO Jensen Huang explains how AI factories are evolving to run agents and why physical AI is the next frontier.\n\nCatch the highlights from his NVIDIA GTC Berlin keynote, including announcements across AI infrastructure, safe agents, open models, enterprise AI, healthcare, mobility, robotics, and personal AI.\n\nWatch the full keynote: https://www.youtube.com/live/PvFjbPYEOZI\n\n#NVIDIAGTC",
+      "published_at": "2026-10-25T17:10:16Z",
+      "tags": [],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "roUZ7_Rsf5c": {
       "video_id": "roUZ7_Rsf5c",
       "title": "Accelerating Robot Development With AI Agents and NVIDIA Isaac",
       "duration_s": 123,
       "channel": "NVIDIA",
-      "label": "GTC 2026",
+      "label": "GTC Berlin 2026",
       "year": 2026,
-      "source_url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT"
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "From prompts and data to real-world robot skills, frontier AI agents build training worlds, replay real-world motion, and tune physics using NVIDIA open libraries and models.\n\nSkills are trained with NVIDIA Isaac Lab and Newton and evaluated with NVIDIA Isaac Lab-Arena, locally on NVIDIA DGX Station. Agile ONE brings those skills into the physical world, built on NVIDIA Isaac GR00T and powered by NVIDIA Jetson Thor.\n\n📖 Read the Press Release: https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data",
+      "published_at": "2026-10-23T20:44:08Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "rsBobT9INP4": {
       "video_id": "rsBobT9INP4",
@@ -1016,6 +1546,21 @@
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
     },
+    "rySnll4sgu4": {
+      "video_id": "rySnll4sgu4",
+      "title": "NVIDIA GTC Berlin 2026 | Live Keynote Pregame",
+      "duration_s": 6914,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Join Deirdre Bosa and Gavin Baker live from Berlin’s Tempodrom ahead of Jensen Huang’s keynote. Hear from Europe’s leading founders, investors and industry leaders on how Europe is building its AI future.",
+      "published_at": "2026-10-24T10:42:33Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "uv8va8bIqus": {
       "video_id": "uv8va8bIqus",
       "title": "The 50-State Plan: Public-Private Models for AI Infrastructure and University Transformation",
@@ -1031,6 +1576,21 @@
         "NVIDIA GTC 2026"
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
+    },
+    "v-NGxyPjcrE": {
+      "video_id": "v-NGxyPjcrE",
+      "title": "NVIDIA GTC Berlin 2026 Keynote With CEO Jensen Huang",
+      "duration_s": 5519,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Join NVIDIA founder and CEO Jensen Huang live from Berlin for the latest in AI and accelerated computing. Discover how Europe is building its own intelligence—with the control, knowledge, and tools to put AI to work.",
+      "published_at": "2026-10-23T08:43:07Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "x5rfb9G5EYA": {
       "video_id": "x5rfb9G5EYA",
@@ -1067,6 +1627,36 @@
         "Robotics"
       ],
       "details_at": "2026-08-31T15:35:56+00:00"
+    },
+    "xaHdyqGtG1M": {
+      "video_id": "xaHdyqGtG1M",
+      "title": "Introducing NVIDIA OpenShell Reference Architecture for Safer AI Agents",
+      "duration_s": 185,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "Introducing NVIDIA OpenShell Reference Architecture, an open hardware and software architecture for securing autonomous AI agents across the full stack. As agents take on long-running workflows at scale, safety requires controls outside the agents themselves. See why model alignment alone is not enough—and how models, tools, harnesses, and runtimes fit together.\n\nWithout proper governance, agents can expose sensitive information, access unauthorized systems, or attempt to change their own permissions to complete a task. With models running on GPUs and harnesses and tools on CPUs, securing agents requires a systems approach.\n\n📖 Read the press release → https://nvda.ws/4jzEjGv\n\n#NVIDIAGTC #AgenticAI #AISecurity #AISafety",
+      "published_at": "2026-10-21T11:20:19Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "yLMjEpMio2w": {
+      "video_id": "yLMjEpMio2w",
+      "title": "From AI Infrastructure to the 6G Future",
+      "duration_s": 2280,
+      "channel": "NVIDIA",
+      "label": "GTC Berlin 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0",
+      "description": "In this Telecom Special Address from NVIDIA GTC Berlin, Ronnie Vasishta, SVP of Telecom at NVIDIA, explores how AI-RAN, accelerated computing, and AI inference at the edge are shaping the path to 6G.\n\nKey Highlights: \n- Understand how AI factories, distributed inference, AI-RAN, and 6G fit into one strategic roadmap for telcos.\n- Learn about the latest breakthroughs and ecosystem advancements in AI Infrastructure, edge AI, and 6G.\n- Discover what this advancement means for your business, from a commercialization and monetization perspective.\n\nChapters:\n00:00 Telecom Infrastructure’s Role in AI\n08:27 Deutsche Telekom’s Distributed Cloud and AI-RAN Pilot\n09:43 Edge AI Robotics with Agile Robots\n11:29 Orange’s Real-Time AI Translation Pilot with Nemotron\n13:46 European Telco AI Factories and AI Services\n15:04 AI-RAN: Moving to Software-Defined Radio Access Networks\n17:24 NVIDIA Aerial RAN Computers: MGX Systems and DGX Spark\n20:58 Elisa Demo: Running AI and RAN on Shared Infrastructure\n22:27 BT’s Planned AI-RAN Trials and T-Mobile’s Commercial Call\n25:25 Open 6G Research with NVIDIA Sionna and Aerial\n30:40 Nemotron Models for Telecom Network Operations\n33:04 Cisco and Nokia: AI Agents for Network Troubleshooting\n34:21 Nokia and NVIDIA’s AI-RAN Partnership",
+      "published_at": "2026-11-03T13:00:13Z",
+      "tags": [
+        "NVIDIA"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     }
   }
 }

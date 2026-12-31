@@ -1,0 +1,87 @@
+---
+id: vpw9C0OS3nY
+title: "SGLang on AMD: Day-Zero Models, AI Agents & MI455 | Vamsi Boppana | SGLang Summit 2026"
+slug: sglang-on-amd-day-zero-models-ai-agents-mi455-vamsi-boppana
+conference: sglang-summit
+conference_name: "SGLang Summit"
+category: "Practitioner AI conferences"
+edition: "SGLang Summit 2026"
+year: 2026
+speakers: ["Vamsi Boppana"]
+channel: "LMSYS Org Official"
+duration_min: 15
+published_at: 2026-12-02T10:04:07Z
+video_id: vpw9C0OS3nY
+url: https://www.youtube.com/watch?v=vpw9C0OS3nY
+youtube_url: https://www.youtube.com/watch?v=vpw9C0OS3nY
+tags: []
+topics: ["Agents & orchestration", "Coding assistants & agents", "Enterprise adoption & strategy", "Inference, serving & GPU infra"]
+transcript: true
+---
+
+# SGLang on AMD: Day-Zero Models, AI Agents & MI455 | Vamsi Boppana | SGLang Summit 2026
+
+**Vamsi Boppana**
+
+`SGLang Summit` · `SGLang Summit 2026` · `2026` · `15 min`
+
+[Watch the recording](https://www.youtube.com/watch?v=vpw9C0OS3nY) · [Conference site](https://www.lmsys.org/)
+
+## Description
+
+AMD’s Vamsi Boppana joins SGLang co-creator Lianmin Zheng to discuss how open-source collaboration brings new models to AMD GPUs on day zero, and how AI coding agents are changing GPU software development.
+
+They cover ROCm.AI and Hyperloom, agent-assisted kernel optimization, correctness checks for generated code, the MI455 platform, and the opportunities created by a 72-GPU scale-up domain. The conversation closes with AMD’s commitment to the SGLang community and an introduction to a separate video message from Lisa Su.
+
+Chapters
+00:00 Welcome
+00:25 Why open source is central to AMD’s AI strategy
+02:29 Day-zero model support with SGLang
+04:30 Coding agents and ROCm.AI
+07:21 MI455 and agent-driven performance optimization
+09:09 Testing AI-generated kernels for correctness
+10:34 The 72-GPU scale-up domain
+11:33 Adoption and building AI infrastructure on AMD
+13:52 Community commitment and introduction to Lisa Su’s message
+
+Recorded at SGLang Summit 2026 on November 12 at Fort Mason in San Francisco.
+
+## Transcript
+
+*2,609 words · source: supa (en, exact timings)*
+
+**[0:11](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=11s)** Um hello Vamsi. Yeah, thank you so much for joining the first S J D R summit and thank you so much for the growing commitment from AMD to this community. >> Yeah, thank you. Thank you. Thank you. Delighted to be here. It's awesome to be with you guys today. >> Yeah, so we all know AMD is a strong advocate for open source software, right? Like why why why do you think S J D R is such an important part for this commitment? >> Yeah, it's a great question, right? I guess maybe I'll begin like maybe a few years ago, right? When we laid out our sort of more comprehensive AI strategy and shared it with the world. We said we'll base it off of like a few principles, the pillars anchoring our strategy. One of them obviously we have to make leadership products, but a big piece of our strategy was that we will partner very very closely with
+
+**[0:59](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=59s)** the open source community. And we knew that that was the right strategy because it's actually core to how we think about things at AMD, but also because AI moves so fast and the open source community moves so fast. And as we looked at the most important communities that we needed to enable and partner with to make things successful in in our strategy, that's where S J D R came in. >> Yeah. >> And obviously speed [clears throat] is one of S J D R core assets and we love that. And so partnering with some of the early leaders like yourself and the S J D R team was been a core pillar. It's been very very helpful in some of our most important lead customer engagements, but also for enabling the broad ecosystem there. So extremely extremely happy with how that
+
+**[1:46](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=106s)** has played out. >> Yeah, yeah. I still remember I think like two or three years ago when the first AMD developer conference, right? Like we you invited several major open source software developer like Triton and like all go to the conference and and share their story. And that begins I think that's the first developer conference from AMD. >> That's right. And you know, just to share a little bit more, right? You know, back I guess even two, three years ago, right? If you went and said, hey, you know, I want to go build on AMD, you know, sometimes people would say the mileage would vary, right? But it's come a long ways and you know, with the help of communities like you can absolutely go build on AMD. >> Yeah. And I think our collaboration goes deeper and deeper. So right now like we
+
+**[2:34](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=154s)** deeply collaborate on day zero model support. I think last month month we released we together supported the new Spark Open from Meta and that's probably the the best open source model inside from from US. And we also collaborated with the Kimi K 3.1 Pro. Like that's probably the largest model outside the US. So two biggest models. And we worked closely together to support the day zero release. And we also worked together on on pushing up the benchmark benchmark numbers on the Agent X. So can you describe more like how this collaboration happens? >> Yeah, again, I think our commitment towards making the AI models run on day zero has been like a core pillar, right? We said that if you want to be successful on an
+
+**[3:23](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=203s)** AMD platform, we must make sure that day zero support for all these core models is going to happen, right? So that's exactly what happened when these examples your sighting came around, right? When Muse came about, when Kimi came around, you know, we already worked proactively with your guys's community and make sure that you know, our engineers and the community is working actively together. Things like, you know, we have to make sure our quantizer, you know, which is using MXFP4 for example, has to be you know, producing the right bits to ensure that the models run. You know, things like, you know, if there is a spec decode, you know, that needs to go ahead of it, then we need to make sure that that is plumbed in properly. So, getting all of that kind of things actually just happens right now by default, right? And that's been super, super good. And, you know, in addition
+
+**[4:11](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=251s)** to delivering just functional enablement, what I'm really happy about is, you know, we've come a long ways in terms of delivering day zero performance. And, you know, actually partnering with SGLang has been a really, really strong suite there because again, we move fast, right? We understand where the optimizations need to happen and we going to make it happen. >> Yeah, great. And I think like as today, we like the software engineering is totally changed because of the coding agents. Like now they are super powerful. I think we heard some story like some, some Frontier AI labs, they didn't use AMD before and then they can they can bring up AMD stack in just a few days without agents help. I think personally I also like like we are like in my work I also try
+
+**[4:59](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=299s)** some new hardware and I feel like right now the software building is so much more efficient and then given given the strength of AMD hardware specific spec. I think AMD hardware always have a super solid spec, right? And then with the coding agent, like how do you think this will accelerate the adoption of AMD chips? >> Yeah, it's obviously, you know, on everybody's minds, right? How things are changing. So it's absolutely true. The example that you stated, we see that more often, right? You know, people that have never been on AMD, I think just are able to get onto AMD and just get their work done very, very fast. You know, I think I'll share a little anecdote, right? This was actually maybe almost two years ago when we started our AI based coding for our platforms, right? As an internal research project, you know, we were we
+
+**[5:48](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=348s)** were you know, beating our head against a very difficult kernel authoring problem. People were trying to get the last mile of performance and you know, it was just time was passing and one of our corporate fellows walked into my office and said, hey, we we cracked it, right? And you know, they said, how did you do it? It's actually one of our newest engineers who just came out of college, just made it happen, and all these people were looking at it, and they weren't able to crack it. And I said, okay, how did you do it? They said, it's basically an AI agent-assisted programming that cracked the problem. They first tried to break it, saying something must be wrong here, you know, how can it be that we have been looking at it? And then it was true. And what was really just a, you know, one-off anecdotal thing then became like over and over we started seeing it. And we've actually then, you know, put a lot more
+
+**[6:34](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=394s)** resources behind AI-assisted programming onto the platform. Earlier this year, we announced this initiative called rocm.ai, where Rocm, which is our software stack, actually gets AI infused with skills that are available for the AI agents. One of the good things is because all the libraries, middleware components that we produce are all out in the open. So the AI agents are all learning from that all the time. And now they're much more capable of just programming directly to the AMD platforms. And so we we did this thing called Hyper Loom, which is basically an agentic AI optimization loop, and it's actually hooked up with SG LAN. So you know, it just yeah, it just keeps on going, you know, optimizing models, and that's been really really good to accelerate productivity. I think next year we will probably see
+
+**[7:28](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=448s)** the large-scale deployments of the new MI450 series, right? I think that will be the first rack-scale solutions coming from AMD. Yeah, how how do you think of that? Like what are the great features for the MI450? Well, we are super excited with the MI455 platform. This is, you know, we believe the absolute leadership-class solution in the industry. It has the number one in compute, memory, and networking capabilities. And we just, you know, shipped production in Q3 and ramping up now. And one of the really really cool things that we're excited by is the software enablement on day zero is the best we've had on any platform that we've shipped so far. And in fact, we provided early access to the
+
+**[8:18](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=498s)** SGLang community. They were on it. The framework enablement was was there. But you know, I can give you guys one example just in the last couple of weeks. I had, you know, somebody says, hey, you know, can you actually pick up a model that never ran on MI 450 and let's see how the experience is. So they actually picked Muse >> Okay. >> and said, okay, never ran on MI 450. Simply just said, let's try HyperLoop, which is our AI optimization loop and say, let's see how it goes. And basically it just ran. First of all, check functionally it ran. And then eight hours it just kept on going and going and going and it got to like pretty close to roofline performance on some of the configuration. So very happy with how far things have come along and all the collaboration with SGLang that's sort of making things happen for that.
+
+**[9:05](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=545s)** So excited by what we can do with MI 455. >> Yeah, yeah. I think that's awesome. So and previously I think people have some doubts in like this kind of fully AI generated code, right? But I think more than people like I think like but if you test that, so if you give it a rigorous test, actually it's correct. Like all the perfect numbers you see, it's real. Like you test it and all the kernel optimization. I think they do some very crazy stuff. They will go into like they they bypass compiler, right? They can reverse engineering. They go to low level details. They like profile each assembly instructions and they don't measure in in seconds like they measure in cycles. Yeah, so they they can build a very like cycle level very accurate profiling of each instruction and then
+
+**[9:54](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=594s)** they they they they test which instruction works best and then they combine the pipeline. It is it's very crazy. >> Yeah, things like you know, generating big fused kernels, you know, dependent launch instructions, right? These are things that you know, humans used to do. And you know, on correctness as well, um you know, you can you can just do it at different levels, right? One, you can put it at the overall like it has to be true to some benchmarks, but then you can also put intermediate guard rails saying that don't use this precision in this loop. Make sure that there's bitwise accuracy for the core loop. You can do a lot of things to make sure they're productive. >> Yeah, sounds yeah, makes sense. And then for MI 450, I think the one of the biggest feature is the rack scale deployment. I think you have 72 CPUs in
+
+**[10:44](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=644s)** a rack, right? And how how do we utilize this kind of new scale out domain? >> Yeah, so we've always had the compute memory capabilities. I think even our MI 355 series, right, is a really, really strong product platform. The place where we decided to put even more innovation with the MI 455 is this integrated scale up domain of 72 GPUs acting as one unified domain. And you know, it gives you a lot of flexibility in terms of your shorting strategies. You know, you can do various strategies to extend the capabilities, larger models, lower latencies within the same domain that you can have. So excited by what different possibilities can be made happen.
+
+**[11:31](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=691s)** >> Yeah, yeah, all sounds exciting. And then the last question is about the industry adoption and business because right now I think the whole world is capacity constrained, right? They ask they're trying to get all the capacity from everywhere, like regardless of what basically every computer you can get. And then so we are seeing like AMD become very like valuable solution. And we are seeing the growing trend like more and more labs, they adopt the combination of S J down on AMD, right? How how do you see this trend and how do you do you have any feedback for the new business who are thinking about building their new AI infrastructure? >> Yeah, it's >> a very, very good question, right? So, at the highest level, what I would say is, you know, first of all, agree with
+
+**[12:19](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=739s)** your comment that the world needs more compute. There's just not enough AI compute. We are going through a fundamentally different paradigm where the future of compute is getting rewritten. And, you know, there's going to be a tremendous, tremendous need, right, for compute moving forward. So, to be able to have the opportunity to provide solutions, right, as a compute provider in collaboration with communities like SGLang is just incredible for us. And then, if you think about, you know, what the collaboration with SGLang has meant, right, in terms of enabling the community, we see that in different different forms. We see that with lead customer engagements. Some customers are actually deploying SGLang at scale. And, you know, for them to have the AMD enablement out of the box is easy. Now
+
+**[13:06](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=786s)** they don't have to worry about like, hey, is it going to be fine or not, right? SGLang plus AMD just works for the lead customers. But we've also seen, you know, the broadening of the platform usage. I just was given some stats even in the last couple of days by my team that says that millions of pull requests are happening for SGLang containers that actually support AMD, which is which is great. So, my message to you and all of the community, right, that's out there is, you know, if you want to go build with SGLang on top of AMD, it's going to be delightful experience. We are committed. I know the SGLang community is committed to making it happen. So, you have choice in the industry to be able to build on top of this platform. >> Yeah, yeah. Thanks for all the great
+
+**[13:54](https://www.youtube.com/watch?v=vpw9C0OS3nY&t=834s)** commitment. I think we are almost there. Do we want to >> Yeah. >> introduce our special guest today? >> Yeah, let me let me let me share this, right? You know, first of all, congratulations on all the progress that you guys as the SGLang community have made. We are delighted to be able to collaborate with you, build together with you. So, that's our commitment. We'll be there with respect to extending you know that collaboration forward and the I brought a really special video from our special guest which is from Lisa Su. She is going to say a few things to this community to reflect that shared commitment that we have. >> Yeah please. >> want to play it? >> Yeah

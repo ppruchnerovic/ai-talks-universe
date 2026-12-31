@@ -1,7 +1,7 @@
 {
   "slug": "owasp-global-appsec",
   "name": "OWASP Global AppSec",
-  "enumerated_at": "2026-12-31T13:29:59+00:00",
+  "enumerated_at": "2026-12-31T17:07:51+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/playlist?list=PLpr-xdpM8wG8MryXHpJ_KqCuJMplXB5-K",
@@ -14,10 +14,32 @@
       "label": "Global AppSec EU 2025",
       "year": 2025,
       "count": 4
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "count": 76
     }
   ],
-  "count": 28,
+  "count": 103,
   "videos": {
+    "--oSFFpsYe8": {
+      "video_id": "--oSFFpsYe8",
+      "title": "Retiring CVE Chasing: Defending Against Application Exploit Techniques - Idan Elor",
+      "duration_s": 2476,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:57Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "-KXnyvxF5Z8": {
       "video_id": "-KXnyvxF5Z8",
       "title": "How Latest Browser Security Features Eliminate Bug Classes",
@@ -33,6 +55,22 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "0ockeINy_mM": {
+      "video_id": "0ockeINy_mM",
+      "title": "The OWASP Top Ten 2025 - Tanya Janca & Torsten Gigler",
+      "duration_s": 2975,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:23:01Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "1NA95XxW4_U": {
       "video_id": "1NA95XxW4_U",
@@ -50,6 +88,54 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "1hvD7vzdkQI": {
+      "video_id": "1hvD7vzdkQI",
+      "title": "When Museums Get Hacked: OWASP Top 10 Lessons From Heists - Jose Carlos Chávez",
+      "duration_s": 1703,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:56Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "21foRtHneKo": {
+      "video_id": "21foRtHneKo",
+      "title": "Recent Mobile App Security Incidents From Real-World Cases - Jan Seredynski",
+      "duration_s": 1292,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-19T17:50:17Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "23_x-_r6pB8": {
+      "video_id": "23_x-_r6pB8",
+      "title": "OWASP DefectDojo - Matt Tesauro",
+      "duration_s": 1734,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:38Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "2QQTbtFV-Kc": {
       "video_id": "2QQTbtFV-Kc",
       "title": "Keynote: Outside the Ivory Tower: Connecting Practice and Science - Dr. Kate Labunets",
@@ -65,6 +151,55 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "2THXJ1shW_M": {
+      "video_id": "2THXJ1shW_M",
+      "title": "Pragmatic Least-privilege For Cloud And Kubernetes - Mark Vinkovits",
+      "duration_s": 1649,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "2fE4bBIG-5E": {
+      "video_id": "2fE4bBIG-5E",
+      "title": "What Our Pen Tests Never Found And How Attackers Did - Ramya M",
+      "duration_s": 3027,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "2fi9TeQQz1g": {
+      "video_id": "2fi9TeQQz1g",
+      "title": "Meet The New Frida Frontend On The Block - Ole André Vadla Ravnås",
+      "duration_s": 1719,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-19T17:50:22Z",
+      "tags": [
+        "owasp",
+        "appsec",
+        "mobile security"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "2lWJtdS8Wlo": {
       "video_id": "2lWJtdS8Wlo",
@@ -98,6 +233,70 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "3znREaM4PCE": {
+      "video_id": "3znREaM4PCE",
+      "title": "OWASP KubeFIM: Detecting File Integrity Threats With EBPF & AI In Kubernetes - Abhijit Chatterjee",
+      "duration_s": 983,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:42Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "4vERcT0ewg0": {
+      "video_id": "4vERcT0ewg0",
+      "title": "Security Champions: Lessons From Opposite Trenches - Lisi Hocke & Mireia Cano",
+      "duration_s": 2830,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:35Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "51bmAGhw0I0": {
+      "video_id": "51bmAGhw0I0",
+      "title": "Securing Your Supply Chain’s Weakest Link - Moshe Siman Tov Bustan & Nir Zadok",
+      "duration_s": 2812,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "5rn10c4FaRM": {
+      "video_id": "5rn10c4FaRM",
+      "title": "Closing Remarks And Raffle - OWASP Board",
+      "duration_s": 1134,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "6KllX1F590o": {
       "video_id": "6KllX1F590o",
       "title": "Indirect Prompt Injection: Architectural Testing Approaches for Real World AI/ML Systems",
@@ -114,6 +313,70 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "6vod3yDQwDM": {
+      "video_id": "6vod3yDQwDM",
+      "title": "The Map Of Artificial Treasures: What To Automate In Security - And Why? - Michael Helwig",
+      "duration_s": 2807,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-08-10T19:47:23Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "71hhAIQoSeg": {
+      "video_id": "71hhAIQoSeg",
+      "title": "Agile Development And IT Security: From Conflict To Collaboration - Juliane Reimann & Elisa Erbe",
+      "duration_s": 2758,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "7VtEC_9hrjU": {
+      "video_id": "7VtEC_9hrjU",
+      "title": "Ensuring Your User Stories In Agile Playing OWASP Cornucopia - Grant Ongers & Max Vergaray",
+      "duration_s": 1809,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:45Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "9rZtAgF_BmU": {
+      "video_id": "9rZtAgF_BmU",
+      "title": "OWASP AI Exchange Showcase - Rob Van Der Veer and Aruneesh Salhotra & Behnaz Karimi",
+      "duration_s": 1626,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:52Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "AJTxH00ia4w": {
       "video_id": "AJTxH00ia4w",
       "title": "Privacy by Design: What Are Engineers Supposed to Do With That?",
@@ -129,6 +392,54 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "Aaatxl46CZg": {
+      "video_id": "Aaatxl46CZg",
+      "title": "Effort Is All You Need: Testing LLM Applications In The Real World - Donato Capitella & Thomas Cross",
+      "duration_s": 2934,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "B1VSleqbcMA": {
+      "video_id": "B1VSleqbcMA",
+      "title": "What Changes When You Treat Privacy As A System Property? - Matthew Coles, Kim Wuyts & Avi Douglen",
+      "duration_s": 2205,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:21:41Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "BvbvW3k6BSM": {
+      "video_id": "BvbvW3k6BSM",
+      "title": "Tracking CVE Propagation Across 10.000 Projects - Lior Kaplan & Mor Weinberger",
+      "duration_s": 2275,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "C4L5hPYl1Os": {
       "video_id": "C4L5hPYl1Os",
@@ -194,6 +505,54 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "Fyo6epItGZ8": {
+      "video_id": "Fyo6epItGZ8",
+      "title": "Mythos Or Myth: The Reality Of AI Vulnerability Discovery - Panel Discussion",
+      "duration_s": 2783,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:35Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "G5JzaZcc3sc": {
+      "video_id": "G5JzaZcc3sc",
+      "title": "OWASP Mobile Application Security (MAS) Project Updates - Carlos Holguera & Sven Schleier",
+      "duration_s": 1793,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:20:25Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "H79V3BjQ0do": {
+      "video_id": "H79V3BjQ0do",
+      "title": "Using OWASP SAMM And OWASP DSOMM Together In Practice - Aram Hovsepyan & Timo Pagel",
+      "duration_s": 1886,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:59Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "HY7N8pAoIDM": {
       "video_id": "HY7N8pAoIDM",
       "title": "OWASP VXDF: Is that really vulnerable? Show me the VXDF!",
@@ -209,6 +568,134 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "HZaorHodl6o": {
+      "video_id": "HZaorHodl6o",
+      "title": "Authorization Is Where Your App Goes To Lie - Eden Yardeni",
+      "duration_s": 2818,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:57Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "I56yQ3s0E08": {
+      "video_id": "I56yQ3s0E08",
+      "title": "Developing Effective Security Testing Skills With Objective Structured Assessments - Ryan Armstrong",
+      "duration_s": 2791,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-25T14:36:00Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "IC5kauWUPww": {
+      "video_id": "IC5kauWUPww",
+      "title": "Unveiling The Internals From Multiplatform Mobile Runtimes - Sergi Alvarez",
+      "duration_s": 2482,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-19T17:50:01Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "JnxVZ4lbfz4": {
+      "video_id": "JnxVZ4lbfz4",
+      "title": "Introduction By OWASP MAS Team To MAS Con - Carlos Holguera & Sven Schleier",
+      "duration_s": 451,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-19T17:49:29Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "Ke2bL7dipFE": {
+      "video_id": "Ke2bL7dipFE",
+      "title": "Boiling The Ocean For Signal: Lessons From High-Volume OSS Malware Detection - Henrik Plate",
+      "duration_s": 2140,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "LVQiaJfezoc": {
+      "video_id": "LVQiaJfezoc",
+      "title": "The Velocity Paradox: Why Slow Is Smooth And Smooth Is Fast In AppSec - Pramod Rana",
+      "duration_s": 2753,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "L_u2AHrfXnA": {
+      "video_id": "L_u2AHrfXnA",
+      "title": "DOMination: Abusing The Permission Model In Web Extensions - Moshe Siman Tov Bustan & Nir Zadok",
+      "duration_s": 2670,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "NQH6eXUVTYE": {
+      "video_id": "NQH6eXUVTYE",
+      "title": "OWASP AI Testing Guide In Practice: Securing LLM Applications - Matteo Meucci & Marco Morana",
+      "duration_s": 1572,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:31Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "NedQMuX-ZnY": {
       "video_id": "NedQMuX-ZnY",
@@ -226,6 +713,38 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "Nm9q3X7u3Bc": {
+      "video_id": "Nm9q3X7u3Bc",
+      "title": "Keep It Between Us: Manipulating Humans For Better AppSec (Ethically) - Nariman Aga-Tagiyev",
+      "duration_s": 2402,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "O1fxsnKPBEc": {
+      "video_id": "O1fxsnKPBEc",
+      "title": "CTFs As A Community Of Practice Content Machine - Marco Macala, Florian Schier & Christian Buchinger",
+      "duration_s": 2683,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "OImAVe14WUQ": {
       "video_id": "OImAVe14WUQ",
       "title": "Your RPA is Mine: Complete Takeover of RPA Ecosystems",
@@ -241,6 +760,54 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "QqpE9nyyDKg": {
+      "video_id": "QqpE9nyyDKg",
+      "title": "Why Every \"Remembered\" Interaction Is A Potential Backdoor - Rico Komenda & Barno Kaharova",
+      "duration_s": 2995,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "R1WN0xfPhmY": {
+      "video_id": "R1WN0xfPhmY",
+      "title": "AI & The Threat Modeling Manifesto:Conflicts, Failure Modes & Better Patterns - Vikramaditya Narayan",
+      "duration_s": 2668,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "SNS_g5OHOyw": {
+      "video_id": "SNS_g5OHOyw",
+      "title": "Securing Agentic AI After The Death Of LLM Wrappers - Javan Rasokat & Rico Komenda",
+      "duration_s": 2731,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:59Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "St1CrNS6OuM": {
       "video_id": "St1CrNS6OuM",
@@ -274,6 +841,38 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "TU_U0dgfm-c": {
+      "video_id": "TU_U0dgfm-c",
+      "title": "Teaching AI Agents Like Guide Dogs: A Progressive Trust Framework - Bodhisattva Das",
+      "duration_s": 2110,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "UYCar8K--dw": {
+      "video_id": "UYCar8K--dw",
+      "title": "Enforcing Application Security Policies At Scale: Lessons From A Rollout - Mehran Koushkebaghi",
+      "duration_s": 2667,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:36Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "Vcg_DjYtQig": {
       "video_id": "Vcg_DjYtQig",
       "title": "OWASP AIVSS Project: What it is, why we need it and how we are doing it",
@@ -289,6 +888,22 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "VgAhbfGoiTE": {
+      "video_id": "VgAhbfGoiTE",
+      "title": "Opening Remarks - OWASP Board",
+      "duration_s": 624,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:21:41Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "WkC2ZvjZFQw": {
       "video_id": "WkC2ZvjZFQw",
@@ -306,6 +921,54 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "Z6Q_9gUtRDw": {
+      "video_id": "Z6Q_9gUtRDw",
+      "title": "Actionable Continuous SBOM Diffing - Pavel Shukhman",
+      "duration_s": 3135,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "Z6d606hG3zk": {
+      "video_id": "Z6d606hG3zk",
+      "title": "Let's Get Frooky: Structured Mobile DAST With Frida - Stefan Bernhardsgrütter & Carlos Holguera",
+      "duration_s": 2883,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-19T17:49:38Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "ZIJAzoBfrhI": {
+      "video_id": "ZIJAzoBfrhI",
+      "title": "The Reinvention Of Software Engineering - Hannah Foxwell",
+      "duration_s": 2323,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "_IePZxgYLAI": {
       "video_id": "_IePZxgYLAI",
       "title": "OWASP Global AppSec EU 2025 Barcelona",
@@ -321,6 +984,39 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "a1IF7QaLH94": {
+      "video_id": "a1IF7QaLH94",
+      "title": "Closure Of Conference By OWASP MAS Team - Carlos Holguera & Sven Schleier",
+      "duration_s": 124,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-19T17:50:40Z",
+      "tags": [
+        "owasp",
+        "appsec",
+        "mobile security"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "accXZVSX4ss": {
+      "video_id": "accXZVSX4ss",
+      "title": "Taming The AppSec Data Deluge - Ben Sleek",
+      "duration_s": 2272,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "auf7Fj26Tf8": {
       "video_id": "auf7Fj26Tf8",
@@ -338,6 +1034,150 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "b7RlQdvPY34": {
+      "video_id": "b7RlQdvPY34",
+      "title": "The Devil Is In The Defaults: What To Do About XSS - Frederik Braun",
+      "duration_s": 2580,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:57Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "bDcWOy1AOPQ": {
+      "video_id": "bDcWOy1AOPQ",
+      "title": "OpenCRE.org: Uniting All Standards And Guidelines - Rob Van Der Veer",
+      "duration_s": 1663,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:26Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "bHiWRZvtDks": {
+      "video_id": "bHiWRZvtDks",
+      "title": "OWASP Nettacker Project - Sam Stepanyan & Arkadii Yakovets",
+      "duration_s": 1969,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:20:25Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "bku04Wkv4HI": {
+      "video_id": "bku04Wkv4HI",
+      "title": "OWASP MCP Top 10: When AI Agents Go Rogue, Securing The Model Context Protocol- Vandana Verma Sehgal",
+      "duration_s": 1506,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:48Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "dsYXUD-oN-s": {
+      "video_id": "dsYXUD-oN-s",
+      "title": "Introducing OWASP AGHAST: AI-Guided Hybrid Application Static Testing - Josh Grossman",
+      "duration_s": 1927,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:19:35Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "euQNOk_WtKM": {
+      "video_id": "euQNOk_WtKM",
+      "title": "Insecurity As Code: How Modern Software Scaled The Attack Surface - Igor Stepansky",
+      "duration_s": 2347,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "gVzE3mvTME8": {
+      "video_id": "gVzE3mvTME8",
+      "title": "Illegal States Are My Favorite Security Vulnerability - Michael Koppmann",
+      "duration_s": 2509,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-25T14:35:41Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "gYTPEHGoXzg": {
+      "video_id": "gYTPEHGoXzg",
+      "title": "Phishing For Passkeys: An Analysis Of WebAuthn And CTAP - Michael Kuckuk",
+      "duration_s": 1673,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:57Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "jidbqey89lE": {
+      "video_id": "jidbqey89lE",
+      "title": "Why AppSec Fails At Scale (And How To Fix It) - Eduard Thamm",
+      "duration_s": 2969,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-25T14:35:56Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "jm3ZcgDr6i8": {
       "video_id": "jm3ZcgDr6i8",
       "title": "Peeling Back the Plastic: Finding 0-Days in IoT Devices",
@@ -353,6 +1193,55 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "k97KUEroCBc": {
+      "video_id": "k97KUEroCBc",
+      "title": "The TPM And You: How (And Why) To Actually Make Use Of Your TPM - Mathias Tausig",
+      "duration_s": 2741,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "kdHI0yPAov8": {
+      "video_id": "kdHI0yPAov8",
+      "title": "Attacking ART - Jeroen Beckers",
+      "duration_s": 1821,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-19T17:50:35Z",
+      "tags": [
+        "owasp",
+        "appsec",
+        "mobile security"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "kyKQscReA-4": {
+      "video_id": "kyKQscReA-4",
+      "title": "Q-Day Is Cancelled: Practical Strategies To Defeat 'Harvest Now, Decrypt Later' - Anshu Gupta",
+      "duration_s": 2719,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "l7wk5JJVSxg": {
       "video_id": "l7wk5JJVSxg",
@@ -370,6 +1259,134 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "lr8I2kDjt1Q": {
+      "video_id": "lr8I2kDjt1Q",
+      "title": "AI Explainability Score Card - Michael Novack",
+      "duration_s": 2015,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "mYKMd3vKDig": {
+      "video_id": "mYKMd3vKDig",
+      "title": "OWASP AI Security Verification Standard AISVS - J Manico,R Komenda,O Sulin, R Memisyazici & R Sharif",
+      "duration_s": 2774,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "n4pEmP90B3I": {
+      "video_id": "n4pEmP90B3I",
+      "title": "AI-Generated Code Vs Human Code. Who Really Writes More Vulnerabilities - Eitan Worcel",
+      "duration_s": 2669,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:57Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "nQr4CFwB3os": {
+      "video_id": "nQr4CFwB3os",
+      "title": "Accelerating Software Security With OWASP SAMM - Sebastien Deelersnyder & Aram Hovsepyan",
+      "duration_s": 1832,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "p8njstSXDRI": {
+      "video_id": "p8njstSXDRI",
+      "title": "I Exploited A Parking System For A Year (And What It Taught Me About AppSec) - Dimitar Raichev",
+      "duration_s": 1814,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:20:26Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "pOtxY2IFBGo": {
+      "video_id": "pOtxY2IFBGo",
+      "title": "The OG OWASP Top 10 Might Be Back Thanks To Agentic Browsers - Lidan Hazout and Bar Kaduri",
+      "duration_s": 2422,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "ptZ7Jh0-dkA": {
+      "video_id": "ptZ7Jh0-dkA",
+      "title": "From 0 To SLSA Level 3: A Level 3: A Practitioner's Field Guide - Mark Mishaev",
+      "duration_s": 2177,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:35Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "pvy3qBFhwrM": {
+      "video_id": "pvy3qBFhwrM",
+      "title": "Personal Relevance In The Age Of AI - Panel Discussion",
+      "duration_s": 2924,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "qLKi_L5Mgf4": {
       "video_id": "qLKi_L5Mgf4",
       "title": "Security Champions at Scale: Transforming Security Culture by Aligning Incentives and Gamification",
@@ -385,6 +1402,22 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "qcsDAFI9WTs": {
+      "video_id": "qcsDAFI9WTs",
+      "title": "Opening Remarks - OWASP Board",
+      "duration_s": 646,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:57Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "rZJxDBNArS4": {
       "video_id": "rZJxDBNArS4",
@@ -402,6 +1435,22 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "spqNcEZsbqA": {
+      "video_id": "spqNcEZsbqA",
+      "title": "One Bug Away From Pwning 10 Million Developer Machines - Oran Simhony & Gal Hachamov",
+      "duration_s": 2416,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:59Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "szeG5_a6zVU": {
       "video_id": "szeG5_a6zVU",
       "title": "How to Defend Your PKI Estate: Lessons Learned from Eight Years of CAA and Certificate Transparency",
@@ -417,6 +1466,70 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "ttm5UHens1M": {
+      "video_id": "ttm5UHens1M",
+      "title": "Human Rights Threat Modeling - Giovanni Corti, Simone Onofri & Luca Lumini",
+      "duration_s": 3215,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "u7SFaR-sBQw": {
+      "video_id": "u7SFaR-sBQw",
+      "title": "Enforcing Organizational Rules In LLMs And AI Agents - Omer Hofman & Oren Rachmil",
+      "duration_s": 2329,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:59Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "uK1tHm3p6Pc": {
+      "video_id": "uK1tHm3p6Pc",
+      "title": "How OWASP Coraza Is Coming To Kubernetes World - Jose Carlos Chávez and Ricardo Katz",
+      "duration_s": 1608,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:20:25Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "vAqKRGMv9I4": {
+      "video_id": "vAqKRGMv9I4",
+      "title": "We Live In The Future: The Death And Rebirth Of Application Security - Gadi Evron",
+      "duration_s": 3283,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:21:41Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     },
     "wI8ml8WqmQc": {
       "video_id": "wI8ml8WqmQc",
@@ -434,6 +1547,38 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "xjnmgWTu72M": {
+      "video_id": "xjnmgWTu72M",
+      "title": "This Build Can Break You Evil Runners And EBPF For Detection - Reinhard Kugler",
+      "duration_s": 2141,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "yD_I2n0mbps": {
+      "video_id": "yD_I2n0mbps",
+      "title": "Using Infrastructure Signals To Detect Shadow AI Built Applications - Balachandra Shanabhag",
+      "duration_s": 2219,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:24:34Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "yGOXewm3DsA": {
       "video_id": "yGOXewm3DsA",
       "title": "OWASP Top 10 Annoucement",
@@ -450,6 +1595,22 @@
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
     },
+    "z2rGD0-8dek": {
+      "video_id": "z2rGD0-8dek",
+      "title": "Why Every \"Remembered\" Interaction Is A Potential Backdoor - Rico Komenda & Barno Kaharova",
+      "duration_s": 2995,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-25T14:35:52Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
     "zVhdf3KjJ_4": {
       "video_id": "zVhdf3KjJ_4",
       "title": "From Soft Skills to Hard Data: Measuring the Impact of Culture and Security Champions",
@@ -465,6 +1626,54 @@
         "appsec"
       ],
       "details_at": "2026-09-06T13:24:14+00:00"
+    },
+    "zjICqo4oiPc": {
+      "video_id": "zjICqo4oiPc",
+      "title": "Updates On The OWASP Automated Threats Project - Tin Zaw",
+      "duration_s": 1603,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:20:25Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "zlWvwCwa7Q4": {
+      "video_id": "zlWvwCwa7Q4",
+      "title": "Why IAM Remains A Challenge And What We Can Do About It - Dimitrij Drus",
+      "duration_s": 2608,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
+    },
+    "zuBxCe9Anzg": {
+      "video_id": "zuBxCe9Anzg",
+      "title": "How To (Not) Isolate Untrusted Code In Scripting Languages - Cristian-Alexandru Staicu",
+      "duration_s": 2597,
+      "channel": "OWASP Foundation",
+      "label": "Global AppSec Vienna 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk",
+      "description": "-\n\nManaged by the OWASP® Foundation\nhttps://owasp.org/",
+      "published_at": "2026-10-21T17:22:58Z",
+      "tags": [
+        "owasp",
+        "appsec"
+      ],
+      "details_at": "2026-12-31T17:09:02+00:00"
     }
   }
 }

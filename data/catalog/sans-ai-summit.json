@@ -1,7 +1,7 @@
 {
   "slug": "sans-ai-summit",
   "name": "SANS AI Cybersecurity Summit",
-  "enumerated_at": "2026-12-31T13:29:46+00:00",
+  "enumerated_at": "2026-12-31T17:07:47+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/playlist?list=PLtgaAEEmVe6AWHpSUtDRQnNzJ_2tuv1Hh",
@@ -14,9 +14,15 @@
       "label": "AI Cybersecurity Summit 2025",
       "year": 2025,
       "count": 30
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "count": 13
     }
   ],
-  "count": 60,
+  "count": 73,
   "videos": {
     "-C2zhpvjLU8": {
       "video_id": "-C2zhpvjLU8",
@@ -59,6 +65,31 @@
         "cyber security training"
       ],
       "details_at": "2026-08-31T15:35:35+00:00"
+    },
+    "1cOnSsMb_HY": {
+      "video_id": "1cOnSsMb_HY",
+      "title": "The Looming AI Cyber Disaster: Myth or Reality?",
+      "duration_s": 3599,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Live Debate: The Looming AI Cyber Disaster - Myth or Reality\n\n🎙️ Sergej Epp, Cybersecurity Executive; Creator at ZeroDayClock\n🎙️ Gadi Evron, Founder and CEO at Knostic\n🎙️ Jeremiah Grossman, Chief Executive Officer at Root Evidence\n🎙️ Katie Moussouris, Founder and CEO at Luta Security\n🎤 Facilitated by Ciaran Martin, Professor, Director, SANS Cyber Leaders Network at SANS\n🧭 Session: Debate\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nThis session is built as a debate. Whether frontier AI puts us on a path to a serious cyber crisis is the argument the security community has been having in public all September, and these panelists do not agree on the answer. Ciaran Martin, Professor and Non-Executive Director of the SANS Cyber Leaders Network and founding head of the UK's National Cyber Security Centre, moderates and will push each perspective to make its strongest case.\n\nJoin us at the next SANS AI Cybersecurity Summit:\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO\n🔗 https://go.sans.org/sviNcD\n\n#AISecurity #CyberRisk #Cybersecurity #AI\n\nAs the global leader in cybersecurity training, SANS delivers world-class courses and GIAC certifications that help security professionals stay ahead of evolving cyber attacks and cybersecurity threats.  \n\nWe offer expert-led content covering digital forensics and incident response (DFIR), cloud security, threat detection and threat hunting, industrial control systems (ICS) security, penetration testing, red and blue team operations, and more. \n\nWhether you're a SOC analyst, threat hunter, IT professional, security leader, or just exploring a cybersecurity career path, our videos provide technical demos, threat briefings, course previews, and real-world incident response and attack analysis designed to sharpen your skills, support hands-on cybersecurity training, and strengthen your organization’s defenses. \n\nSubscribe for weekly cybersecurity insights, training updates, and career guidance. \n\nExplore hands-on cybersecurity training at SANS.org.",
+      "published_at": "2026-11-05T21:39:37Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training",
+        "ai",
+        "ai security",
+        "cyber risk",
+        "ai summit"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
     },
     "1oArF1HDIXM": {
       "video_id": "1oArF1HDIXM",
@@ -270,6 +301,48 @@
       ],
       "details_at": "2026-09-06T13:24:05+00:00"
     },
+    "83M5DivHtT8": {
+      "video_id": "83M5DivHtT8",
+      "title": "Find Evil! How Winners Built Autonomous DFIR Agents",
+      "duration_s": 1450,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Find Evil! Hackathon: How the Winners Built Autonomous DFIR Agents\n\n🎙️ Caleb Evans, Software Engineer, Agents at Airbyte\n🎙️ Trinity Harrison, Principal Software Engineer\n🎤 Facilitated by Heather Barnhart, VP of Curriculum and Digital Forensics Expert at SANS Institute\n🎤 Facilitated by Domenica (Lee) Crognale, Cybersecurity Engineer at SANS Institute\n🧭 Session: Technical Session\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nThe SANS Find Evil! Hackathon challenged participants to build open-source, autonomous DFIR agents capable of analyzing real forensic evidence, tracing conclusions back to verified artifacts, and correcting their own mistakes.\n\nJoin first-place winner Caleb Evans and second-place winner Trinity Harrison as they share how they approached the challenge and built two distinct investigative agents. Caleb will introduce Mulder, which conducts a five-phase investigation across disk, memory, network, mobile, and log evidence, then challenges its own conclusions before producing a report.\n\nTrinity will discuss TRUDI, a hypothesis-driven agent that uses independent reasoning and adversarial review to identify unsupported claims and reconsider its findings when the evidence disagrees. Caleb and Trinity will walk through how they built their agents, what broke along the way, and where autonomous AI helps and where it still needs a human investigator. Both winning tools are open source, and both are expected to be included in a future release of the SANS SIFT Workstation.\n\nJoin us at the next SANS AI Cybersecurity Summit:\n\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO & Live Online\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T15:59:17Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
+    },
+    "8Klbih9tu1U": {
+      "video_id": "8Klbih9tu1U",
+      "title": "Zero Prep Panel Live On-Stage",
+      "duration_s": 3318,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Zero Prep Panel Live On-Stage\n\n🎙️ Gadi Evron, Founder and CEO at Knostic\n🎙️ Amy Herzog, VP/CISO at AWS\n🎙️ James Lyne, Chief Executive Officer at SANS Institute\n🎙️ Katie Moussouris, Founder and CEO at Luta Security\n🎤 Moderated by Ed Skoudis, President at SANS Technology Institute\n🧭 Session: Panel\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nAI is the conversation everywhere now: at dinner with friends, over the fence with neighbors, on flights next to strangers, in the group chat. Nothing gets people talking faster, and it doesn't take long to find out where someone actually stands.\n\nThese interviews are about where each speaker lands. Our guests will share their insights during a group conversation that moves between what AI is doing to security, where cybersecurity goes from here, and what their kids will be doing for work in ten years. What AI has changed for them at work, at home, and in their community. What they believed a year ago and don't anymore. What still worries them once the laptop is closed.\n\nThe questions swing between funny, serious, and emotional. The main stage talks give you each speaker's thinking on AI security. This session gives you the beliefs underneath it, the ones that shaped everything else they said that day. You'll probably still be talking about it at the reception that night.\n\nJoin us at the next SANS AI Cybersecurity Summit:\n\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO & Live Online\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T16:47:51Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
+    },
     "9W9bvvvbLbg": {
       "video_id": "9W9bvvvbLbg",
       "title": "The Human Element in AI: Why People Still Matter in a Machine-Led Era",
@@ -375,6 +448,27 @@
       ],
       "details_at": "2026-09-06T13:24:05+00:00"
     },
+    "DofAjwM-BsA": {
+      "video_id": "DofAjwM-BsA",
+      "title": "From the CISO's Chair",
+      "duration_s": 1485,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "From the CISO's Chair\n\n🎙️ Amy Herzog, VP/CISO at AWS\n🧭 Session: Keynote\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nThe cybersecurity landscape is shifting fast. In this keynote, Amy Herzog, CISO, AWS Security examines what lies ahead in the post-Mythos era drawing from her firsthand experience running Mythos Preview against AWS code, which was already under continuous AI review. She will contrast how AWS thinks about model advancements in security, offering a practitioner's lens on what these capabilities actually mean.\n\nFinally, she will close with a direct call to action: steps every security professional should be taking as the field transforms around us.\n\nJoin us at the next SANS AI Cybersecurity Summit:\n\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T15:29:00Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
+    },
     "Dv8_n_LS-C0": {
       "video_id": "Dv8_n_LS-C0",
       "title": "SANS360 Talks | 5 Tips for Using GenAl in DFIR",
@@ -417,6 +511,27 @@
       ],
       "details_at": "2026-08-31T15:35:35+00:00"
     },
+    "EgffxVkkpRs": {
+      "video_id": "EgffxVkkpRs",
+      "title": "Giving AI Religion",
+      "duration_s": 1640,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Giving AI Religion\n\n🎙️ Sounil Yu, Co-founder and Chief AI Safety Officer, Knostic\n🧭 Session: Keynote\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nSounil Yu explores why traditional least-privilege thinking may not be enough for increasingly capable AI agents.\n\nIn his keynote, Yu introduces “Sounil’s Law” and the C4 framework for shaping agent behavior: the crown, chassis, conscience, and council. He also shares findings from thousands of tests examining how agents respond when instructions, system prompts, policy, and unexpected inputs come into conflict.\n\nThe session raises a practical question for security teams: as AI agents gain more autonomy, what controls and policies need to be in place beyond access alone?\n\nJoin us at the next SANS AI Cybersecurity Summit:\n\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO & Live Online\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T17:29:03Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
+    },
     "Fboj9EC7aa4": {
       "video_id": "Fboj9EC7aa4",
       "title": "Keynote: Claw and Order: Protecting Your Shell",
@@ -458,6 +573,27 @@
         "cyber security training"
       ],
       "details_at": "2026-08-31T15:35:35+00:00"
+    },
+    "GeanFyWiUsw": {
+      "video_id": "GeanFyWiUsw",
+      "title": "What AI Gets Wrong and Right About Finding Vulnerabilities",
+      "duration_s": 1536,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "What AI Gets Wrong and Right About Finding Vulnerabilities\n\n🎙️ Michael Collins, Senior Principal Security Engineer - AI Vulnerability Operations at Mastercard\n🧭 Session: Keynote\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nEveryone wants to know what AI can do for cybersecurity. Fewer people talk about what happens after the proof of concept.\n\nThis talk pulls back the curtain on AI Vulnerability Operations, exploring the realities of using frontier models to find and fix security vulnerabilities. Through lessons from the early Glasswing effort, it examines the successes, failures, surprises, and wasted effort that rarely make it into conference presentations.\n\nJoin us at the next SANS AI Cybersecurity Summit:\n\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO & Live Online\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T16:28:01Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
     },
     "HIJ9zT1cDWc": {
       "video_id": "HIJ9zT1cDWc",
@@ -564,6 +700,27 @@
       ],
       "details_at": "2026-09-06T13:24:05+00:00"
     },
+    "LznDeGGA_sk": {
+      "video_id": "LznDeGGA_sk",
+      "title": "Permission to Act: Who Governs the Autonomous Enterprise?",
+      "duration_s": 1112,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Permission to Act: Who Governs the Autonomous Enterprise?\n\n🎙️ Morgan Adamski, Principal, Cyber, Data, and Tech Risk Leader at PWC\n🧭 Session: Keynote\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nAI is fundamentally reshaping the cybersecurity landscape, accelerating adversarial capabilities, expanding enterprise risk and challenging traditional approaches to security and governance. As organizations embrace increasingly autonomous systems, boards and CISOs face new questions around accountability, risk ownership and oversight.\n\nThis keynote explores how the evolving cyber landscape is reshaping boardroom priorities and why enterprise governance must evolve to embrace AI autonomy without surrendering control.\n\nJoin us at the next SANS AI Cybersecurity Summit:\n\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 \nDenver, CO & Live Online\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T16:24:58Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
+    },
     "NrkJLbn3dDE": {
       "video_id": "NrkJLbn3dDE",
       "title": "The Five Must-Haves of an AI Governance Framework",
@@ -605,6 +762,30 @@
         "cyber security training"
       ],
       "details_at": "2026-09-06T13:24:05+00:00"
+    },
+    "PEnvElZjFCA": {
+      "video_id": "PEnvElZjFCA",
+      "title": "Fireside Chat with Keynote Speakers | Day 1",
+      "duration_s": 3459,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Fireside Chat with Keynote Speakers | Day 1\n\n🎙️ Morgan Adamski, Principal, Cyber, Data, and Tech Risk Leader at PWC\n🎙️ Amy Herzog, VP/CISO at AWS\n🎙️ John Hultquist, Chief Analyst at Google Threat Intelligence Group\n🎙️ Vinh Nguyen, Senior Fellow for Artificial Intelligence at Council on Foreign Relations\n🎤 Moderated by Maggie Miller, Cybersecurity Reporter at Politico\n🧭 Session: Fireside Chat\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nFollowing the Day 1 keynotes at SANS AI Cybersecurity Summit Fall 2026, Maggie Miller of POLITICO sat down with Morgan Adamski, Vinh Nguyen, Amy Herzog, and John Hultquist for a wide-ranging discussion on the realities of securing AI today.\n\nThe conversation explored whether the U.S. is asking the right questions about AI progress, why speed and safety do not have to be opposing goals, how organizations should think about AI investment while executive attention is high, and what kinds of controls may be needed for increasingly agentic systems.\n\nThe panel also touched on observability, telemetry, agent identity, deterministic and non-deterministic controls, and what “good enough” security looks like as AI capabilities move further into production.\n\nJoin us at the next SANS AI Cybersecurity Summit:\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO\n🔗 https://go.sans.org/sviNcD\n\n#AISecurity #CyberLeadership #ThreatIntelligence #Cybersecurity\n\nAs the global leader in cybersecurity training, SANS delivers world-class courses and GIAC certifications that help security professionals stay ahead of evolving cyber attacks and cybersecurity threats.  \n\nWe offer expert-led content covering digital forensics and incident response (DFIR), cloud security, threat detection and threat hunting, industrial control systems (ICS) security, penetration testing, red and blue team operations, and more. \n\nWhether you're a SOC analyst, threat hunter, IT professional, security leader, or just exploring a cybersecurity career path, our videos provide technical demos, threat briefings, course previews, and real-world incident response and attack analysis designed to sharpen your skills, support hands-on cybersecurity training, and strengthen your organization’s defenses. \n\nSubscribe for weekly cybersecurity insights, training updates, and career guidance. \n\nExplore hands-on cybersecurity training at SANS.org.",
+      "published_at": "2026-11-03T18:34:03Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training",
+        "ai security",
+        "cyber leadership",
+        "threat intelligence"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
     },
     "QIUHetsI3LA": {
       "video_id": "QIUHetsI3LA",
@@ -795,6 +976,27 @@
       ],
       "details_at": "2026-08-31T15:35:35+00:00"
     },
+    "W4wOgBp4j5Y": {
+      "video_id": "W4wOgBp4j5Y",
+      "title": "Threat Intelligence Brief on AI",
+      "duration_s": 1376,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Threat Intelligence Brief on AI\n\n🎙️ John Hultquist, Chief Analyst at Google Threat Intelligence Group\n🧭 Session: Keynote\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nJohn Hultquist, Chief Analyst at Google Threat Intelligence Group, examines how AI is changing cyber threats through three lenses: speed, scale, and sophistication.\n\nFrom faster agentic intrusions and cheaper large-scale scanning to AI-assisted troubleshooting during active operations, Hultquist explores how attackers are using AI to move faster, operate at greater scale, and close capability gaps.\n\nHe also looks at what this shift means for defenders as security teams face growing pressure to keep pace.\n\nJoin us at the next SANS AI Cybersecurity Summit:\n\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO & Live Online\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T15:49:25Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
+    },
     "XXCiEkUxqiE": {
       "video_id": "XXCiEkUxqiE",
       "title": "Lightning Talk: Predictive AI Shrinks Takedown Cycles",
@@ -837,6 +1039,27 @@
       ],
       "details_at": "2026-09-06T13:24:05+00:00"
     },
+    "ZguinXcdDLU": {
+      "video_id": "ZguinXcdDLU",
+      "title": "Fireside Chat with Keynote Speakers | Day 2",
+      "duration_s": 3098,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Fireside Chat with Keynote Speakers | Day 2\n\n🎙️ Michael Collins, Senior Principal Security Engineer - AI Vulnerability Operations at Mastercard\n🎙️ Joshua Corman, Executive in Residence for Public Safety and Resilience, Lead of UnDisruptable27 at Institute for Security and Technology (IST)\n🎙️ Sounil Yu - Co-founder and Chief AI Safety Officer at Knostic \n🎤 Moderated by Chris Cochran, Field CISO and Vice President of AI Security at SANS Institute\n🧭 Session: Fireside Chat\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nThe Day 2 keynote fireside chat explored whether AI could really bring us to software with zero vulnerabilities — and why the panel remains skeptical.\n\nThe discussion covered how AI may shift security problems rather than eliminate them, from software defects to configuration errors, business logic flaws, and legacy technology that will remain in use for years.\n\nJoin us at the next SANS AI Cybersecurity Summit:\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO & Live Online\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T18:06:01Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
+    },
     "aUfRHxeA15I": {
       "video_id": "aUfRHxeA15I",
       "title": "Hacker’s Perspective: Realistic AI Attack Scenarios",
@@ -857,6 +1080,30 @@
         "cyber security training"
       ],
       "details_at": "2026-09-06T13:24:05+00:00"
+    },
+    "bZpbMYcKE74": {
+      "video_id": "bZpbMYcKE74",
+      "title": "Truth and Consequences: AI Bull(s) in Our OT China Shops",
+      "duration_s": 1482,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Truth and Consequences: AI Bull(s) in Our OT China Shops\n\n🎙️ Joshua Corman, Executive in Residence for Public Safety and Resilience, Lead of UnDisruptable27 at Institute for Security and Technology (IST)\n🧭 Session: Keynote\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nWhat happens when AI enters the systems that keep the physical world running? Joshua Corman explores the promise, the hype, and the potential consequences of AI in operational technology.\n\nJoin us at the next SANS AI Cybersecurity Summit:\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO\n🔗 https://go.sans.org/sviNcD\n\n#AISecurity #OTSecurity #ICS #Cybersecurity",
+      "published_at": "2026-11-10T18:47:56Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training",
+        "ai security",
+        "ot security",
+        "ICS"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
     },
     "cPot7qUHiMg": {
       "video_id": "cPot7qUHiMg",
@@ -941,6 +1188,27 @@
         "cyber security training"
       ],
       "details_at": "2026-08-31T15:35:35+00:00"
+    },
+    "fFUGbCkM-DU": {
+      "video_id": "fFUGbCkM-DU",
+      "title": "Clear Accountability for Frontier AI Deployment",
+      "duration_s": 1240,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "Clear Accountability is Key to Overcoming the Frontier AI Deployment Barrier\n\n🎙️ Vinh Nguyen, Senior Fellow for Artificial Intelligence at Council on Foreign Relations\n🧭 Session: Keynote\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nShore Up the Foundation First for an Enduring Advantage\n\nWe cannot secure what we cannot see, attribute, and contain. As frontier agentic AI systems gain access to sensitive information and act on people's behalf, the organizations deploying them remain answerable for the outcomes—and meeting that responsibility rests on three interdependent foundations.\n\nObservability lets organizations trace an agent's actions and catch failures as they happen. Accountability ties those actions back to the people and organizations responsible, even across services. Confidentiality governs how sensitive information moves and limits its exposure.\n\nThis session gives CISOs a framework for unlocking the accountability puzzle in the C-suites and Boards—turning observability, accountability, and confidentiality into the shared language that lets leadership confidently deploy AI at scale.\n\n Join us at the next SANS AI Cybersecurity Summit:\n\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO & Live Online\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T16:03:55Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
     },
     "fPODoqvx-3s": {
       "video_id": "fPODoqvx-3s",
@@ -1240,6 +1508,27 @@
         "cyber security training"
       ],
       "details_at": "2026-08-31T15:35:35+00:00"
+    },
+    "wsmEF62aqcM": {
+      "video_id": "wsmEF62aqcM",
+      "title": "AI With No Filter: An Unscripted Ask Us Anything",
+      "duration_s": 1547,
+      "channel": "SANS Institute",
+      "label": "AI Cybersecurity Summit Fall 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs",
+      "description": "AI With No Filter: An Unscripted Ask Us Anything\n\n🎙️ Chris Cochran, Field CISO and Vice President of AI Security at SANS Institute\n🧭 Session: Q&A\n📍 Presented at SANS AI Cybersecurity Summit Fall 2026\n\nNo-holds-barred Q&A. Ask your toughest questions.\n\nEveryone's got an opinion on AI. Almost nobody says the quiet part out loud on stage. This session flips that. No slides, no talking points, no PR-approved answers, just Chris Cochran in the hot seat, taking your hardest, most uncomfortable questions live and unrehearsed.\n\nJoin us at the next SANS AI Cybersecurity Summit:\n\nSANS AI Cybersecurity Summit Spring 2027 \nSummit: Apr. 27–28 | Training: Apr. 21-26 | Denver, CO & Live Online\n🔗 https://go.sans.org/sviNcD",
+      "published_at": "2026-11-23T15:51:56Z",
+      "tags": [
+        "sans institute",
+        "information security",
+        "cyber security",
+        "cybersecurity",
+        "information security training",
+        "cybersecurity training",
+        "cyber security training"
+      ],
+      "details_at": "2026-12-31T17:08:55+00:00"
     },
     "xWDx2758SpI": {
       "video_id": "xWDx2758SpI",

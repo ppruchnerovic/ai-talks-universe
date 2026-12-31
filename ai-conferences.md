@@ -66,8 +66,8 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 
 ### OpenAI DevDay
 - Site: https://devday.openai.com/
-- YouTube: https://www.youtube.com/@OpenAI — [DevDay 2025](https://www.youtube.com/playlist?list=PLOXw6I10VTv8-mTZk0v7oy1Bxfo3D2K5o) · [2024](https://www.youtube.com/playlist?list=PLOXw6I10VTv_o0ZLpFu2IQyQOho1l-v7y) · [2023](https://www.youtube.com/playlist?list=PLOXw6I10VTv-exVCRuRjbT6bqkfO74rWz)
-- OpenAI's annual developer conference (next: Sep 29, 2026). ✅ free — keynotes + breakouts.
+- YouTube: https://www.youtube.com/@OpenAI — [DevDay 2025](https://www.youtube.com/playlist?list=PLOXw6I10VTv8-mTZk0v7oy1Bxfo3D2K5o) · [2024](https://www.youtube.com/playlist?list=PLOXw6I10VTv_o0ZLpFu2IQyQOho1l-v7y) · [2023](https://www.youtube.com/playlist?list=PLOXw6I10VTv-exVCRuRjbT6bqkfO74rWz) · [2026](https://www.youtube.com/playlist?list=PLVE0XvC14ML8)
+- OpenAI's annual developer conference. ✅ free — keynotes + breakouts.
 
 ### MCP Dev Summit (Agentic AI Foundation)
 - Site: https://events.linuxfoundation.org/mcp-dev-summit-north-america/
@@ -92,7 +92,7 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 
 ### PyTorch Conference
 - Site: https://events.linuxfoundation.org/pytorch-conference-north-america/
-- YouTube: https://www.youtube.com/@PyTorch — [PyTorch Conference 2025 (117 videos)](https://www.youtube.com/playlist?list=PL_lsbAsL_o2BUUxo6coMBFwQE31U4Eb2q)
+- YouTube: https://www.youtube.com/@PyTorch — [PyTorch Conference 2025 (117 videos)](https://www.youtube.com/playlist?list=PL_lsbAsL_o2BUUxo6coMBFwQE31U4Eb2q) · [North America 2026 (146)](https://www.youtube.com/playlist?list=PLVqjs87Mef-U) · [Europe 2026 (102)](https://www.youtube.com/playlist?list=PL_lsbAsL_o2DZbCiISSjbucDOW0QOxwBF) · [PyTorch Day Japan 2026](https://www.youtube.com/playlist?list=PLD-5heWh6kNk) · [PyTorch Day India 2026](https://www.youtube.com/playlist?list=PL_lsbAsL_o2C8ncbPwxdpKh32PpzvyANP)
 - PyTorch Foundation's annual NA + Europe conference: open-source AI engineering, vLLM, LLM infra, agents. ✅ free.
 
 ### PyData
@@ -138,6 +138,26 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 - EPFL Lausanne (Feb); Europe's largest applied-ML event, applied-research/industry mix. ✅ free.
 - Transcripts (checked 2026-12-09, plan S6): **no site route.** The site's 2026 page has only a speaker card for Marco Hutter (no talk page, no transcript); the upload `Wmn7uPLFXm8` has YouTube captions turned off and waits for the opt-in transcription route (plan S7/S8).
 
+### SGLang Summit
+- Site: https://www.lmsys.org/ (LMSYS Org, which runs SGLang)
+- YouTube: [SGLang Summit 2026 (127 videos)](https://www.youtube.com/playlist?list=PLdkEC5Mt54xs) · [NVIDIA at SGLang Summit 2026 (13 videos)](https://www.youtube.com/playlist?list=PLJWA_IjTE8z4)
+- Inference engineering around SGLang: serving, kernels, RL rollouts, large deployments. ✅ free. The two playlists overlap. No title filter, because about 35 uploads do not name the summit in their title.
+
+### ODSC AI
+- Site: https://odsc.com/
+- YouTube: https://www.youtube.com/@ODSCAI — [East 2026 (18 videos)](https://www.youtube.com/playlist?list=PLB2SCq-tZtVlJdCzPlxXxRYygCcsknSs5) · [West 2026 (8 videos)](https://www.youtube.com/playlist?list=PLdw25pE4OqZ4)
+- Open Data Science Conference: AI engineering, agents and applied ML. ⚠️ partial — a curated free subset; the complete catalog is on the paid Ai+ platform.
+
+### All Day AI (Anaconda)
+- Site: https://www.anaconda.com/
+- YouTube: [All Day AI 2026: Building With AI Agents (13 videos)](https://www.youtube.com/playlist?list=PLHEQa6gD7cxw)
+- Anaconda's one-day event on building with AI agents. ✅ free.
+
+### The Pragmatic Summit
+- Site: https://www.pragmaticsummit.com/
+- YouTube: [The Pragmatic Summit 2026 (14 videos)](https://www.youtube.com/playlist?list=PLzwJJv8h-icjtYA5oHmc7g6qU1t4OqDqb)
+- The Pragmatic Engineer's summit on how AI changes software engineering. ✅ free. Playlist only: the rest of the channel is the podcast.
+
 ## General software conferences with strong AI tracks
 
 ### GOTO Conferences
@@ -165,7 +185,7 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 
 ### KubeCon + CloudNativeCon (AI day / AI inference & agentic tracks)
 - Site: https://www.cncf.io/kubecon-cloudnativecon-events/
-- YouTube: https://www.youtube.com/@cncf — [KubeCon EU 2026 (411 videos)](https://www.youtube.com/playlist?list=PLj6h78yzYM2MXCOWSN9CqqID6OOvF7wxL) · [Cloud Native AI + Kubeflow Day 2026](https://www.youtube.com/playlist?list=PLj6h78yzYM2PnalRBhPCbxEm_rup1b3X0)
+- YouTube: https://www.youtube.com/@cncf — [KubeCon EU 2026 (411 videos)](https://www.youtube.com/playlist?list=PLj6h78yzYM2MXCOWSN9CqqID6OOvF7wxL) · [Cloud Native AI + Kubeflow Day 2026](https://www.youtube.com/playlist?list=PLj6h78yzYM2PnalRBhPCbxEm_rup1b3X0) · [KubeCon NA 2026 (389 videos)](https://www.youtube.com/playlist?list=PLTr_Dw92PnXU) · [NA 2026 keynotes](https://www.youtube.com/playlist?list=PLPmTb10DsaPI) · [Cloud Native AI + Inference Day 2026](https://www.youtube.com/playlist?list=PLY3atWMmCSOg) · [Agentics Day 2026](https://www.youtube.com/playlist?list=PLF-4Nd-5sEaE) · [KubeCon + PyTorch China 2026 (on @PyTorch)](https://www.youtube.com/playlist?list=PLM5uYJlqsLIw)
 - Production AI infra — GPU scheduling, inference, agentic workloads on Kubernetes. ✅ free — all keynotes + breakouts shortly after each event.
 - Agenda (2026, checked 2026-11-10): Sched, `https://{kccnceu2026,colocatedeventseu2026,kccncind2026}.sched.com/list/descriptions/` (static HTML, no JS; 606, 274 and 135 sessions; the co-located host carries Cloud Native AI + Kubeflow Day). robots.txt allows the page (it disallows `/api` and any query string) and the Sched terms have no scraping clause. Fields: title with a " - Speaker, Company" suffix, speaker links, date, track; no video link. North America 2026 is on Sessionize, `https://sessionize.com/api/v2/svi82w6c/view/All` (robots allow, terms not found); the Japan and China hosts were not found. YouTube titles are truncated prefixes of the Sched title.
 - Adapter (2026-12-09): `agenda.py kubecon` reads the EU page with the shared Sched adapter (`parse_sched`, `sched_variants`) and pairs its sessions only with the "KubeCon EU 2026" playlist. Seeded 2026-12-09 (`data/seeds/kubecon-2026.json`, plan S4): by exact title only 46 of the 152 talks from 2026 matched, since the channel cuts most titles with "..." before a short speaker list ("A Deep Dive on How To Leverage the NVIDIA GB200 for Ultra-Fast... Kevin Klues & Jan-Philip Gehrcke"); on the maintainer's answer such a title may match the start of its session's agenda title when every name after "..." is one of that session's speakers (full name or "First L") and nothing else competes (rule 10 in `specs/catalog-sync.md`, the second D3 exception). **123 of 606 sessions** match, 120 seeded (3 withheld as `would-remove-speakers`: a title fragment or another spelling of a name already guessed as a speaker); speaker gap **95 → 15 of 152**. **Why the other sessions stay unmatched:** 138 list no speaker (breaks, registration, sponsor slots) and 345 have no accepted match (`no-talk`): most have no upload in the corpus, which keeps only KubeCon's AI-scoped talks; a few were uploaded under a title the rules reject, such as the cut titles listed next (KServe, `zcdrXu1Fpy0`, by initials). **Why 15 talks still lack speakers:** 8 are Cloud Native AI + Kubeflow Day uploads, whose agenda lives on the co-located events page (`colocatedeventseu2026`), which answered 403 to the honest User-Agent on 2026-12-09 and was not read (its robots.txt allows the page, so the block is server-side). The 7 EU ones are cut titles whose names the agenda spells otherwise, so the rule rejects them: "F. Spolti & J. Lee" (initial first, not "First L"), "Eduardo Arango Gutierrez" (agenda: "Gutierez"), "Viktória Spišáková" (agenda: "Spišaková"), "Mauricio \"Salaboy\" Salatino" (a nickname), "Mangirdas Judeikis" (agenda: "MJ / Mangirdas Judeikis"), the Karmada update naming Zongqing Li, whom the agenda does not list, and the EnvoyCon theater talk by Xiaolin Lin, which no EU session title starts with. India has no playlist in the registry, and North America (Sessionize) none yet.
@@ -181,7 +201,7 @@ Verified 2026-08-30. Availability legend: **✅ free** = full talks openly on Yo
 
 ### GitHub Universe
 - Site: https://githubuniverse.com/
-- YouTube: https://www.youtube.com/@GitHub — [Universe 2025](https://www.youtube.com/playlist?list=PL0lo9MOBetEFKNlPHNouEmVeYeyoyGTXC) · [Universe 2024](https://www.youtube.com/playlist?list=PL0lo9MOBetEF_de7yKAWpnMkTsKH6aJ4P)
+- YouTube: https://www.youtube.com/@GitHub — [Universe 2025](https://www.youtube.com/playlist?list=PL0lo9MOBetEFKNlPHNouEmVeYeyoyGTXC) · [Universe 2024](https://www.youtube.com/playlist?list=PL0lo9MOBetEF_de7yKAWpnMkTsKH6aJ4P) · [Universe 2026](https://www.youtube.com/playlist?list=PLENrlACZ7mnU)
 - The key event for AI-assisted development (Copilot, agentic coding). ⚠️ partial — keynotes + curated sessions on YouTube; full breakout catalog via the (free) registration portal.
 
 ## Security conferences
@@ -213,9 +233,14 @@ also most of what these three have — 36 of DEF CON AI Village's 37 talks are
 - Agenda (2026, checked 2026-11-10): only one 2026 event publishes sessions with speakers, the RSAC summit of 25 Mar 2026: `https://genai.owasp.org/wp-json/wp/v2/event/52500` (WordPress tables in `content.rendered`, no JS, 16 sessions; title, free-text speakers, time; no video link). robots.txt allows it and the content is CC BY-SA 4.0. The other 2026 events have no agenda yet, and the "Agentic AI Security Summit, Europe" videos uploaded in January 2026 come from the December 2025 summit, whose pages list themes only — an exact-title adapter would add next to nothing here.
 - No agenda adapter (plan S5, 2026-12-09): 39 of the 56 uploads of 2026 without speakers came in January 2026 and are recordings of 2025 events (the "Agentic AI Security Summit, Europe" of December 2025, whose pages list themes only; 2025 RSAC workshops; sponsor talks; community meetings of 2025); the 17 uploaded later are webinars and community calls. The only 2026 agenda with speakers is the 16-session RSAC summit of 25 March 2026, so an exact-title adapter would add next to nothing (S2's research).
 
+### [un]prompted
+- Site: https://unpromptedcon.org/
+- YouTube: https://www.youtube.com/channel/UC5GCrYGsm7EHQzQZj65A-5w — [\[un\]prompted 2026 (64 videos)](https://www.youtube.com/playlist?list=PLjmt1tu85IhAiVPugOjP-7Cy0Oemi3m7z) · [\[un\]prompted 2, 2026 (109 videos)](https://www.youtube.com/playlist?list=PLOOUSChNv64A) · [\[un\]prompted.au 2026 (21 videos)](https://www.youtube.com/playlist?list=PLUzBOI6NtKi4)
+- AI security practitioners: finding bugs with agents, attacking and defending AI systems. ✅ free. Registered per edition, because the channel also carries speaker interviews ("Name @ [un]prompted"); an `exclude` rule guards against one landing in a playlist.
+
 ### SANS AI Cybersecurity Summit
 - Site: https://www.sans.org/cyber-security-summit/
-- YouTube (SANS Institute channel): [2025 playlist](https://www.youtube.com/playlist?list=PLtgaAEEmVe6Bscw43BFiPMw9G9TdTKq2F) · [2026 playlist](https://www.youtube.com/playlist?list=PLtgaAEEmVe6AWHpSUtDRQnNzJ_2tuv1Hh)
+- YouTube (SANS Institute channel): [2025 playlist](https://www.youtube.com/playlist?list=PLtgaAEEmVe6Bscw43BFiPMw9G9TdTKq2F) · [2026 playlist](https://www.youtube.com/playlist?list=PLtgaAEEmVe6AWHpSUtDRQnNzJ_2tuv1Hh) · [Fall 2026 playlist](https://www.youtube.com/playlist?list=PLYiBD-gbdyzs)
 - Annual summit on AI in cyber defense and securing AI systems. ✅ free — full talks.
 - Agenda (2026, checked 2026-11-10): no live page for the April 2026 edition (`/go/ai-cybersecurity-summit` now shows Fall 2026). Substitutes: the presentations archive https://www.sans.org/presentations?query=AI+Cybersecurity+Summit+2026 (custom Next.js; the hits are embedded in `__next_f` and come from a public Algolia index; 26 sessions with title, presenters, date) and the recap https://www.sans.org/blog/visual-summary-sans-ai-cybersecurity-summit-2026 (30 sessions including the fireside chats). No JS. robots.txt allows both but signals `ai-input=no, ai-train=no`; the terms have no scraping clause but ask for consent before storing SANS content — read that before building an adapter. No video links; titles carry prefixes ("Keynote | ", "SANS360 Lightning Talks | ") and differ from YouTube.
 - No agenda adapter (plan S5, 2026-12-09; added to the gap list by D2): the April 2026 agenda is gone, the substitutes are an Algolia-backed presentations search and a blog recap, both signalling `ai-input=no`, and SANS's terms ask for consent before its content is stored. Its titles also differ from YouTube's ("Keynote | ", "SANS360 Lightning Talks | "). Not fetched; the 28 uploads keep what their titles say.
@@ -229,7 +254,7 @@ also most of what these three have — 36 of DEF CON AI Village's 37 talks are
 
 ### OWASP Global AppSec
 - Site: https://owasp.org/events/
-- YouTube: https://www.youtube.com/@OWASPGLOBAL — e.g. [Global AppSec DC 2025](https://www.youtube.com/playlist?list=PLpr-xdpM8wG8MryXHpJ_KqCuJMplXB5-K) · [Global AppSec EU 2025](https://www.youtube.com/playlist?list=PLpr-xdpM8wG8uwnHl-vyoUiKXcUbMElDc)
+- YouTube: https://www.youtube.com/@OWASPGLOBAL — e.g. [Global AppSec DC 2025](https://www.youtube.com/playlist?list=PLpr-xdpM8wG8MryXHpJ_KqCuJMplXB5-K) · [Global AppSec EU 2025](https://www.youtube.com/playlist?list=PLpr-xdpM8wG8uwnHl-vyoUiKXcUbMElDc) · [Global AppSec Vienna 2026](https://www.youtube.com/playlist?list=PLf9hqzPirJnk)
 - Appsec conference with a growing share of LLM/AI-security talks. ✅ free (posted months after each event).
 
 ### BSides Las Vegas (Ground Truth track)
@@ -268,8 +293,9 @@ also most of what these three have — 36 of DEF CON AI Village's 37 talks are
 
 ### AWS re:Invent
 - Site: https://aws.amazon.com/events/reinvent
-- YouTube: https://www.youtube.com/@AWSEventsChannel — [re:Invent 2025 breakouts (585 videos)](https://www.youtube.com/playlist?list=PL2yQDdvlhXf9gdFFBcDPUHAJS7kkIkIet)
+- YouTube: https://www.youtube.com/@AWSEventsChannel — [re:Invent 2025 breakouts (585 videos)](https://www.youtube.com/playlist?list=PL2yQDdvlhXf9gdFFBcDPUHAJS7kkIkIet) · [2026 breakouts (583)](https://www.youtube.com/playlist?list=PLFYAJv4RPNeg) · [2026 keynotes](https://www.youtube.com/playlist?list=PLPMQlYqqfdc0) · [2026 code talks (87)](https://www.youtube.com/playlist?list=PLJ2Hpv8Pox1g) · [2026 lightning talks (266)](https://www.youtube.com/playlist?list=PLGpTcqgKj2w4)
 - Massive Bedrock/GenAI/agents breakout volume. ✅ free — best volume of the vendor giants.
+- The 2026 sources exclude partner, marketplace and sales sessions by title. Sponsored lightning talks are excluded too, because they are mostly pitches; sponsored breakouts stay, because about a third of them are strong. The separate 2026 "Sponsored Sessions" playlist is not registered: everything in it is already in the breakouts or lightning talks (checked 2026-12-31).
 
 ### Google I/O
 - Site: https://io.google/
@@ -283,7 +309,7 @@ also most of what these three have — 36 of DEF CON AI Village's 37 talks are
 
 ### NVIDIA GTC
 - Site: https://www.nvidia.com/gtc/
-- YouTube: https://www.youtube.com/@NVIDIA/videos — [GTC 2026 (32 videos)](https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT) · [GTC 2025](https://www.youtube.com/playlist?list=PL5B692fm6--tCLg1NBPpsFGsIXOGbpVUa)
+- YouTube: https://www.youtube.com/@NVIDIA/videos — [GTC 2026 (32 videos)](https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT) · [GTC 2025](https://www.youtube.com/playlist?list=PL5B692fm6--tCLg1NBPpsFGsIXOGbpVUa) · [GTC Berlin 2026](https://www.youtube.com/playlist?list=PLUiLnmpyLwq0) · [GTC 2026 on NVIDIA Developer](https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL)
 - Flagship AI/accelerated-computing conference. ⚠️ partial — keynote + ~30 curated talks on YouTube; full catalog (thousands of sessions) on [NVIDIA On-Demand](https://www.nvidia.com/en-us/on-demand/) behind free registration.
 
 ### Databricks Data + AI Summit
@@ -346,8 +372,8 @@ also most of what these three have — 36 of DEF CON AI Village's 37 talks are
 
 ### Y Combinator AI Startup School
 - Site: https://events.ycombinator.com/ai-sus
-- YouTube: https://www.youtube.com/@ycombinator — [AI Startup School](https://www.youtube.com/playlist?list=PLQ-uHSnFig5NPx4adxl97CZb8vU4numwi)
-- YC's single-track AI school for student builders — Karpathy, Ng, Fei-Fei Li, Altman, Musk, Jumper. ✅ free — full talks. Only this playlist is registered; YC's channel is mostly clips, shorts and general Startup School.
+- YouTube: https://www.youtube.com/@ycombinator — [AI Startup School](https://www.youtube.com/playlist?list=PLQ-uHSnFig5NPx4adxl97CZb8vU4numwi) · [Startup School 2026](https://www.youtube.com/playlist?list=PLEb7ftOB0yf0)
+- YC's single-track AI school for student builders — Karpathy, Ng, Fei-Fei Li, Altman, Musk, Jumper. ✅ free — full talks. Only these playlists are registered; YC's channel is mostly clips, shorts and general Startup School.
 
 ## Academic research conferences (not on YouTube)
 
@@ -362,6 +388,5 @@ Research-oriented rather than practitioner-focused; recordings are on SlidesLive
 - **HumanX** — https://www.humanx.co — ❌ gated: full recordings in attendee app / behind lead-capture form; YouTube has promos only.
 - **World Summit AI** — https://worldsummit.ai — ❌ full talks were posted through ~2023 ([2021 playlist](https://www.youtube.com/playlist?list=PL86bY2GqrAEFVhIAliVwnVhezTQkGRiVE)); 2024+ editions have only interviews/promos.
 - **Ai4** — https://ai4.io/ — ❌ YouTube channel (https://www.youtube.com/@Ai4) stale since Aug 2024; newer sessions registration-gated.
-- **ODSC** — https://odsc.com/ — ⚠️ curated free subset on https://www.youtube.com/@ODSCAI; complete catalog on the paid Ai+ platform.
 - **MLconf** — https://mlconf.com/ — ❌ appears dormant (last event Mar 2025, newest videos from 2022).
 - **AI Security Summit (Snyk)** — https://aisecuritysummit.com/ — ⚠️ videos linked individually from https://aisecuritysummit.com/videos; no single owned playlist found.

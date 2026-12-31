@@ -9,8 +9,18 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- 1,602 talks from 2026. Five new conferences: [un]prompted, SGLang Summit,
+  ODSC AI, All Day AI (Anaconda) and The Pragmatic Summit. The 2026 editions
+  of nine tracked ones: AWS re:Invent, PyTorch Conference, KubeCon (North
+  America and China), OpenAI DevDay, GitHub Universe, NVIDIA GTC, SANS AI
+  Cybersecurity Summit (fall), OWASP Global AppSec and YC Startup School.
+  1,259 of them have a transcript. 28 talks from KubeCon + PyTorch China have
+  no captions, and 315 less relevant ones were left without on purpose.
+- `refresh_report.py` lists conferences that are read only from playlists and
+  whose newest edition is over a year old, so a missing new edition is noticed.
 - 124 new talks from 2026, all with a caption track, and transcripts for the
-  41 talks from 2026 that had none (39 by paid audio transcription). Only 18
+  41 talks from 2026 that had none (39 by paid audio transcription). Among
+  the conferences tracked before, only the 18
   members-only GOTO talks are still without one.
 - `tools/test_contracts.py`: the couplings between tools and their consumers
   as checks. Every flag `SKILL.md` cites is in the tool's `--help`; the output

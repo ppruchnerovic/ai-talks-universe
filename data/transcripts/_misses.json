@@ -93,5 +93,145 @@
     "conference": "goto",
     "reason": "LookupError",
     "detail": "supadata: HTTP 403 {\"error\":\"forbidden\",\"message\":\"Forbidden\",\"details\":\"This video requires channel membership to access.\",\"documentationUrl\":\"https://docs.supadata.ai/errors/for"
+  },
+  "G1PYmb2V-QY": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "9cMvx2-AscM": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "3rouhm0g3uo": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "V-RLLEqCJq8": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "viupYS-HSUE": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "tYo0tUu32Ak": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "LlmCYVZ75u8": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "XbvA-VV0SPo": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "Ttl7sUaLw6g": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "wFDD6Hd_Wng": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "hjYDmSgocYA": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "hIVrdg54K3A": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "Jpnymp_LncY": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "mJ0JGQKILXM": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "Kr4a55tnXxQ": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "UPpr1278Bjg": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "yywoKLT1NaU": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "2Acpk5bwHYw": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "C9LkiM8gbb0": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "PL6fYnmgU98": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "0zmmPYIMe1g": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "72e1vn-MhCg": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "8oVizCQHVhM": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "amo02UL4U0c": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "dBsV0xjwXWU": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "We4IhkD0Bos": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "-Oo_ukwOJgE": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
+  },
+  "EQ3xx8JUDS0": {
+    "conference": "kubecon",
+    "reason": "LookupError",
+    "detail": "supadata: no timed transcript for this video"
   }
 }

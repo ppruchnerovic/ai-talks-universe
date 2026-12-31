@@ -7,7 +7,7 @@ rebuild, extend and test the whole thing. Design rationale and diagrams are in
 [`ARCHITECTURE.md`](ARCHITECTURE.md); the current numbers and the operational
 handoff in [`STATE.md`](STATE.md).
 
-**11,051 talks from 53 conferences, 4,670 of them with a full transcript.** The
+**12,653 talks from 58 conferences, 5,928 of them with a full transcript.** The
 curated list of which conferences and why is
 [`ai-conferences.md`](../ai-conferences.md); its machine-readable mirror, which
 the pipeline actually reads, is [`conferences.json`](../conferences.json).
@@ -128,8 +128,8 @@ passes the floor — enrichment is what resolves a year — and enumeration cach
 every year regardless, so the floor is a re-derivation away from being moved:
 `sync_catalog.py --no-min-year` rebuilds with the whole catalogue.
 
-Of 20,260 videos enumerated, 10,828 survive; with the 223 presentations that
-exist only on infoq.com the corpus is 11,051. `sync_catalog.py` prints exactly
+Of 22,623 videos enumerated, 12,430 survive; with the 223 presentations that
+exist only on infoq.com the corpus is 12,653. `sync_catalog.py` prints exactly
 what each conference dropped and why, the year floor included.
 
 ### Who gave the talk
@@ -250,7 +250,7 @@ together can ask either.
     ├── excerpt.py                 the passages of a talk that answer a question
     ├── check_registry.py          conferences.json vs ai-conferences.md
     ├── verify.py                  every offline check in order; what CI and the refresh run
-    ├── refresh_report.py          field coverage before vs after a refresh, 2026 gaps by conference
+    ├── refresh_report.py          field coverage before vs after a refresh, 2026 gaps, editions to look for
     ├── test_refresh_report.py     offline checks for the coverage table
     ├── agenda.py                  a conference agenda -> speakers in seeds/ (exact-title match)
     ├── test_agenda.py             offline checks for the agenda matcher, on fixtures/agenda/
@@ -725,9 +725,10 @@ exists. Within a priority it takes the longest talks first.
 
 It selects on year too, because on AI topics a 2023 talk is rarely worth a unit
 of an allowance that refills over hours. `--year 2026` (repeatable) or
-`--min-year 2026` keeps only those years — 4,457 of the 11,051 talks are 2026,
-of which 4,429 have a transcript, 18 have none (all goto, members-only)
-and 10 are held back from the index as ASR failures —
+`--min-year 2026` keeps only those years — 6,059 of the 12,653 talks are 2026,
+of which 5,687 have a transcript, 361 have none (315 not fetched on purpose, 28
+without captions, 18 members-only)
+and 11 are held back from the index as ASR failures —
 and a talk whose year is not known yet is left out unless
 `--include-unknown-year` says otherwise. This is a selection filter and removes
 nothing: `query.py --year` reads every year the corpus has. What the corpus
@@ -890,6 +891,10 @@ python3 refresh_report.py --tolerance 0.05
 A field may lose up to 2% of the corpus before that counts as a regression,
 which leaves room for the occasional video its uploader deleted. Past that the
 PR opens as a draft, titled so the failure is visible in the list.
+
+The report ends with *Editions that may be missing*: conferences read only from
+playlists whose newest edition is over a year old. A playlist never picks up the
+next edition, so find its playlist and register it.
 
 The same report ends with a second table that gates nothing: for each
 conference, how many of its 2026 talks have no speakers and no transcript, and
