@@ -119,7 +119,12 @@ Rules the code enforces (`fetch_supadata_generate`, `select_generate`,
 - **Failure classes:** a job `failed`, 206, a 4xx on the submission other
   than 401/402/429, a missing or empty transcript →
   `LookupError("supadata generate failed: …")`, a miss with that detail
-  (replacing the old one). 401/402 → `AccountError`, retires the route (and
+  (replacing the old one). The exception is a failed job, or a 200 without
+  content, whose error clearly names their side (`SERVICE_ERROR_RE`: internal
+  error, try again, timeout): `TransientError`, the job id is dropped, and a
+  later run may pay for the talk again. Wording nobody recognised stays a miss
+  here, unlike on the native route, because a retry is paid by the minute.
+  401/402 → `AccountError`, retires the route (and
   ends the run); 429 past the backoff → `RateLimited`; 5xx ×4, timeouts, HTML
   at 200, a truncated or undecodable body (`http.client.IncompleteRead`,
   `UnicodeDecodeError`, on the native route too), a job still running after `GEN_JOB_DEADLINE` (60 min) →

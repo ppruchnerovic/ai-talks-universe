@@ -2673,6 +2673,83 @@ def _m21_hardening():
 _sec("M21 hardening", _m21_hardening)
 
 
+print("\n-- atu-pdh: a retryable failure is never filed as a miss --")
+def _pdh():
+    talk = {"id": "pdhaaaaaaaa", "conference": "x"}
+
+    def expect(name, exc, miss):
+        try:
+            F.Miss.of(talk, exc)
+            filed = True
+        except F.NotAMiss:
+            filed = False
+        want = LookupError if miss else F.TransientError
+        check(f"pdh: {name}: {'a miss' if miss else 'retryable'}",
+              type(exc) is want and filed == miss, repr(exc))
+
+    def native(*script):
+        F._supadata_off.clear()
+        serve(list(script))
+        return _call(F.fetch_supadata, "VID", "K")[1]
+
+    for content in ({}, "", None):
+        expect(f"native 200 with content {content!r}",
+               native(("mode=native", Resp(200, {"content": content}))), False)
+    expect("native 200 with content []", native(("mode=native", Resp(200, {"content": []}))), True)
+    expect("native 206 with content None", native(("mode=native", Resp(206, {"content": None}))), True)
+
+    internal = {"error": "internal-error", "message": "Internal error", "details": "Try again"}
+    for error, miss in ((internal, False), ("something new", False), (None, False),
+                        ("no captions", True),
+                        ({"error": "transcript-unavailable", "message": "Transcript Unavailable"}, True)):
+        expect(f"native job failed, {error!r}",
+               native(("mode=native", Resp(202, {"jobId": "j"})),
+                      ("transcript/j", Resp(200, {"status": "failed", "error": error}))), miss)
+
+    # Generate is paid by the minute: only a clear service error is retryable.
+    for error, miss in ((internal, False), ("something new", True), ("no speech detected", True)):
+        _fresh()
+        _res, e, _seen = _gen_fetch([
+            ("mode=generate", Resp(202, {"jobId": "j-p"})),
+            ("transcript/j-p", Resp(200, {"status": "failed", "error": error}))])
+        expect(f"generate job failed, {error!r}", e, miss)
+        jobs = json.loads(F.GEN_JOBS.read_text()) if F.GEN_JOBS.exists() else {}
+        check(f"pdh: generate job failed, {error!r}: the job id is {'kept until saved' if miss else 'dropped'}",
+              ("VID" in jobs) == miss, jobs)
+        check(f"pdh: generate job failed, {error!r}: still counted as charged",
+              "VID" in F._generate_charged, F._generate_charged)
+    for body, miss in (({"error": "internal"}, False), (internal, False),
+                       ({"lang": "en"}, True), ({"error": "something new"}, True)):
+        _fresh()
+        _res, e, _seen = _gen_fetch([("mode=generate", Resp(200, body))])
+        expect(f"generate 200 without content, {body!r}", e, miss)
+
+    yt = "ERROR: [youtube] VID: "
+    for line, miss in (
+            (yt + "Some new extractor problem", False),
+            (yt + "Requested format is not available. Use --list-formats", False),
+            (yt + "Video unavailable. This content isn't available, try again later.", False),
+            (yt + "Video unavailable. The uploader has not made this video available in your country", False),
+            (yt + "Private video. Sign in if you've been granted access to this video", True),
+            (yt + "Video unavailable. This video has been removed by the uploader", True),
+            (yt + "Sign in to confirm your age. This video may be inappropriate for some users.", True),
+            (yt + "Join this channel to get access to members-only content like this video", True),
+            ("ERROR: this video requires channel membership", True)):
+        expect(f"yt-dlp {line!r}", ytdlp_with(line), miss)
+    expect("yt-dlp 'no subtitles' at exit 0",
+           ytdlp_with("[info] There are no subtitles for the requested languages", returncode=0), True)
+
+    saved_open = urllib.request.urlopen
+    try:
+        expect("kome hasMore",
+               kome_with(Resp(200, {"transcript": "hello", "length": "1m 0s", "hasMore": True})), False)
+        expect("kome hasMore with an empty transcript",
+               kome_with(Resp(200, {"transcript": "", "hasMore": True})), False)
+    finally:
+        urllib.request.urlopen = saved_open
+_sec("atu-pdh", _pdh)
+
+
 for _k, _v in _saved_env.items():
     if _v is None:
         os.environ.pop(_k, None)
