@@ -148,7 +148,8 @@
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLOXw6I10VTv8-mTZk0v7oy1Bxfo3D2K5o", "label": "DevDay 2025", "year": 2025},
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLOXw6I10VTv_o0ZLpFu2IQyQOho1l-v7y", "label": "DevDay 2024", "year": 2024},
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLOXw6I10VTv-exVCRuRjbT6bqkfO74rWz", "label": "DevDay 2023", "year": 2023}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLOXw6I10VTv-exVCRuRjbT6bqkfO74rWz", "label": "DevDay 2023", "year": 2023},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLVE0XvC14ML8", "label": "DevDay 2026", "year": 2026, "min_duration": 600}
       ]
     },
     {
@@ -194,7 +195,11 @@
       "priority": 2,
       "min_duration": 240,
       "sources": [
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL_lsbAsL_o2BUUxo6coMBFwQE31U4Eb2q", "label": "PyTorch Conference 2025", "year": 2025}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL_lsbAsL_o2BUUxo6coMBFwQE31U4Eb2q", "label": "PyTorch Conference 2025", "year": 2025},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLVqjs87Mef-U", "label": "PyTorch Conference NA 2026", "year": 2026, "min_duration": 600},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL_lsbAsL_o2DZbCiISSjbucDOW0QOxwBF", "label": "PyTorch Conference Europe 2026", "year": 2026, "min_duration": 600},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLD-5heWh6kNk", "label": "PyTorch Day Japan 2026", "year": 2026, "min_duration": 600},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL_lsbAsL_o2C8ncbPwxdpKh32PpzvyANP", "label": "PyTorch Day India 2026", "year": 2026, "min_duration": 600}
       ]
     },
     {
@@ -304,6 +309,64 @@
       ]
     },
     {
+      "slug": "sglang-summit",
+      "name": "SGLang Summit",
+      "category": "Practitioner AI conferences",
+      "site": "https://www.lmsys.org/",
+      "availability": "free",
+      "blurb": "LLM and multimodal inference engineering around SGLang: serving, kernels, RL rollouts, large-scale deployments.",
+      "scope": "all",
+      "priority": 2,
+      "min_duration": 600,
+      "sources": [
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLdkEC5Mt54xs", "label": "SGLang Summit 2026", "year": 2026},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLJWA_IjTE8z4", "label": "SGLang Summit 2026", "year": 2026}
+      ]
+    },
+    {
+      "slug": "odsc-ai",
+      "name": "ODSC AI",
+      "category": "Practitioner AI conferences",
+      "site": "https://odsc.com/",
+      "availability": "partial",
+      "blurb": "Open Data Science Conference: the free subset of its AI engineering and agents sessions.",
+      "scope": "all",
+      "priority": 2,
+      "min_duration": 600,
+      "sources": [
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLB2SCq-tZtVlJdCzPlxXxRYygCcsknSs5", "label": "ODSC AI East 2026", "year": 2026},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLdw25pE4OqZ4", "label": "ODSC AI West 2026", "year": 2026}
+      ]
+    },
+    {
+      "slug": "all-day-ai",
+      "name": "All Day AI (Anaconda)",
+      "category": "Practitioner AI conferences",
+      "site": "https://www.anaconda.com/",
+      "availability": "free",
+      "blurb": "Anaconda's one-day event on building with AI agents.",
+      "scope": "all",
+      "priority": 2,
+      "min_duration": 600,
+      "sources": [
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw", "label": "All Day AI 2026", "year": 2026}
+      ]
+    },
+    {
+      "slug": "pragmatic-summit",
+      "name": "The Pragmatic Summit",
+      "category": "Practitioner AI conferences",
+      "site": "https://www.pragmaticsummit.com/",
+      "availability": "free",
+      "blurb": "The Pragmatic Engineer's summit on how AI changes software engineering.",
+      "scope": "all",
+      "priority": 2,
+      "min_duration": 600,
+      "sources": [
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLzwJJv8h-icjtYA5oHmc7g6qU1t4OqDqb", "label": "Pragmatic Summit 2026", "year": 2026}
+      ]
+    },
+    {
       "slug": "goto",
       "name": "GOTO Conferences",
       "category": "General software conferences",
@@ -358,7 +421,12 @@
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLj6h78yzYM2MXCOWSN9CqqID6OOvF7wxL", "label": "KubeCon EU 2026", "year": 2026},
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLj6h78yzYM2PnalRBhPCbxEm_rup1b3X0", "label": "Cloud Native AI + Kubeflow Day 2026", "year": 2026},
-        {"type": "videos", "seed": "kubecon-2026.json", "url": "https://kccnceu2026.sched.com/list/descriptions/", "label": "KubeCon EU 2026", "year": 2026}
+        {"type": "videos", "seed": "kubecon-2026.json", "url": "https://kccnceu2026.sched.com/list/descriptions/", "label": "KubeCon EU 2026", "year": 2026},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLTr_Dw92PnXU", "label": "KubeCon NA 2026", "year": 2026, "min_duration": 600},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLPmTb10DsaPI", "label": "KubeCon NA 2026", "year": 2026, "min_duration": 600},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLY3atWMmCSOg", "label": "Cloud Native AI + Inference Day 2026", "year": 2026, "min_duration": 600},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLF-4Nd-5sEaE", "label": "Agentics Day 2026", "year": 2026, "min_duration": 600},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLM5uYJlqsLIw", "label": "KubeCon + PyTorch China 2026", "year": 2026, "min_duration": 600}
       ]
     },
     {
@@ -392,7 +460,8 @@
       "min_duration": 240,
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL0lo9MOBetEFKNlPHNouEmVeYeyoyGTXC", "label": "Universe 2025", "year": 2025},
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL0lo9MOBetEF_de7yKAWpnMkTsKH6aJ4P", "label": "Universe 2024", "year": 2024}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL0lo9MOBetEF_de7yKAWpnMkTsKH6aJ4P", "label": "Universe 2024", "year": 2024},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLENrlACZ7mnU", "label": "Universe 2026", "year": 2026, "min_duration": 600}
       ]
     },
     {
@@ -441,6 +510,23 @@
       ]
     },
     {
+      "slug": "unprompted",
+      "name": "[un]prompted",
+      "category": "Security conferences",
+      "site": "https://unpromptedcon.org/",
+      "availability": "free",
+      "blurb": "AI security practitioner conference: finding bugs with agents, attacking and defending AI systems.",
+      "scope": "all",
+      "priority": 2,
+      "min_duration": 600,
+      "exclude": "@\\s*\\[un\\]prompted",
+      "sources": [
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLjmt1tu85IhAiVPugOjP-7Cy0Oemi3m7z", "label": "[un]prompted 2026", "year": 2026},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLOOUSChNv64A", "label": "[un]prompted 2, 2026", "year": 2026},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLUzBOI6NtKi4", "label": "[un]prompted.au 2026", "year": 2026}
+      ]
+    },
+    {
       "slug": "sans-ai-summit",
       "name": "SANS AI Cybersecurity Summit",
       "category": "Security conferences",
@@ -452,7 +538,8 @@
       "min_duration": 300,
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLtgaAEEmVe6AWHpSUtDRQnNzJ_2tuv1Hh", "label": "AI Cybersecurity Summit 2026", "year": 2026},
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLtgaAEEmVe6Bscw43BFiPMw9G9TdTKq2F", "label": "AI Cybersecurity Summit 2025", "year": 2025}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLtgaAEEmVe6Bscw43BFiPMw9G9TdTKq2F", "label": "AI Cybersecurity Summit 2025", "year": 2025},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLYiBD-gbdyzs", "label": "AI Cybersecurity Summit Fall 2026", "year": 2026, "min_duration": 600}
       ]
     },
     {
@@ -481,7 +568,8 @@
       "min_duration": 600,
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLpr-xdpM8wG8MryXHpJ_KqCuJMplXB5-K", "label": "Global AppSec DC 2025", "year": 2025},
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLpr-xdpM8wG8uwnHl-vyoUiKXcUbMElDc", "label": "Global AppSec EU 2025", "year": 2025}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLpr-xdpM8wG8uwnHl-vyoUiKXcUbMElDc", "label": "Global AppSec EU 2025", "year": 2025},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLf9hqzPirJnk", "label": "Global AppSec Vienna 2026", "year": 2026, "min_duration": 600}
       ]
     },
     {
@@ -584,7 +672,11 @@
       "priority": 3,
       "min_duration": 900,
       "sources": [
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL2yQDdvlhXf9gdFFBcDPUHAJS7kkIkIet", "label": "re:Invent 2025 breakouts", "year": 2025}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL2yQDdvlhXf9gdFFBcDPUHAJS7kkIkIet", "label": "re:Invent 2025 breakouts", "year": 2025},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLFYAJv4RPNeg", "label": "re:Invent 2026 breakouts", "year": 2026, "min_duration": 600, "exclude": "Partner|Marketplace|\\bCSP\\b|Co-?Sell|\\bSMB\\b|^What'?s (new|next)|Wrap-up|Selling|Year in review|Grand Finale"},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLPMQlYqqfdc0", "label": "re:Invent 2026 keynotes", "year": 2026, "min_duration": 600, "exclude": "Partner|Marketplace|\\bCSP\\b|Co-?Sell|\\bSMB\\b|^What'?s (new|next)|Wrap-up|Selling|Year in review|Grand Finale"},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLJ2Hpv8Pox1g", "label": "re:Invent 2026 code talks", "year": 2026, "min_duration": 600, "exclude": "Partner|Marketplace|\\bCSP\\b|Co-?Sell|\\bSMB\\b|^What'?s (new|next)|Wrap-up|Selling|Year in review|Grand Finale"},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLGpTcqgKj2w4", "label": "re:Invent 2026 lightning talks", "year": 2026, "min_duration": 600, "exclude": "Partner|Marketplace|\\bCSP\\b|Co-?Sell|\\bSMB\\b|^What'?s (new|next)|Wrap-up|Selling|Year in review|Grand Finale|sponsored by"}
       ]
     },
     {
@@ -628,7 +720,9 @@
       "min_duration": 300,
       "sources": [
         {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT", "label": "GTC 2026", "year": 2026},
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL5B692fm6--tCLg1NBPpsFGsIXOGbpVUa", "label": "GTC 2025", "year": 2025}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL5B692fm6--tCLg1NBPpsFGsIXOGbpVUa", "label": "GTC 2025", "year": 2025},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLUiLnmpyLwq0", "label": "GTC Berlin 2026", "year": 2026, "min_duration": 600},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PL5B692fm6--tiaBq8Gc0ZenDDcvk_8vEL", "label": "GTC 2026", "year": 2026, "min_duration": 600}
       ]
     },
     {
@@ -800,7 +894,8 @@
       "priority": 2,
       "min_duration": 240,
       "sources": [
-        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLQ-uHSnFig5NPx4adxl97CZb8vU4numwi", "label": "AI Startup School 2025", "year": 2025}
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLQ-uHSnFig5NPx4adxl97CZb8vU4numwi", "label": "AI Startup School 2025", "year": 2025},
+        {"type": "playlist", "url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0", "label": "Startup School 2026", "year": 2026, "min_duration": 600}
       ]
     }
   ]

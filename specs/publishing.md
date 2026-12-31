@@ -224,8 +224,7 @@ aborts, and only a human merge publishes.
 - Count transcripts by exact video id, never by filename prefix: 48 ids start
   with `_` and `_misses.json` sits beside them. Two sessions have been caught.
 - `docs/STATE.md` counts drift against the tools (`check_registry.py` currently
-  prints 83 sources over 53 conferences, 54/54 documented; `docs/STATE.md` says 84
-  sources). When they disagree the tool output wins; update `docs/STATE.md`, and
+  prints 113 sources over 58 conferences, 59/59 documented). When they disagree the tool output wins; update `docs/STATE.md`, and
   say in `docs/HISTORY.md` where the number came from.
 - Finished `docs/TODO.md` lines are deleted and their write-up goes to
   `docs/HISTORY.md`; a struck-through line is how the previous state file reached

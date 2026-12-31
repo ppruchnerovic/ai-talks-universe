@@ -17,7 +17,7 @@ the catalogue layer, because there is no agenda API.
 
 | Piece | State |
 |---|---|
-| Registry (`conferences.json`) | Done. **53 conferences, 96 sources** — 84 YouTube listings, eleven `"type": "videos"` seeds and one `"type": "infoq"` source — mirrored from `ai-conferences.md`, whose 54 blocks cover them (*QCon AI* and *InfoQ Dev Summit / QCon* both feed `qcon-infoq`); `check_registry.py` passes, and its "84 sources" counts the YouTube listings only. Seven conferences added 2026-09-01, see *The seven conferences added on 2026-09-01* in `HISTORY.md`. |
+| Registry (`conferences.json`) | Done. **58 conferences, 125 sources** — 113 YouTube listings, eleven `"type": "videos"` seeds and one `"type": "infoq"` source — mirrored from `ai-conferences.md`, whose 59 blocks cover them (*QCon AI* and *InfoQ Dev Summit / QCon* both feed `qcon-infoq`); `check_registry.py` passes, and its "113 sources" counts the YouTube listings only. Seven conferences added 2026-09-01, see *The seven conferences added on 2026-09-01* in `HISTORY.md`; five more, and the 2026 editions of nine tracked ones, added 2026-12-31, see *The missing 2026 editions* there. |
 | Enumeration (`sync_catalog.py`) | **18,995 videos** cached in `data/catalog/`, **10,249 surviving YouTube talks** plus **224 InfoQ-only presentations**, **10,473 in the corpus** after the 2026-10-19 refresh. Added 466 talks, dropped none. One listing returned nothing: the Weights & Biases channel `@WeightsBiases/videos` (feeding `fully-connected-wandb`) now answers 404, so its 305 cached videos stay but nothing new arrives until the registry points at the channel's new address. See *The refresh of 2026-10-19* in `HISTORY.md`. |
 | Speakers | **6,553 of 10,731 (61%)** on 2026-12-10, after the agenda seeds of plan S2-S5 and the merge with PR #30; of the 4,137 talks from 2026, **2,957 have speakers and 1,180 do not** (`refresh_report.py`). It was 5,994 of 10,473 (57%) after the 2026-10-19 refresh. Speaker extraction rules and their history are recorded under *Review of 2026-09-02* in `HISTORY.md` and covered by `test_speakers.py`. |
 | Enrichment (`enrich.py`) | **10,082 of 10,473 talks have descriptions; 6,412 have tags; all have years and publication dates.** The 2026-10-19 refresh enriched 466 records via the Data API, none unavailable. Earlier whole-catalog enrichment is recorded under *The refresh of 2026-09-06* in `HISTORY.md`. |
@@ -299,7 +299,7 @@ OAuth *and* permission to edit the video, so third-party talks return 403.
 
 `query.py --stats` prints the talk, transcript, conference and year counts
 from the index, per year and per conference — start there. `README.md` states
-11,051 talks / 4,670 transcripts / 53 conferences / 20,260 enumerated, and how
+12,653 talks / 4,670 transcripts / 58 conferences / 22,623 enumerated, and how
 many of them are 2026 and how many of those are transcribed; this file states
 transcript, description, year, tag and speaker coverage, the per-conference
 transcript split, the 2026 pending backlog, the passage count, the credits

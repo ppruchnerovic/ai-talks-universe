@@ -33,7 +33,7 @@ registry schema and talk-record semantics (see `data-model.md`), CI workflows
 (see `publishing.md`).
 
 Numbers in the code's docstrings lag: `sync_catalog.py:4` says "46
-conferences"; the registry today has 53 conferences and 96 sources (84
+conferences"; the registry today has 58 conferences and 125 sources (113
 YouTube listings, eleven `videos` seeds, one `infoq` source).
 
 ## Where

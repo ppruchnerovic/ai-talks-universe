@@ -1,0 +1,289 @@
+{
+  "slug": "all-day-ai",
+  "name": "All Day AI (Anaconda)",
+  "enumerated_at": "2026-12-31T17:07:12+00:00",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "count": 13
+    }
+  ],
+  "count": 13,
+  "videos": {
+    "0F4kJbqD5kQ": {
+      "video_id": "0F4kJbqD5kQ",
+      "title": "Under the Harness: The Systems Mechanics Behind AI Coding Agents | Ashish Kattamuri, Proofpoint",
+      "duration_s": 1938,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "Why do coding-agent sessions degrade, and when should you compact, clear or spin off a sub-agent? Ashish Kattamuri explains the mechanics instead of the rules of thumb: the model starts from zero on every call, the harness re-sends the whole conversation, the context window is already partly full before you type, output tokens cost more than input, and recall drops for material in the middle of a long context. The model only emits text; the harness owns the loop.\n\nSpeaker: Ashish Kattamuri, Staff Software Engineer, Proofpoint\nLinkedIn: https://www.linkedin.com/in/ashishkattamuri\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:45Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "0x9-5g5l40w": {
+      "video_id": "0x9-5g5l40w",
+      "title": "Building AI with AI: What Are the Limits? | Viktoriia Voloshyna | All Day AI 2026",
+      "duration_s": 1703,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "A live demo of where agentic AI work breaks: at the data layer. Viktoriia Voloshyna has Claude Code train a sentiment classifier on correctly labeled movie reviews with a hidden genre skew. The agent reports about 93% accuracy; on a larger ground-truth set the real figure is about 68%, because it learned to tell drama from horror. Tests pass, a leakage check passes, and an improvement loop makes it worse. What's missing is the question a human would ask: is this data biased?\n\nSpeaker: Viktoriia Voloshyna, Lead AI Engineer, Navierre\nLinkedIn: https://www.linkedin.com/in/viktoriia-voloshyna-phd/\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:44Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "1VFDr0BQZug": {
+      "video_id": "1VFDr0BQZug",
+      "title": "AI-Driven SDLC Documentation for Regulated Industries | Max Artomenko | All Day AI 2026",
+      "duration_s": 1683,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "In regulated software such as medical devices and biotech, requirements, traceability and verification records live in quality and ALM tools far from the code, out of reach for coding agents. Max Artomenko shows a \"docs as code\" approach: sync requirements from tools like Jira and Jama into Markdown in the repository, point the coding agent at them through AGENTS.md, and let AI check whether the code actually satisfies each requirement, with results exported back for the quality record.\n\nSpeaker: Max Artomenko, Staff Software Engineer, Illumina\nLinkedIn: https://www.linkedin.com/in/maksym-artomenko\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:44Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "1vk2_H4_8qA": {
+      "video_id": "1vk2_H4_8qA",
+      "title": "Kite Flying and Plate Spinning: Orchestrating Longer-Running, More Independent Agents | Chris Lucian",
+      "duration_s": 1730,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "Agents can run for hours, but not by burning tokens for hours. Chris Lucian keeps agents \"aloft\" with layers of deterministic feedback (unit tests, coverage, mutation testing, linting, static analysis) so they correct themselves while nobody watches, and has them write the skills they wish they'd had before the task and review their own instructions afterward. His rule of thumb: under about 20 minutes of agent runtime you pay a context-switch cost; past it, you can go do something else.\n\nSpeaker: Chris Lucian, Director of Global Software Development, Hunter Industries\nLinkedIn: https://www.linkedin.com/in/chris-lucian/\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:44Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "77NX9eOsb1s": {
+      "video_id": "77NX9eOsb1s",
+      "title": "Orchestrating Chaos, or How I Learned to Love My Agentic Team | Daniel Scheufler | All Day AI 2026",
+      "duration_s": 1781,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "Daniel Scheufler ran a parallel team of coding agents (front end, back end, design, security review) and went into a meeting. He came back to a pile of \"agent needs your input\" pings, and every review had slid into \"looks good to me.\" His fix borrows from old engineering practice: define done, define the test, and make the agent pass it before it moves on, with tests written by a separate agent on a different model from the one writing the code.\n\nSpeaker: Daniel Scheufler, Principal Consultant, Improving\nLinkedIn: https://www.linkedin.com/in/danielscheufler/\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:44Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "I8DeBNh7J2U": {
+      "video_id": "I8DeBNh7J2U",
+      "title": "Why Software Factories Fail: Lessons from Trying to Make Agents Write 100% of Our Code | Alpic",
+      "duration_s": 1688,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "Nikolay Rodionov spent six months trying to make agents write all of Alpic's code. The fully autonomous version failed. What survived is a human-gated pipeline with agents at specific steps: specs detailed enough for one-shot implementation, human code review and ownership, faster quality gates, and scheduled agent routines capped at five pull requests per run. His lessons, including why product agents didn't work and where the extra load really lands.\n\nSpeaker: Nikolay Rodionov, Co-founder and COO, Alpic\nLinkedIn: https://www.linkedin.com/in/nikolayrodionov/\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:44Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "JCLI7LBoAFg": {
+      "video_id": "JCLI7LBoAFg",
+      "title": "No Time to Think: Building with System One Models | Lenin Alevski Huerta Arias | All Day AI 2026",
+      "duration_s": 1808,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "Coding agents send every message to one expensive model, even when the decision is a label, a score or a yes or no. Lenin Alevski Huerta Arias makes the case for \"system one\" models: small, fast, single-pass models that take a message, state and schema and return a constrained answer. Placed beside the large model, they can triage prompt injection, classify a shell command as dangerous before it runs, route work, or decide when to compact a session. They don't replace the LLM, and their thresholds need tuning.\n\nSpeaker: Lenin Alevski Huerta Arias, Security Engineer, Google\nLinkedIn: https://www.linkedin.com/in/alevsk/\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:44Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "YsH7unHAZPU": {
+      "video_id": "YsH7unHAZPU",
+      "title": "Can AI Build Your Next API Integration? | Shon Urbas | All Day AI 2026",
+      "duration_s": 1780,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "Can AI build your next API integration? Shon Urbas, who has been asking that question for over two years, says yes: agents now write integrations well. But they can't own them. He makes the case for using agents at build time to generate code you can audit, not in the hot path of every integration run, and explains why faster coding doesn't mean faster shipping when discovery, access, review and validation are still the bottlenecks.\n\nSpeaker: Shon Urbas, Co-Founder & CTO, Pandium\nLinkedIn: https://www.linkedin.com/in/shon-urbas/\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:50Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "a6t1PbZb3Pg": {
+      "video_id": "a6t1PbZb3Pg",
+      "title": "One of These Tokens Is Not Like the Other | Chris Clark | All Day AI 2026",
+      "duration_s": 1874,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "What does OpenRouter's usage data say about how AI is really being used? Chris Clark, its co-founder, shares the numbers: agentic workloads dominate, open-weight models carry about 64% of tokens but 28% of spending, and the blended price per million tokens fell about 80% in a year, mostly because of prompt caching rather than cheaper models. His cheapest saving: stop pinning older agents to an expensive model they don't need.\n\nSpeaker: Chris Clark, Co-founder & COO, OpenRouter\nLinkedIn: https://www.linkedin.com/in/chriswclark\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nRead \"Who Really Decides Which AI Model Your Team Uses?\": https://blog.kilo.ai/p/who-really-decides-which-ai-model\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:50Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "bXhbOF3qgqg": {
+      "video_id": "bXhbOF3qgqg",
+      "title": "Deterministic Architecture Around a Probabilistic LLM | Mradul Shrivastava | All Day AI 2026",
+      "duration_s": 1637,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "You can't make an LLM deterministic, but in a regulated environment you can make everything around it deterministic. Mradul Shrivastava's rule: the LLM drafts and everything else gets checked. He walks through a software delivery pipeline where acceptance criteria are written with exact numbers and locked before any code exists, prompts and model versions are pinned and change only by reviewed pull request, compilers, linters, scanners and tests are the judge, and every run leaves an audit trail.\n\nSpeaker: Mradul Shrivastava, Sr Specialist Software Engineer, NASDAQ\nLinkedIn: https://www.linkedin.com/in/shrivastavamradul\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:50Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "hN4Lbz8qA7E": {
+      "video_id": "hN4Lbz8qA7E",
+      "title": "Your Copilot Never Attended Design Review: Stopping AI Architecture Drift Before Merge | Capital One",
+      "duration_s": 1672,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "AI assistants write clean, well-typed code that passes build, tests and lint, and still breaks the system, because the design decisions lived in a meeting the assistant never attended. Parthiban Rajasekaran walks through the drift patterns that pass review one PR at a time (layer violations, parallel abstractions, bypassed standards, inconsistent failure handling) and a fix that needs no budget: a one-page architectural intent file in the repo, invariants encoded as checks that fail the build, and one question added to the PR template.\n\nSpeaker: Parthiban Rajasekaran, Principal Dev Engineer, Capital One\nLinkedIn: https://www.linkedin.com/in/parthiban-rajasekaran\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:50Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "rleyzRsqK28": {
+      "video_id": "rleyzRsqK28",
+      "title": "From Code to Context: How AI Is Changing Software Development | Madeline Webster | All Day AI 2026",
+      "duration_s": 1664,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "A developer's craft was never typing code; it was solving problems. Madeline Webster, who has barely opened an IDE in six months, describes how the job shifts from writing code to orchestrating agents, and shares five practices from her teams at Clio: rethink old processes, plan first, give agents context safely, build skills, and parallelize. Including the night she pointed agents at a pre-release bug list with draft-only PRs and blocked product questions.\n\nSpeaker: Madeline Webster, Software Development Manager, Clio\nLinkedIn: https://www.linkedin.com/in/madelinevdp\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:51Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    },
+    "rzy7KClNPj4": {
+      "video_id": "rzy7KClNPj4",
+      "title": "Stop Merging Slop Code: Review Gates for Coding Agents at Scale | Sachin Hiriyanna | All Day AI 2026",
+      "duration_s": 1740,
+      "channel": "Anaconda, Inc.",
+      "label": "All Day AI 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLHEQa6gD7cxw",
+      "description": "Coding agents now open pull requests faster than anyone can read them. Reading every line makes you the bottleneck; trusting the green check ships slop. Sachin Hiriyanna shows the middle path he uses: read what can hurt, let the agent read the rest, open a file only when a question earns it, and approve on purpose. In practice that is a short checklist of what can hurt, files sorted by risk, and three review sub-agents (checklist, product requirements, design) whose questions all pass through him before they reach the author.\n\nSpeaker: Sachin Hiriyanna, Staff Software Engineer, Navan\nLinkedIn: https://www.linkedin.com/in/hsachin\n\nRecorded live at All Day AI 2026 (October 22, 2026), a free, virtual conference.\nRead \"Five Things Developers at All Day AI Agreed About Coding Agents\": https://blog.kilo.ai/p/five-things-developers-at-all-day\nMore from All Day AI: https://www.alldayai.com",
+      "published_at": "2026-11-24T17:41:54Z",
+      "tags": [
+        "anaconda",
+        "conda",
+        "continuum",
+        "analytics",
+        "continuum analytics",
+        "python",
+        "open source"
+      ],
+      "details_at": "2026-12-31T17:08:53+00:00"
+    }
+  }
+}

@@ -9,6 +9,12 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- 1,602 talks from 2026. Five new conferences: [un]prompted, SGLang Summit,
+  ODSC AI, All Day AI (Anaconda) and The Pragmatic Summit. The 2026 editions
+  of nine tracked ones: AWS re:Invent, PyTorch Conference, KubeCon (North
+  America and China), OpenAI DevDay, GitHub Universe, NVIDIA GTC, SANS AI
+  Cybersecurity Summit (fall), OWASP Global AppSec and YC Startup School.
+  Their transcripts are not fetched yet.
 - 124 new talks from 2026, all with a caption track, and transcripts for the
   41 talks from 2026 that had none (39 by paid audio transcription). Only 18
   members-only GOTO talks are still without one.

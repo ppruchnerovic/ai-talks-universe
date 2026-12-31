@@ -1,16 +1,22 @@
 {
   "slug": "yc-ai-startup-school",
   "name": "Y Combinator AI Startup School",
-  "enumerated_at": "2026-12-31T13:31:45+00:00",
+  "enumerated_at": "2026-12-31T17:08:15+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/playlist?list=PLQ-uHSnFig5NPx4adxl97CZb8vU4numwi",
       "label": "AI Startup School 2025",
       "year": 2025,
       "count": 17
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "count": 15
     }
   ],
-  "count": 17,
+  "count": 32,
   "videos": {
     "-7Qz7tSTfUU": {
       "video_id": "-7Qz7tSTfUU",
@@ -76,6 +82,22 @@
       ],
       "details_at": "2026-09-01T10:17:20+00:00"
     },
+    "5d6y3poKwK4": {
+      "video_id": "5d6y3poKwK4",
+      "title": "Patrick Collison: Is AI Breaking the Lean Startup Playbook?",
+      "duration_s": 1860,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "In 2009, Patrick and John Collison went to Startup School in Berkeley, got sushi in Potrero Hill afterward, and decided on the walk home to start Stripe. The reasoning, as Patrick remembers it, was that “we might as well because it probably won't be that hard.” \n\nIt took two years to launch. \n\nSeventeen years later, at Startup School 2026, he talks with YC's Harj Taggar about dropping out of MIT twice, why founders should ask what happens if they succeed, and what Stripe's own data says about the best time to start a company.\n\nTranscript: https://www.ycrootaccess.com/p/patrick-collison-what-if-you-succeed\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n00:07 — What Should You Still Learn in the Age of AI?\n02:01 — Knowledge Still Matters\n05:12 — Should You Drop Out of College?\n09:58 — Why Stripe Worked\n12:10 — Building Stripe Before Launching\n17:20 — Is the Lean Startup Still the Right Playbook?\n19:07 — The Hidden Reward of Building Stripe\n22:36 — Will AI Kill Your Startup?\n25:17 — Why It's Never Been a Better Time to Start a Company\n29:23 — What Stripe's Data Says About the AI Economy\n30:45 — Build Something People Truly Need",
+      "published_at": "2026-07-31T17:29:06Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
     "AUUZuzVHKdo": {
       "video_id": "AUUZuzVHKdo",
       "title": "Satya Nadella: Microsoft's AI Bets, Hyperscaling, Quantum Computing Breakthroughs",
@@ -92,6 +114,22 @@
       ],
       "details_at": "2026-09-01T10:17:20+00:00"
     },
+    "CxXgV54KzpQ": {
+      "video_id": "CxXgV54KzpQ",
+      "title": "Jeff Dean: The 1% Rule for Building in AI",
+      "duration_s": 3427,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "In 2001, Jeff Dean and Sanjay Ghemawat did the math and realized Google’s entire search index would fit in RAM — then shipped it in a few days, and search got fast. In 2013, another napkin calculation showed that three minutes of daily speech recognition per user would require doubling Google’s server fleet. That one became the TPU. \n\nAt Startup School 2026, Google’s Chief Scientist talks with YC’s Diana Hu through the thought experiments behind both, why inference hardware is the next specialization, and where two or three people in a room can still win.\n\nTranscript: https://www.ycrootaccess.com/p/jeff-dean-the-1-rule-for-building\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n00:07 — Are AI Models Already Junior Engineers?\n01:44 — AI Systems That Improve Themselves\n02:40 — The Google Search Breakthrough That Changed Everything\n04:38 — AI Agents Will Run for Weeks\n05:58 — The Napkin Math That Led to TPUs\n09:20 — How to Find Breakthrough Ideas\n10:25 — The AI Engineer’s New Mental Model\n12:33 — Why AI Is Really an Energy Problem\n16:11 — Context Engineering Is the Next Frontier\n19:46 — The Skill That Made AI Better at Optimization\n22:13 — Why Long-Running Agents Fail\n25:21 — Where Startups Can Still Beat Google\n31:19 — How to Become an AI-Native Founder\n36:36 — Question Your Biggest Assumptions\n42:08 — AI That Builds Better AI\n50:02 — Build Something That Truly Matters",
+      "published_at": "2026-07-30T21:03:53Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
     "DJjZzzPANBY": {
       "video_id": "DJjZzzPANBY",
       "title": "Ask These Questions Before Starting An AI Startup",
@@ -107,6 +145,38 @@
         "Y Combinator"
       ],
       "details_at": "2026-09-01T10:17:20+00:00"
+    },
+    "Gp4zrV3-6N8": {
+      "video_id": "Gp4zrV3-6N8",
+      "title": "Waymo Co-CEO Dmitri Dolgov: The Demo Is Only 1% Of The Work",
+      "duration_s": 2964,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "Waymo’s first autonomous demo took eighteen months. The product took fifteen years. Today, the Waymo Driver runs 500,000 trips a week — four million fully autonomous miles across fifteen cities, with 17 times fewer serious-injury crashes than human drivers.\n\nAt Startup School 2026, Waymo co-CEO Dmitri Dolgov shares the seven lessons behind that journey, from bridging the gap between a demo and a real product to building systems that can safely operate in the physical world.\n\nTranscript: https://www.ycrootaccess.com/p/dmitri-dolgov-seven-lessons-from\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n00:07 — Seven Lessons From Building Waymo\n02:21 — Why Physical AI Is Different\n06:52 — Lesson 1: The Gap Between a Demo and a Product\n11:34 — Why Reliability Lives on an Exponential Curve\n14:17 — Lesson 2: Pick the Right Technology Curve\n16:05 — Why Waymo Uses Cameras, LiDAR, and Radar\n21:07 — Lesson 3: Ride Every Technology Wave\n24:43 — Inside the Waymo Foundation Model\n30:09 — Lesson 4: The Bitter Lesson Still Wins\n36:41 — Lesson 5: Why Every Physical AI Company Needs a Simulator\n41:36 — Lesson 6: Build an AI Flywheel\n43:22 — Lesson 7: Evals Are Your Competitive Advantage\n46:09 — How Waymo Became 17x Safer Than Human Drivers\n47:59 — The Next Decade of AI Will Be Physical",
+      "published_at": "2026-08-03T22:42:52Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
+    "I4B37S1dyQQ": {
+      "video_id": "I4B37S1dyQQ",
+      "title": "Jensen Huang: The Mindset That Built NVIDIA",
+      "duration_s": 2940,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "NVIDIA started with the wrong technology, learned the right one from three textbooks bought at Fry’s, and went on to invent most of the major breakthroughs in modern computing.\n\nAt Startup School 2026 at Chase Center, Garry Tan sits down with Founder and CEO Jensen Huang to talk about confronting reality, learning your way into new domains, and why resilience — getting through one day at a time — matters more than anything else.\n\nTranscript: https://www.ycrootaccess.com/p/jensen-huang-the-mindset-that-built\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n01:07 — NVIDIA's wrong algorithm\n03:14 — Buying textbooks to save the company\n05:29 — The real big idea\n07:06 — The Sega story\n09:37 — The $300M IPO\n10:33 — Seeing AlexNet differently\n12:44 — Reinventing the full stack\n13:30 — How to build a first-principles org\n17:01 — Build the car to fit your driving style\n19:12 — Frontier algorithms\n20:50 — Systems thinking is the new coding\n23:26 — Should you own your own AI?\n25:43 — How NVIDIA sees agents internally\n30:51 — AI and job creation\n34:21 — The ChatGPT moment for robots\n37:24 — Where physical AI shows up first\n39:18 — Why Jensen just joined X\n41:01 — What to learn that still matters\n44:32 — The mindset you should have - \"How hard can it be?\"",
+      "published_at": "2026-07-26T20:32:05Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
     },
     "LCEmiRjPEtQ": {
       "video_id": "LCEmiRjPEtQ",
@@ -172,6 +242,54 @@
       ],
       "details_at": "2026-09-01T10:17:20+00:00"
     },
+    "Xc4klGbq8v8": {
+      "video_id": "Xc4klGbq8v8",
+      "title": "Max Hodak: Average Is Not Good Enough",
+      "duration_s": 3423,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "Science is building a retinal implant that restores vision to people who have gone blind. One patient has already used it to read a 300-page novel.\n\nBuilding a company like that requires a lot more than getting the technology right. At Startup School 2026, Science CEO Max Hodak explains how the company buys things and hires people, and why those systems determine how fast it can move.\n\nHe also gets into why founders can’t delegate their judgment, and why there’s no set of five bullet points that makes a startup work.\n\nTranscript: https://open.substack.com/pub/ycrootaccess/p/max-hodak-there-are-no-blanket-rules\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 - Infrastructure at Startups\n01:02 - Science’s Retinal Implant\n02:41 - The Hidden Infrastructure of a Startup\n03:25 - How Your 17th Employee Buys Things\n06:15 - How Infrastructure Creates Speed\n07:03 - What Does an Experiment Actually Cost?\n09:27 - How the Best Startups Hire\n10:18 - Building a Rigorous Hiring Process\n13:26 - Judgment, Horsepower, and Agency\n16:17 - Rethinking Performance Reviews\n18:53 - Rate of Iteration Separates Success From Failure\n20:43 - You Can’t Delegate Your Judgment\n22:47 - Action Produces Information\n24:31 - The Operating System of a Company\n25:10 - Q&A",
+      "published_at": "2026-08-07T21:30:32Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
+    "YEvLKzsEwMw": {
+      "video_id": "YEvLKzsEwMw",
+      "title": "Susan Kare: Designing Icons & Graphics For the Original Mac",
+      "duration_s": 3105,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "Susan Kare joined Apple as an art history PhD who barely knew anything about computers. She went on to design many of the icons, typefaces, and symbols that helped make the original Macintosh feel understandable and human, defining a visual language for personal computing that still influences software today.\n\nAt Startup School 2026, Susan shares the stories behind the Happy Mac, Command key, Chicago font, and more, along with the design lessons she learned from Steve Jobs, Paul Rand, and the original Mac team: make things meaningful and memorable, embrace constraints, iterate constantly, and use just enough detail to make an idea instantly clear.\n\nTranscript: https://www.ycrootaccess.com/p/susan-kare-on-designing-the-original\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Making Things Meaningful and Memorable\n01:51 — How Susan Joined Apple\n05:01 — Designing the Original Macintosh\n06:35 — A Computer Anyone Could Use\n08:26 — Creating Chicago and the Mac Typefaces\n11:47 — MacPaint and the First Icons\n14:45 — The Story Behind the Happy Mac\n17:08 — Why Simple Icons Work Better\n18:25 — The Icons That Didn’t Work\n21:23 — Designing Symbols That Last\n22:44 — How the Command Key Got Its Symbol\n25:20 — What Ancient Symbols Can Teach Designers\n30:18 — Designing After Apple\n36:32 — Lessons From Steve Jobs, Paul Rand, and More",
+      "published_at": "2026-08-14T19:14:32Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
+    "ZIaOBAjvc38": {
+      "video_id": "ZIaOBAjvc38",
+      "title": "Sam Altman: \"Never a Better Time to Do a Startup\"",
+      "duration_s": 2341,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "In 2005, Sam Altman was a Stanford sophomore in YC’s first batch, building a startup in a little Cambridge office while Paul Graham cooked the founders dinner. \n\nTwenty years later, as co-founder & CEO of OpenAI, he closed Startup School 2026 in conversation with YC's Garry Tan — on agents, ambition, and why the ceiling for what a startup can take on has never been higher.\n\nTranscript: https://www.ycrootaccess.com/p/sam-altman-never-a-better-time-to\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n00:07 — From YC’s First Batch to Today\n03:04 — What Paul Graham Taught Sam Altman\n04:17 — Why Startups Matter More Than Ever\n06:57 — The Coming Golden Age of Ambitious Startups\n09:30 — Why Startups Win During Technology Shifts\n11:46 — Building OpenAI When Nobody Believed in AGI\n14:45 — Finding People Who Share Your Conviction\n18:05 — Help People Before You Know Why\n19:43 — Earnestness, Ambition, and Ignoring the Haters\n24:04 — The AI Safety Incident That Changed the Stakes\n26:58 — Preventing AI From Concentrating Power\n30:41 — How Fast AI Models Will Improve\n36:06 — The Best Version of an AI Future\n37:47 — “It’s All Going to Work Out”",
+      "published_at": "2026-07-28T00:48:16Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
     "_PioN-CpOP0": {
       "video_id": "_PioN-CpOP0",
       "title": "Fei-Fei Li: Spatial Intelligence is the Next Frontier in AI",
@@ -204,6 +322,22 @@
       ],
       "details_at": "2026-09-01T10:17:20+00:00"
     },
+    "byAj35QlGbs": {
+      "video_id": "byAj35QlGbs",
+      "title": "Blake Scholl: How 50 People Built a Supersonic Jet",
+      "duration_s": 3002,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "In 1969, we landed on the moon and flew Concorde. Half a century later, we could do neither.\n\nBlake Scholl founded Boom Supersonic (YC W16), the startup building America’s first supersonic airliner, to change that. At Startup School 2026, he shares how a cardboard mockup with Office Depot seats became XB-1, the first independently developed jet to break the sound barrier, and why founders have to build for both the worst day and the best day.\n\nHe also answers founder questions about teaching yourself hard things, breaking into hardware without the right resume, and finding work-life harmony while building something ambitious.\n\nTranscript: https://www.ycrootaccess.com/p/blake-scholl-the-future-was-supposed\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n00:08 — Why the Future Stopped Moving Faster\n03:14 — Why I Started Boom Supersonic\n05:57 — Building a Supersonic Jet From Scratch\n08:33 — The Worst Day and the Best Day\n10:14 — How We Changed US Law\n11:36 — How 50 People Built a Supersonic Jet\n15:05 — Designing Hardware Like Software\n17:54 — Financing a Multi-Billion-Dollar Startup\n19:30 — Great Ideas Are Hiding in Plain Sight\n24:05 — How AI Is Changing Hardware\n27:16 — Working With Regulators\n30:55 — Build Something You Love\n36:27 — How to Build Confidence\n39:35 — Learning Hard Things From First Principles\n44:17 — When Should You Start a Company?",
+      "published_at": "2026-07-28T14:00:18Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
     "cFIlta1GkiE": {
       "video_id": "cFIlta1GkiE",
       "title": "Elon Musk: Digital Superintelligence, Multiplanetary Life, How to Be Useful",
@@ -219,6 +353,38 @@
         "Y Combinator"
       ],
       "details_at": "2026-09-01T10:17:20+00:00"
+    },
+    "cRZNwgvcWUg": {
+      "video_id": "cRZNwgvcWUg",
+      "title": "Chelsea Finn: This is the State of the Art in Robotics",
+      "duration_s": 3498,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "Robots can already fold laundry, make espresso, clean kitchens, and assemble things. The harder problem is getting them to do those tasks reliably, for long periods of time, without a human babysitting them.\n\nAt Startup School 2026, Physical Intelligence cofounder Chelsea Finn explains what it takes to build general-purpose robots that work in the real world. She shares how reinforcement learning pushed robot throughput up 2x, how their systems can run autonomously for hours, and why she believes robotics is entering its GPT era: moving from specialized models toward general-purpose systems that can work across tasks, robots, and environments.\n\nTranscript: https://www.ycrootaccess.com/p/chelsea-finn-on-the-next-decade-in\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — The State of Physical Intelligence\n01:23 — What It Takes to Make Robots Useful\n05:11 — The Reliability Problem\n07:43 — Reinforcement Learning for Robotics\n09:35 — Learning From Failures\n12:43 — Training Robots to Improve Themselves\n14:21 — Can a Robot Work for 13 Hours Straight?\n17:36 — Why Robots Need Memory\n21:22 — Building a General-Purpose Robot\n25:02 — From Fine-Tuning to Out-of-the-Box Models\n27:35 — Training on All the Data\n30:20 — One Model That Beats the Specialists\n31:21 — Compositional Generalization\n37:49 — The GPT Era of Robotics\n39:49 — Q&A",
+      "published_at": "2026-08-12T15:41:58Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
+    "eRrc1pUY5oU": {
+      "video_id": "eRrc1pUY5oU",
+      "title": "Garry Tan: Own Your Intelligence",
+      "duration_s": 2528,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "The next generation of startups will be built by smaller teams than ever before.\n\nAt Startup School 2026, YC President & CEO Garry Tan explains why we're entering the era of personal AGI: AI agents that run on your own infrastructure, compound your knowledge over time, and dramatically increase your ability to build. He shares the tools and workflows he uses every day, why every founder should own their intelligence instead of renting it, and what it means to build under your own power.\n\nTranscript: https://www.ycrootaccess.com/p/garry-tan-own-your-intelligence\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n00:07 — What Founders Can Learn From Spinoza\n04:46 — Personal AGI Is Already Here\n07:57 — Why AI Makes One Person More Powerful Than Ever\n12:29 — Your Life Is a Library\n15:15 — Inside My Personal AI System\n17:06 — Markdown Is Code\n18:20 — Latent Space vs. Deterministic Code\n21:13 — Building a Company of One\n24:16 — How to Build Your Own Personal AGI\n27:58 — Why Most People Will Quit Too Soon\n29:09 — Own Your Skills Before Someone Else Does\n32:24 — Personal AGI Means Owning Your Intelligence\n35:21 — Why I Open Sourced Everything\n38:30 — A Personal AGI for One Small Boy\n40:18 — It's All Made Up. You Get to Make It Up.",
+      "published_at": "2026-08-06T18:47:45Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
     },
     "l0h3nAW13ao": {
       "video_id": "l0h3nAW13ao",
@@ -252,6 +418,22 @@
       ],
       "details_at": "2026-09-01T10:17:20+00:00"
     },
+    "o0ORPbSEgd8": {
+      "video_id": "o0ORPbSEgd8",
+      "title": "Max Junestrand: You Need The Willingness To Learn Faster Than Anyone Else",
+      "duration_s": 3580,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "Today, more than 3% of the world’s lawyers use Legora, and the company has grown from $1 million to $100 million in ARR since launching in October 2024.\n\nAt Startup School 2026, Legora co-founder and CEO Max Junestrand shares how they built one of the fastest-growing enterprise software companies in the world, from cold emailing lawyers and moving into a customer’s office to freezing sales for six months to rebuild the product. He explains why building a company is ultimately about people, how to create a culture that wants to win, and why founders have to learn to love the hustle.\n\nTranscript: https://www.ycrootaccess.com/p/max-junestrand-you-need-the-willingness\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n01:25 — What Lawyers Actually Needed\n03:15 — The Origin Story\n06:09 — Moving Into a Law Firm\n07:22 — The YC Rejection \n11:11 — San Francisco\n12:20 — 80 Investor Meetings in 10 Days\n13:26 — Freezing Sales to Fix the Product\n16:19 — The Legora Product Manifesto\n17:56 — Unlearning the Fancy Resume Hire\n20:21 — The Law of Jante Problem\n24:13 — Stockholm Onboarding as Superpower\n25:26 — What Actually Made the Company\n27:55 — Does Domain Expertise Still Matter?\n29:14 — Betting on Model Improvement\n34:09 — Building Your Own Evals\n36:29 — When Should You Start a Startup?\n41:41 — How Competitiveness Shows Up at Legora\n44:17 — What Happens When You're #1?\n45:04 — How to Become More Ambitious\n48:43 — Storytelling as the CEO Superpower\n54:00 — Zero to $100M in 18 Months",
+      "published_at": "2026-08-25T14:00:29Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
     "p8Jx4qvDoSo": {
       "video_id": "p8Jx4qvDoSo",
       "title": "Scaling and the Road to Human-Level AI | Anthropic Co-founder Jared Kaplan",
@@ -268,6 +450,38 @@
       ],
       "details_at": "2026-09-01T10:17:20+00:00"
     },
+    "qyPCVqFUyDo": {
+      "video_id": "qyPCVqFUyDo",
+      "title": "Boris Cherny: We Cut 80% of Claude Code’s Prompt",
+      "duration_s": 2152,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "Fresh off the launch of Opus 5, Claude Code creator Boris Cherny joins Diana Hu at Startup School 2026 to talk about what the newest models can do, how Claude Code came to be, and what it means to build products when the underlying capabilities keep accelerating.\n\nTranscript: https://www.ycrootaccess.com/p/boris-cherny-building-claude-code\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n00:07 — What Makes Opus 5 Different\n02:06 — Solving Prompt Injection\n03:21 — Why Claude Code Deleted 80% of Its System Prompt\n06:37 — Press Delete on Your AI Product\n07:20 — How to Rebuild Your System Prompt\n10:30 — Product Overhang and “Unhobbling” AI\n14:26 — Give Claude Harder Problems\n19:32 — Prompt Engineering Is Changing\n21:57 — The Two-Week Claude Code Prompt\n24:42 — Running Thousands of AI Agents\n30:15 — Coding Is (Almost) Solved\n32:20 — What Every CS Student Should Still Learn",
+      "published_at": "2026-07-27T17:00:30Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
+    "sJ4VJWycX9M": {
+      "video_id": "sJ4VJWycX9M",
+      "title": "Alexandr Wang: “This is a Once-in-a-Civilization Opportunity”",
+      "duration_s": 1930,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "Alexandr Wang's advice to his 18-year-old self: develop your own internal compass for how the future will unfold, and hold conviction in it against the noise. \n\nAt Startup School 2026, the Scale AI (YC S16) founder — now leading Meta's Superintelligence Labs — talks with Garry Tan about rebuilding a frontier lab from scratch, why talent density compounds, and how to spot the exponential worth betting your twenties on.\n\nTranscript: https://www.ycrootaccess.com/p/alexandr-wang-building-a-frontier\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n00:07 — How Alexandr Wang Started Scale AI\n03:25 — Pivoting to the Right Idea\n06:23 — Conviction Before Consensus\n09:06 — Why This Is the Best Time to Start a Company\n11:27 — What Personal Superintelligence Looks Like\n13:10 — Building a Frontier AI Lab\n16:36 — Why AI Models Need to Be Cheap\n20:01 — Vision Will Matter More Than Intelligence\n24:06 — Systems Thinking in the AI Era\n26:51 — The Biggest Opportunity in AI Today\n29:25 — Advice to My 18-Year-Old Self",
+      "published_at": "2026-07-29T19:37:05Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
     "uqc_vt95GJg": {
       "video_id": "uqc_vt95GJg",
       "title": "Aaron Levie: Why Startups Win In The AI Era",
@@ -283,6 +497,38 @@
         "Y Combinator"
       ],
       "details_at": "2026-09-01T10:17:20+00:00"
+    },
+    "whcfSGN6CAU": {
+      "video_id": "whcfSGN6CAU",
+      "title": "Peter Steinberger: \"Fun Is Velocity\"",
+      "duration_s": 2513,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "Last November, Peter Steinberger was annoyed that there was no good way to talk to his coding agents from his phone, so he built one himself. A few months later, OpenClaw had exploded into one of the biggest open source AI projects in the world, with nearly 3,000 contributors and a peak of 4.7 million weekly downloads.\n\nAt Startup School 2026, Peter tells the story of what happened when OpenClaw took off, what he got wrong as it grew, and how he eventually stopped using the product he had built for himself.\n\nHe shares why the best products often start with something that annoys you, why focus matters more as building gets easier, and why, in his words, “fun is velocity.”\n\nTranscript: https://www.ycrootaccess.com/p/peter-steinberger-what-happens-when\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n01:16 — How OpenClaw Started\n05:10 — Finding Product-Market Fit\n07:01 — The Night OpenClaw Went Viral\n09:50 — When the Project Exploded\n11:05 — When the Attention Almost Broke Him\n12:00 — Did You Sell Out?\n14:17 — Your Name Can’t Be Forked\n15:03 — What OpenClaw Got Wrong\n20:40 — Hype Is Like the Weather\n21:37 — When It Stopped Being Fun\n25:30 — Fun Is Velocity\n26:40 — What’s Next for OpenClaw\n28:57 — Three Lessons From Building OpenClaw\n30:08 — Q&A",
+      "published_at": "2026-08-10T20:30:26Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
+    },
+    "zLUZclThLhU": {
+      "video_id": "zLUZclThLhU",
+      "title": "Michael Kratsios: Inside the White House's AI Strategy",
+      "duration_s": 2384,
+      "channel": "Y Combinator",
+      "label": "Startup School 2026",
+      "year": 2026,
+      "source_url": "https://www.youtube.com/playlist?list=PLEb7ftOB0yf0",
+      "description": "Michael Kratsios has seen the AI boom from both sides: as COO of Scale AI and inside the White House. Today, as the director of the White House Office of Science and Technology Policy, he helps shape America’s national strategy on AI, science, and emerging technology.\n\nAt Startup School 2026, he sat down with YC's head of public policy, Luther Lowe, to talk about how Washington makes technology policy, why the White House supports open-source AI, and why little tech needs a seat at the table.\n\nTranscript: https://www.ycrootaccess.com/p/michael-kratsios-inside-the-white\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Michael Kratsios on AI Policy and Public Service\n02:38 — From Tech to the White House\n04:39 — How Technology Policy Actually Gets Made\n05:51 — The White House on Open Source AI\n08:28 — How Washington Sees AI Differently\n09:53 — Regulating a Technology That Changes Every Six Months\n11:37 — Which AI Risks Are Overblown?\n13:03 — Giving Little Tech a Seat at the Table\n17:31 — Regulation Without Creating Incumbent Moats\n18:01 — Born Free vs. Born in Captivity Technologies\n20:46 — What Working in the White House Is Actually Like\n25:56 — A New Golden Age of American Science\n31:32 — Quantum, Congress, IP, and What Comes Next\n37:54 — Why Technologists Should Consider Public Service",
+      "published_at": "2026-08-18T21:30:38Z",
+      "tags": [
+        "YC",
+        "Y Combinator"
+      ],
+      "details_at": "2026-12-31T17:08:56+00:00"
     }
   }
 }

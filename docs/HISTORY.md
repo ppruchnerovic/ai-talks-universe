@@ -2011,3 +2011,23 @@ refuses to buy that talk again. A few words repeated at chunk seams remain
 in the text (for example "But I love Python" twice in Lattner's talk): they
 are the ASR's output, now at the time they were spoken, and trimming them
 would be editing the transcript (`docs/TODO.md`).
+
+## The missing 2026 editions (2026-12-31)
+
+A conference registered by playlist never picks up its next edition, and
+nothing reported that, so nine tracked conferences lacked 2026 talks. A survey
+of 2,939 videos (scored from title, tags and description, so the scores are
+estimates) picked 1,573 to add.
+
+Registered: five new conferences, and 20 playlists for the nine tracked ones,
+all with `min_duration: 600`. The catalogue went from 11,051 to **12,653
+talks**, none dropped. All 1,573 picks are in, plus 29 more: talks at
+`scope: "all"` conferences that the survey's AI filter had left out, such as
+opening words and some GPU talks.
+
+- `[un]prompted` is read from its three per-edition playlists. They hold every
+  picked talk and none of the channel's speaker interviews.
+- re:Invent excludes partner and sales sessions by title. Sponsored lightning
+  talks are out; sponsored breakouts stay.
+- `search-meta.json` grew from 6.33 to 7.27 MiB, further over its 6 MiB
+  trigger. Not fixed here (bead atu-wsq.4).
