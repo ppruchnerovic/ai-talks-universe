@@ -9,6 +9,9 @@ session-by-session record with numbers and provenance is
 ## Unreleased
 
 ### Added
+- 124 new talks from 2026, all with a caption track, and transcripts for the
+  41 talks from 2026 that had none (39 by paid audio transcription). Only 18
+  members-only GOTO talks are still without one.
 - `tools/test_contracts.py`: the couplings between tools and their consumers
   as checks. Every flag `SKILL.md` cites is in the tool's `--help`; the output
   strings and `--json` keys it describes appear when `query.py` and

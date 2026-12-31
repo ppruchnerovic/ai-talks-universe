@@ -1,7 +1,7 @@
 {
   "slug": "wearedevelopers",
   "name": "WeAreDevelopers World Congress",
-  "enumerated_at": "2026-12-10T13:27:05+00:00",
+  "enumerated_at": "2026-12-31T13:27:01+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@_wearedevs/videos",
@@ -17,7 +17,7 @@
       "type": "videos"
     }
   ],
-  "count": 1118,
+  "count": 1119,
   "videos": {
     "-9vwGZ02aio": {
       "video_id": "-9vwGZ02aio",
@@ -31962,6 +31962,42 @@
         "source"
       ],
       "details_at": "2026-08-31T15:35:40+00:00"
+    },
+    "yKESqtBnxZc": {
+      "video_id": "yKESqtBnxZc",
+      "title": "25 Years After Agile, And Yet We're Building Waterfall Agents - Martin Hynie",
+      "duration_s": 2217,
+      "channel": "WeAreDevelopers",
+      "label": "WeAreDevelopers",
+      "year": null,
+      "source_url": "https://www.youtube.com/@_wearedevs/videos",
+      "description": "On this episode of Coffee with Developers, Engineering Consultant Martin Hynie says that 25 years after the industry turned towards agile development, we're building waterfall agents and forgetting what we knew.\n\n---\n\nWeAreDevelopers is the global platform for developers and AI professionals to grow, connect, and lead in the age of AI. Millions of professionals use our year-round platform to build skills, explore thousands of hours of expert content, find career opportunities, and engage with a community that shares knowledge at scale. Companies partner with us to reach developers authentically, strengthening their employer brand, engaging top talent, and showcasing their products to a global network. Our flagship events in Europe, North America, and India bring together the world’s leading engineers, tech leaders, and companies. Together, we are driving the innovations that define the next era of technology.\nHead to worldcongress.dev to secure 10% with the code \"wearedevs_yt\"",
+      "published_at": "2026-12-18T09:00:27Z",
+      "tags": [
+        "conference",
+        "congress",
+        "Europe",
+        "tech",
+        "technology",
+        "IT",
+        "people",
+        "code",
+        "future",
+        "coding",
+        "programming",
+        "programmer",
+        "software",
+        "engineer",
+        "developer",
+        "developing",
+        "WeAreDevs",
+        "WeAreDevelopers",
+        "wearedevelopers",
+        "wearedevs",
+        "wearedeveloperslive",
+        "tech talks"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "yNiGh6yX2IU": {
       "video_id": "yNiGh6yX2IU",

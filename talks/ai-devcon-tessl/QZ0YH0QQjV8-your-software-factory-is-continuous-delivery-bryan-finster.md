@@ -5,7 +5,7 @@ slug: your-software-factory-is-continuous-delivery-bryan-finster
 conference: ai-devcon-tessl
 conference_name: "AI DevCon (Tessl)"
 category: "Practitioner AI conferences"
-edition: "AI DevCon NYC 2026"
+edition: "Tessl"
 year: 2026
 speakers: ["Bryan Finster"]
 channel: "AI Native Dev"
@@ -23,7 +23,7 @@ transcript: true
 
 **Bryan Finster**
 
-`AI DevCon (Tessl)` · `AI DevCon NYC 2026` · `2026` · `29 min`
+`AI DevCon (Tessl)` · `Tessl` · `2026` · `29 min`
 
 [Watch the recording](https://www.youtube.com/watch?v=QZ0YH0QQjV8) · [Conference site](https://tessl.io/devcon/)
 

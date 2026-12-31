@@ -1,16 +1,16 @@
 {
   "slug": "owasp-genai",
   "name": "OWASP GenAI Security Project",
-  "enumerated_at": "2026-12-10T13:29:48+00:00",
+  "enumerated_at": "2026-12-31T13:29:41+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@GenAISecurityProject/videos",
       "label": "OWASP GenAI Security",
       "year": null,
-      "count": 171
+      "count": 174
     }
   ],
-  "count": 171,
+  "count": 174,
   "videos": {
     "-Zt-nDAKXA0": {
       "video_id": "-Zt-nDAKXA0",
@@ -544,7 +544,7 @@
     "8wS6nj3TdUE": {
       "video_id": "8wS6nj3TdUE",
       "title": "Rogue AI Agents + Insiders Without a Motive + How to Contain Them | Ep 6",
-      "duration_s": 1412,
+      "duration_s": 1413,
       "channel": "OWASP GenAI Security Project",
       "label": "OWASP GenAI Security",
       "year": null,
@@ -1048,7 +1048,7 @@
     "M8qTApkhj78": {
       "video_id": "M8qTApkhj78",
       "title": "PHP Vulnerabilities: AI Hype vs Human Experts + What Cyber Insurance Claims Show | Ep 23",
-      "duration_s": 1268,
+      "duration_s": 1269,
       "channel": "OWASP GenAI Security Project",
       "label": "OWASP GenAI Security",
       "year": null,
@@ -1240,6 +1240,45 @@
       "published_at": "2026-11-24T12:00:23Z",
       "tags": [],
       "details_at": "2026-12-10T13:33:33+00:00"
+    },
+    "Q1HFuU0JZoQ": {
+      "video_id": "Q1HFuU0JZoQ",
+      "title": "Securing Agentic Applications V2: Hooks, Kill Switches + Agent Identity | Ep 10",
+      "duration_s": 1713,
+      "channel": "OWASP GenAI Security Project",
+      "label": "OWASP GenAI Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GenAISecurityProject/videos",
+      "description": "Your AI agent can act. Can you stop it?\n\nScott Clinton talks with Tomer Elias and Vineeth Sai Narajala, co-leads of the OWASP GenAI Security Project's Securing Agentic Applications guide, about what is new in Version 2. \n\nThey cover hooks as deterministic guardrails, sandboxing, memory poisoning, circuit breakers and the kill switch, gating actions across multiple agents, coding agents, and agent identity and scoped permissions. \n\nDefenders and builders get practical controls they can apply now, plus ways to join the Agent Identity and Trust workstream.\n\nCHAPTERS\n0:00 Your AI agent can act. Can you stop it?\n0:15 Welcome and the Securing Agentic Applications V2 release\n1:49 Meet the guests\n2:50 Two years on: from V1 to V2\n4:36 What is new in V2: controlling what agents can do\n6:47 Making it actionable: capability controls and coding agents\n10:21 Hooks, sandboxing and memory poisoning\n13:03 How hooks work: pre-prompt and pre-tool examples\n15:11 Circuit breakers and the kill switch\n17:08 Evaluating hooks: rebuilding the agent trace\n18:25 The Agent Identity and Trust workstream\n20:11 Getting started: scoped permissions and agent identity\n24:12 The project's MCP server, skill packs and chatbot\n26:01 What is next: physical agents\n26:59 How to contribute: join the Slack\n\nLINKS\n\nSecuring Agentic Applications V2 (OWASP GenAI Security Project):\nhttps://genai.owasp.org/resource/securing-agentic-applications-v2/\n\nOWASP Top 10 for Agentic Applications release announcement:\nhttps://genai.owasp.org/2025/12/09/owasp-genai-security-project-releases-top-10-risks-and-mitigations-for-agentic-ai-security/\n\nMore GenAI Security Inside Track Episodes:\nhttps://www.youtube.com/playlist?list=PLDx2T6Ncn_G4\n\nCheck Out The Threat Intelligence Podcast:\nhttps://www.youtube.com/playlist?list=PL88ZTZzbZQnhr1v54-B4qId3n70Ix-NIg\n\nProduced by:\nGen AI Security Project - https://genai.owasp.org\n\nwith help from RumRunner Media - https://rumrunnermedia.com\n\nAll opinions expressed by the host and guests are theirs alone and do not necessarily reflect the opinions of the organizations with or for whom they work.\n\n#AIAgentSecurity #AgenticAI #OWASP #GenAISecurity #AISecurity #SecuringAgenticApplications #AgentIdentity #CodingAgents #CyberSecurity #AppSec",
+      "published_at": "2026-12-17T15:00:36Z",
+      "tags": [
+        "OWASP GenAI Security Project",
+        "OWASP",
+        "Securing Agentic Applications V2",
+        "agentic AI security",
+        "AI agent security",
+        "Gen AI Security Inside Track",
+        "Scott Clinton",
+        "Tomer Elias",
+        "Vineeth Sai Narajala",
+        "Agentic Security Initiative",
+        "Agent Identity and Trust",
+        "agent identity",
+        "AI agent hooks",
+        "hooks",
+        "kill switch",
+        "circuit breakers",
+        "sandboxing",
+        "memory poisoning",
+        "coding agents",
+        "multi-agent security",
+        "scoped permissions",
+        "lethal trifecta",
+        "OWASP Top 10 for Agentic Applications",
+        "MCP",
+        "AI security"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "QV6DzoEMSMQ": {
       "video_id": "QV6DzoEMSMQ",
@@ -1728,6 +1767,44 @@
       "published_at": "2024-11-27T23:05:39Z",
       "tags": [],
       "details_at": "2026-09-06T13:24:01+00:00"
+    },
+    "bJCw9Vs6rIA": {
+      "video_id": "bJCw9Vs6rIA",
+      "title": "Adversarial Prompts Are the New IOCs + Is Attribution Dead in the AI Era? | Ep 29",
+      "duration_s": 957,
+      "channel": "OWASP GenAI Security Project",
+      "label": "OWASP GenAI Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GenAISecurityProject/videos",
+      "description": "When AI agents attack, what's left to track?\n\nRecorded: December 2026\n\nRecorded at Black Hat Europe 2026 in London, podcast co-host Rachel James talks with Thomas Roccia, founder of Security Break and creator of the open source Nova project, about adversarial prompts as a new kind of indicator of compromise, what agent artifacts reveal, whether attribution is dead, and how the AI ecosystem has become part of the supply chain. Defenders will get a\npractical view of how CTI has to change.\n\nCHAPTERS\n0:00 When AI agents attack, what's left to track?\n0:55 Meet Thomas Roccia\n1:50 Why cybersecurity, and why AI?\n3:01 From GPT-2 and YARA rules to a first AI agent\n4:40 How does CTI need to change?\n6:37 Adversarial prompts as indicators of compromise\n7:09 Why IPs and domains tell you less now\n7:50 Agent artifacts: skills, configs and history\n8:54 Is attribution dead?\n10:43 Tracking agent traces, not human traces\n12:04 When natural language is the threat\n12:51 AI and supply chain attacks\n14:00 MCPs, skills and the ClawHub outbreak\n14:37 Nova and detecting adversarial prompts\n\nLINKS\nNova, open source adversarial prompt detection:\nhttps://github.com/Nova-Hunting\n\nPromptIntel, adversarial prompt threat feed:\nhttps://promptintel.securitybreak.io/\n\nOpenAI threat report on covert influence operations (May 2024):\nhttps://openai.com/index/disrupting-deceptive-uses-of-AI-by-covert-influence-operations/\n\nMalicious skills on ClawHub (The Hacker News):\nhttps://thehackernews.com/2026/02/researchers-find-341-malicious-clawhub.html\n\nMore Threat Intelligence Episodes:\nhttps://www.youtube.com/playlist?list=PL88ZTZzbZQnhr1v54-B4qId3n70Ix-NIg\n\nCheck Out The Gen AI Security Inside Track Podcast:\nhttps://www.youtube.com/playlist?list=PLDx2T6Ncn_G4\n\nProduced by:\nGen AI Security Project - https://genai.owasp.org\n\nwith help from RumRunner Media - https://rumrunnermedia.com\n\nAll opinions expressed by the host and guests are theirs alone and do not necessarily reflect the opinions of the organizations with or for whom they work.\n\n#ThreatIntelligence #AISecurity #AgenticAI #CTI #CyberSecurity #PromptInjection\n#SupplyChainSecurity #GenAI #OWASP #AIAgents",
+      "published_at": "2026-12-17T19:00:48Z",
+      "tags": [
+        "Threat Intelligence Podcast",
+        "CTI",
+        "AI security",
+        "adversarial prompts",
+        "IoPC",
+        "indicators of prompt compromise",
+        "IOC",
+        "agentic AI",
+        "AI agents",
+        "attribution",
+        "TTPs",
+        "supply chain attacks",
+        "MCP",
+        "agent skills",
+        "ClawHub",
+        "OpenClaw",
+        "Nova",
+        "PromptIntel",
+        "Security Break",
+        "Black Hat Europe",
+        "Thomas Roccia",
+        "Rachel James",
+        "OWASP",
+        "Gen AI Security Project"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "bOrP_lgCqSs": {
       "video_id": "bOrP_lgCqSs",
@@ -2703,6 +2780,44 @@
         "generative ai"
       ],
       "details_at": "2026-09-06T13:24:01+00:00"
+    },
+    "vQRqfzQOYYE": {
+      "video_id": "vQRqfzQOYYE",
+      "title": "FinBot: The Juice Shop for AI Agents + AI Bills of Materials | Ep 9",
+      "duration_s": 1473,
+      "channel": "OWASP GenAI Security Project",
+      "label": "OWASP GenAI Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@GenAISecurityProject/videos",
+      "description": "Scott Clinton and Helen Oakley discuss FinBot, the OWASP GenAI Security Project's \"Juice Shop for Agentic AI\": a deliberately vulnerable platform where you can practice attacking AI agents. Can you secure AI you've never tested?\n\nHelen, original creator of the FinBot Capture the Flag platform and co-lead of the project's AI Bill of Materials and Agentic Security initiatives, explains how players work through prompt injection, memory poisoning and multi-agent weaknesses, and how AIBOMs and Agent BOMs show what's really inside your AI systems.\n\nThe idea builds on OWASP Juice Shop, the deliberately insecure web app long used for security training. FinBot brings that hands-on approach to AI agents. Listen for what defenders can learn and how you can contribute.\n\nCHAPTERS\n0:00 Can you secure AI you've never tested?\n0:38 Welcome and meet Helen Oakley\n2:26 FinBot: the Juice Shop for AI agents\n4:30 What players learn as agent risks grow\n6:25 From finding weaknesses to mitigating them\n7:45 Google Summer of Code and project hardening\n10:50 How to contribute to FinBot or run it locally\n13:05 AIBOM: what's inside open models\n15:20 Agent BOM: what your agent is made of\n16:19 Where Agent BOM meets Agent Control Standard\n18:23 Testing ACS releases with FinBot\n19:42 Help wanted: CycloneDX and SPDX experts\n22:41 Final thoughts and thank-yous\n\nLINKS\n\nFinBot CTF, hands-on agentic AI security:\nhttps://owasp-finbot-ctf.org\n\nFinBot CTF on GitHub:\nhttps://github.com/GenAI-Security-Project/finbot-ctf\n\nOWASP Juice Shop, the web app that inspired the approach:\nhttps://owasp.org/www-project-juice-shop/\n\nAgentic AI Threats and Mitigations guide:\nhttps://genai.owasp.org/resource/agentic-ai-threats-and-mitigations\n\nOWASP Top 10 for Agentic Applications:\nhttps://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/\n\nOWASP AIBOM Generator:\nhttps://genai.owasp.org/resource/owasp-aibom-generator/\n\nAgent Control Standard (ACS):\nhttps://genai.owasp.org/resource/agent-control-standard-acs/\n\nCycloneDX:\nhttps://cyclonedx.org\n\nMore GenAI Security Inside Track Episodes:\nhttps://www.youtube.com/playlist?list=PLDx2T6Ncn_G4\n\nCheck Out The Threat Intelligence Podcast:\nhttps://www.youtube.com/playlist?list=PL88ZTZzbZQnhr1v54-B4qId3n70Ix-NIg\n\nProduced by:\nGen AI Security Project - https://genai.owasp.org\n\nwith help from RumRunner Media - https://rumrunnermedia.com\n\nAll opinions expressed by the host and guests are theirs alone and do not necessarily reflect the opinions of the organizations with or for whom they work.\n\n#AgenticAI #AISecurity #AIBOM #OWASP #FinBot #CaptureTheFlag #AIAgents #SupplyChainSecurity\n#CycloneDX #Cybersecurity",
+      "published_at": "2026-12-10T15:00:23Z",
+      "tags": [
+        "AI security",
+        "agentic AI security",
+        "AI agents",
+        "FinBot",
+        "FinBot CTF",
+        "capture the flag",
+        "prompt injection",
+        "memory poisoning",
+        "multi-agent security",
+        "AIBOM",
+        "AI bill of materials",
+        "Agent BOM",
+        "SBOM",
+        "CycloneDX",
+        "SPDX",
+        "Agent Control Standard",
+        "ACS",
+        "AI supply chain",
+        "Hugging Face",
+        "OWASP",
+        "OWASP GenAI Security Project",
+        "Gen AI Security Inside Track",
+        "Helen Oakley",
+        "Scott Clinton"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "veZ47O-x-2Y": {
       "video_id": "veZ47O-x-2Y",

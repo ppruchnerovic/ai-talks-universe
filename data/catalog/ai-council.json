@@ -1,7 +1,7 @@
 {
   "slug": "ai-council",
   "name": "AI Council (formerly Data Council)",
-  "enumerated_at": "2026-12-10T13:28:30+00:00",
+  "enumerated_at": "2026-12-31T13:28:24+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/c/DataCouncil/videos",
@@ -17,7 +17,7 @@
       "type": "videos"
     }
   ],
-  "count": 502,
+  "count": 503,
   "videos": {
     "-3U1ekNsCA0": {
       "video_id": "-3U1ekNsCA0",
@@ -6687,6 +6687,21 @@
         "organizational transformation"
       ],
       "details_at": "2026-09-01T10:17:14+00:00"
+    },
+    "axGe0xwztAg": {
+      "video_id": "axGe0xwztAg",
+      "title": "What Happens When AI Models Get 9x Smaller | Omead Pooladzandi, PrismML",
+      "duration_s": 1355,
+      "channel": "AI Council",
+      "label": "Data Council / AI Council",
+      "year": null,
+      "source_url": "https://www.youtube.com/c/DataCouncil/videos",
+      "description": "Omead Pooladzandi is co-founder and co-head of research at PrismML, the Caltech team shrinking AI models down to about one bit per weight. At launch, their largest model was smaller than most people's Spotify cache.\n\nPete Soderling and Omead get into why the biggest models may be the easiest to compress, when to shrink an off-the-shelf model instead of training your own, how to check whether a \"2-bit\" model is really 2 bits, and what ternary (1.58-bit) weights are.\n\n00:00 \"Your Spotify cache is bigger than our largest AI model\"\n01:08 What a 1-bit model is, and the moment it worked\n03:19 Has anyone done this before?\n03:53 What PrismML does\n04:55 Putting the smartest model on any hardware\n05:59 Compress a big model or train a small one?\n08:33 Why bigger models are easier to compress\n10:40 Do 1-bit models break the scaling laws?\n11:25 Does it work for every kind of model?\n12:41 Bringing tomorrow's intelligence to today\n15:17 How to judge quantization claims\n16:47 Ternary and the 1.58-bit math\n19:38 PrismML's newest model\n20:05 How long compression takes\n20:52 Why efficiency is the point\n\nAbout Omead Pooladzandi\n\nOmead Pooladzandi is co-founder and co-head of research at PrismML. After his PhD, he worked at Caltech with Professor Babak Hassibi on how far neural networks can be compressed. That research became PrismML's 1-bit and ternary Bonsai models.\n\nFollow PrismML \n\n- PrismML website: https://prismml.com/\n- PrismML on LinkedIn: https://www.linkedin.com/company/prismml/home/\n\nFollow Omead Pooladzandi\n\n- LinkedIn: https://www.linkedin.com/in/omead-pooladzandi-8a5051109/\n- X: https://x.com/HessianFree\n\nAbout Pete Soderling\nPete Soderling is the founder of AI Council and Zero Prime, the early-stage firm behind it. A software engineer turned four-time founder, he started a data engineering meetup in 2013 that became the first data engineering conference and grew into AI Council. He invests in technical founders at pre-seed.\n\nFollow Pete Soderling\n- X: https://x.com/petesoder\n- LI: https://www.linkedin.com/in/petesoder/\n\nAbout Zero Prime\nZero Prime is the show from the team behind AI Council, the technical conference for people building AI systems. Subscribe so you don't miss an episode.\n\nFollow Zero Prime\n- X: https://x.com/ZeroPrimeVC\n- LI: https://www.linkedin.com/company/zero-prime-vc/home/\n\n\n👉 Sign up for our \"No BS\" Newsletter to get the latest technical data & AI content: https://aicouncil.com/newsletter\n\nABOUT AI COUNCIL:\nAI Council brings together the brightest minds in data to share industry knowledge, technical architectures and best practices in building cutting edge data & AI systems and tools.\n\nFIND US:\nWebsite: https://aicouncil.com/\nLinkedIn: https://www.linkedin.com/company/aicouncilconf/\nX: https://x.com/aicouncilconf",
+      "published_at": "2026-12-17T15:35:44Z",
+      "tags": [
+        "AI"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "b0jH7nrbbQg": {
       "video_id": "b0jH7nrbbQg",

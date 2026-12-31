@@ -1,7 +1,7 @@
 {
   "slug": "fully-connected-wandb",
   "name": "Fully Connected (Weights & Biases)",
-  "enumerated_at": "2026-12-10T13:28:38+00:00",
+  "enumerated_at": "2026-12-31T13:28:32+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@CoreWeave/videos",
@@ -16,7 +16,7 @@
       "count": 17
     }
   ],
-  "count": 501,
+  "count": 505,
   "videos": {
     "-7QfVraLHw4": {
       "video_id": "-7QfVraLHw4",
@@ -1578,6 +1578,15 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:49+00:00"
     },
+    "G5lvmGlSbnc": {
+      "video_id": "G5lvmGlSbnc",
+      "title": "CoreWeave Inference: Your path to production",
+      "duration_s": 149,
+      "channel": "Weights & Biases",
+      "label": "Weights & Biases",
+      "year": null,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos"
+    },
     "GBYlTufqUm0": {
       "video_id": "GBYlTufqUm0",
       "title": "Soumith Chintala of Meta: Why I Keep Choosing W&B",
@@ -2151,6 +2160,15 @@
       "year": null,
       "source_url": "https://www.youtube.com/@CoreWeave/videos"
     },
+    "M1Ug8Gjfr3k": {
+      "video_id": "M1Ug8Gjfr3k",
+      "title": "CoreWeave: Built for Human Discovery",
+      "duration_s": 41,
+      "channel": "Weights & Biases",
+      "label": "Weights & Biases",
+      "year": null,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos"
+    },
     "M4eonrK4Cqw": {
       "video_id": "M4eonrK4Cqw",
       "title": "Weights & Biases thanks you for reaching 40K subscribers!",
@@ -2354,6 +2372,15 @@
       "published_at": "2023-12-06T17:00:20Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:49+00:00"
+    },
+    "P7isYnF-_U0": {
+      "video_id": "P7isYnF-_U0",
+      "title": "How Cline Scales Open-Choice Coding Agents with CoreWeave",
+      "duration_s": 124,
+      "channel": "Weights & Biases",
+      "label": "Weights & Biases",
+      "year": null,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos"
     },
     "P9d7YBYhbtI": {
       "video_id": "P9d7YBYhbtI",
@@ -4544,7 +4571,7 @@
     "jzVIb-9WvdY": {
       "video_id": "jzVIb-9WvdY",
       "title": "CoreWeave Serverless Inference: Start building in CoreWeave Forge",
-      "duration_s": 84,
+      "duration_s": 85,
       "channel": "Weights & Biases",
       "label": "Weights & Biases",
       "year": null,
@@ -5408,6 +5435,15 @@
       "published_at": "2025-08-04T18:31:16Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:50+00:00"
+    },
+    "uz2WtnrDw6o": {
+      "video_id": "uz2WtnrDw6o",
+      "title": "Serve Open Models with Serverless Inference in CoreWeave Forge",
+      "duration_s": 581,
+      "channel": "Weights & Biases",
+      "label": "Weights & Biases",
+      "year": null,
+      "source_url": "https://www.youtube.com/@CoreWeave/videos"
     },
     "v3LOzZHPcFc": {
       "video_id": "v3LOzZHPcFc",

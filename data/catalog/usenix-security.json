@@ -1,7 +1,7 @@
 {
   "slug": "usenix-security",
   "name": "USENIX Security Symposium",
-  "enumerated_at": "2026-12-10T13:30:27+00:00",
+  "enumerated_at": "2026-12-31T13:30:23+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@UsenixOrg/videos",
@@ -10,7 +10,7 @@
       "count": 800
     }
   ],
-  "count": 1095,
+  "count": 1099,
   "videos": {
     "-BS22X93nyg": {
       "video_id": "-BS22X93nyg",
@@ -3700,6 +3700,15 @@
       ],
       "details_at": "2026-08-31T15:36:00+00:00"
     },
+    "Bnfjd2NOkuQ": {
+      "video_id": "Bnfjd2NOkuQ",
+      "title": "USENIX Security '26 - Remise: Authorized Anonymous Communication Systems",
+      "duration_s": 1241,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos"
+    },
     "BvkTCG025tI": {
       "video_id": "BvkTCG025tI",
       "title": "NSDI '26 - Wallet: Confidential Serverless Computing",
@@ -4230,6 +4239,15 @@
         "open access"
       ],
       "details_at": "2026-08-31T15:36:00+00:00"
+    },
+    "DgSFQKA5iao": {
+      "video_id": "DgSFQKA5iao",
+      "title": "USENIX Security '26 - Concretely Efficient Blind Signatures Based on VOLE-in-the-Head Proofs and th…",
+      "duration_s": 1013,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos"
     },
     "DkzXowYO52g": {
       "video_id": "DkzXowYO52g",
@@ -8194,6 +8212,15 @@
       "video_id": "SzEqq8gFBi0",
       "title": "SREcon26 Europe/Middle East/Africa - Automating AI out of a Job: Vibing SRE Learning Materials",
       "duration_s": 968,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos"
+    },
+    "T-_wquIqnyw": {
+      "video_id": "T-_wquIqnyw",
+      "title": "USENIX Security '26 - JScamd: An Automated Static Taint Analysis Framework for Detecting Cryptograp…",
+      "duration_s": 1047,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,
@@ -13821,6 +13848,15 @@
       "video_id": "nZ4U0O7FYIc",
       "title": "WOOT '26 - DisARMed: Attacking ARM TrustZone from Userspace with Memory Aliasing",
       "duration_s": 1114,
+      "channel": "USENIX",
+      "label": "USENIX Security",
+      "year": null,
+      "source_url": "https://www.youtube.com/@UsenixOrg/videos"
+    },
+    "n_5mIEIbgn8": {
+      "video_id": "n_5mIEIbgn8",
+      "title": "USENIX Security '26 - Nudge: A Private Recommendations Engine",
+      "duration_s": 963,
       "channel": "USENIX",
       "label": "USENIX Security",
       "year": null,

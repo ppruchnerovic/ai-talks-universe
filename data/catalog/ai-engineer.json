@@ -1,7 +1,7 @@
 {
   "slug": "ai-engineer",
   "name": "AI Engineer",
-  "enumerated_at": "2026-12-10T13:26:40+00:00",
+  "enumerated_at": "2026-12-31T13:26:39+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@aiDotEngineer/videos",
@@ -17,7 +17,7 @@
       "type": "videos"
     }
   ],
-  "count": 1370,
+  "count": 1385,
   "videos": {
     "-561cZmir5Q": {
       "video_id": "-561cZmir5Q",
@@ -273,6 +273,28 @@
         "AIE NYC 2026"
       ],
       "details_at": "2026-11-03T17:46:22+00:00"
+    },
+    "-ZQHi-OiED0": {
+      "video_id": "-ZQHi-OiED0",
+      "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
+      "duration_s": 3152,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "A coding agent can produce more work than its operator has the energy to review. Lucas Meijer shares practical ways to reduce that burden: cleanup prompts, reviews backed by reproducible findings, planning that puts decisions first and demonstrations prepared for human evaluation. He shows his Agents in the Cloud workflow, remote iOS testing and narrated bug reports, with an emphasis on solving the problems already slowing you down.\n\nSpeaker info:\n- https://lucasmeijer.com/\n- https://github.com/lucasmeijer\n- https://agentsinthecloud.com/\n\nTimestamps:\n0:00 - Introduction: solve the problems you have\n1:09 - Cleanup prompts and diff statistics\n4:08 - Code review with proof of real problems\n8:36 - Cognitive ergonomics and planning\n11:58 - LPlan: decisions first, details on demand\n15:59 - Have the agent prepare your evaluation\n21:14 - Optimize for the operator\n22:11 - Improve the system after a bad result\n23:41 - A design catalog for consistent UI\n25:34 - Verification and remote iOS testing\n30:52 - Land changes and clear mental bandwidth\n35:05 - Parallel work and Agents in the Cloud\n38:10 - Capture ideas without losing focus\n43:02 - End user testing and narrated bug reports\n47:03 - Questions: learning, skills and useful goals\n\n---\n\nJoin us at AI Engineer Europe, February 17–19, 2027 at ExCeL London.\nGet tickets → https://ai.engineer/europe/2027\n\nRead the transcript and browse related resources on the official AI Engineer talk page:\nhttps://ai.engineer/talks/-ZQHi-OiED0-forget-agi-youre-surrounded-by-low-hanging\n\n---",
+      "published_at": "2026-12-11T20:00:09Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
     },
     "-a2oTS9J67U": {
       "video_id": "-a2oTS9J67U",
@@ -2598,6 +2620,28 @@
       ],
       "details_at": "2026-09-26T14:31:26+00:00"
     },
+    "4P4T9fvAsmA": {
+      "video_id": "4P4T9fvAsmA",
+      "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa",
+      "duration_s": 712,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "An agent can reason well and still lack the facts a task requires. Jeffrey Pinner explains why model memory needs a search layer, then uses Exa’s ATLAS benchmark to examine complete, current answers. He contrasts human keyword searches with constrained agent queries and shows how semantic retrieval, partnered data and concise cited excerpts can improve the information available to an agent.\n\nSpeaker info:\n- https://www.linkedin.com/in/jeff-pinner/\n- https://exa.ai/blog/atlas-benchmark\n\nTimestamps:\n0:00 - Search has a new customer\n1:28 - Why model knowledge is not enough\n3:31 - ATLAS and complete answers\n5:26 - Why agents need more than keyword search\n8:00 - Semantic retrieval and extended knowledge\n9:38 - Extract answers instead of entire pages\n10:31 - Measuring agent performance with ATLAS",
+      "published_at": "2026-12-10T20:00:36Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
+    },
     "4TxOBhDRRCM": {
       "video_id": "4TxOBhDRRCM",
       "title": "OpenRAG: An open-source stack for RAG — Phil Nash",
@@ -3372,6 +3416,28 @@
         "machine learning"
       ],
       "details_at": "2026-12-10T13:33:32+00:00"
+    },
+    "5jxA7FRxFso": {
+      "video_id": "5jxA7FRxFso",
+      "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+      "duration_s": 2239,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "Chat is not always the right interface for an agent’s work. Arundeep Nagaraj and Dan Kiuna build a Kiro Crew app that turns a backlog into a board for triage, bug reproduction, fixes and review. The workshop connects a custom interface to parallel agents and a human merge decision, then shows how to package the workflow as an app that teammates can install and extend.\n\nSpeaker info:\n- https://ai.engineer/speakers/arundeep-nagaraj\n- https://github.com/nadetastic\n- https://github.com/kirodotdev-labs/sample-kiro-crew-app-workshop\n\nRecorded at AI Engineer Code Summit on November 10, 2026. The event credits and hackathon offers mentioned in this recording have ended.\n\nTimestamps:\n0:00 - Introduction and Kiro Crew overview\n2:50 - Why agent work needs more than chat\n4:57 - What goes into a Crew app\n6:07 - A software factory for issue triage\n7:50 - Backlog Factory and workshop setup\n11:17 - Getting the workshop repository\n13:40 - Installing and enabling the workshop app\n18:21 - Starting the guided labs\n19:30 - Triaging issues on the board\n20:57 - Adding a bug reproducer\n23:56 - Adding the reviewer agent\n26:46 - Reviewing diffs and parallel agent work\n29:13 - Customizing and sharing the app\n30:51 - Recap: From issue to reviewed fix\n35:05 - Resources and event announcements",
+      "published_at": "2026-12-16T14:00:25Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
     },
     "5rMc-moNVx0": {
       "video_id": "5rMc-moNVx0",
@@ -4335,6 +4401,28 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:11+00:00"
     },
+    "8DEN90VhnRo": {
+      "video_id": "8DEN90VhnRo",
+      "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
+      "duration_s": 1532,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and checks, then compare writing and review strategies that improve their project’s PR quality while reducing token costs.\n\nSpeaker info:\nStephen Chin, Neo4j:\n- https://github.com/steveonjava\nCassandra Chin:\n- https://ai.engineer/speakers/cassandra-chin\nProjects:\n- https://tracetoon.ai/\n- https://relatedb.ai/\n\nTimestamps:\n0:00 - Introduction: improving pull requests\n0:54 - Why Cassandra built Tracetoon\n3:10 - A pull request story without reliable evidence\n6:48 - Command attribution and stale test claims\n8:13 - Tracetoon’s research and review loop\n10:35 - Cheaper models and writing quality\n11:55 - Introducing Relate and connected evidence\n14:50 - Graph neighborhoods and focused briefs\n15:38 - Strong writers and parallel reviewers\n17:56 - Building evidence deterministically\n19:18 - Project benchmarks and token costs\n22:09 - Tracetoon, Relate and contribution rules\n23:37 - Kids Day and AI robotics",
+      "published_at": "2026-12-15T14:00:21Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
+    },
     "8D_VdU6DBhI": {
       "video_id": "8D_VdU6DBhI",
       "title": "Invisible Users, Invisible Interfaces: Accelerating Design Iteration with AI Simulation - Alex Liss",
@@ -4557,6 +4645,28 @@
         "software architecture",
         "machine learning"
       ]
+    },
+    "8qaJcrhTraA": {
+      "video_id": "8qaJcrhTraA",
+      "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+      "duration_s": 2383,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the agent loop, demonstrates a coding fix and explores how disaggregated serving and shared infrastructure could support larger fleets of agents.\n\nSpeaker info:\n- https://franciscojavierarceo.dev/\n- https://github.com/franciscojavierarceo\n- https://vllm-project.github.io/agentic-api/\n\nTimestamps:\n0:00 - Introduction: owning your inference\n1:55 - The client and server agent loop\n7:07 - Demo: server tools with an open model\n9:07 - Two runtimes and cloud agents\n10:26 - Stateful responses and conversations\n12:23 - Files, retrieval and server tools\n14:09 - Skills, containers and context management\n16:47 - Tracing responses and tool calls\n20:29 - API contracts and persistent state\n22:26 - File search and retrieval demo\n25:24 - Fixing code with Codex and vLLM\n28:12 - What survives compaction\n30:02 - Kubernetes and disaggregated serving\n32:26 - Scaling toward agent swarms\n36:54 - Live Codex demo on remote inference",
+      "published_at": "2026-12-13T14:00:29Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
     },
     "8rABwKRsec4": {
       "video_id": "8rABwKRsec4",
@@ -7523,6 +7633,28 @@
       ],
       "details_at": "2026-08-30T22:31:19+00:00"
     },
+    "ENfIOhcxbWg": {
+      "video_id": "ENfIOhcxbWg",
+      "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+      "duration_s": 3705,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "A personal agent needs web search, memory, browser access and a way to message its owner. Jakub Hojsan connects OpenRouter, Exa search highlights, Kernel and Mem0 in a local starter repository, then walks through Linq messaging and webhooks. When messaging onboarding hits a waitlist, he discusses terminal testing and Telegram as alternatives. He closes with rich link cards, reactions and voice notes, plus ideas for proactive alerts.\n\nSpeaker info:\n- https://www.jakubhojsan.com/\n- https://github.com/JakubHojsan/aie-code-personal-agent\n\nTimestamps:\n0:00 - Introduction and workshop setup\n7:08 - Exa search for personal agents\n10:22 - Search, contents and agent APIs\n13:35 - Search highlights and context efficiency\n17:26 - Personal agent architecture\n18:23 - Exa MCP and OpenRouter setup\n30:55 - Connecting the Exa API\n34:29 - Kernel browser setup\n38:31 - Mem0 memory integration\n42:45 - Linq messaging and webhooks\n45:30 - Messaging waitlists and alternatives\n57:43 - Rich cards, reactions and voice notes\n1:00:09 - Proactive alerts and next steps",
+      "published_at": "2026-12-17T14:00:23Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "machine learning",
+        "software architecture",
+        "software development",
+        "startups",
+        "tech"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
+    },
     "EQHbmhPT4oY": {
       "video_id": "EQHbmhPT4oY",
       "title": "From Filesystems to Databases — Joe Zein, Soal Labs",
@@ -8305,6 +8437,28 @@
         "machine learning"
       ],
       "details_at": "2026-12-10T13:33:32+00:00"
+    },
+    "G5HSZdJKzCQ": {
+      "video_id": "G5HSZdJKzCQ",
+      "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+      "duration_s": 2745,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "Too much of an engineer’s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D’Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session connects daily agent workflows with the infrastructure and judgment that make them useful.\n\nSpeaker info:\nCharlie Meyer:\n- https://charliemeyer.xyz/\nGiovanni D’Antonio:\n- https://www.giovannidantonio.com/\nDevin in Slack:\n- https://docs.devin.ai/integrations/slack\n\nTimestamps:\n0:00 - Introduction: working with agents in Slack\n2:49 - Building a persistent Devin teammate\n6:40 - Separating planning from execution\n8:44 - Shared context, memory and PR review\n13:25 - Demo: bug triage and vulnerability updates\n17:47 - Live previews and team collaboration\n20:18 - Q&A: memory and delegated access\n21:53 - Giovanni: the intelligence behind agents\n25:35 - Model training and proprietary data\n30:47 - Creative demos with Devin\n34:55 - Using Devin and training data Q&A\n37:54 - Defensive security Q&A\n39:45 - Training data lineage\n42:23 - Evaluations, human review and reward hacking",
+      "published_at": "2026-12-14T14:00:26Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
     },
     "G6IlDzj8OjA": {
       "video_id": "G6IlDzj8OjA",
@@ -9516,7 +9670,7 @@
     },
     "Ib5GBkD555M": {
       "video_id": "Ib5GBkD555M",
-      "title": "Why Software Factories Fail",
+      "title": "Harness Engineering is not Enough: Why Software Factories Fail — Dex Horthy, HumanLayer",
       "duration_s": 1158,
       "channel": "AI Engineer",
       "label": "AI Engineer",
@@ -12535,6 +12689,28 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:12+00:00"
     },
+    "PEkRWqhBbl4": {
+      "video_id": "PEkRWqhBbl4",
+      "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
+      "duration_s": 947,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The emphasis is measurable quality and accountable autonomy.\n\nSpeaker info:\n- https://github.com/lukealvoeiro\n- https://docs.factory.com/workstreams/overview\n\nTimestamps:\n0:00 - Introduction: the software factory\n2:09 - What Missions taught Factory\n3:55 - An operating system for coding agents\n5:45 - Scalable sandbox environments\n6:54 - Workstreams: goals, identity and orchestration\n9:28 - Earning autonomy one checkpoint at a time\n10:18 - Shared memory and agent collaboration\n11:30 - Validation and learning from production\n13:31 - Workstreams in production and choosing a signal",
+      "published_at": "2026-12-12T14:00:33Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
+    },
     "PHBGhUKAM-w": {
       "video_id": "PHBGhUKAM-w",
       "title": "Building Protected MCP Servers — Den Delimarsky and Julia Kasper, MCP Steering Committee & Microsoft",
@@ -14386,6 +14562,28 @@
       "tags": [],
       "details_at": "2026-08-30T22:31:43+00:00"
     },
+    "TqWEJhxcWzk": {
+      "video_id": "TqWEJhxcWzk",
+      "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+      "duration_s": 3722,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings across harnesses and trigger bounded repairs, while explaining where human approval, tool policies and sandboxing fit into the workflow.\n\nSpeaker info:\nElise Gonzales - https://ai.engineer/speakers/elise-gonzales\nBradford Chang - https://ai.engineer/speakers/bradford-chang\n\nWorkshop:\n- https://github.com/omnigent-ai/agentic-sdlc-workshop\n\nTimestamps:\n0:00 - Introduction and the review bottleneck\n4:04 - What Omnigent adds above coding agents\n8:19 - The workshop workflow\n10:54 - Forking the example repository\n13:06 - Neon AI Gateway and repository secrets\n26:00 - Enabling GitHub Actions\n27:32 - Opening the first pull request\n32:22 - Reading the review findings\n35:15 - Changing the review focus\n38:10 - Switching models and rerunning review\n40:27 - The Omnigent interface and collaboration\n48:50 - Triggering a repair from a PR comment\n50:44 - Sandboxing and tool policies\n53:39 - Inspecting the fix and regression test\n54:38 - Demonstrating policy enforcement\n57:13 - Takeaways and issue automation",
+      "published_at": "2026-12-13T20:00:15Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
+    },
     "TquUsN1QsWs": {
       "video_id": "TquUsN1QsWs",
       "title": "AI That Pays: Lessons from Revenue Cycle — Nathan Wan, Ensemble Health",
@@ -14965,6 +15163,28 @@
         "machine learning"
       ],
       "details_at": "2026-08-30T22:27:32+00:00"
+    },
+    "UexsaUJzmjg": {
+      "video_id": "UexsaUJzmjg",
+      "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
+      "duration_s": 1332,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills, and controlling the costs of growing swarms.\n\nSpeaker info:\n- https://kvaidya.com/\n- https://x.com/KaranVaidya6\n- https://composio.dev/firewall\n\nTimestamps:\n0:00 - Introduction\n2:00 - Moving beyond coding agents\n3:36 - Triggers, focused agents and human review\n5:44 - Agent driven attacks and defense\n6:39 - The security monitoring swarm\n8:32 - Site reliability and deployment monitoring\n10:39 - Scoped access across company apps\n12:05 - Prompt injection defenses and Composio Firewall\n15:21 - Q&A: coordinating agents and detecting patterns\n17:26 - Q&A: human feedback, memory and skills\n18:48 - Q&A: costs and scaling agent swarms",
+      "published_at": "2026-12-12T20:00:22Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
     },
     "UhCY231d0FQ": {
       "video_id": "UhCY231d0FQ",
@@ -19544,6 +19764,28 @@
       ],
       "details_at": "2026-08-30T22:28:56+00:00"
     },
+    "bQp756z71R0": {
+      "video_id": "bQp756z71R0",
+      "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+      "duration_s": 3506,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by the engineering behind scouts, persistent memory, benchmarking and follow up checks that keep human attention focused on what is worth shipping.\n\nSpeaker info:\n- https://github.com/sortafreel\n- https://posthog.com/self-driving\n\nTimestamps:\n0:00 - Introduction\n4:06 - Live demo: From product error to pull request\n6:51 - Audience feature requests\n7:55 - Sources, triggers and the research pipeline\n11:47 - Inside PostHog’s production inbox\n15:28 - From bug fixes to a feature factory\n17:53 - Scouts and persistent memory\n21:24 - Scouts in production\n26:02 - Benchmarking agents with rubrics\n28:23 - Ranking reports and reducing noise\n32:39 - Replay Vision and user behavior\n36:00 - Follow up checks after a merge\n38:21 - Reviewing audience submitted features\n40:55 - Engineering lessons: Benchmarks, context and memory\n45:17 - Checking the live website changes\n47:16 - Q&A: Code review benchmarks and reliability\n52:33 - Q&A: Memory, session replay and integrations",
+      "published_at": "2026-12-15T20:00:32Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
+    },
     "bRGyYaE0lxI": {
       "video_id": "bRGyYaE0lxI",
       "title": "GPU Died. Training Didn't: Self-Healing Training at Scale — Crusoe",
@@ -20022,6 +20264,28 @@
         "machine learning"
       ],
       "details_at": "2026-08-31T15:35:13+00:00"
+    },
+    "c3Zw3I_aowU": {
+      "video_id": "c3Zw3I_aowU",
+      "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
+      "duration_s": 880,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "Generating more code shifts the bottleneck toward trust. Andrew Finch explains how Sonar approaches a safe software factory through four connected loops: pull request checks, verification after deployment, continuous maintenance and shared knowledge. He shows how AI code review and evidence can guide merge decisions and low risk automation, while engineers stay responsible for risky changes, incidents, architecture and the product intent behind the work.\n\nSpeaker info:\n- https://www.linkedin.com/in/andrewafinch/\n- https://www.sonarsource.com/products/gitar/\n\nTimestamps:\n0:00 - Building a safe software factory\n0:52 - Automation follows the bottleneck\n4:51 - Loop one: pull request checks\n7:58 - Gate merges on evidence and risk\n9:16 - Loop two: verification after deployment\n10:18 - Loop three: continuous maintenance\n11:26 - Loop four: shared knowledge\n12:41 - Where human engineers still intervene\n\n---\n\nJoin us at AI Engineer Europe, February 17–19, 2027 at ExCeL London.\nGet tickets → https://ai.engineer/europe/2027\n\nRead the transcript on the official AI Engineer talk page:\nhttps://ai.engineer/talks/c3Zw3I_aowU-building-safe-software-factory\n\n---",
+      "published_at": "2026-12-10T14:00:23Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
     },
     "c5-kx2bwoCk": {
       "video_id": "c5-kx2bwoCk",
@@ -20530,6 +20794,28 @@
       "tags": [],
       "details_at": "2026-08-30T22:28:05+00:00"
     },
+    "d9EXwn1Eshs": {
+      "video_id": "d9EXwn1Eshs",
+      "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+      "duration_s": 2662,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "Code can pass a review and still violate the behavior a business needs. Taylor demonstrates Gitar with three pull requests in a ticketing application, moving from an initial review to contextual rules and automated fixes. Ticket transfers, hidden fees and repeat scans show why intent matters alongside tests. The workshop also covers CI failure diagnosis, merge controls and checks across repositories and pull requests.\n\nSpeaker info:\n- https://ai.engineer/speakers/taylor-luttrell-williams\n- https://github.com/sonar-samples/workshop-gitar-nov\n\nTimestamps:\n0:00 - Introduction\n0:58 - Setup and workshop goals\n4:26 - Why code verification matters\n8:03 - Context, review rules and CI\n10:40 - Forking the Boxoffice workshop repository\n13:30 - Opening the three pull requests\n16:19 - Stage 1: Reviewing ticket transfers\n20:14 - Finding and fixing the cancellation bug\n23:30 - Stage 2: Adding business context and rules\n29:38 - Stage 3: Configuring automatic merges\n33:07 - Diagnosing the QR ticket CI failure\n36:24 - Automatic fixes and merges\n38:48 - Functional validation and integrations\n40:31 - Cross repository checks and security\n43:26 - Wrap up",
+      "published_at": "2026-12-16T20:00:29Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
+    },
     "d9rsC6_VLoA": {
       "video_id": "d9rsC6_VLoA",
       "title": "Building agent fleet architectures your CISO doesn't hate — Lou Bichard, Gitpod",
@@ -20746,6 +21032,28 @@
         "machine learning"
       ],
       "details_at": "2026-08-31T15:35:13+00:00"
+    },
+    "dhlpFrzDyoU": {
+      "video_id": "dhlpFrzDyoU",
+      "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+      "duration_s": 1118,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "Faster coding agents can leave engineers stuck supervising more work. Doug Clauson shares how the Kiro Crew team moved from individual sessions to memory, schedules, pipelines and orchestration. He explains why tests, focused review gates and a clear review record matter as concurrency grows, then shows how subtracting code, limiting roadmap noise and checking releases help the team keep shipping useful software.\n\nSpeaker info:\n- https://www.linkedin.com/in/doug-clauson\n- https://kiro.dev/crew/\n\nTimestamps:\n0:00 - Why faster agents need a different process\n3:09 - Kiro and Kiro Crew\n4:43 - Building Kiro Crew with the team\n6:55 - From one session to memory and pipelines\n9:37 - Ultra Mode and orchestration\n11:19 - Build confidence by testing everything\n12:13 - Review gates and the review record\n15:01 - Teach agents to subtract\n15:46 - Release gates and continuous security\n17:49 - Try the Kiro Crew workshop",
+      "published_at": "2026-12-11T14:00:16Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
     },
     "dvft0Gp9sEE": {
       "video_id": "dvft0Gp9sEE",
@@ -23271,6 +23579,28 @@
         "machine learning"
       ]
     },
+    "jff02Et8VvA": {
+      "video_id": "jff02Et8VvA",
+      "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+      "duration_s": 1939,
+      "channel": "AI Engineer",
+      "label": "AI Engineer",
+      "year": null,
+      "source_url": "https://www.youtube.com/@aiDotEngineer/videos",
+      "description": "When every teammate runs coding agents, one main branch and one shared backlog become coordination problems. Patrick Debois maps the shift from solo coding to multiplayer software factories: dividing ownership, isolating context, resolving conflicting intent and testing combinations of changes. He connects those technical patterns to shared decisions, review risk and factory maintenance, then takes audience questions about budgets, product choices and the evolving delivery stack.\n\nSpeaker info:\n- https://jedi.be/blog/\n- https://concurrent.cd/\n\nTimestamps:\n0:00 - Why software factories become multiplayer\n2:37 - Agent conflicts, CI costs and maintenance\n5:29 - Splitting work and ownership\n7:31 - Isolating more than code\n8:37 - Negotiating scope and resolving conflicts\n10:14 - Testing the combined intent of changes\n11:41 - Merge trains and speculative queues\n13:20 - Humans and agents on one shared board\n15:45 - Fast feedback and human handoffs\n17:35 - Shared decisions and smaller reviews\n19:05 - Risk, canaries and recovery\n21:47 - Keeping the team informed\n23:14 - Becoming a factory engineer\n24:54 - Q&A: deciding what to build\n27:12 - Q&A: budgets and factory maintenance\n28:34 - Q&A: platforms and familiar concurrency lessons\n\n---\n\nJoin us at AI Engineer Europe, February 17–19, 2027 at ExCeL London.\nGet tickets → https://ai.engineer/europe/2027\n\nRead the transcript and browse related resources on the official AI Engineer talk page:\nhttps://ai.engineer/talks/jff02Et8VvA-multiplayer-software-factories\n\n---",
+      "published_at": "2026-12-14T20:00:04Z",
+      "tags": [
+        "ai",
+        "ai engineer",
+        "ai engineering",
+        "software development",
+        "tech",
+        "startups",
+        "software architecture",
+        "machine learning"
+      ],
+      "details_at": "2026-12-31T13:33:37+00:00"
+    },
     "jgWY66RaSrQ": {
       "video_id": "jgWY66RaSrQ",
       "title": "I Gave an AI a Body — Cyrus Clarke, MIT Media Lab",
@@ -24617,7 +24947,7 @@
     },
     "mR-WAvEPRwE": {
       "video_id": "mR-WAvEPRwE",
-      "title": "Anthropic Workshop: Build Agents That Run for Hours — Ash Prabaker & Andrew Wilson",
+      "title": "Anthropic Workshop: Build Agents That Run for Hours",
       "duration_s": 4540,
       "channel": "AI Engineer",
       "label": "AI Engineer",

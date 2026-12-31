@@ -1,7 +1,7 @@
 {
   "slug": "qcon-infoq",
   "name": "QCon / InfoQ Dev Summit",
-  "enumerated_at": "2026-12-10T13:26:54+00:00",
+  "enumerated_at": "2026-12-31T13:26:51+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@infoq/videos",
@@ -17,7 +17,7 @@
       "type": "infoq"
     }
   ],
-  "count": 763,
+  "count": 771,
   "videos": {
     "-1_KvpNDC6k": {
       "video_id": "-1_KvpNDC6k",
@@ -1058,6 +1058,15 @@
         "QCon Conferences"
       ],
       "details_at": "2026-08-31T15:35:31+00:00"
+    },
+    "6eIomJ5HjKQ": {
+      "video_id": "6eIomJ5HjKQ",
+      "title": "Apache Spark: Structured Streaming Real-Time Mode",
+      "duration_s": 2954,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
     },
     "6iVr1BTIMnk": {
       "video_id": "6iVr1BTIMnk",
@@ -2457,6 +2466,25 @@
         "Artificial Intelligence"
       ],
       "details_at": "2026-08-31T15:35:31+00:00"
+    },
+    "Fr5YcESWAnQ": {
+      "video_id": "Fr5YcESWAnQ",
+      "title": "Code is abundant, Confidence is Scarce: What 1K Devs Say about Coding with Agents",
+      "duration_s": 2904,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "This presentation was recorded in the Sponsored Solutions Track at QCon San Francisco 2026: https://qconsf.com/\n\nDevelopers now estimate that AI generates or assists 65% of the code they commit, up from 42% a year ago. And the share expecting to run autonomous software factories is set to jump from 5% to 34% within a year. But 76% say they generate AI code faster than they can verify it, and 53% spend more time reviewing code than creating it, up from 18% before AI.\n\nMost discussion of AI coding still centers on adoption and speed. Those gains are real, but they aren’t where teams get stuck, and the costs are growing.\n\nThis talk presents the second annual State of Code survey to show where the verification and governance bottlenecks bite, and what separates the teams pulling ahead. Their edge isn’t a better model or a bigger review team. It’s how they guide agents before they write code and how they verify changes after.\n\n#AICodingAgents #SoftwareQuality #DeveloperExperience",
+      "published_at": "2026-12-18T07:01:15Z",
+      "tags": [
+        "InfoQ",
+        "QCon San Francisco",
+        "AI Coding Agents",
+        "Software Quality",
+        "Developer Experience"
+      ],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "FvCAwOutSp8": {
       "video_id": "FvCAwOutSp8",
@@ -4017,6 +4045,15 @@
       ],
       "details_at": "2026-08-31T15:35:32+00:00"
     },
+    "P7GFBHPizG8": {
+      "video_id": "P7GFBHPizG8",
+      "title": "Multi-Agent Coding with Omnigent",
+      "duration_s": 3123,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
+    },
     "PLSdJyKVYx8": {
       "video_id": "PLSdJyKVYx8",
       "title": "Beyond Features: Building Developer Platforms That Actually Empower Your Team",
@@ -5211,6 +5248,15 @@
       "tags": [],
       "details_at": "2026-08-31T20:14:23+00:00"
     },
+    "WwFn2jAgicY": {
+      "video_id": "WwFn2jAgicY",
+      "title": "Critical Path: Nine Reliability Patterns from Processing 350 Million Payments a Day",
+      "duration_s": 3205,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
+    },
     "X-FjRmmFMRI": {
       "video_id": "X-FjRmmFMRI",
       "title": "The Hidden Vulnerability of The Open Source Software Supply Chain: The Underlying Infrastructure",
@@ -5226,7 +5272,7 @@
     },
     "X7o52n34L0M": {
       "video_id": "X7o52n34L0M",
-      "title": "Why 90% of Platform Engineering Fails - And How to Fix It",
+      "title": "Building Internal Developer Platforms People Actually Use",
       "duration_s": 3023,
       "channel": "InfoQ",
       "label": "InfoQ",
@@ -6995,6 +7041,15 @@
       "tags": [],
       "details_at": "2026-08-31T15:35:32+00:00"
     },
+    "h_7qy6JOBL0": {
+      "video_id": "h_7qy6JOBL0",
+      "title": "Clear, Relevant, Actionable: Practical Tips For Technical Communicators",
+      "duration_s": 1060,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
+    },
     "hoE1ySO8YR4": {
       "video_id": "hoE1ySO8YR4",
       "title": "Strategy & Principles to Scale and Evolve MLOps @DoorDash",
@@ -7019,6 +7074,19 @@
         "Transcript"
       ],
       "details_at": "2026-08-31T15:35:32+00:00"
+    },
+    "i2d46jAtvhg": {
+      "video_id": "i2d46jAtvhg",
+      "title": "System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
+      "duration_s": 1895,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "In this episode, Mandeep Singh explores the evolving role of system design in the AI era. The conversation delves into the iterative nature of software design, emphasising that no architecture is final and systems must adapt to scale, budget, and business needs. Mandeep shares practical insights on avoiding vendor lock-in with battle-tested open-source software, mitigating architecture drift in AI-assisted codebases through automated guardrails and Architecture Decision Records (ADRs), and tackling the challenges of evolving legacy systems.\n\nRead a transcript of this interview: https://bit.ly/4gbFj0Y\n\nNewsletter:\nSubscribe to the Software Architects' Newsletter, a monthly roundup of the patterns and technologies senior practitioners are working through, with the news and lessons from people doing the work: https://www.infoq.com/software-architects-newsletter\n\nQCon Online Certification Programs:\nQCon’s online cohorts put you in a small group of senior engineers and architects from other companies who face the same decisions. You bring a real decision from your job and work through it using approaches from QCon talks. You write up what you learned as an article, which makes you put the trade-offs into words before your next proposal at work. You leave with new approaches, or confirmation that the calls you’re already making are the right ones. See dates:\nhttps://certification.qconferences.com/\n\n\nUpcoming Events:\nQCon London 2027 (April 13-16, 2027)\nhttps://qconlondon.com/\n\nQCon AI Boston 2027 - AI Engineering Conference (July 8-9, 2027)\nhttps://boston.qcon.ai/\n\nQCon San Francisco 2027 (Nov 15-19, 2027) - Save the date!\nhttps://qconsf.com/\n\n\nThe InfoQ Podcasts:\nWeekly conversations with senior software leaders about how they build systems and teams, including what they'd do differently. Listen to all our podcasts and read interview transcripts:\nThe InfoQ Podcast: https://www.infoq.com/podcasts/\nEngineering Culture Podcast by InfoQ: https://www.infoq.com/podcasts/#engineering_culture\nGenerally AI: https://www.infoq.com/generally-ai-podcast/\nFollow InfoQ:\nMastodon: https://techhub.social/@infoq\nX: https://x.com/InfoQ\nLinkedIn: https://www.linkedin.com/company/infoq/\nFacebook: https://www.facebook.com/InfoQdotcom\nInstagram: https://www.instagram.com/infoqdotcom/\nYouTube: https://www.youtube.com/infoq\nBluesky: https://bsky.app/profile/infoq.com\n\n\nWrite for InfoQ:\nShare what you've learned building software with a community of senior practitioners, and get your work in front of the people who read InfoQ. https://www.infoq.com/write-for-infoq",
+      "published_at": "2026-12-21T10:10:27Z",
+      "tags": [],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "iDlrC7daol0": {
       "video_id": "iDlrC7daol0",
@@ -11681,6 +11749,15 @@
       ],
       "details_at": "2026-08-31T15:35:33+00:00"
     },
+    "m0AxECwrX7s": {
+      "video_id": "m0AxECwrX7s",
+      "title": "Java Trends Report 2026 - Discussing Insights with Holly Cummins",
+      "duration_s": 1939,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos"
+    },
     "mBJoVtMGmtQ": {
       "video_id": "mBJoVtMGmtQ",
       "title": "Needle in a 930M Member Haystack: People Search AI @LinkedIn",
@@ -12623,6 +12700,19 @@
       "published_at": "2025-10-27T09:19:27Z",
       "tags": [],
       "details_at": "2026-08-31T15:35:33+00:00"
+    },
+    "q_S0SyBJTko": {
+      "video_id": "q_S0SyBJTko",
+      "title": "Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code",
+      "duration_s": 3281,
+      "channel": "InfoQ",
+      "label": "InfoQ",
+      "year": null,
+      "source_url": "https://www.youtube.com/@infoq/videos",
+      "description": "In this episode, software design expert, author, and speaker Venkat Subramaniam emphasises that while AI tools can assist with code generation, developers remain fully accountable for system reliability, correctness, and architectural integrity. The conversation explores emerging AI-focused languages designed for constraints, observability, and safety, and underscores why critical thinking, architectural evaluation, and continuous learning are more vital than ever in software engineering.\n\nRead a transcript of this interview: https://bit.ly/3Ys9sD6\n\nNewsletter:\nSubscribe to the Software Architects' Newsletter, a monthly roundup of the patterns and technologies senior practitioners are working through, with the news and lessons from people doing the work: https://www.infoq.com/software-architects-newsletter\n\nQCon Online Certification Programs:\nQCon’s online cohorts put you in a small group of senior engineers and architects from other companies who face the same decisions. You bring a real decision from your job and work through it using approaches from QCon talks. You write up what you learned as an article, which makes you put the trade-offs into words before your next proposal at work. You leave with new approaches, or confirmation that the calls you’re already making are the right ones. See dates:\nhttps://certification.qconferences.com/\n\n\nUpcoming Events:\nQCon London 2027 (April 13-16, 2027)\nhttps://qconlondon.com/\n\nQCon AI Boston 2027 - AI Engineering Conference (July 8-9, 2027)\nhttps://boston.qcon.ai/\n\n\nThe InfoQ Podcasts:\nWeekly conversations with senior software leaders about how they build systems and teams, including what they'd do differently. Listen to all our podcasts and read interview transcripts:\nThe InfoQ Podcast: https://www.infoq.com/podcasts/\nEngineering Culture Podcast by InfoQ: https://www.infoq.com/podcasts/#engineering_culture\nGenerally AI: https://www.infoq.com/generally-ai-podcast/\nFollow InfoQ:\nMastodon: https://techhub.social/@infoq\nX: https://x.com/InfoQ\nLinkedIn: https://www.linkedin.com/company/infoq/\nFacebook: https://www.facebook.com/InfoQdotcom\nInstagram: https://www.instagram.com/infoqdotcom/\nYouTube: https://www.youtube.com/infoq\nBluesky: https://bsky.app/profile/infoq.com\n\nWrite for InfoQ:\nShare what you've learned building software with a community of senior practitioners, and get your work in front of the people who read InfoQ. https://www.infoq.com/write-for-infoq",
+      "published_at": "2026-12-16T09:10:32Z",
+      "tags": [],
+      "details_at": "2026-12-31T13:33:38+00:00"
     },
     "qeoDLRwnnsk": {
       "video_id": "qeoDLRwnnsk",

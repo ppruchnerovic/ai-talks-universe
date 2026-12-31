@@ -1,7 +1,7 @@
 {
   "slug": "web-summit",
   "name": "Web Summit",
-  "enumerated_at": "2026-12-10T13:31:31+00:00",
+  "enumerated_at": "2026-12-31T13:31:26+00:00",
   "sources": [
     {
       "url": "https://www.youtube.com/@WebSummit/videos",
@@ -10,7 +10,7 @@
       "count": 600
     }
   ],
-  "count": 604,
+  "count": 605,
   "videos": {
     "-3JySXqQOSY": {
       "video_id": "-3JySXqQOSY",
@@ -1928,6 +1928,15 @@
         "Advertising"
       ],
       "details_at": "2026-08-31T15:36:04+00:00"
+    },
+    "5ZGW29h745Y": {
+      "video_id": "5ZGW29h745Y",
+      "title": "VAN26 EventHighlights wide",
+      "duration_s": 33,
+      "channel": "Web Summit",
+      "label": "Web Summit",
+      "year": null,
+      "source_url": "https://www.youtube.com/@WebSummit/videos"
     },
     "5zaIFTMTP7I": {
       "video_id": "5zaIFTMTP7I",

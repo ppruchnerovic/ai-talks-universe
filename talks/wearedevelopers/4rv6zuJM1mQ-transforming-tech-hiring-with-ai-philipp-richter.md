@@ -15,7 +15,7 @@ video_id: 4rv6zuJM1mQ
 url: https://www.youtube.com/watch?v=4rv6zuJM1mQ
 youtube_url: https://www.youtube.com/watch?v=4rv6zuJM1mQ
 tags: ["conference", "congress", "Europe", "tech", "technology", "IT", "people", "code", "future", "coding", "programming", "programmer", "software", "engineer", "developer", "developing", "WeAreDevs", "WeAreDevelopers", "wearedevelopers", "wearedevs", "wearedeveloperslive", "tech talks"]
-topics: ["Security, safety & red teaming"]
+topics: []
 transcript: true
 ---
 
