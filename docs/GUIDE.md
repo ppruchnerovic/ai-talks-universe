@@ -726,8 +726,9 @@ exists. Within a priority it takes the longest talks first.
 It selects on year too, because on AI topics a 2023 talk is rarely worth a unit
 of an allowance that refills over hours. `--year 2026` (repeatable) or
 `--min-year 2026` keeps only those years — 6,059 of the 12,653 talks are 2026,
-of which 5,687 have a transcript, 18 have none (all goto, members-only)
-and 10 are held back from the index as ASR failures —
+of which 5,687 have a transcript, 361 have none (315 not fetched on purpose, 28
+without captions, 18 members-only)
+and 11 are held back from the index as ASR failures —
 and a talk whose year is not known yet is left out unless
 `--include-unknown-year` says otherwise. This is a selection filter and removes
 nothing: `query.py --year` reads every year the corpus has. What the corpus

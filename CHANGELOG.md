@@ -19,7 +19,8 @@ session-by-session record with numbers and provenance is
 - `refresh_report.py` lists conferences that are read only from playlists and
   whose newest edition is over a year old, so a missing new edition is noticed.
 - 124 new talks from 2026, all with a caption track, and transcripts for the
-  41 talks from 2026 that had none (39 by paid audio transcription). Only 18
+  41 talks from 2026 that had none (39 by paid audio transcription). Among
+  the conferences tracked before, only the 18
   members-only GOTO talks are still without one.
 - `tools/test_contracts.py`: the couplings between tools and their consumers
   as checks. Every flag `SKILL.md` cites is in the tool's `--help`; the output
