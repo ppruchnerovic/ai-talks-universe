@@ -14,7 +14,8 @@ session-by-session record with numbers and provenance is
   of nine tracked ones: AWS re:Invent, PyTorch Conference, KubeCon (North
   America and China), OpenAI DevDay, GitHub Universe, NVIDIA GTC, SANS AI
   Cybersecurity Summit (fall), OWASP Global AppSec and YC Startup School.
-  Their transcripts are not fetched yet.
+  1,259 of them have a transcript. 28 talks from KubeCon + PyTorch China have
+  no captions, and 315 less relevant ones were left without on purpose.
 - `refresh_report.py` lists conferences that are read only from playlists and
   whose newest edition is over a year old, so a missing new edition is noticed.
 - 124 new talks from 2026, all with a caption track, and transcripts for the
