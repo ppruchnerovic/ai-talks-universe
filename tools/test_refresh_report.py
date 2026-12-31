@@ -354,4 +354,54 @@ check("the totals row uses the separator too",
       big_total is not None and cells(big_total)
       == ["**Total**", "1,201", "600", "1,200", "0", "1", "1,199"], big_total)
 
+# ── editions that may be missing ────────────────────────────────────────────
+def conf(slug, *types):
+    return {"slug": slug, "sources": [{"type": ty} for ty in types]}
+
+
+def up(conference, edition, *dates):
+    return [{"conference": conference, "edition": edition, "published_at": d}
+            for d in dates]
+
+
+REG = [conf("old", "playlist", "playlist"), conf("seeded", "playlist", "videos"),
+       conf("chan", "channel"), conf("both", "playlist", "channel"),
+       conf("infoq", "infoq"), conf("fresh", "playlist"), conf("late", "playlist"),
+       conf("twice", "playlist", "playlist"), conf("edge", "playlist"),
+       conf("undated", "playlist"), conf("empty", "playlist")]
+STALE_TALKS = [
+    *up("fresh", "F 2026", "2026-12-30T10:00:00Z", "2026-12-31"),  # sets "today"
+    *up("old", "O 2024", "2024-11-01"), *up("old", "O 2025", "2025-11-20"),
+    *up("seeded", "S 2025", "2025-10-01"),
+    *up("chan", "C", "2020-01-01"), *up("both", "B", "2020-01-01"),
+    *up("infoq", "I", "2020-01-01"),
+    *up("late", "L 2025", "2025-06-01", "2025-06-02", "2026-12-01"),
+    *up("twice", "Fall 2026", "2026-11-01"), *up("twice", "Spring 2025", "2025-04-01"),
+    *up("edge", "E 2025", "2025-12-21"),                           # exactly 375 days
+    {"conference": "undated", "edition": "U", "published_at": None},
+]
+rows = R.stale_editions(REG, STALE_TALKS)
+check("stale: only playlist-only conferences with an old newest edition, oldest first",
+      [(r["conference"], r["edition"]) for r in rows]
+      == [("late", "L 2025"), ("seeded", "S 2025"), ("old", "O 2025")], rows)
+check("stale: the age counts from the newest upload in the corpus",
+      rows[-1]["days"] == 406 and rows[-1]["date"] == "2025-11-20", rows)
+check("stale: one late upload does not make an edition new",
+      rows[0]["date"] == "2025-06-02", rows)
+check("stale: a day past the limit is listed",
+      "edge" in [r["conference"] for r in R.stale_editions(
+          REG, [*STALE_TALKS, *up("fresh", "F 2026", "2027-01-01")])])
+check("stale: a new year alone flags nothing",
+      R.stale_editions([conf("dec", "playlist")],
+                       [*up("dec", "D 2026", "2026-12-05"), *up("x", "X", "2027-01-02")]) == [])
+check("stale: one rolling playlist holds many editions, told apart by year",
+      R.stale_editions([conf("roll", "playlist")],
+                       [{**t, "year": int(t["published_at"][:4])} for t in
+                        up("roll", "R", "2024-06-01", "2024-06-02", "2024-06-03", "2026-11-01")]
+                       + up("x", "X", "2026-12-31")) == [])
+check("stale: order of the talks does not matter",
+      R.stale(REG, STALE_TALKS[::-1]) == R.stale(REG, STALE_TALKS))
+check("stale: nothing to say, nothing printed",
+      R.stale([conf("fresh", "playlist")], STALE_TALKS) == "" and R.stale(REG, []) == "")
+
 finish()

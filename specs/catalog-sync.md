@@ -348,7 +348,8 @@ Adding a conference (registry schema in `data-model.md`):
 
 1. Edit `conferences.json` and `ai-conferences.md` together; `python3 check_registry.py`.
    Prefer per-edition playlists (with `year`) over a whole channel for vendors;
-   use `first: N` as a recency cap on channels.
+   use `first: N` as a recency cap on channels. A playlist never picks up the
+   next edition; `refresh_report.py` lists the conferences where one is due.
 2. `python3 sync_catalog.py --refresh -c <slug>` — enumerates and derives.
 3. If the conference is `scope: "ai"`: `python3 enrich.py --all -c <slug>
    --include-unknown-year`, then `python3 sync_catalog.py` again. The AI

@@ -32,13 +32,19 @@ and without a transcript, and why the transcript is missing. It is there so a
 gap is seen the day it opens rather than at the next audit. A gap is not a
 regression — new talks arrive without captions every day — so it never
 changes the exit code.
+
+Last comes a list that gates nothing either: conferences read only from
+playlists whose newest edition is over a year old. A playlist is one edition,
+so the next one never arrives by itself; somebody has to register it.
 """
 
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import pathlib
+import statistics
 import subprocess
 import sys
 
@@ -63,6 +69,11 @@ COVERAGE_YEAR = 2026
 # detail reads "age-restricted or members-only" without saying which — so the
 # status code alone proves nothing. Only this sentence states it outright.
 MEMBERS_ONLY = "requires channel membership"
+
+# How old a playlist-only conference's newest edition may be before the next
+# one is probably out and unregistered: a year, plus some slack for an event
+# that moves by a week.
+STALE_DAYS = 375
 
 
 def committed_talks(ref: str) -> list[dict] | None:
@@ -222,6 +233,62 @@ def coverage(talks: list[dict], misses: dict, have: set[str],
     return "\n".join(out) + "\n"
 
 
+def stale_editions(conferences: list[dict], talks: list[dict],
+                   days: int = STALE_DAYS) -> list[dict]:
+    """Playlist-only conferences whose newest edition is over `days` old.
+
+    A conference with a channel (or InfoQ) source picks up new editions by
+    itself and is never listed. An edition is as old as the median upload date
+    of its talks, so one late upload does not make it look new; the year is
+    part of its key, because a rolling playlist gives every year one label.
+    "Today" is the newest upload date in the corpus, not the clock: the same
+    tree gives the same report, and 1 January changes nothing.
+    """
+    day = lambda t: datetime.date.fromisoformat(t["published_at"][:10])  # noqa: E731
+    dated = [t for t in talks if t.get("published_at")]
+    if not dated:
+        return []
+    today = max(map(day, dated))
+    editions: dict[str, dict[tuple, list[datetime.date]]] = {}
+    for t in dated:
+        editions.setdefault(t["conference"], {}).setdefault(
+            (t.get("edition") or "", t.get("year") or 0), []).append(day(t))
+    rows = []
+    for c in conferences:
+        types = {s.get("type") for s in c["sources"]}
+        # A "videos" seed is a fixed list of one edition, like a playlist.
+        if "playlist" not in types or types - {"playlist", "videos"}:
+            continue
+        if c["slug"] not in editions:
+            continue
+        date, (name, _) = max((statistics.median_low(d), e)
+                              for e, d in editions[c["slug"]].items())
+        age = (today - date).days
+        if age > days:
+            rows.append({"conference": c["slug"], "edition": name,
+                         "date": date.isoformat(), "days": age})
+    return sorted(rows, key=lambda r: (-r["days"], r["conference"]))
+
+
+def stale(conferences: list[dict], talks: list[dict]) -> str:
+    """The markdown list of `stale_editions`, or "" when there is none."""
+    rows = stale_editions(conferences, talks)
+    if not rows:
+        return ""
+    return "\n".join([
+        "### Editions that may be missing",
+        "",
+        "These conferences are read only from playlists, and their newest "
+        "edition is over a year old. Look for the next edition's playlist and "
+        "register it. This list never fails a run.",
+        "",
+        "| Conference | Newest edition | Uploaded (median) | Days old |",
+        "|---|---|---|---:|",
+        *(f"| `{r['conference']}` | {r['edition']} | {r['date']} | {r['days']:,} |"
+          for r in rows),
+    ]) + "\n"
+
+
 def load_misses() -> dict:
     """`_misses.json` as it is on disk; no file means no recorded miss."""
     p = atu.TRANSCRIPTS / "_misses.json"
@@ -260,6 +327,8 @@ def main() -> None:
     text, regressed = report(base, now, args.tolerance)
     # Appended, never weighed: `regressed` alone decides the exit code.
     text += "\n" + coverage(now, load_misses(), transcript_ids())
+    if missing := stale(atu.load_registry()["conferences"], now):
+        text += "\n" + missing
     print(text, end="")
     if args.out:
         args.out.write_text(text, encoding="utf-8")

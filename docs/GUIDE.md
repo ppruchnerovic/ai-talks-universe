@@ -250,7 +250,7 @@ together can ask either.
     ├── excerpt.py                 the passages of a talk that answer a question
     ├── check_registry.py          conferences.json vs ai-conferences.md
     ├── verify.py                  every offline check in order; what CI and the refresh run
-    ├── refresh_report.py          field coverage before vs after a refresh, 2026 gaps by conference
+    ├── refresh_report.py          field coverage before vs after a refresh, 2026 gaps, editions to look for
     ├── test_refresh_report.py     offline checks for the coverage table
     ├── agenda.py                  a conference agenda -> speakers in seeds/ (exact-title match)
     ├── test_agenda.py             offline checks for the agenda matcher, on fixtures/agenda/
@@ -890,6 +890,10 @@ python3 refresh_report.py --tolerance 0.05
 A field may lose up to 2% of the corpus before that counts as a regression,
 which leaves room for the occasional video its uploader deleted. Past that the
 PR opens as a draft, titled so the failure is visible in the list.
+
+The report ends with *Editions that may be missing*: conferences read only from
+playlists whose newest edition is over a year old. A playlist never picks up the
+next edition, so find its playlist and register it.
 
 The same report ends with a second table that gates nothing: for each
 conference, how many of its 2026 talks have no speakers and no transcript, and
