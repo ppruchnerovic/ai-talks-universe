@@ -14,7 +14,7 @@ huggingface_hub==1.29.0
 hf-xet==1.6.0
 joblib==1.6.0
 Jinja2==3.1.6
-MarkupSafe==3.0.3
+MarkupSafe==3.0.4
 tqdm==4.70.1
 cloudpickle==3.1.2
 click==8.5.0
